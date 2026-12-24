@@ -55,6 +55,7 @@ POS = {
     "capella":       (79.17, 45.99, "star"),
     "altair":        (297.70, 8.87, "star"),
     "regulus":       (152.09, 11.97, "star"),
+    "achernar":      (24.43, -57.24, "star"),
     "milky-way":     (None, None, "diffuse"),   # drawn as the galactic band
 }
 # Individual nakshatras reached through a sanskrit_db_id take their position from

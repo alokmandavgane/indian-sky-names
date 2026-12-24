@@ -933,7 +933,7 @@
       "citation": "Thurston & Rangachari, Castes and Tribes of Southern India (Madras, 1909), vol. V, s.v. Nambutiri Brahman, pp. 194–195",
       "source_type": "ethnography",
       "source_date": "1909",
-      "source_url": "https://archive.org/download/castestribesofso05thuruoft/castestribesofso05thuruoft_djvu.txt",
+      "source_url": "https://archive.org/details/castestribesofso05thuruoft/page/n215",
       "quote": "(5) Tiruvatira or Ardra star. — In the month of Dhanu. This is a day of universal festivity and rejoicing.",
       "quote_lang": "en",
       "source_access": "public-domain",
@@ -967,7 +967,7 @@
       "notes": "The register point of the whole Malayalam set: the twenty-seven asterisms are Sanskrit, but the word Malayalam actually uses for them in daily speech is the inherited Dravidian nāḷ 'day' — the same word as Tamil nāḷ. Sanskrit നക്ഷത്രം is the learned register; നാള്‍ is the lived one. Gundert marks it 'T. M.' with Kannada and Telugu cognates."
     },
     {
-      "sky_object": "star (generic); Venus",
+      "sky_object": "star (generic)",
       "sanskrit_db_id": "tara",
       "modern_star": {
         "common_name": null,
@@ -985,12 +985,12 @@
       "citation": "Männer, Tuḷu–English Dictionary (Mangalore, Basel Mission Press, 1886), s.v. ಬೊಳ್ಳಿ boḷḷi, p. 502",
       "source_type": "dictionary",
       "source_date": "1886",
-      "source_url": "https://archive.org/download/tuluenglishdicti00mnrich/tuluenglishdicti00mnrich_djvu.txt",
-      "quote": "ಬೊಳ್ಳಿ bolli, s. A star. 2. silver. 3. three annas. 4. a gray ox. —ನೂಲು silver thread or girdle.",
+      "source_url": "https://archive.org/details/tuluenglishdicti00mnrich/page/n519",
+      "quote": "ಬೊಳ್ಳಿ boḷḷi, s. A star. 2. silver. 3. three annas. 4. a gray ox. —ನೂಲು silver thread or girdle.",
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "certain",
-      "notes": "THE Tulu star-word, and the only native one. Burrow & Emeneau confirm it independently at DEDR 5496(a), whose Tulu section lists boḷḷi in the senses 'star, silver' among the reflexes of *veḷ 'white' (DSAL p. 499). The cognate set — Ta. veḷḷi 'silver, star, planet Venus, Friday', Ka. beḷḷi 'silver, planet Venus', To. piḷy, Ko. veyḷ, Ma. വെള്ളി — makes 'silver / Venus / Friday' a single inherited Dravidian complex, and Tulu belongs to it. Männer's romanization is 'bolli'; the printed Kannada script has the retroflex ḷ. The OCR of the Kannada in Männer is unusable, so the script here was read from the page image."
+      "notes": "THE Tulu star-word, and the only native one. Burrow & Emeneau confirm it independently at DEDR 5496(a), whose Tulu section lists boḷḷi in the senses 'star, silver' among the reflexes of *veḷ 'white' (DSAL p. 499). The cognate set — Ta. veḷḷi 'silver, star, planet Venus, Friday', Ka. beḷḷi 'silver, planet Venus', To. piḷy, Ko. veyḷ, Ma. വെള്ളി — makes 'silver / Venus / Friday' a single inherited Dravidian complex, and Tulu belongs to it. Männer prints both the script and the romanization with the retroflex ḷ. He does not give the sense 'Venus' for Tulu."
     },
     {
       "sky_object": "Venus as evening star",
@@ -1073,28 +1073,24 @@
     {
       "sky_object": "comet",
       "sanskrit_db_id": null,
-      "modern_star": {
-        "common_name": null,
-        "bayer": null,
-        "constellation": null
-      },
+      "modern_star": {"common_name": "comet", "bayer": null, "constellation": null},
       "language": "Tulu",
       "iso639_3": "tcy",
       "region": "South Canara (Tulu Nadu)",
       "name_native": "ಬಾಲನಕ್ಷತ್ರ",
-      "name_roman": "bālanakṣatra",
+      "name_roman": "bālanakšatra",
       "literal_meaning": "'tail-star'",
       "register": "vernacular",
       "usage_note": null,
-      "citation": "Männer, Tuḷu–English Dictionary (1886), s.v. ಬಾಲನಕ್ಷತ್ರ bālanakṣatra, p. 481",
+      "citation": "Männer, Tuḷu–English Dictionary (1886), s.v. ಬಾಲನಕ್ಷತ್ರ bālanakšatra, p. 478",
       "source_type": "dictionary",
       "source_date": "1886",
-      "source_url": "https://archive.org/download/tuluenglishdicti00mnrich/tuluenglishdicti00mnrich_djvu.txt",
-      "quote": "ಬಾಲನಕ್ಷತ್ರ balanakṣatra, s. A comet.",
+      "source_url": "https://archive.org/details/tuluenglishdicti00mnrich/page/n495",
+      "quote": "ಬಾಲನಕ್ಷತ್ರ bālanakšatra, s. A comet.",
       "quote_lang": "en",
       "source_access": "public-domain",
-      "confidence": "likely",
-      "notes": "Hybrid on the Malayalam വാല്‍നക്ഷത്രം pattern: native 'tail' plus Sanskrit nakṣatra. Männer's English→Tulu volume gives the same word (spelt ಬೀಲನಕ್ಷತ್ರ, p. 75) alongside Sanskrit ಧೂಮಕೇತು dhūmakētu, which he also carries under ಧೂಮ 'smoke' (Tulu→English p. 337). Marked 'likely' on the transliteration, which comes from a garbled OCR line confirmed only in outline against the page."
+      "confidence": "certain",
+      "notes": "The literal meaning is ours, on the pattern of Kannada bāla 'tail' and Malayalam വാല്‍നക്ഷത്രം; Männer does not explain the first element, and his own Tulu headword bāla (p. 477) is 'young, tender'. His š is the sound usually written ṣ. The English→Tulu volume was not checked on the page."
     },
     {
       "sky_object": "meteorite",
@@ -1134,20 +1130,20 @@
       "iso639_3": "tcy",
       "region": "South Canara (Tulu Nadu)",
       "name_native": "ನಕ್ಷತ್ರ",
-      "name_roman": "nakṣatra",
+      "name_roman": "nakshatra",
       "literal_meaning": null,
       "register": "borrowed",
       "borrowed_from": "sanskrit",
       "usage_note": null,
-      "citation": "Männer, Tuḷu–English Dictionary (1886), s.v. ನಕ್ಷತ್ರ nakṣatra, p. 348",
+      "citation": "Männer, Tuḷu–English Dictionary (1886), s.v. ನಕ್ಷತ್ರ nakshatra, p. 348",
       "source_type": "dictionary",
       "source_date": "1886",
-      "source_url": "https://archive.org/download/tuluenglishdicti00mnrich/tuluenglishdicti00mnrich_djvu.txt",
-      "quote": "ನಕ್ಷತ್ರ nakṣatra, s. A star, planet. 2. a constellation or lunar mansion.",
+      "source_url": "https://archive.org/details/tuluenglishdicti00mnrich/page/n365",
+      "quote": "ನಕ್ಷತ್ರ nakshatra, s. A star, planet. 2. a constellation or lunar mansion.",
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "certain",
-      "notes": "Tulu takes the whole learned apparatus straight from Sanskrit as tatsamas, without the Eḷu-style phonological reshaping Sinhala applies or the tadbhava reduction Malayalam applies: ತಾರ tāra (p. 278), ಉಡು uḍu (p. 67), ಜ್ಯೋತಿ jyoti (p. 255), ಕೃತಿಕೆ kṛtikè 'the Pleiades' (p. 157), ಮೃಗಶಿರ mṛgaśira 'head of Orion' (p. 560), ಸ್ವಾತಿ svāti 'Arcturus' (p. 668), ಶುಕ್ರ śukra 'Venus' (p. 618), ಧ್ರುವನಕ್ಷತ್ರ dhruvanakṣatra 'pole star' (English→Tulu p. 406), and the individual nakṣatra names. Männer's 'Star' entry in the English→Tulu volume (p. 537) heads the list with native ಬೊಳ್ಳಿ boḷḷi and then gives ನಕ್ಷತ್ರ, ತಾರ, ಉಡು."
+      "notes": "Tulu takes the whole learned apparatus straight from Sanskrit as tatsamas, without the Eḷu-style phonological reshaping Sinhala applies or the tadbhava reduction Malayalam applies: ತಾರ tāra (p. 278), ಉಡು uḍu (p. 67), ಜ್ಯೋತಿ jyoti (p. 255), ಕೃತಿಕೆ kṛtikè 'the Pleiades' (p. 157), ಮೃಗಶಿರ mṛgaśira 'head of Orion' (p. 560), ಸ್ವಾತಿ svāti 'Arcturus' (p. 668), ಶುಕ್ರ śukra 'Venus' (p. 618), ಧ್ರುವನಕ್ಷತ್ರ dhruvanakṣatra 'pole star' (English→Tulu p. 406), and the individual nakṣatra names. Männer's 'Star' entry in the English→Tulu volume (p. 537) heads the list with native ಬೊಳ್ಳಿ boḷḷi and then gives ನಕ್ಷತ್ರ, ತಾರ, ಉಡು. Only the entry nakshatra was read on the page image; the other words and page numbers in this note are from the machine text."
     },
     {
       "sky_object": "the twelve solar months of the agricultural year",
@@ -1168,12 +1164,12 @@
       "citation": "Sturrock, Madras District Manuals: South Canara, vol. I (Madras, 1894), p. 216",
       "source_type": "gazetteer",
       "source_date": "1894",
-      "source_url": "https://archive.org/download/dli.ministry.08447/GR386_djvu.txt",
+      "source_url": "https://archive.org/details/dli.ministry.08447/page/n222",
       "quote": "…there are Tulu names for the solar, but not for the luni-solar months, thus— Sanskrit. Tulu. Mésha. Paggu. Vrishabha. Besha. Mithuna. Kártél. Karkataca. Áte. Sinha. Sóna. Kanya. Nirnala. Tulá. Bóntel. Vrischika. Járde. Dhanus. Perárde. Makara. Puyintél. Kumbha. Máyi. Mína. Suggi.",
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "certain",
-      "notes": "Included because it is the negative answer to the agricultural-star question for Tulu, stated positively. Where Malayalam divides the year by twenty-seven asterism-periods (ñāṟṟuveḷa) and names each after a star, Tulu divides it by twelve solar months with wholly native names that are not star-names at all. Sturrock romanizes only; no Kannada script is printed, so name_native is null. The quote is from the archive.org OCR and its accents are as OCR'd."
+      "notes": "Included because it is the negative answer to the agricultural-star question for Tulu, stated positively. Where Malayalam divides the year by twenty-seven asterism-periods (ñāṟṟuveḷa) and names each after a star, Tulu divides it by twelve solar months with wholly native names that are not star-names at all. Sturrock romanizes only; no Kannada script is printed, so name_native is null. The names and accents were read on the page image."
     },
     {
       "sky_object": "Venus as morning star",
@@ -1212,20 +1208,20 @@
       "language": "Kodava",
       "iso639_3": "kfa",
       "region": "Kodagu (Coorg)",
-      "name_native": "ಬೊಳ್ಳಿಳಾಚೆ",
-      "name_roman": "boḷḷiáche",
+      "name_native": "ಬೊಳ್ಳೀಆಚೆ",
+      "name_roman": "boḷḷíáche",
       "literal_meaning": "'Venus-day' (boḷḷi + ಆಚೆ áche 'a day')",
       "register": "vernacular",
-      "usage_note": "The Kodava weekday name, in a list where Sunday and Monday are likewise built on native words for sun and moon while Tuesday, Wednesday, Thursday and Saturday are Sanskrit planet-names.",
+      "usage_note": "The Kodava weekday name, in a list where Cole derives Sunday and Monday from words for the sun and the moon.",
       "citation": "Cole, An Elementary Grammar of the Coorg Language (Bangalore, 1867), 'Days', p. 136",
       "source_type": "study",
       "source_date": "1867",
-      "source_url": "https://archive.org/download/CoorgGrammar/Coorg%20Grammar_djvu.txt",
-      "quote": "ನಾರಾಚೆ nárắche, Sunday. ತಿಂಗಳಾಚೆ tingaḷáche, Monday. ಚೊವುಳಚೆ chovuáche, Tuesday. ಪೊದನಾಚೆ podanáche, Wednesday. ಬೇಳಾಚೆ béḷáche, Thursday. ಬೊಳ್ಳಿಳಾಚೆ boḷḷiáche, Friday. ಚನಿಳಚೆ chaniáche, Saturday.",
+      "source_url": "https://archive.org/details/CoorgGrammar/page/n161",
+      "quote": "ನಾರಾಚೆ náráche, Sunday. ತಿಂಗಳಾಚೆ tingaḷáche, Monday. ಚೊವುಆಚೆ chovuáche, Tuesday. ಪೊದನಾಚೆ podanáche, Wednesday. ಬೇಳಾಚೆ béḷáche, Thursday. ಬೊಳ್ಳೀಆಚೆ boḷḷíáche, Friday. ಚನಿಆಚೆ chaniáche, Saturday.",
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "likely",
-      "notes": "Cole glosses the first two names himself — nárắche from nárayaṇa 'a name of the deity used also for the sun', tingaḷáche from tingaḷu 'the moon' — but does not gloss boḷḷi; the Venus sense comes from DEDR 5496, where every close cognate (Ta. veḷḷi, Ka. beḷḷi, To. piḷy, Ko. veyḷ) means 'silver, Venus, Friday' together. Marked 'likely' for that inferential step and because the OCR of Cole's Kannada is poor: the romanizations are Cole's own, the script as reconstructed from the scan. Cole's grammar contains NO Kodava word for 'star' anywhere, including its vocabulary (pp. 51–71)."
+      "notes": "Cole explains only the first two names — náráche from náráyaṇa, 'a name of the deity used also for the sun', tingaḷáche from tingaḷu, 'the moon', each with áche, 'a day' — and says he could not ascertain the rest. The Venus sense comes from DEDR 5496, where every close cognate (Ta. veḷḷi, Ka. beḷḷi, To. piḷy, Ko. veyḷ) means 'silver, Venus, Friday' together. Marked 'likely' for that inferential step."
     },
     {
       "sky_object": "an invisible star or constellation receiving household sacrifice",
@@ -1246,7 +1242,7 @@
       "citation": "Rice, Mysore and Coorg: A Gazetteer, vol. III (Bangalore, 1878), 'Gulika', p. 263; also Richter, Gazetteer of Coorg (1870), pp. 165–167",
       "source_type": "gazetteer",
       "source_date": "1878",
-      "source_url": "https://archive.org/download/cu31924071131605/cu31924071131605_djvu.txt",
+      "source_url": "https://archive.org/details/cu31924071131605/page/n278",
       "quote": "This is an invisible constellation or star, belonging both to the order of planets and to that of the zodiacal stars. It is, as the people say, a son of S'ani or Saturn. No mortal eye sees it. The astrologer only knows the Gulika and its power, especially over the sick.",
       "quote_lang": "en",
       "source_access": "public-domain",
@@ -1550,8 +1546,8 @@
       "language": "Sinhala",
       "iso639_3": "sin",
       "region": "Sri Lanka",
-      "name_native": null,
-      "name_roman": "Muwa-sirasa (muvasirasa)",
+      "name_native": "මුවසිරස",
+      "name_roman": "Muwa-sirasa",
       "literal_meaning": "'deer's head' — Clough parses it, 'මුව and සිරස head'",
       "register": "borrowed",
       "borrowed_from": "sanskrit",
@@ -1559,12 +1555,12 @@
       "citation": "Clough, A Sinhalese-English Dictionary (Colombo, 1892), s.v. Muwa-sirasa, p. 493",
       "source_type": "dictionary",
       "source_date": "1892",
-      "source_url": "https://archive.org/stream/sinhaleseenglish00clourich/sinhaleseenglish00clourich_djvu.txt",
-      "quote": "Muwa-sirasa, s. (මුව and සිරස head) fifth lunar asterism, figured by the head of a deer; Elu form of මෘගශිරස mriga-siras, which see.",
+      "source_url": "https://archive.org/details/sinhaleseenglish00clourich/page/n1004",
+      "quote": "මුවසිරස Muwa-sirasa, s. (මුව and සිරස head) fifth lunar asterism, figured by the head of a deer; Elu form of මෘගශිරස් mṛiga-ṣiras, which see.",
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "likely",
-      "notes": "Half-translated rather than merely sound-shifted: the first element මුව muva 'deer' is inherited Sinhala (Clough p. 492: 'Muwa, s. deer ... Elu form of'), the second සිරස sirasa is Sanskrit śiras. Clough's own tag is 'Elu form', so it is filed here as borrowed, but it is the nearest the nakshatra list comes to a native re-coinage. Clough's djvu.txt OCR of the Sinhala script is unusable, so name_native is left null: only Clough's romanization is recorded. Carter uses the same word inside definitions (ආග්‍රහායර්‍ණය, p. 87, 'the const. Orion, මුවසිරස') but does not carry it as a headword."
+      "notes": "Half-translated rather than merely sound-shifted: the first element මුව muva 'deer' is inherited Sinhala, the second සිරස sirasa is Sanskrit śiras. Clough's own tag is 'Elu form', so it is filed here as borrowed, but it is the nearest the nakshatra list comes to a native re-coinage. Carter uses the same word, මුවසිරස, inside a definition (p. 87, from the machine text) but does not carry it as a headword."
     },
     {
       "sky_object": "star; lunar mansion (generic)",

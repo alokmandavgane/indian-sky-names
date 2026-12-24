@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Indian Sky Names — the record, as a table</title>
-<meta name="description" content="975 vernacular star names in 57 South Asian languages and 168 Sanskrit attestations, every one cited to the page. Browse the record as tables.">
+<meta name="description" content="1,925 vernacular star names in 120 South Asian languages and 268 Sanskrit entries, every one cited to the page, with 494 practices of watching the sky and 400 stories and beliefs. Browse the record as tables.">
 <style>
 :root {
   color-scheme: dark light;
@@ -43,6 +43,7 @@ input[type=search]{flex:1;min-width:14rem}
 .chip[aria-pressed=true]{color:var(--ink);border-color:currentColor}
 .chip.vernacular{color:var(--r-vernacular)} .chip.folk{color:var(--r-folk)}
 .chip.tribal{color:var(--r-tribal)} .chip.borrowed{color:var(--r-borrowed)}
+.chip.practice{color:var(--r-vernacular)} .chip.story{color:var(--r-folk)} .chip.word{color:var(--r-tribal)}
 .count{color:var(--ink3);font-size:.85rem;margin:0 0 .5rem}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
 table{border-collapse:collapse;width:100%;font-size:.88rem}
@@ -56,6 +57,9 @@ td.obj a:hover{color:var(--accent)}
 .reg{font-size:.72rem;border:1px solid currentColor;border-radius:999px;padding:.05rem .5rem;white-space:nowrap}
 .reg.vernacular{color:var(--r-vernacular)} .reg.folk{color:var(--r-folk)}
 .reg.tribal{color:var(--r-tribal)} .reg.borrowed{color:var(--r-borrowed)}
+.reg.practice{color:var(--r-vernacular)} .reg.story{color:var(--r-folk)} .reg.word{color:var(--r-tribal)}
+td.what{min-width:16rem;max-width:30rem;font-family:var(--indic)} td.what b{display:block;font-weight:600;margin:.1rem 0}
+td.cite a{color:var(--ink2)}
 td.cite,td.mean{color:var(--ink2);min-width:12rem;max-width:22rem}
 td.cite{font-size:.78rem;color:var(--ink3)}
 .stack{display:block;font-family:var(--sans);font-size:.78rem;color:var(--ink2);
@@ -69,7 +73,8 @@ footer a{color:var(--ink3)}
 <div class="wrap">
   <h1>Indian Sky Names</h1>
   <p class="sub">What the languages and traditions of South Asia call the sky: the vernacular
-  record and the Sanskrit attestations, every name cited to its page. The tables below are the
+  record and the Sanskrit attestations, every name cited to its page. And what people do by it:
+  the stars, shadows and moons that time a sowing, a feast or a turn at the water. The tables below are the
   <a href="https://github.com/alokmandavgane/indian-sky-names">repository's</a> own JSON, read
   directly — what you see is the record. Objects link to the
   <a href="https://sky.alokm.com">atlas</a>, where each has a page of its own.</p>
@@ -79,8 +84,9 @@ footer a{color:var(--ink3)}
     <a href="star-names-local/coverage-matrix.html">the coverage matrix</a></p>
 
   <div class="tabs" role="tablist">
-    <button class="tab" role="tab" id="tab-local" aria-selected="true">Vernacular · 57 languages</button>
-    <button class="tab" role="tab" id="tab-sanskrit" aria-selected="false">Sanskrit · 168 entries</button>
+    <button class="tab" role="tab" id="tab-local" aria-selected="true">Vernacular · 120 languages</button>
+    <button class="tab" role="tab" id="tab-sanskrit" aria-selected="false">Sanskrit · 268 entries</button>
+    <button class="tab" role="tab" id="tab-lore" aria-selected="false">Sky lore · 494 practices</button>
   </div>
 
   <div class="controls">
@@ -88,6 +94,7 @@ footer a{color:var(--ink3)}
     <select id="lang" aria-label="Language"><option value="">All languages</option></select>
     <span id="chips"></span>
   </div>
+  <p class="count" id="hint" hidden></p>
   <p class="count" id="count"></p>
   <div class="tablewrap"><div class="loading" id="loading">Loading the record…</div><table id="table" hidden></table></div>
 
@@ -101,8 +108,9 @@ footer a{color:var(--ink3)}
 "use strict";
 /* The page is a viewer of the shipped JSON — no build step, so it cannot lag the record.
    Each tab's data is fetched when first shown; the local record (~1.9 MB) is the landing tab. */
-const state = { tab: "local", q: "", lang: "", registers: new Set(), data: {} };
+const state = { tab: "local", q: "", lang: "", region: "", registers: new Set(), kinds: new Set(["practice"]), data: {} };
 const REGISTERS = ["vernacular", "folk", "tribal", "borrowed"];
+const KINDS = { practice: "practices", story: "stories, beliefs and calendars", word: "words for time" };
 
 const $ = id => document.getElementById(id);
 const esc = s => (s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -110,8 +118,10 @@ const esc = s => (s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 async function load(tab) {
   if (state.data[tab]) return state.data[tab];
   $("loading").hidden = false; $("table").hidden = true;
-  const url = tab === "local" ? "star-names-local/star-names-local.json" : "star-names/star-names.json";
-  const d = await (await fetch(url)).json();
+  const json = async url => (await fetch(url)).json();
+  const d = tab === "local" ? await json("star-names-local/star-names-local.json")
+    : tab === "sanskrit" ? await json("star-names/star-names.json")
+    : rowsLore(...await Promise.all(["practices", "lore", "time-words"].map(f => json(`sky-lore/${f}.json`))));
   state.data[tab] = d;
   return d;
 }
@@ -144,6 +154,24 @@ function rowsSanskrit(d) {
   }));
 }
 
+function rowsLore(practices, lore, words) {
+  const join = (...a) => a.filter(Boolean).join(", ");
+  const terms = r => (r.terms || []).map(t => [t.native, t.roman, t.meaning && `“${t.meaning}”`].filter(Boolean).join(" ")).join("; ");
+  const base = r => ({ language: r.language || "", confidence: r.confidence, notes: r.notes || "",
+    citation: r.citation, url: /^https?:/.test(r.source_url || "") ? r.source_url : "" });
+  return [
+    ...practices.map(r => ({ ...base(r), kind: "practice", region: r.region_group, title: r.subject,
+      text: r.statement, terms: terms(r), who: join(r.community, r.place || r.region),
+      sky: r.observed, decides: r.decides, status: join(r.status, r.source_date) })),
+    ...lore.map(r => ({ ...base(r), kind: "story", region: r.region_group, title: r.subject,
+      text: r.statement, terms: terms(r), who: join(r.community, r.region),
+      sky: r.modern_basis || "", decides: "", status: r.source_date || "" })),
+    ...words.map(r => ({ ...base(r), kind: "word", region: "", title: join(r.name_native, r.name_roman),
+      text: r.literal_meaning && r.literal_meaning !== r.denotes ? `literally “${r.literal_meaning}”` : "", terms: "",
+      who: join(r.community, r.region), sky: r.denotes, decides: "", status: r.source_date || "" })),
+  ];
+}
+
 function matches(row, q) {
   if (!q) return true;
   const hay = Object.values(row).join(" ").toLowerCase();
@@ -171,6 +199,17 @@ function render() {
       <td class="mean">${esc(r.meaning)}</td>
       <td class="cite">${esc(r.citation)}</td></tr>`).join("");
     $("count").textContent = `${rows.length} names`;
+  } else if (tab === "lore") {
+    rows = d.filter(r => matches(r, state.q) && (!state.region || r.region === state.region) &&
+      (!state.kinds.size || state.kinds.has(r.kind)));
+    head = "<tr><th>What is done or said</th><th>Who and where</th><th>In the sky</th><th>Decides</th><th>Source</th></tr>";
+    body = rows.map(r => `<tr>
+      <td class="what"><span class="reg ${r.kind}">${r.kind}</span><b>${esc(r.title)}</b>${esc(r.text)}${r.terms ? `<span class="stack">${esc(r.terms)}</span>` : ""}</td>
+      <td>${esc(r.who)}${r.language ? `<span class="stack">${esc(r.language)}</span>` : ""}</td>
+      <td class="mean">${esc(r.sky)}${["disputed", "unidentified"].includes(r.confidence) ? `<span class="stack">${r.confidence}</span>` : ""}</td>
+      <td class="mean">${esc(r.decides)}</td>
+      <td class="cite">${r.url ? `<a href="${esc(r.url)}">${esc(r.citation)}</a>` : esc(r.citation)}${r.status ? `<span class="stack">${esc(r.status)}</span>` : ""}</td></tr>`).join("");
+    $("count").textContent = `${rows.length} record${rows.length === 1 ? "" : "s"}`;
   } else {
     rows = rowsSanskrit(d).filter(r => matches(r, state.q));
     head = "<tr><th>Name</th><th>Category</th><th>Modern identification</th><th>Attested in</th></tr>";
@@ -187,6 +226,9 @@ function render() {
 
 function buildControls(tab) {
   const langSel = $("lang"), chips = $("chips");
+  $("hint").hidden = tab !== "lore";
+  $("q").placeholder = tab === "lore" ? "Filter — star, people, place, crop…" : "Filter — name, language, object, meaning…";
+  langSel.setAttribute("aria-label", tab === "lore" ? "Region" : "Language");
   if (tab === "local") {
     const d = state.data.local;
     const langs = [...new Set(d.objects.flatMap(o => o.names.map(n => n.language)))].sort();
@@ -195,6 +237,14 @@ function buildControls(tab) {
     langSel.hidden = false;
     chips.innerHTML = REGISTERS.map(r =>
       `<button class="chip ${r}" aria-pressed="${state.registers.has(r)}" data-reg="${r}">${r}</button>`).join(" ");
+  } else if (tab === "lore") {
+    const regions = [...new Set(state.data.lore.map(r => r.region).filter(Boolean))].sort();
+    langSel.innerHTML = '<option value="">All regions</option>' +
+      regions.map(r => `<option${r === state.region ? " selected" : ""}>${esc(r)}</option>`).join("");
+    langSel.hidden = false;
+    chips.innerHTML = Object.entries(KINDS).map(([k, label]) =>
+      `<button class="chip ${k}" aria-pressed="${state.kinds.has(k)}" data-kind="${k}">${label}</button>`).join(" ");
+    $("hint").textContent = "“Current” means current when the source was written: for a gazetteer of 1907, in 1907.";
   } else {
     langSel.hidden = true; chips.innerHTML = "";
   }
@@ -202,24 +252,27 @@ function buildControls(tab) {
 
 async function show(tab) {
   state.tab = tab;
-  $("tab-local").setAttribute("aria-selected", tab === "local");
-  $("tab-sanskrit").setAttribute("aria-selected", tab === "sanskrit");
+  for (const t of ["local", "sanskrit", "lore"]) $("tab-" + t).setAttribute("aria-selected", tab === t);
+  history.replaceState(null, "", tab === "local" ? location.pathname : "#" + tab);
   await load(tab);
+  if (state.tab !== tab) return;
   buildControls(tab);
   render();
 }
 
 $("tab-local").onclick = () => show("local");
 $("tab-sanskrit").onclick = () => show("sanskrit");
+$("tab-lore").onclick = () => show("lore");
 $("q").oninput = e => { state.q = e.target.value.trim(); render(); };
-$("lang").onchange = e => { state.lang = e.target.value; render(); };
+$("lang").onchange = e => { state[state.tab === "lore" ? "region" : "lang"] = e.target.value; render(); };
 $("chips").onclick = e => {
-  const reg = e.target.dataset && e.target.dataset.reg;
-  if (!reg) return;
-  state.registers.has(reg) ? state.registers.delete(reg) : state.registers.add(reg);
+  const { reg, kind } = e.target.dataset || {};
+  if (!reg && !kind) return;
+  const set = reg ? state.registers : state.kinds, v = reg || kind;
+  set.has(v) ? set.delete(v) : set.add(v);
   buildControls(state.tab); render();
 };
-show("local");
+show(["sanskrit", "lore"].find(t => location.hash === "#" + t) || "local");
 </script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 edit them; the next regeneration overwrites them.
 
 The originals are the per-text research files in **`sources/*.json`** — one per source text,
-hand-authored, 15 of them. They are the only irreplaceable thing here.
+hand-authored, 18 of them. `survey2026_sanskrit.json` is the exception: one survey across many texts. They are the only irreplaceable thing here.
 
 ```
 sources/*.json ─── merge.py ──→ star-names.json     (merged, machine-readable)

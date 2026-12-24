@@ -2,7 +2,7 @@
 
 Authentic references to star names in Sanskrit texts: the original shloka (copied verbatim from online e-texts), a published translation, and the modern identification of each star.
 
-*Generated 2026-08-02. Machine-readable version: [`star-names.json`](star-names.json); per-source research files with full caveats: [`sources/`](sources/).*
+*Generated 2026-12-24. Machine-readable version: [`star-names.json`](star-names.json); per-source research files with full caveats: [`sources/`](sources/).*
 
 > **This file is generated — do not edit it.** The originals are the per-text research files in [`sources/`](sources/); this page, `star-names.json` and `sky-chart.html` are all rebuilt from them by `sources/merge.py` and `sources/build_chart.py`. See [`FORMAT.md`](FORMAT.md) for the schema, the editorial rules, and how to add a source.
 
@@ -16,10 +16,10 @@ Authentic references to star names in Sanskrit texts: the original shloka (copie
 |---|---|---|---|---|---|
 | [अश्विनी](#अश्विनी-aśvinī--sheratan) | Aśvinī | Sheratan | β Arietis | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [भरणी](#भरणी-bharaṇī--35-arietis-musca-borealis) | Bharaṇī | 35 Arietis (Musca Borealis) | 35 Arietis | disputed | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
-| [कृत्तिका](#कृत्तिका-kṛttikā--alcyone-pleiades) | Kṛttikā | Alcyone (Pleiades) | η Tauri | certain | Chinese Buddhist witnesses; Classical kāvya; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
+| [कृत्तिका](#कृत्तिका-kṛttikā--alcyone-pleiades) | Kṛttikā | Alcyone (Pleiades) | η Tauri | certain | Chinese Buddhist witnesses; Classical kāvya; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Survey of December 2026; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
 | [रोहिणी](#रोहिणी-rohiṇī--aldebaran) | Rohiṇī | Aldebaran | α Tauri | certain | Chinese Buddhist witnesses; Classical kāvya; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
-| [मृगशीर्ष](#मृगशीर्ष-mṛgaśīrṣa--meissa) | Mṛgaśīrṣa | Meissa | λ Orionis | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
-| [आर्द्रा](#आर्द्रा-ārdrā--betelgeuse) | Ārdrā | Betelgeuse | α Orionis | disputed | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
+| [मृगशीर्ष](#मृगशीर्ष-mṛgaśīrṣa--meissa) | Mṛgaśīrṣa | Meissa | λ Orionis | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Survey of December 2026; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
+| [आर्द्रा](#आर्द्रा-ārdrā--betelgeuse) | Ārdrā | Betelgeuse | α Orionis | disputed | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Pāṇini & Patañjali; Survey of December 2026; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
 | [पुनर्वसु](#पुनर्वसु-punarvasu--pollux) | Punarvasu | Pollux | β Geminorum | certain | Chinese Buddhist witnesses; Classical kāvya; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [पुष्य](#पुष्य-puṣya--asellus-australis) | Puṣya | Asellus Australis | δ Cancri | likely | Chinese Buddhist witnesses; Classical kāvya; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Sarvasiddhāntarāja (1639); Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
 | [आश्लेषा](#आश्लेषा-āśleṣā--ashlesha) | Āśleṣā | Ashlesha | ε Hydrae | disputed | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
@@ -35,7 +35,7 @@ Authentic references to star names in Sanskrit texts: the original shloka (copie
 | [मूल](#मूल-mūla--shaula) | Mūla | Shaula | λ Scorpii | likely | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [पूर्वाषाढा](#पूर्वाषाढा-pūrvāṣāḍhā--kaus-media) | Pūrvāṣāḍhā | Kaus Media | δ Sagittarii | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [उत्तराषाढा](#उत्तराषाढा-uttarāṣāḍhā--nunki) | Uttarāṣāḍhā | Nunki | σ Sagittarii | likely | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
-| [अभिजित्](#अभिजित्-abhijit--vega) | Abhijit | Vega | α Lyrae | certain | Chinese Buddhist witnesses; Later siddhāntas & al-Bīrūnī; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Siddhānta Śiromaṇi; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
+| [अभिजित्](#अभिजित्-abhijit--vega) | Abhijit | Vega | α Lyrae | certain | Chinese Buddhist witnesses; Later siddhāntas & al-Bīrūnī; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Siddhānta Śiromaṇi; Survey of December 2026; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [श्रवण](#श्रवण-śravaṇa--altair) | Śravaṇa | Altair | α Aquilae | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [श्रविष्ठा](#श्रविष्ठा-śraviṣṭhā-dhaniṣṭhā--rotanev) | Śraviṣṭhā (Dhaniṣṭhā) | Rotanev | β Delphini | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [शतभिषज्](#शतभिषज्-śatabhiṣaj--hydor) | Śatabhiṣaj | Hydor | λ Aquarii | disputed | Chinese Buddhist witnesses; Later siddhāntas & al-Bīrūnī; Lexicons, Nirukta & Buddhist; Pāṇini & Patañjali; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
@@ -95,15 +95,34 @@ Authentic references to star names in Sanskrit texts: the original shloka (copie
 | [नैर्ऋत](#नैर्ऋत-nairṛta-nairṛtaṃ-nakṣatram--shaula) | Nairṛta (nairṛtaṃ nakṣatram) | Shaula | λ Scorpii | certain | Mahābhārata & Rāmāyaṇa |
 | [जीव](#जीव-jīva--puṣya-δ-cancri) | Jīva | Puṣya (δ Cancri) | δ Cancri | certain | Vaṭeśvara & Sāmanta |
 | [वित्त](#वित्त-vitta--dhaniṣṭhā-β-delphini) | Vitta | Dhaniṣṭhā (β Delphini) | β Delphini | certain | Vaṭeśvara & Sāmanta |
-| [अगस्त्य](#अगस्त्य-agastya--canopus) | Agastya | Canopus | α Carinae | disputed | Bṛhat Saṃhitā; Classical kāvya; Later siddhāntas & al-Bīrūnī; Lexicons, Nirukta & Buddhist; Purāṇas; Pāṇini & Patañjali; Siddhānta Śiromaṇi; Sūrya Siddhānta; Utpala's commentary; Vaṭeśvara & Sāmanta; Āryabhaṭīya commentaries |
-| [मृगव्याध](#मृगव्याध-mṛgavyādha--sirius) | Mṛgavyādha | Sirius | α Canis Majoris | disputed | Later siddhāntas & al-Bīrūnī; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
+| [श्रोणा](#श्रोणा-śroṇā--altair) | Śroṇā | Altair | α Aquilae | certain | Survey of December 2026 |
+| [अपभरणी](#अपभरणी-apabharaṇī--35-arietis-musca-borealis) | Apabharaṇī | 35 Arietis (Musca Borealis) | 35 Arietis | certain | Survey of December 2026 |
+| [ऐन्द्राग्न](#ऐन्द्राग्न-aindrāgna--ι-librae) | Aindrāgna | ι Librae | ι Librae | certain | Survey of December 2026 |
+| [ब्राह्म](#ब्राह्म-brāhma--vega) | Brāhma | Vega | α Lyrae | certain | Survey of December 2026 |
+| [पित्र्य](#पित्र्य-pitrya--regulus) | Pitrya | Regulus | α Leonis | certain | Survey of December 2026 |
+| [आर्यम्ण](#आर्यम्ण-āryamṇa--denebola) | Āryamṇa | Denebola | β Leonis | certain | Survey of December 2026 |
+| [सावित्र](#सावित्र-sāvitra--gienah) | Sāvitra | Gienah | γ Corvi | certain | Survey of December 2026 |
+| [भौजङ्ग](#भौजङ्ग-bhaujaṅga--ashlesha-head-of-hydra) | Bhaujaṅga | Ashlesha (head of Hydra) | — | certain | Survey of December 2026 |
+| [प्राभञ्जन](#प्राभञ्जन-prābhañjana--arcturus) | Prābhañjana | Arcturus | α Bootis | certain | Survey of December 2026 |
+| [जलदेव](#जलदेव-jaladeva--kaus-media) | Jaladeva | Kaus Media | δ Sagittarii | certain | Survey of December 2026 |
+| [वैश्वदेव](#वैश्वदेव-vaiśvadeva--nunki) | Vaiśvadeva | Nunki | σ Sagittarii | certain | Survey of December 2026 |
+| [आप्य](#आप्य-āpya--kaus-media) | Āpya | Kaus Media | δ Sagittarii | certain | Survey of December 2026 |
+| [दस्र](#दस्र-dasra--sheratan) | Dasra | Sheratan | β Arietis | likely | Survey of December 2026 |
+| [अन्तक](#अन्तक-antaka--35-arietis-musca-borealis) | Antaka | 35 Arietis (Musca Borealis) | 35 Arietis | likely | Survey of December 2026 |
+| [शूर्प](#शूर्प-śūrpa--ι-librae) | Śūrpa | ι Librae | ι Librae | likely | Survey of December 2026 |
+| [जलभ](#जलभ-jalabha--kaus-media) | Jalabha | Kaus Media | δ Sagittarii | likely | Survey of December 2026 |
+| [श्रुति](#श्रुति-śruti--altair) | Śruti | Altair | α Aquilae | likely | Survey of December 2026 |
+| [शततारा](#शततारा-śatatārā--hydor) | Śatatārā | Hydor | λ Aquarii | certain | Survey of December 2026 |
+| [द्विदैवत्य](#द्विदैवत्य-dvidaivatya--ι-librae) | Dvidaivatya | ι Librae | ι Librae | certain | Survey of December 2026 |
+| [अगस्त्य](#अगस्त्य-agastya--canopus) | Agastya | Canopus | α Carinae | disputed | Bṛhat Saṃhitā; Classical kāvya; Later siddhāntas & al-Bīrūnī; Lexicons, Nirukta & Buddhist; Purāṇas; Pāṇini & Patañjali; Siddhānta Śiromaṇi; Survey of December 2026; Sūrya Siddhānta; Utpala's commentary; Vaṭeśvara & Sāmanta; Āryabhaṭīya commentaries |
+| [मृगव्याध](#मृगव्याध-mṛgavyādha--sirius) | Mṛgavyādha | Sirius | α Canis Majoris | disputed | Later siddhāntas & al-Bīrūnī; Survey of December 2026; Sūrya Siddhānta; Vaṭeśvara & Sāmanta; Vedic corpus |
 | [लुब्धक](#लुब्धक-lubdhaka--sirius) | Lubdhaka | Sirius | α Canis Majoris | disputed | Bṛhat Saṃhitā; Later siddhāntas & al-Bīrūnī; Lexicons, Nirukta & Buddhist; Sarvasiddhāntarāja (1639); Siddhānta Śiromaṇi; Vaṭeśvara & Sāmanta |
 | [अग्नि](#अग्नि-हुतभुज्-agni-hutabhuj--elnath) | Agni (Hutabhuj) | Elnath | β Tauri | certain | Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [ब्रह्महृदय](#ब्रह्महृदय-brahmahṛdaya--capella) | Brahmahṛdaya | Capella | α Aurigae | certain | Later siddhāntas & al-Bīrūnī; Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [प्रजापति](#प्रजापति-prajāpati--prijipati) | Prajāpati | Prijipati | δ Aurigae | disputed | Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [अपांवत्स](#अपांवत्स-apāṃvatsa--θ-virginis) | Apāṃvatsa | θ Virginis | θ Virginis | likely | Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
 | [आपस्](#आपस्-आपः-āpas--minelauva-auva) | Āpas | Minelauva (Auva) | δ Virginis | likely | Sūrya Siddhānta; Vaṭeśvara & Sāmanta |
-| [ध्रुवः](#ध्रुवः-dhruva--polaris-the-pole-star) | Dhruva | Polaris (the pole star) | α Ursae Minoris | disputed | Classical kāvya; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Purāṇas; Vedic corpus |
+| [ध्रुवः](#ध्रुवः-dhruva--polaris-the-pole-star) | Dhruva | Polaris (the pole star) | α Ursae Minoris | disputed | Classical kāvya; Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa; Purāṇas; Survey of December 2026; Vedic corpus |
 | [कुम्भसम्भवः](#कुम्भसम्भवः-kumbhasambhava--canopus) | Kumbhasambhava | Canopus | α Carinae | certain | Lexicons, Nirukta & Buddhist |
 | [मैत्रावरुणिः](#मैत्रावरुणिः-maitrāvaruṇi--canopus) | Maitrāvaruṇi | Canopus | α Carinae | certain | Lexicons, Nirukta & Buddhist |
 | [मुनि](#मुनि-muni--canopus) | Muni | Canopus | α Carinae | disputed | Later siddhāntas & al-Bīrūnī; Vaṭeśvara & Sāmanta |
@@ -111,8 +130,14 @@ Authentic references to star names in Sanskrit texts: the original shloka (copie
 | [लोपामुद्रावल्लभ](#लोपामुद्रावल्लभ-lopāmudrāvallabha--canopus) | Lopāmudrāvallabha | Canopus | α Carinae | certain | Later siddhāntas & al-Bīrūnī |
 | [औत्तानपादिः](#औत्तानपादिः-auttānapādi--pole-star) | Auttānapādi | Pole Star | α Ursae Minoris / the celestial pole | certain | Lexicons, Nirukta & Buddhist |
 | [शूल](#शूल--śūla--unidentified-red-star-reported-south-of-canopus) | Śūla | unidentified red star reported south of Canopus | — | disputed | Later siddhāntas & al-Bīrūnī |
-| [कुम्भयोनि](#कुम्भयोनि-kumbhayoni--canopus) | Kumbhayoni | Canopus | α Carinae | certain | Classical kāvya |
+| [कुम्भयोनि](#कुम्भयोनि-kumbhayoni--canopus) | Kumbhayoni | Canopus | α Carinae | certain | Classical kāvya; Survey of December 2026 |
 | [यम](#यम-yama--unidentified--a-southern-star-given-coordinates-by-sāmanta) | Yama | unidentified — a southern star given coordinates by Sāmanta | — | unidentified | Vaṭeśvara & Sāmanta |
+| [मुखतारा](#मुखतारा-mukhatārā-of-the-dhruvamatsya--polaris) | Mukhatārā (of the Dhruvamatsya) | Polaris | α Ursae Minoris | likely | Survey of December 2026 |
+| [पुच्छतारा](#पुच्छतारा-pucchatārā-of-the-dhruvamatsya--kochab) | Pucchatārā (of the Dhruvamatsya) | Kochab | β Ursae Minoris | likely | Survey of December 2026 |
+| [प्रतिश्रवण](#प्रतिश्रवण-pratiśravaṇa--unidentified) | Pratiśravaṇa | unidentified | — | unidentified | Survey of December 2026 |
+| [प्रतिकृत्तिका](#प्रतिकृत्तिका-pratikṛttikā--unidentified) | Pratikṛttikā | unidentified | — | unidentified | Survey of December 2026 |
+| [जीवन्ती](#जीवन्ती-jīvantī--unidentified) | Jīvantī | unidentified | — | unidentified | Survey of December 2026 |
+| [धारा](#धारा-dhārā--unidentified) | Dhārā | unidentified | — | unidentified | Survey of December 2026 |
 | [नाड्यन्तक](#नाड्यन्तक-nāḍyantaka--the-rivers-end) | Nāḍyantaka | the river's end | γ Phoenicis (α Phe also compatible) | likely | Sarvasiddhāntarāja (1639) |
 | [मत्स्योदर](#मत्स्योदर-matsyodara--mirach) | Matsyodara | Mirach | β Andromedae | certain | Sarvasiddhāntarāja (1639) |
 | [आप्तपाणि](#आप्तपाणि-āptapāṇi--schedar) | Āptapāṇi | Schedar | α Cassiopeiae | certain | Sarvasiddhāntarāja (1639) |
@@ -141,38 +166,48 @@ Authentic references to star names in Sanskrit texts: the original shloka (copie
 | [पुलस्त्य](#पुलस्त्य-pulastya--phecda) | Pulastya | Phecda | γ Ursae Majoris | likely | Bṛhat Saṃhitā; Vaṭeśvara & Sāmanta |
 | [पुलह](#पुलह-pulaha--merak) | Pulaha | Merak | β Ursae Majoris | likely | Bṛhat Saṃhitā; Vaṭeśvara & Sāmanta |
 | [क्रतु](#क्रतु-kratu--dubhe) | Kratu | Dubhe | α Ursae Majoris | likely | Bṛhat Saṃhitā; Vaṭeśvara & Sāmanta |
-| [अरुन्धती](#अरुन्धती-arundhatī--alcor-the-faint-companion-of-mizar-in-the-big-dippers-handle) | Arundhatī | Alcor, the faint companion of Mizar in the Big Dipper's handle | 80 Ursae Majoris | disputed | Bṛhat Saṃhitā; Classical kāvya; Later siddhāntas & al-Bīrūnī; Mahābhārata & Rāmāyaṇa; Utpala's commentary; Vaṭeśvara & Sāmanta; Vedic corpus |
+| [अरुन्धती](#अरुन्धती-arundhatī--alcor-the-faint-companion-of-mizar-in-the-big-dippers-handle) | Arundhatī | Alcor, the faint companion of Mizar in the Big Dipper's handle | 80 Ursae Majoris | disputed | Bṛhat Saṃhitā; Classical kāvya; Later siddhāntas & al-Bīrūnī; Mahābhārata & Rāmāyaṇa; Survey of December 2026; Utpala's commentary; Vaṭeśvara & Sāmanta; Vedic corpus |
+| [गौतम](#गौतम-अत्रि-वसिष्ठ-विश्वामित्र-कश्यप-ऋचीकपुत्र-भरद्वाज-gautama-atri-vasiṣṭha-viśvāmitra-kaśyapa-the-son-of-ṛcīka-jamadagni-bharadvāja--the-seven-sages-of-the-north-in-a-second-set-of-names) | Gautama, Atri, Vasiṣṭha, Viśvāmitra, Kaśyapa, the son of Ṛcīka (Jamadagni), Bharadvāja | the Seven Sages of the north, in a second set of names | — | likely | Survey of December 2026 |
 | [ऋक्षाः](#ऋक्षाः-ṛkṣāḥ--ursa-major-the-seven-ṛṣis--big-dipper) | Ṛkṣāḥ | Ursa Major (the Seven Ṛṣis / Big Dipper) | α–η Ursae Majoris | disputed | Lexicons, Nirukta & Buddhist; Ṛgveda & Vedāṅga Jyotiṣa |
 | [अम्बा](#अम्बा-दुला-नितत्नी-अभ्रयन्ती-मेघयन्ती-वर्षयन्ती-चुपुणीका-ambā-dulā-nitatnī-abhrayantī-meghayantī-varṣayantī-cupuṇīkā--the-seven-individual-stars-of-the-pleiades) | Ambā, Dulā, Nitatnī, Abhrayantī, Meghayantī, Varṣayantī, Cupuṇīkā | the seven individual stars of the Pleiades | brightest members: η, 27, 17, 20, 23, 19, 28 Tauri (no secure one-to-one mapping) | likely | Vedic corpus |
 | [मृगः](#मृगः-प्रजापतिः-mṛga-prajāpati--the-celestial-deer--orion) | Mṛga (Prajāpati) | the celestial deer = Orion | constellation Orion (head λ Ori; body the Belt region) | likely | Vedic corpus |
 | [इषुस्त्रिकाण्डा](#इषुस्त्रिकाण्डा-iṣus-trikāṇḍā--orions-belt---mintaka-alnilam-alnitak---as-the-three-jointed-arrow) | Iṣus trikāṇḍā | Orion's Belt - Mintaka, Alnilam, Alnitak - as the 'three-jointed arrow' | δ, ε, ζ Orionis | likely | Vaṭeśvara & Sāmanta; Vedic corpus |
 | [विचृतौ](#विचृतौ-vicṛtau--shaula-and-lesath-the-scorpions-sting) | Vicṛtau | Shaula and Lesath (the Scorpion's sting) | λ & υ Scorpii | certain | Ṛgveda & Vedāṅga Jyotiṣa |
-| [शिशुमार](#शिशुमार-śiśumāra--the-celestial-porpoisedolphin--a-whole-star-figure-not-a-single-star) | Śiśumāra | the celestial porpoise/dolphin — a whole star-figure, not a single star | — | disputed | Purāṇas |
-| [सक्वर](#सक्वर--sakvara--the-circumpolar-14-star-figure-a-second-name-for-the-śiśumāra) | Sakvara | the circumpolar 14-star figure (a second name for the Śiśumāra) | — | disputed | Later siddhāntas & al-Bīrūnī |
-| [त्रिशङ्कु](#त्रिशङ्कु-triśaṅku--triśaṅku--a-king-fixed-head-downward-in-the-southern-sky) | Triśaṅku | Triśaṅku — a king fixed head-downward in the southern sky | — | unidentified | Chinese Buddhist witnesses; Mahābhārata & Rāmāyaṇa; Purāṇas |
+| [कालकाञ्जाः](#कालकाञ्जाः-kālakāñjāḥ--three-beings-set-in-the-sky-the-text-does-not-call-them-stars) | Kālakāñjāḥ | three beings set in the sky; the text does not call them stars | — | unidentified | Survey of December 2026 |
+| [दिव्य श्वन्](#दिव्य-श्वन्-divya-śvan-divyau-śvānau--unidentified) | Divya śvan (divyau śvānau) | unidentified | — | unidentified | Survey of December 2026 |
+| [शिशुमार](#शिशुमार-śiśumāra--the-celestial-porpoisedolphin--a-whole-star-figure-not-a-single-star) | Śiśumāra | the celestial porpoise/dolphin — a whole star-figure, not a single star | — | disputed | Purāṇas; Survey of December 2026 |
+| [सक्वर](#सक्वर--sakvara--the-circumpolar-14-star-figure-a-second-name-for-the-śiśumāra) | Sakvara | the circumpolar 14-star figure (a second name for the Śiśumāra) | — | disputed | Later siddhāntas & al-Bīrūnī; Survey of December 2026 |
+| [त्रिशङ्कु](#त्रिशङ्कु-triśaṅku--triśaṅku--a-king-fixed-head-downward-in-the-southern-sky) | Triśaṅku | Triśaṅku — a king fixed head-downward in the southern sky | — | unidentified | Chinese Buddhist witnesses; Mahābhārata & Rāmāyaṇa; Purāṇas; Survey of December 2026 |
+| [ध्रुवमत्स्य](#ध्रुवमत्स्य-dhruvamatsya--the-polar-fish) | Dhruvamatsya | the polar fish | — | likely | Survey of December 2026 |
+| [तारामृग](#तारामृग-tārāmṛga--the-celestial-deer-orion-with-the-deers-head-at-mṛgaśīrṣa) | Tārāmṛga | the celestial deer (Orion, with the deer’s head at Mṛgaśīrṣa) | — | likely | Survey of December 2026 |
+| [नक्षत्रिय प्रजापति](#नक्षत्रिय-प्रजापति-nakṣatriya-prajāpati--a-figure-from-corvus-and-virgo-to-scorpius) | Nakṣatriya Prajāpati | a figure from Corvus and Virgo to Scorpius | — | likely | Survey of December 2026 |
+| [विष्णोस्त्रीणि पदानि](#विष्णोस्त्रीणि-पदानि-viṣṇos-trīṇi-padāni--unidentified) | Viṣṇos trīṇi padāni | unidentified | — | unidentified | Survey of December 2026 |
+| [मातृमण्डल](#मातृमण्डल-mātṛmaṇḍala--unidentified) | Mātṛmaṇḍala | unidentified | — | unidentified | Survey of December 2026 |
 | [धाता](#धाता-विधाता-dhātā-vidhātā--two-circumpolar-star-positions-at-the-root-of-the-śiśumāras-tail) | Dhātā, Vidhātā | two circumpolar star-positions at the root of the Śiśumāra's tail | — | disputed | Purāṇas |
 | [इन्द्र / महेन्द्र](#इन्द्र--महेन्द्र-indra--mahendra--a-circumpolar-star-on-the-tail-of-the-śiśumāra) | Indra / Mahendra | a circumpolar star on the tail of the Śiśumāra | — | disputed | Purāṇas |
 | [कश्यप](#कश्यप-kaśyapa--a-circumpolar-star-on-the-tail-of-the-śiśumāra-adjacent-to-dhruva) | Kaśyapa | a circumpolar star on the tail of the Śiśumāra, adjacent to Dhruva | — | disputed | Purāṇas |
-| [मरीचि](#मरीचि-पुच्छे-marīci-in-the-tail--a-fifth-circumpolar-star-in-the-śiśumāras-tail) | Marīci (in the tail) | a fifth circumpolar star in the Śiśumāra's tail | — | disputed | Purāṇas |
-| [उत्तानपाद](#उत्तानपाद-uttānapāda--the-upper-jaw-of-the-śiśumāra) | Uttānapāda | the upper jaw of the Śiśumāra | — | disputed | Purāṇas |
+| [मरीचि](#मरीचि-पुच्छे-marīci-in-the-tail--a-fifth-circumpolar-star-in-the-śiśumāras-tail) | Marīci (in the tail) | a fifth circumpolar star in the Śiśumāra's tail | — | disputed | Purāṇas; Survey of December 2026 |
+| [उत्तानपाद](#उत्तानपाद-uttānapāda--the-upper-jaw-of-the-śiśumāra) | Uttānapāda | the upper jaw of the Śiśumāra | — | disputed | Purāṇas; Survey of December 2026 |
 | [यज्ञ](#यज्ञ-धर्म-वरुण-अर्यमा-संवत्सर-मित्र-yajña-dharma-varuṇa-aryaman-saṃvatsara-mitra--six-further-body-positions-of-the-śiśumāra-lower-jaw-head-the-two-hind-thighs-the-sexual-organ-the-anus) | Yajña, Dharma, Varuṇa, Aryaman, Saṃvatsara, Mitra | six further body-positions of the Śiśumāra: lower jaw, head, the two hind thighs, the sexual organ, the anus | — | disputed | Purāṇas |
 | [यम](#यम-अधराहनौ-yama-on-the-lower-jaw--a-star-on-the-lower-jaw-of-the-śiśumāra-opposite-agasti) | Yama (on the lower jaw) | a star on the lower jaw of the Śiśumāra, opposite Agasti | — | disputed | Purāṇas |
 | [प्रजापति](#प्रजापति-पुच्छे-prajāpati-in-the-tail--a-circumpolar-star-on-the-śiśumāras-tail--not-the-ecliptic-prajāpati) | Prajāpati (in the tail) | a CIRCUMPOLAR star on the Śiśumāra's tail — not the ecliptic Prajāpati | — | disputed | Purāṇas |
 | [सुनीति](#सुनीति-sunīti--a-star-beside-dhruva--dhruvas-mother-placed-as-a-star-near-the-pole) | Sunīti | a star beside Dhruva — Dhruva's mother, placed as a star near the pole | — | disputed | Purāṇas |
+| [अभय](#अभय-abhaya--the-pole-star-of-the-śiśumāra-figure) | Abhaya | the pole star of the Śiśumāra figure | — | likely | Survey of December 2026 |
 | [नागवीथी](#नागवीथी-nāgavīthī--the-serpent-road-northernmost-of-the-nine-star-roads) | Nāgavīthī | the Serpent-road, northernmost of the nine star-roads | — | likely | Purāṇas; Utpala's commentary |
-| [गजवीथी](#गजवीथी-gajavīthī--the-elephant-road) | Gajavīthī | the Elephant-road | — | likely | Purāṇas; Utpala's commentary |
+| [गजवीथी](#गजवीथी-gajavīthī--the-elephant-road) | Gajavīthī | the Elephant-road | — | likely | Purāṇas; Survey of December 2026; Utpala's commentary |
 | [ऐरावती](#ऐरावती-airāvatī--the-road-of-airāvata) | Airāvatī | the road of Airāvata | — | likely | Purāṇas; Utpala's commentary |
 | [आर्षभी](#आर्षभी-ārṣabhī--the-bull-road) | Ārṣabhī | the Bull-road | — | likely | Purāṇas; Utpala's commentary |
 | [गोवीथी](#गोवीथी-govīthī--the-cow-road) | Govīthī | the Cow-road | — | disputed | Purāṇas; Utpala's commentary |
 | [जरद्गव / जारद्गवी](#जरद्गव--जारद्गवी-jaradgava--jāradgavī--the-old-ox-road) | Jaradgava / Jāradgavī | the Old-Ox road | — | disputed | Purāṇas; Utpala's commentary |
 | [अजवीथी](#अजवीथी-ajavīthī--the-goat-road--a-three-nakṣatra-segment-of-the-ecliptic-belt) | Ajavīthī | the Goat-road — a three-nakṣatra segment of the ecliptic belt | — | disputed | Purāṇas; Utpala's commentary |
 | [मृगवीथी](#मृगवीथी-mṛgavīthī--the-deer-road) | Mṛgavīthī | the Deer-road | — | likely | Purāṇas; Utpala's commentary |
-| [वैश्वानरी](#वैश्वानरी-vaiśvānarī--the-road-of-vaiśvānara-fire) | Vaiśvānarī | the road of Vaiśvānara (Fire) | — | disputed | Mahābhārata & Rāmāyaṇa; Purāṇas; Utpala's commentary |
+| [वैश्वानरी](#वैश्वानरी-vaiśvānarī--the-road-of-vaiśvānara-fire) | Vaiśvānarī | the road of Vaiśvānara (Fire) | — | disputed | Mahābhārata & Rāmāyaṇa; Purāṇas; Survey of December 2026; Utpala's commentary |
 | [ऐरावत / जरद्गव / वैश्वानर](#ऐरावत--जरद्गव--वैश्वानर-मार्गाः-airāvata--jaradgava--vaiśvānara-the-three-mārgas--the-three-great-celestial-belts--northern-middle-southern) | Airāvata / Jaradgava / Vaiśvānara (the three mārgas) | the three great celestial belts — northern, middle, southern | — | likely | Purāṇas; Utpala's commentary |
 | [पितृयाण / देवयान](#पितृयाण--देवयान-pitṛyāṇa--devayāna--the-road-of-the-fathers--the-road-of-the-gods--two-celestial-bands-defined-by-star-markers) | Pitṛyāṇa / Devayāna | the Road of the Fathers / the Road of the Gods — two celestial bands defined by star markers | — | likely | Purāṇas |
 | [सुरवीथी](#सुरवीथी-suravīthī--the-road-of-the-gods--the-broad-path-of-the-asterisms) | Suravīthī | the road of the gods — the broad path of the asterisms | — | likely | Mahābhārata & Rāmāyaṇa |
 | [आद्य](#आद्य-रोहित-दारुण-विरोचन-ऊर्ध्वदण्ड-तीक्ष्ण-ādya-rohita-dāruṇa-virocana-ūrdhvadaṇḍa-tīkṣṇa-the-six-maṇḍalas--the-six-circles-of-the-ecliptic--named-blocks-of-46-consecutive-nakṣatras) | Ādya, Rohita, Dāruṇa, Virocana, Ūrdhvadaṇḍa, Tīkṣṇa (the six maṇḍalas) | the six 'circles' of the ecliptic — named blocks of 4–6 consecutive nakṣatras | — | likely | Utpala's commentary |
-| [आकाशगङ्गा](#आकाशगङ्गा-ākāśagaṅgā--the-milky-way-lit-sky-ganges) | Ākāśagaṅgā | the Milky Way (lit. 'sky-Ganges') | — | likely | Classical kāvya; Purāṇas |
+| [राजवीथी](#राजवीथी-rājavīthī--a-road-north-of-the-pleiades-regulus-aldebaran-and-libra) | Rājavīthī | a road north of the Pleiades, Regulus, Aldebaran and Libra | — | likely | Survey of December 2026 |
+| [आकाशगङ्गा](#आकाशगङ्गा-ākāśagaṅgā--the-milky-way-lit-sky-ganges) | Ākāśagaṅgā | the Milky Way (lit. 'sky-Ganges') | — | likely | Classical kāvya; Purāṇas; Survey of December 2026 |
 | [छायापथ](#छायापथ-chāyāpatha--the-milky-way-lit-the-shadow-path) | Chāyāpatha | the Milky Way (lit. 'the shadow-path') | — | certain | Classical kāvya; Purāṇas |
 | [त्रिपथगा](#त्रिपथगा-tripathagā--the-milky-way-as-the-three-path-goer-the-gaṅgā-of-the-three-worlds) | Tripathagā | the Milky Way, as the 'three-path-goer' (the Gaṅgā of the three worlds) | — | certain | Purāṇas |
 | [मन्दाकिनी](#मन्दाकिनी-mandākinī--milky-way) | Mandākinī | Milky Way | — | likely | Lexicons, Nirukta & Buddhist |
@@ -181,10 +216,14 @@ Authentic references to star names in Sanskrit texts: the original shloka (copie
 | [सुरदीर्घिका](#सुरदीर्घिका-suradīrghikā--milky-way) | Suradīrghikā | Milky Way | — | disputed | Lexicons, Nirukta & Buddhist |
 | [व्योमगङ्गा](#व्योमगङ्गा-vyomagaṅgā--the-milky-way) | Vyomagaṅgā | the Milky Way | — | likely | Classical kāvya |
 | [नभोनदी](#नभोनदी-nabhonadī--the-milky-way) | Nabhonadī | the Milky Way | — | likely | Classical kāvya |
+| [आकाशसरित्](#आकाशसरित्-ākāśasarit--the-milky-way) | Ākāśasarit | the Milky Way | — | likely | Survey of December 2026 |
+| [महापथ](#महापथ-mahāpatha--the-milky-way) | Mahāpatha | the Milky Way | — | likely | Survey of December 2026 |
+| [देवमार्ग](#देवमार्ग-devamārga--the-milky-way) | Devamārga | the Milky Way | — | likely | Survey of December 2026 |
 | [विष्णुपद](#विष्णुपद-viṣṇupada--the-step-of-viṣṇu--the-third-and-highest-region-of-the-sky-where-dhruva-stands) | Viṣṇupada | 'the step of Viṣṇu' — the third and highest region of the sky, where Dhruva stands | — | disputed | Lexicons, Nirukta & Buddhist; Purāṇas |
-| [मेढी / मेढीभूत](#मेढी--मेढीभूत-meḍhī--meḍhībhūta--the-threshing-post--the-celestial-pole-as-the-pivot-to-which-the-sky-is-tethered) | Meḍhī / Meḍhībhūta | 'the threshing-post' — the celestial pole as the pivot to which the sky is tethered | — | certain | Purāṇas |
+| [मेढी / मेढीभूत](#मेढी--मेढीभूत-meḍhī--meḍhībhūta--the-threshing-post--the-celestial-pole-as-the-pivot-to-which-the-sky-is-tethered) | Meḍhī / Meḍhībhūta | 'the threshing-post' — the celestial pole as the pivot to which the sky is tethered | — | certain | Purāṇas; Survey of December 2026 |
 | [प्रवह](#प्रवह-pravaha--the-wind-that-carries-the-stars-around-the-pole) | Pravaha | the wind that carries the stars around the pole | — | certain | Purāṇas |
 | [तारापथः](#तारापथः-tārāpatha--the-firmament-star-road) | Tārāpatha | the firmament ('star-road') | — | certain | Lexicons, Nirukta & Buddhist |
+| [ब्रह्मद्वार](#ब्रह्मद्वार-brahmadvāra--the-circle-of-the-pole-dhruva-maṇḍala) | Brahmadvāra | the circle of the pole (dhruva-maṇḍala) | — | likely | Survey of December 2026 |
 | [नक्षत्रम्](#नक्षत्रम्-nakṣatra--star--asterism-generic) | Nakṣatra | star / asterism (generic) | — | certain | Lexicons, Nirukta & Buddhist; Pāṇini & Patañjali |
 | [भम्](#भम्-bha--star--asterism-generic) | Bha | star / asterism (generic) | — | certain | Lexicons, Nirukta & Buddhist |
 | [तारा](#तारा-tārā--star-generic) | Tārā | star (generic) | — | certain | Lexicons, Nirukta & Buddhist |
@@ -192,16 +231,57 @@ Authentic references to star names in Sanskrit texts: the original shloka (copie
 | [उडु](#उडु-uḍu--star--lunar-mansion-generic) | Uḍu | star / lunar mansion (generic) | — | certain | Lexicons, Nirukta & Buddhist |
 | [धिष्ण्यम्](#धिष्ण्यम्-dhiṣṇya--asterism--star-station-generic) | Dhiṣṇya | asterism / star-station (generic) | — | certain | Lexicons, Nirukta & Buddhist |
 | [स्तृभिः](#स्तृभिः-stṛbhiḥ-stem-stṛ--the-stars-generic-vedic) | Stṛbhiḥ (stem stṛ) | the stars (generic, Vedic) | — | certain | Lexicons, Nirukta & Buddhist |
+| [उपनक्षत्र](#उपनक्षत्र-upanakṣatra--the-lesser-stars-attending-each-nakṣatra) | Upanakṣatra | the lesser stars attending each nakṣatra | — | certain | Survey of December 2026 |
 | [अश्विन्यादीनां साभिजितां योगताराः](#अश्विन्यादीनां-साभिजितां-योगताराः-aśvinyādi-yogatārāḥ-sābhijit--collective-catalog-of-28-junction-stars) | Aśvinyādi yogatārāḥ (sābhijit) | collective catalog of 28 junction stars | various | likely | Classical kāvya; Later siddhāntas & al-Bīrūnī; Siddhānta Śiromaṇi; Vaṭeśvara & Sāmanta |
 | [दाक्षायिण्यः](#दाक्षायिण्यः-dākṣāyaṇyaḥ--the-27-lunar-mansions-collectively) | Dākṣāyaṇyaḥ | the 27 lunar mansions collectively | — | certain | Lexicons, Nirukta & Buddhist |
 | [चित्रशिखण्डिनः](#चित्रशिखण्डिनः-citraśikhaṇḍinaḥ--big-dipper--great-bear) | Citraśikhaṇḍinaḥ | Big Dipper / Great Bear | α–η Ursae Majoris | likely | Lexicons, Nirukta & Buddhist; Mahābhārata & Rāmāyaṇa |
 | [अष्टाविंशतिनक्षत्राणि](#अष्टाविंशतिनक्षत्राणि-aṣṭāviṃśati-nakṣatrāṇi--the-28-fold-nakshatra-circle-buddhist) | Aṣṭāviṃśati-nakṣatrāṇi | the 28-fold nakshatra circle (Buddhist) | — | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist |
 | [चतुर्द्वारिकाणि नक्षत्राणि](#चतुर्द्वारिकाणि-नक्षत्राणि-catur-dvārikāṇi-nakṣatrāṇi--the-28-nakshatras-in-four-gate-groups-of-seven) | Catur-dvārikāṇi nakṣatrāṇi | the 28 nakshatras in four gate-groups of seven | — | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist |
 | [ताराग्रहाः](#ताराग्रहाः-tārāgrahāḥ--the-five-star-planets) | Tārāgrahāḥ | the five star-planets | Mercury, Venus, Mars, Jupiter, Saturn | certain | Chinese Buddhist witnesses; Lexicons, Nirukta & Buddhist |
-| [रोहिणीशकटम् / प्राजापत्यं शकटम्](#रोहिणीशकटम्--प्राजापत्यं-शकटम्-rohiṇī-śakaṭa--prājāpatya-śakaṭa--the-wain-of-rohiṇī--the-v-shaped-hyades-cluster-with-aldebaran) | Rohiṇī-śakaṭa / Prājāpatya śakaṭa | the 'Wain of Rohiṇī' — the V-shaped Hyades cluster with Aldebaran | α, θ¹, θ², γ, δ, ε Tauri | certain | Utpala's commentary |
+| [रोहिणीशकटम् / प्राजापत्यं शकटम्](#रोहिणीशकटम्--प्राजापत्यं-शकटम्-rohiṇī-śakaṭa--prājāpatya-śakaṭa--the-wain-of-rohiṇī--the-v-shaped-hyades-cluster-with-aldebaran) | Rohiṇī-śakaṭa / Prājāpatya śakaṭa | the 'Wain of Rohiṇī' — the V-shaped Hyades cluster with Aldebaran | α, θ¹, θ², γ, δ, ε Tauri | certain | Survey of December 2026; Utpala's commentary |
 | [ब्रह्मराशिः](#ब्रह्मराशिः-brahmarāśi--unidentified-circumpolar-star-group-listed-between-dhruva-and-the-saptarṣis) | Brahmarāśi | unidentified circumpolar star-group, listed between Dhruva and the Saptarṣis | — | unidentified | Mahābhārata & Rāmāyaṇa; Utpala's commentary |
 | [नक्षत्रमाला](#नक्षत्रमाला-nakṣatramālā-also-nakṣatravaṃśa--a-second-garland-of-asterisms-in-the-southern-sky) | Nakṣatramālā (also nakṣatravaṃśa) | a second 'garland of asterisms' in the southern sky | — | unidentified | Mahābhārata & Rāmāyaṇa |
 | [दक्षिणमार्गस्थाः सप्तर्षयः](#दक्षिणमार्गस्थाः-सप्तर्षयः-dakṣiṇamārgasthāḥ-saptarṣayaḥ--a-southern-counterpart-of-the-great-bear) | Dakṣiṇamārgasthāḥ saptarṣayaḥ | a southern counterpart of the Great Bear | — | unidentified | Mahābhārata & Rāmāyaṇa |
+| [देवनक्षत्राणि](#देवनक्षत्राणि-devanakṣatrāṇi--the-14-nakṣatras-from-kṛttikā-to-viśākhā) | Devanakṣatrāṇi | the 14 nakṣatras from Kṛttikā to Viśākhā | — | certain | Survey of December 2026 |
+| [यमनक्षत्राणि](#यमनक्षत्राणि-yamanakṣatrāṇi--the-nakṣatras-from-anurādhā-to-bharaṇī) | Yamanakṣatrāṇi | the nakṣatras from Anurādhā to Bharaṇī | — | certain | Survey of December 2026 |
+| [नक्षत्रपुरुष](#नक्षत्रपुरुष-nakṣatrapuruṣa--the-lunar-mansions-as-one-body) | Nakṣatrapuruṣa | the lunar mansions as one body | — | certain | Survey of December 2026 |
+| [यवक्रीत](#यवक्रीत-उष-रैभ्य-नारद-कर्ण-अर्वावसु-परावसु-yavakrīta-uṣa-raibhya-nārada-karṇa-arvāvasu-parāvasu--seven-fixed-stars-that-move-with-the-sun) | Yavakrīta, Uṣa, Raibhya, Nārada, Karṇa, Arvāvasu, Parāvasu | seven fixed stars that move with the Sun | — | unidentified | Survey of December 2026 |
+| [स्वस्त्यात्रेय](#स्वस्त्यात्रेय-ऋमुचु-प्रमृचु-प्रभास-चन्द्रभास-दृढव्रत-मृड-अरुण-दनु-svastyātreya-ṛmucu-pramṛcu-prabhāsa-candrabhāsa-dṛḍhavrata-mṛḍa-aruṇa-danu--fixed-stars-of-the-southern-sky) | Svastyātreya, Ṛmucu, Pramṛcu, Prabhāsa, Candrabhāsa, Dṛḍhavrata, Mṛḍa, Aruṇa, Danu | fixed stars of the southern sky | — | unidentified | Survey of December 2026 |
+| [हाहा](#हाहा-हूहू-hāhā-hūhū--two-fixed-stars-listed-after-those-of-the-north) | Hāhā, Hūhū | two fixed stars, listed after those of the north | — | unidentified | Survey of December 2026 |
+| [किरण](#किरण-kiraṇa--a-class-of-comets) | Kiraṇa | a class of comets | — | unidentified | Survey of December 2026 |
+| [ब्रह्मदण्ड](#ब्रह्मदण्ड-brahmadaṇḍa--a-comet) | Brahmadaṇḍa | a comet | — | unidentified | Survey of December 2026 |
+| [कनक](#कनक-kanaka--a-class-of-comets) | Kanaka | a class of comets | — | unidentified | Survey of December 2026 |
+| [विकच](#विकच-vikaca--a-class-of-comets) | Vikaca | a class of comets | — | unidentified | Survey of December 2026 |
+| [तस्कर](#तस्कर-taskara--a-class-of-comets) | Taskara | a class of comets | — | unidentified | Survey of December 2026 |
+| [कौङ्कुम](#कौङ्कुम-kauṅkuma--a-class-of-comets) | Kauṅkuma | a class of comets | — | unidentified | Survey of December 2026 |
+| [तामसकीलक](#तामसकीलक-tāmasakīlaka--a-class-of-comets) | Tāmasakīlaka | a class of comets | — | unidentified | Survey of December 2026 |
+| [विश्वरूप](#विश्वरूप-viśvarūpa--a-class-of-comets) | Viśvarūpa | a class of comets | — | unidentified | Survey of December 2026 |
+| [अरुण](#अरुण-aruṇa--a-class-of-comets) | Aruṇa | a class of comets | — | unidentified | Survey of December 2026 |
+| [गणक](#गणक-gaṇaka--a-class-of-comets) | Gaṇaka | a class of comets | — | unidentified | Survey of December 2026 |
+| [कङ्क](#कङ्क-kaṅka--a-class-of-comets) | Kaṅka | a class of comets | — | unidentified | Survey of December 2026 |
+| [कबन्ध](#कबन्ध-kabandha--a-class-of-comets) | Kabandha | a class of comets | — | unidentified | Survey of December 2026 |
+| [वसाकेतु](#वसाकेतु-vasāketu--a-comet) | Vasāketu | a comet | — | unidentified | Survey of December 2026 |
+| [अस्थिकेतु](#अस्थिकेतु-asthiketu--a-comet) | Asthiketu | a comet | — | unidentified | Survey of December 2026 |
+| [शस्त्र](#शस्त्र-śastra--a-comet) | Śastra | a comet | — | unidentified | Survey of December 2026 |
+| [कपालकेतु](#कपालकेतु-kapālaketu--a-comet) | Kapālaketu | a comet | — | unidentified | Survey of December 2026 |
+| [रौद्र](#रौद्र-raudra--a-comet) | Raudra | a comet | — | unidentified | Survey of December 2026 |
+| [चलकेतु](#चलकेतु-calaketu--a-comet) | Calaketu | a comet | — | unidentified | Survey of December 2026 |
+| [श्वेतकेतु](#श्वेतकेतु-śvetaketu--a-comet) | Śvetaketu | a comet | — | unidentified | Survey of December 2026 |
+| [क](#क-ka--a-comet) | Ka | a comet | — | unidentified | Survey of December 2026 |
+| [रश्मिकेतु](#रश्मिकेतु-raśmiketu--a-comet) | Raśmiketu | a comet | — | unidentified | Survey of December 2026 |
+| [ध्रुवकेतु](#ध्रुवकेतु-dhruvaketu--a-comet) | Dhruvaketu | a comet | — | unidentified | Survey of December 2026 |
+| [कुमुद](#कुमुद-kumuda--a-comet) | Kumuda | a comet | — | unidentified | Survey of December 2026 |
+| [मणिकेतु](#मणिकेतु-maṇiketu--a-comet) | Maṇiketu | a comet | — | unidentified | Survey of December 2026 |
+| [जलकेतु](#जलकेतु-jalaketu--a-comet) | Jalaketu | a comet | — | unidentified | Survey of December 2026 |
+| [भवकेतु](#भवकेतु-bhavaketu--a-comet) | Bhavaketu | a comet | — | unidentified | Survey of December 2026 |
+| [पद्मकेतु](#पद्मकेतु-padmaketu--a-comet) | Padmaketu | a comet | — | unidentified | Survey of December 2026 |
+| [आवर्त](#आवर्त-āvarta--a-comet) | Āvarta | a comet | — | unidentified | Survey of December 2026 |
+| [संवर्त](#संवर्त-saṃvarta--a-comet) | Saṃvarta | a comet | — | unidentified | Survey of December 2026 |
+| [दीर्घकेतु](#दीर्घकेतु-dīrghaketu--a-comet) | Dīrghaketu | a comet | — | unidentified | Survey of December 2026 |
+| [धूमकेतु](#धूमकेतु-dhūmaketu--a-comet-generic-and-as-a-named-being) | Dhūmaketu | a comet (generic, and as a named being) | — | unidentified | Survey of December 2026 |
+| [अधिकच](#अधिकच-adhikaca--a-class-of-comets-or-meteoric-bodies) | Adhikaca | a class of comets or meteoric bodies | — | unidentified | Survey of December 2026 |
+| [कार्मुक](#कार्मुक-kārmuka--a-class-of-comets-or-meteoric-bodies) | Kārmuka | a class of comets or meteoric bodies | — | unidentified | Survey of December 2026 |
+| [अतिसंतानक](#अतिसंतानक-atisaṃtānaka--a-class-of-comets-or-meteoric-bodies) | Atisaṃtānaka | a class of comets or meteoric bodies | — | unidentified | Survey of December 2026 |
 
 ## What each source yielded
 
@@ -226,6 +306,8 @@ Authentic references to star names in Sanskrit texts: the original shloka (copie
 **Mahābhārata & Rāmāyaṇa.** The two epics are rich in nakṣatra names but poor in individually named stars. VERIFIED VERBATIM from the BORI Critical Edition e-text (GRETIL/Tokunaga-Smith, mbh1-18u.zip) and the CE Rāmāyaṇa (GRETIL sa_rAmAyaNa.txt): (1) the Abhijit-falls verse is MBh 3.219.8-11 CE = Ganguli's vulgate Vana Parva Section CCXXIX (not 230) — 'abhijit spardhamānā tu rohiṇyā kanyasī svasā / icchantī jyeṣṭhatāṃ devī tapas taptuṃ vanaṃ gatā // tatra mūḍho 'smi bhadraṃ te nakṣatraṃ gaganāc cyutam', immediately followed by the chronologically decisive 'dhaniṣṭhādis tadā kālo brahmaṇā parinirmitaḥ / rohiṇyādyo 'bhavat pūrvam' (time was fashioned beginning with Dhaniṣṭhā; formerly it began with Rohiṇī) and by Kṛttikā's promotion, described in the CE as 'śakaṭākāra' (cart-shaped) with Agni as deity — a shape-datum the vulgate replaces with 'seven-headed'. (2) The Bhīṣma Parva omen chapters (CE 6.2-6.3 = vulgate/Ganguli Bhishma II-III) are the densest star list in either epic and yield THREE names absent from the database: Bhāgya nakṣatra (= Pūrva-Phalgunī, deity Bhaga), Aindra nakṣatra (glossed in the same pāda as Jyeṣṭhā), and Brahmarāśi; plus the unambiguously celestial Arundhatī omen 'arundhatī tayāpy eṣa vasiṣṭhaḥ pṛṣṭhataḥ kṛtaḥ' (Arundhatī has put Vasiṣṭha behind her), a blazing Dhruva turning apasavya, a planet between Citrā and Svāti, Kṛttikā called 'the first asterism', and Viśākhā in the DUAL (viśākhayoḥ). (3) Udyoga 5.109.12-13 (Ganguli CXI) places the Saptarṣi, Arundhatī and Svāti in the northern sky; Udyoga 5.141.7-8 (Ganguli CXLIII) gives Prājāpatya nakṣatra and Maitra (= Anurādhā), the earliest attestation of Maitra in the database. (4) Vana 3.44.12 names the ecliptic/star-road 'Suravīthī' — a road-name not previously recorded. (5) Vana 3.188.87 has the Tiṣya-Bṛhaspati conjunction that inaugurates the new Kṛta. IN THE RĀMĀYAṆA: Yuddha 6.4.43-46 CE (Griffith Bk VI Canto IV; Dutt 1893) is the key omen passage — Brahmarāśi, the Saptarṣi circling Dhruva pradakṣiṇa, Triśaṅku shining as a star with his purohita, Viśākhe (dual) as 'the nakṣatra of us Ikṣvākus', and Nairṛta nakṣatra = Mūla, the star of the rākṣasas — the last two also recur at Yuddha 6.90.27/30, where Rohiṇī is called the Prājāpatya nakṣatra and Viśākhā 'the star of the Kosalas, whose deity is Indrāgni'. Bāla 1.59.20-31 CE has Viśvāmitra creating southern-path Saptarṣi, a second nakṣatramālā and a nakṣatravaṃśa 'outside the Vaiśvānara path', with Triśaṅku hanging head-downward among them; Ayodhyā 2.36.10 lists Triśaṅku among the grahas. Sundara 5.55.1-2 has the sky-as-lake simile naming Tiṣya and Śravaṇa (kadamba flowers), Punarvasu (the great fish) and Svātī (the swan). Rāma's birth-star Punarvasu is NOT in the Critical Edition: CE 1.17.6 has no astrology; the verse 'nakṣatre 'ditidaivatye' is a VULGATE reading (Bāla 18.9, Sanskrit Wikisource), which also gives Bharata's Puṣya and the twins' Sārpa. NEGATIVE FINDINGS, checked exhaustively: AGASTYA occurs 90× in the MBh and 47× in the Rāmāyaṇa and is NEVER the star — always the ṛṣi, or the regent of the south ('agastyaśāstāṃ diśam', 'agastyacaritām āśāṃ dakṣiṇām'); there is no 'agastyodaya', no heliacal-rising formula, and no juxtaposition with nakṣatras or grahas anywhere in either epic. LUBDHAKA occurs 34× in the MBh (0× in the Rāmāyaṇa) and always means 'hunter'; MṚGAVYĀDHA occurs 7× and is either a literal deer-hunter or the Rudra of that name in the eleven-Rudra list — never Sirius. BRAHMAHṚDAYA occurs exactly once (MBh 12.335.34) and is a vocative epithet of Viṣṇu, not Capella. The Śalya-Parva (9.47) and Anuśāsana-Parva (13.94-96) Arundhatī passages, which the brief flagged, turn out to be entirely TERRESTRIAL — the Badarapācana-tīrtha legend and the Vṛṣādarbhi famine story, with Arundhatī as Vasiṣṭha's wife on the Himālaya, not a star; 13.95.39 does however give the name-etymology 'mano 'nurundhatī bhartuḥ'. Abhijit does not occur in the Rāmāyaṇa at all.
 
 **Classical kāvya.** Thirty-three attestations were verified verbatim against e-texts fetched in this session, in most cases against TWO independent witnesses (a GRETIL IAST text plus a Sanskrit Wikisource Devanagari text). Three names are new to the database, all of them for the celestial river: VYOMAGANGA (Kalidasa, Meghaduta 1.46 and Raghuvamsa 12.85, and the Devanagari reading at Kumarasambhava 6.5 where GRETIL has akasaganga) and NABHONADI (Bharavi 7.18, Magha 17.64), plus KUMBHAYONI as an Agastya-name. On the four specific targets. (1) The SVATI-PEARL trope is NOT in Kalidasa: an exhaustive grep of all six Kalidasa works on GRETIL finds not one occurrence of svati/svati, nor of sukti in any pearl-origin context; the attribution to him that circulates online is baseless. It was found verbatim in three places - Bhartrhari's Nitisataka 67, Pancatantra 1.273 (the same floating verse, and absent from the older Tantrakhyayika), and Mahasubhasitasamgraha 5782 ('pearls would not be born without the Svati cloud-water'). Decisively negative and useful: Varahamihira, who devotes Brhat Samhita ch. 25 entirely to the Svati-yoga and ch. 80 entirely to pearls, does NOT connect them - his pearls come from elephants, snakes, conches, bamboo, whales, boars, oysters and CLOUDS (80.24, formed 'like hailstones' and falling from the seventh wind-stratum), with Pusya and Sravana as the auspicious asterisms for elephant-pearls. The trope therefore post-dates Varahamihira in the technical literature and surfaces first in the gnomic-verse tradition. (2) ROHINI AS THE MOON'S FAVOURITE is fully documented, and its earliest datable statement here is Asvaghosa, Buddhacarita 4.73 (c. 100 CE), 'somabharyam ... rohinim' - in the same verse as Agastya and Lopamudra. Kalidasa gives the classic form at Abhijnanasakuntala 7.22 (Rohini rejoining the moon at the end of an eclipse, uparagante ... yogam) and the epithet rohinipati at Kumarasambhava 8.82; Bana has Rohini trembling at the moon's approaching grahana. The jealousy of the other twenty-six is not stated in any Sanskrit verse found - it is stated in Monier Williams' 1856 note to the Visakha line of Sakuntala Act III, quoted here in full because it is the clearest public-domain articulation of the frame. (3) AGASTYA: the star-sense is standard poetic currency by Kalidasa. Raghuvamsa 4.21 is the key text - the water grew clear 'at the RISING of the mighty Kumbhayoni', inside a set-piece autumn (sarad) description: the heliacal rising of Canopus as both seasonal signal and clearer of waters, exactly as the brief predicted. Raghuvamsa 16.44 uses 'the ayana marked by Agastya' as a solstice-marker. Asvaghosa's earlier 'quarter frequented by Agastya' (9.26) is left as disputed, since at that date the south is the sage's quarter as much as the star's; the transition the database's Rgveda finding predicts is visible between the two authors. (4) MILKY WAY: besides the two new names, Kalidasa's chayapatha at Raghuvamsa 13.2 is the classic literary attestation (a band that visibly bisects a star-filled autumn sky), and Magha 3.8 is the most nearly observational passage found anywhere - the Akasaganga imagined falling 'in the sky in two separate streams', a rendering of the dark rift. STRONG NEGATIVES: ABHIJIT occurs NOWHERE in the kavya corpus (Kalidasa, Asvaghosa, Magha, Bharavi, Bana, Somadeva, Bhartrhari, Naisadhiyacarita and three subhasita anthologies all searched: zero hits; the only hits anywhere in the session's downloads were in Varahamihira). TISYA as a star likewise occurs nowhere - Asvaghosa already writes Pusya at Buddhacarita 1.9. LUBDHAKA and MRGAVYADHA occur only as common nouns ('fowler', 'deer-hunter'): Buddhacarita 6.x has a god in mrgavyadha form, Bhartrhari 1.61 has hunters and fishermen, Magha 19.120 a hunter of enemy-deer, Naisadha 22.140 Siva as hunter of the sacrifice-deer - never Sirius, which confirms and extends the database's existing Kathasaritsagara caveat. Bonus finds outside the brief: PUNARVASU as a dual star-pair 'come down from heaven' (Raghuvamsa 11.36); the technical term YOGATARA used inside a love-poem (Kumarasambhava 8.73); the DHRUVA-DARSANA wedding rite (Kumarasambhava 7.85); and Magha 11.3, which concedes that Dhruva is alpamurti, 'of small body' - faint - while the Saptarsi circle above shines more brightly, and figures the Dipper as the CART overturned by the infant Krsna.
+
+**Survey of December 2026.** A second search of the Sanskrit corpus, for what the per-text passes left out. It adds the ketus: Varāhamihira's chapter on comets (Bṛhat Saṃhitā 11) names about thirty comets and classes of comets, each with a direction, a look and an outcome, and none of them was here before. It adds the polar fish (Dhruvamatsya) of Bhāskara with its mouth-star and tail-star; the two halves of the nakṣatra circle, those of the gods and those of Yama (Taittirīya Brāhmaṇa 1.5.2); the Atharvaveda-Pariśiṣṭa's rosters of northern and southern fixed stars, with a set of seven northern sages that is not the usual one; and further deity-names of the lunar mansions. The household sūtras supply the wedding rite of the pole star, and two medical texts use Arundhatī and the sky-Gaṅgā as tests of a dying man's sight. NEGATIVE FINDINGS. No passage was found for a sunrise or star alignment in the building texts beyond the gnomon and Citrā, Svātī, Kṛttikā, Śravaṇa and Puṣya. Several phrases that look like names are not: Viyadgaṅgā and Ākāśagaṅgā are bathing places in the Skanda, Vāyu and Nārada purāṇas; Śūdrī and Brāhmaṇī in the Skanda likewise; aruṇāḥ ketavaḥ in the Mahābhārata is a class of seers; and Nakṣatrapatha means the firmament.
 
 ## A finding about the Āryabhaṭīya
 
@@ -520,6 +602,30 @@ Sūrya Siddhānta ch. 8 defines each nakshatra's junction star by polar coordina
 
 <sub>**Identification notes (Classical kāvya):** The Krttikas here are the foster-mothers whose breasts Sadanana (six-faced Skanda) drank at once - the myth that makes the Pleiades six or seven women. Rama showed no partiality among his stepmothers, 'like the leader of the armies among the Krttikas'. This is the mythological personification rather than a naked star-observation, but the referent is the asterism.</sub>
 
+**Atharvaveda-Pariśiṣṭa 1.2.1** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> ṣaṭ kṛttikā ekā rohiṇī tisro mṛgaśira ekārdrā dve punarvasū ekaḥ puṣyaḥ ṣaḍ āśleṣāḥ
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition (Bolling and von Negelein), in roman.*
+>
+> — *Six are the Kṛttikās, one Rohiṇī, three Mṛgaśiras, one Ārdrā, two Punarvasus, one Puṣya, six Āśleṣās*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** Star counts for the mansions: the Kṛttikās are six here, against seven names in Taittirīya Brāhmaṇa 3.1.4.1.</sub>
+
+**Skanda Purāṇa 1.2.29.211** — [Sanskrit e-text](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_१_(माहेश्वरखण्डः)
+
+> नक्षत्रं सप्तशीर्षाभं भाति तद्वह्निदैवतम्॥
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *That nakṣatra shines like seven heads; Fire is its deity.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_१_(माहेश्वरखण्डः))
+
+<sub>**Identification notes (Survey of December 2026):** Seven-headed look of the Pleiades.</sub>
+
 ### रोहिणी (Rohiṇī) — Aldebaran
 
 **Modern identification:** Aldebaran — α Tauri, Taurus (*certain*)
@@ -743,6 +849,17 @@ Sūrya Siddhānta ch. 8 defines each nakshatra's junction star by polar coordina
 
 <sub>**Identification notes (Chinese Buddhist witnesses):** Chinese lunar lodge (xiu) 觜 Zi; T1301 renders the name semantically as 鹿首 ('Deer's Head'). THREE stars, DEER'S-HEAD figure, SOMA as deity, MṚGA as clan, deer-flesh as food — all four independently matching the Śārdūlakarṇāvadāna's tritāraṃ mṛgaśīrṣa-saṃsthānaṃ … soma-daivataṃ mṛgāyaṇīyaṃ gotreṇa. T1301 even translates the name itself as 鹿首 'deer's head'. Chinese astronomy also gives Zi three stars, so here Indian and Chinese counts coincide (λ, φ¹, φ² Orionis = the Amarakośa's Ilvalāḥ already on file).</sub>
 
+**Skanda Purāṇa 3.1.40.13** — [Sanskrit e-text](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_३_(ब्रह्मखण्डः)
+
+> आकाशे मृगशीर्षाख्यं नक्षत्रमभवत्तदा ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *It then became, in the sky, the nakṣatra named Mṛgaśīrṣa.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_३_(ब्रह्मखण्डः))
+
+<sub>**Identification notes (Survey of December 2026):** Brahmā's light, leaving the deer body, becomes the Deer's Head.</sub>
+
 ### आर्द्रा (Ārdrā) — Betelgeuse
 
 **Modern identification:** Betelgeuse — α Orionis, Orion (*disputed*)
@@ -821,6 +938,17 @@ Sūrya Siddhānta ch. 8 defines each nakshatra's junction star by polar coordina
 > <br>— Literal rendering by the compiler ([source](https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T21/T21n1299.xml) · [mirror 1](https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T21/T21n1300.xml) · [mirror 2](https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T21/T21n1301.xml))
 
 <sub>**Identification notes (Chinese Buddhist witnesses):** Chinese lunar lodge (xiu) 參 Shen; T1301 renders the name semantically as 生眚 ('Producing Blemish'). ONE star in all three witnesses, and T1299's 形如額上點 'shaped like the dot on the forehead' is a word-for-word rendering of the Śārdūlakarṇāvadāna's tilaka-saṃsthānam. T1301 adds a detail the Sanskrit lacks: the single star is 形圓色黃 'round in form, yellow in colour' — a description that fits Betelgeuse. The 15-muhūrta value matches. THE DEITY IS THE INTERESTING DIVERGENCE: the Sanskrit Śārdūlakarṇāvadāna and the 3rd-century T1300 both give the SUN (日神 = sūrya-daivatam); the 8th-century Xiuyao jing has restored the Brahmanical RUDRA (魯達羅). So the Buddhist Sūrya reading is the older one and Amoghavajra's informant had re-Brahmanised it — which weakens any Rudra-based argument for identifying Ārdrā with Sirius. Chinese astronomy gives Shen ten stars.</sub>
+
+**Skanda Purāṇa 3.1.40.14** — [Sanskrit e-text](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_३_(ब्रह्मखण्डः)
+
+> आर्द्रानक्षत्ररूपी सन्हरोऽप्यनुजगाम तम् ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Hara too, taking the form of the nakṣatra Ārdrā, followed it.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_३_(ब्रह्मखण्डः))
+
+<sub>**Identification notes (Survey of December 2026):** Ārdrā is Śiva himself in pursuit of the deer.</sub>
 
 ### पुनर्वसु (Punarvasu) — Pollux
 
@@ -2118,6 +2246,17 @@ Sūrya Siddhānta ch. 8 defines each nakshatra's junction star by polar coordina
 
 <sub>**Identification notes (Mahābhārata & Rāmāyaṇa):** THE classic witness to Abhijit's expulsion from the nakṣatra list, and the earliest one. Abhijit is personified as Rohiṇī's YOUNGER SISTER (kanyasī svasā) who, envying her, desires jyeṣṭhatā ('seniority' — with an obvious pun on the nakṣatra Jyeṣṭhā) and goes to the forest for tapas; Indra then reports to Skanda that 'the asterism has fallen from the sky' (nakṣatraṃ gaganāc cyutam) and that he is at a loss about the reckoning of time. The verse says nothing about identity or position, so the Vega identification is imported from the Sūrya Siddhānta / Śārdūlakarṇāvadāna tradition already in the database; what the epic supplies is the mythic charter for a 27-member list. Note that the epic does NOT say Abhijit was dropped to keep the number at 27 — it says the reckoning had to be reconsidered and Kṛttikā was installed. CE 3.219 = Ganguli's Vana Parva Section CCXXIX; the passage is NOT in Ganguli's Section CCXXX, which the standard citation 'Vana 230.8-10' points to.</sub>
 
+**Skanda Purāṇa 1.2.29.209** — [Sanskrit e-text](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_१_(माहेश्वरखण्डः)
+
+> रोहिण्याश्चानुजा स्कंद स्पर्धमानाभिजित्खला॥
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Abhijit, Rohiṇī’s younger sister, Skanda, the spiteful one, in rivalry …*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_१_(माहेश्वरखण्डः))
+
+<sub>**Identification notes (Survey of December 2026):** The purāṇa repeats the epic story of Abhijit leaving out of rivalry.</sub>
+
 ### श्रवण (Śravaṇa) — Altair
 
 **Modern identification:** Altair — α Aquilae, Aquila (*certain*)
@@ -2697,6 +2836,19 @@ Stars outside the nakshatra series that the texts name in their own right.
 
 <sub>**Identification notes (Classical kāvya):** 'the quarter frequented by Agastya' (agastyajuṣṭāṃ diśam) = the south = the realm of death; the queen has not gone there, i.e. is not yet dead. Recorded as DISPUTED because at this date the southern quarter is Agastya's on account of the SAGE's legendary journey south as much as on account of the star, and Asvaghosa supplies no observational marker - no rising, no season, no light. Contrast Raghuvamsa 4.21 and 16.44, where udayāt and ayanāt force the star-sense. This is the transitional usage the database's Rgveda finding predicts.</sub>
 
+**Atharvaveda-Pariśiṣṭa 52.10.1-2** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> prabhāsaś candrabhāsaś ca tathāgastyaḥ pratāpavān | dṛḍhavratas triśaṅkuś ca ajau vaiśvānare mṛḍaḥ || aruṇaś ca danuś caiva yāmyāyāṃ sthāvarāḥ smṛtāḥ |
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition (Bolling and von Negelein), in roman.*
+>
+> — *Prabhāsa and Candrabhāsa, and mighty Agastya, … are held to be the fixed ones in the south.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** Agastya in a roster of southern fixed stars.</sub>
+
 ### मृगव्याध (Mṛgavyādha) — Sirius
 
 **Modern identification:** Sirius — α Canis Majoris, Canis Major (*disputed*)
@@ -2743,6 +2895,30 @@ Stars outside the nakshatra series that the texts name in their own right.
 > <br>— Literal rendering by the compiler ([source](https://archive.org/download/in.ernet.dli.2015.292705/2015.292705.A-Treatise_djvu.txt))
 
 <sub>**Identification notes (Vaṭeśvara & Sāmanta):** ★ AN EXPLICIT DISAGREEMENT ABOUT IDENTIFICATION, RECORDED BY SĀMANTA HIMSELF. XII.27: 'Some say the Muni is named Mṛgavyādha [and is] the one lying south of Soma's asterism (no. 5, Mṛgaśiras)', and he gives that star's coordinates: dhruva 56°, śara 32° south of the ecliptic, disc 10 vikalās. In Sāmanta's own sidereal frame that is RIGEL (β Orionis: 55°55' / 31°17' S) to within 5' of longitude and 43' of latitude — not Sirius. Sāmanta does not accept this: at XII.25–26 he identifies Lubdhaka/Muni with the brightest star of all, south of Punarvasu (Sirius, 77°/40° S), and at XII.33 he assigns the star south of Mṛgaśiras to PRAJĀPATI instead. So the nineteenth-century Odia tradition preserved a live dispute over whether Mṛgavyādha was Sirius or the bright star at Orion's foot, and Sāmanta comes down on the side of Sirius. Compare Brahmagupta, who gave Mṛgavyādha 86°/40° S and whose commentary says the Sūrya Siddhānta's longitude is wrong 'and that difference is directly visible to the eye'.</sub>
+
+**Atharvaveda-Pariśiṣṭa 52.9.5-10.2** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> svastyātreyo mṛgavyādha ṛmucuḥ pramṛcus tathā || … aruṇaś ca danuś caiva yāmyāyāṃ sthāvarāḥ smṛtāḥ |
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition (Bolling and von Negelein), in roman.*
+>
+> — *Svastyātreya, Mṛgavyādha, Ṛmucu and Pramṛcu, … Aruṇa and Danu are held to be the fixed ones in the south.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** The Deer-hunter in a roster of southern fixed stars, with no Rudra story.</sub>
+
+**Skanda Purāṇa 3.1.40.15** — [Sanskrit e-text](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_३_(ब्रह्मखण्डः)
+
+> अधुनापि मृगव्याधरूपेण त्रिपुरांतकः ।। अंबरे दृश्यते स्पष्टं मृगशीर्षांतिके द्विजाः ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Even now the Destroyer of Tripura is plainly seen in the sky as the Deer-hunter, near Mṛgaśīrṣa, O twice-born.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_३_(ब्रह्मखण्डः))
+
+<sub>**Identification notes (Survey of December 2026):** States where to look: 'even now plainly seen near Mṛgaśīrṣa'.</sub>
 
 ### लुब्धक (Lubdhaka) — Sirius
 
@@ -3055,6 +3231,28 @@ Stars outside the nakshatra series that the texts name in their own right.
 
 <sub>**Identification notes (Classical kāvya):** A genuine naked-eye observation, and the most astronomically interesting line in Magha: the circle of the divine sages (the Big Dipper) shines MORE BRIGHTLY (sphuṭataram) than Dhruva, who is alpamūrti - 'of small body', i.e. FAINT. Sanskrit poets almost never concede that the pole star is dim; Magha does. He then likens the Dipper to the great CART (śakaṭa) whose end was tipped up by the infant Krsna's kicking foot - a wagon-figure for Ursa Major arrived at independently of the Greek and Latin plaustrum.</sub>
 
+**Pāraskara Gṛhyasūtra 1.8.19** — [Sanskrit e-text](https://sa.wikisource.org/wiki/पारस्करगृह्यसूत्रम्?oldid=371658)
+
+> अस्तमिते ध्रुवं दर्शयति । ध्रुवमसि ध्रुवं त्वा पश्यामि
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *When the Sun has set he shows Dhruva: You are fixed; I see you, the fixed one*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/पारस्करगृह्यसूत्रम्?oldid=371658))
+
+<sub>**Identification notes (Survey of December 2026):** The wedding rite of the pole star in a household sūtra.</sub>
+
+**Varāhamihira, Pañcasiddhāntikā 13.26** — [Sanskrit e-text](https://archive.org/details/panca-siddhantika-varahamihira-t.-s.-kuppanna-sastry-k.-v.-sarma)
+
+> लङ्कास्था भूलग्नां नभसो मध्यस्थितां च मेरुगताः । ध्रुवतारामीक्षन्ते तदन्तरालेऽन्तरोपगताः
+>
+> *From an OCR copy of the 1993 edition, with two evident misprints mended by us: it prints भूलग्रां for भूलग्नां and ध्ुवतारा for ध्रुवतारा.*
+>
+> — *Those at Laṅkā see the pole star touching the earth, those who have gone to Meru see it standing in mid-sky, and those in between see it in between.*
+> <br>— Literal rendering by the compiler ([source](https://archive.org/details/panca-siddhantika-varahamihira-t.-s.-kuppanna-sastry-k.-v.-sarma))
+
+<sub>**Identification notes (Survey of December 2026):** The pole star's height by latitude: on the horizon at Laṅkā, overhead at Meru. </sub>
+
 ### कुम्भसम्भवः (Kumbhasambhava) — Canopus
 
 **Modern identification:** Canopus — α Carinae, Carina (*certain*)
@@ -3186,6 +3384,17 @@ Stars outside the nakshatra series that the texts name in their own right.
 
 <sub>**Identification notes (Classical kāvya):** 'Jar-born' - a synonym of Agastya, distinct in form from the Amarakosa's Kumbhasambhava already in the database. The star-sense here is decisive and this is the single best kavya witness to Agastya as the autumn marker and clearer of waters: the verse turns on udayāt, 'from the RISING' (i.e. the heliacal rising of Canopus), the effect is that the water grew clear (prasasāda ambhaḥ), and the surrounding stanzas 4.17-4.24 are a set-piece description of śarad (autumn), closing with 'śarat urged him to the march'. A sage does not rise; a star does. Kalidasa elsewhere uses kumbhayoni / kumbhajanman purely of the SAGE Agastya in the Rama cantos (13.36, 15.55, 16.72), so the same word carries both senses within this one poem - the discriminator is 'udayāt' plus the water-clearing.</sub>
 
+**Matsya Purāṇa 61.50** — [Sanskrit e-text](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_६१?oldid=45161)
+
+> मित्रावरुणयोः पुत्र! कुम्भयोने! नमोऽस्तु ते
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Son of Mitra and Varuṇa, Pot-born, homage to you*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_६१?oldid=45161))
+
+<sub>**Identification notes (Survey of December 2026):** The name is held only from the Raghuvaṃśa. Here it addresses Agastya in the offering made at the star's rising (61.44, 61.49).</sub>
+
 ### यम (Yama) — unidentified — a southern star given coordinates by Sāmanta
 
 **Modern identification:** unidentified — a southern star given coordinates by Sāmanta — —, southern sky (*unidentified*)
@@ -3209,6 +3418,111 @@ Stars outside the nakshatra series that the texts name in their own right.
 > <br>— Literal rendering by the compiler ([source](https://archive.org/download/in.ernet.dli.2015.292705/2015.292705.A-Treatise_djvu.txt))
 
 <sub>**Identification notes (Vaṭeśvara & Sāmanta):** A NEW NAMED STAR WITH COORDINATES, AND AN HONEST FAILURE TO IDENTIFY IT. Immediately after Agastya, Sāmanta XII.36–37 gives a star of Yama: '22 degrees', dhruva 66, southern, disc 8 vikalās, with the same dhruva-correction as Agastya (which implies he classes it with the far-southern stars whose dhruva drifts). Reading the printed figures at face value as dhruva 66° and śara 22° south, no bright star in Sāmanta's frame occupies that position: the region works out to about RA 5h52m, Dec +1° for 1870, which is empty of anything conspicuous, and the far-southern correction he prescribes does not fit a star so near the ecliptic. Either the syntax of the verse assigns the two figures differently from the obvious reading, or a numeral is corrupt in this worn print. Recorded as found and NOT emended. This Yama is distinct from the Yama of the Bhāgavata Śiśumāra already in the database (a body-position on the porpoise's lower jaw) and from Yama as the deity of Bharaṇī.</sub>
+
+### मुखतारा (Mukhatārā (of the Dhruvamatsya)) — Polaris
+
+**Modern identification:** Polaris — α Ursae Minoris, Ursa Minor (*likely*)
+
+*See also:* `dhruvamatsya`, `dhruva`
+
+**Siddhāntaśiromaṇi, Vāsanābhāṣya on Golādhyāya, e-text 1.5.10** — sa.wikisource proofread scan गोलाध्यायः (सिद्धान्तशिरोमणेः प्रथमो भागः).pdf (first revid 177940; no per-page revid)
+
+> तस्य मुखतारा पश्चिमतः । पुच्छतारा पूर्वतः । तदा मुखतारासूत्रे रविरित्यर्थः ।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Its mouth-star is to the west, its tail-star to the east. Then the Sun is on the line of the mouth-star: that is the sense.*
+> <br>— Literal rendering by the compiler (sa.wikisource proofread scan गोलाध्यायः (सिद्धान्तशिरोमणेः प्रथमो भागः).pdf (first revid 177940; no per-page revid))
+
+<sub>**Identification notes (Survey of December 2026):** Bhāskara's own gloss (Vāsanābhāṣya) on the polar-fish verse. Polaris per S. R. Sarma, 'The Dhruvabhrama-Yantra of Padmanābha', Sanskrit-Vimarśaḥ (2012). The later Vāsanāvārttika puts the mouth-star 3 degrees from the pole.</sub>
+
+### पुच्छतारा (Pucchatārā (of the Dhruvamatsya)) — Kochab
+
+**Modern identification:** Kochab — β Ursae Minoris, Ursa Minor (*likely*)
+
+*See also:* `dhruvamatsya`
+
+**Siddhāntaśiromaṇi, Vāsanābhāṣya on Golādhyāya, e-text 1.5.10** — sa.wikisource proofread scan गोलाध्यायः (सिद्धान्तशिरोमणेः प्रथमो भागः).pdf (first revid 177940; no per-page revid)
+
+> तस्य मुखतारा पश्चिमतः । पुच्छतारा पूर्वतः । तदा मुखतारासूत्रे रविरित्यर्थः ।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Its mouth-star is to the west, its tail-star to the east. Then the Sun is on the line of the mouth-star: that is the sense.*
+> <br>— Literal rendering by the compiler (sa.wikisource proofread scan गोलाध्यायः (सिद्धान्तशिरोमणेः प्रथमो भागः).pdf (first revid 177940; no per-page revid))
+
+<sub>**Identification notes (Survey of December 2026):** Bhāskara's own gloss (Vāsanābhāṣya) on the polar-fish verse. Kochab per S. R. Sarma, 'The Dhruvabhrama-Yantra of Padmanābha', Sanskrit-Vimarśaḥ (2012), who adds that it was also called Markaṭī but cites no text; no Sanskrit text with that star-name was found.</sub>
+
+### प्रतिश्रवण (Pratiśravaṇa) — unidentified
+
+**Modern identification:** unidentified — —, — (*unidentified*)
+
+**Mānava Śulbasūtra 1.3** — [Sanskrit e-text](https://sa.wikisource.org/wiki/मानवशुल्बसूत्रम्?oldid=403577)
+
+> अन्तरेण चित्रास्वाती श्रवणप्रतिश्रवणौ कृत्तिकाप्रतिकृत्तिके तिष्यपुनर्वसू च प्राग्देशोऽयं युगमात्रोदितयोः
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Between Citrā and Svāti, Śravaṇa and Pratiśravaṇa, Kṛttikā and Pratikṛttikā, and Tiṣya and Punarvasu, when they have risen a yoke high: this is the region of the east.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/मानवशुल्बसूत्रम्?oldid=403577))
+
+<sub>**Identification notes (Survey of December 2026):** A star or asterism paired with Śravaṇa: east lies between the two when they have risen a yoke's height. The parallel rule in the same work (10.11) names Śravaṇa and Abhijit, so Pratiśravaṇa may be Abhijit (Vega); that is an inference from the parallel, stated by no text read here.</sub>
+
+**Mahābhārata 1.92.46 (vulgate; Ādi Parva)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/महाभारतम्-01-आदिपर्व-092?oldid=54297)
+
+> प्रतिश्रवणपूर्वाणि नक्षत्राणि चकार यः।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *…who made the nakṣatras beginning with Pratiśravaṇa.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/महाभारतम्-01-आदिपर्व-092?oldid=54297))
+
+<sub>**Identification notes (Survey of December 2026):** Viśvāmitra in his anger makes another world with nakṣatras of its own, 'beginning with Pratiśravaṇa', in the same verse as Triśaṅku. The verse does not say where in the sky they stand. Here the name heads a rival set, so it need not be the star of the Śulbasūtra.</sub>
+
+### प्रतिकृत्तिका (Pratikṛttikā) — unidentified
+
+**Modern identification:** unidentified — —, — (*unidentified*)
+
+**Mānava Śulbasūtra 1.3** — [Sanskrit e-text](https://sa.wikisource.org/wiki/मानवशुल्बसूत्रम्?oldid=403577)
+
+> अन्तरेण चित्रास्वाती श्रवणप्रतिश्रवणौ कृत्तिकाप्रतिकृत्तिके तिष्यपुनर्वसू च प्राग्देशोऽयं युगमात्रोदितयोः
+>
+> *The only attestation found in the corpus.*
+>
+> — *Between Citrā and Svāti, Śravaṇa and Pratiśravaṇa, Kṛttikā and Pratikṛttikā, and Tiṣya and Punarvasu, when they have risen a yoke high: this is the region of the east.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/मानवशुल्बसूत्रम्?oldid=403577))
+
+<sub>**Identification notes (Survey of December 2026):** A star or asterism paired with Kṛttikā for finding east. The parallel rule (10.11) pairs Bahulā (Kṛttikā) with Tiṣya instead, so it gives no help here.</sub>
+
+### जीवन्ती (Jīvantī) — unidentified
+
+**Modern identification:** unidentified — —, — (*unidentified*)
+
+**Mānava Gṛhyasūtra 1.14.9** — [Sanskrit e-text](https://sa.wikisource.org/wiki/मानवगृह्यसूत्रम्?oldid=218911)
+
+> ध्रुवमरुन्धतीं जीवन्तीँ सप्त ऋषीनिति दर्शयेत्
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *He should show her Dhruva, Arundhatī, Jīvantī and the Seven Sages.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/मानवगृह्यसूत्रम्?oldid=218911))
+
+<sub>**Identification notes (Survey of December 2026):** 'The living one'. Shown to the bride with Dhruva, Arundhatī and the Seven Sages, so a star in that part of the sky; the text says no more.</sub>
+
+### धारा (Dhārā) — unidentified
+
+**Modern identification:** unidentified — —, — (*unidentified*)
+
+**Skanda Purāṇa 6.169.34 (Nāgara Khaṇḍa)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_६_(नागरखण्डः)
+
+> धारापि संस्थिता तत्र अरुन्धत्या समन्विता ॥ अद्यापि दृश्यते व्योम्नि तस्याश्चापि समीपगा ॥
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Dhārā too stood there in the company of Arundhatī; even today she is seen in the sky, close beside her.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_६_(नागरखण्डः))
+
+<sub>**Identification notes (Survey of December 2026):** A woman raised to the sky beside Arundhatī, 'seen even today' near her. A star close to Alcor is meant; the text does not say which.</sub>
 
 ### नाड्यन्तक (Nāḍyantaka) — the river's end
 
@@ -3963,6 +4277,47 @@ Bṛhat Saṃhitā ch. 13 gives the east-to-west order of the seven rishis and p
 
 <sub>**Identification notes (Classical kāvya):** In a chain of similes for a virtuous queen: 'like Arundhati of the great sage, whose station at his side is unrelinquished DAY AND NIGHT' (divā-niśam a-mukta-pārśva-sthitiḥ). 'Day and night' is the phrase that makes this worth recording - it is the language one uses of a circumpolar star that never sets, and Alcor never leaves Mizar's side. But Bana is describing wifely fidelity and the simile works equally well of the woman, so the star-sense is not demonstrable; marked DISPUTED. Bana's other Arundhati, 'the bark of its trees had been washed by Arundhati' in the Ganga description of ch. I, is the sage's wife bathing.</sub>
 
+**Caraka Saṃhitā 5.11.5** — [Sanskrit e-text](https://sa.wikisource.org/wiki/चरकसंहिता/इन्द्रियस्थानम्?oldid=210098)
+
+> सप्तर्षीणां समीपस्थां यो न पश्यत्यरुन्धतीम्
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *who does not see Arundhatī, standing near the Seven Sages*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/चरकसंहिता/इन्द्रियस्थानम्?oldid=210098))
+
+<sub>**Identification notes (Survey of December 2026):** States the place (beside the Seven Sages) and uses the star as an eyesight sign of death within a year.</sub>
+
+**Hiraṇyakeśi Gṛhyasūtra 1.22.14 (e-text ¶22)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/हिरण्यकेशिगृह्यसूत्रम्?oldid=129777)
+
+> सप्तर्षयः प्रथमां कृत्तिकानामरुन्धतीं ये ध्रुवतां ह निन्युः ।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *The Seven Sages who led Arundhatī, first of the Kṛttikās, to fixedness*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/हिरण्यकेशिगृह्यसूत्रम्?oldid=129777))
+
+<sub>**Identification notes (Survey of December 2026):** Changes the picture: Arundhatī is called the first of the Kṛttikās, led by the Seven Sages to fixedness. The mantra goes on that six Kṛttikās bear the chief conjunction and that she is 'the eighth', that is, beside the seven Sages (our reading). The same mantra is in the Baudhāyana Gṛhyasūtra 1.1.5.14.</sub>
+
+### गौतम, अत्रि, वसिष्ठ, विश्वामित्र, कश्यप, ऋचीकपुत्र, भरद्वाज (Gautama, Atri, Vasiṣṭha, Viśvāmitra, Kaśyapa, the son of Ṛcīka (Jamadagni), Bharadvāja) — the Seven Sages of the north, in a second set of names
+
+**Modern identification:** the Seven Sages of the north, in a second set of names — —, — (*likely*)
+
+*See also:* `saptarshi`, `dakshina-saptarshi`
+
+**Atharvaveda-Pariśiṣṭa 52.10.2-3 (Grahasaṃgraha)** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> gautamo 'trir vasiṣṭhaś ca viśvāmitras tu kaśyapaḥ || ṛcīkaputraś ca tathā bharadvājaś ca vīryavān | ete sapta mahātmāna udīcyāṃ sthāvarāḥ smṛtāḥ ||
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition, in roman; the vulgate is corrupt in places and bracketed letters are the editors’. The Devanagari form of the name is our transcription of the roman e-text.*
+>
+> — *Gautama, Atri and Vasiṣṭha, Viśvāmitra, Kaśyapa, the son of Ṛcīka and valiant Bharadvāja: these seven great-souled ones are held to be the fixed ones in the north.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** Another set of seven than the database's (Marīci, Vasiṣṭha, Aṅgiras …): here Pulastya, Pulaha and Aṅgiras are named apart from the seven. The text does not say which star is whose, nor that the seven are the Big Dipper; that is the natural reading of 'seven fixed ones in the north'. The Mahābhārata (12.207.34-35, vulgate) has the same seven as the sages of the north and names Ṛcīka's son Jamadagni.</sub>
+
 ## Vedic asterisms and archaic names
 
 Older names from the Saṃhitā/Brāhmaṇa layer: the individually named Kṛttikās, the celestial Orion tableau of Aitareya Brāhmaṇa 3.33, and the archaic names that the Ṛgveda, Atharvaveda, Maitrāyaṇī/Kāṭhaka Saṃhitās and Vedāṅga Jyotiṣa use where later lists have the familiar ones — Aghā for Maghā, Arjunī for the Phalgunīs, Niṣṭya for Svāti, Sārpa for Āśleṣā, Jyeṣṭhaghnī for Jyeṣṭhā. Vicṛtau is the earliest Indian passage to name individual stars *as stars* (tārake, 'the two stars').
@@ -4094,6 +4449,47 @@ Older names from the Saṃhitā/Brāhmaṇa layer: the individually named Kṛtt
 > <br>— No public-domain English translation of the Taittirīya Āraṇyaka located; literal rendering supplied by the compiler (cf. Whitney's rendering of the near-identical AV 6.121.3) ([source](https://sa.wikisource.org/wiki/तैत्तिरीयारण्यकम्(विस्वर))
 
 <sub>**Identification notes (Ṛgveda & Vedāṅga Jyotiṣa):** The āraṇyaka attestation, in the Yajurvedic tradition rather than the Atharvavedic. Sāyaṇa quotes this exact verse (as तैआ २,६,१) in his commentary on AV 2.8.1 to prove that vicṛt is a synonym of the Mūla nakshatra. The same verse also stands at AV 6.121.3, and in the Paippalāda Saṃhitā kāṇḍas 1, 3 and 16.</sub>
+
+### कालकाञ्जाः (Kālakāñjāḥ) — three beings set in the sky; the text does not call them stars
+
+**Modern identification:** three beings set in the sky; the text does not call them stars — —, — (*unidentified*)
+
+**Atharvaveda (Śaunaka) 6.80.2** — [Sanskrit e-text](https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_६/सूक्तम्_०८०?oldid=228251)
+
+> ये त्रयः कालकाञ्जा दिवि देवा इव श्रिताः ।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *The three Kālakāñjas that are set in the sky like gods.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_६/सूक्तम्_०८०?oldid=228251))
+
+<sub>**Identification notes (Survey of December 2026):** 'The three Kālakāñjas set in the sky like gods.' In Taittirīya Brāhmaṇa 1.1.2.4–6 they are asuras who climbed to heaven on a fire-altar; Indra pulled out a brick, they fell, and two flew up and became the two heavenly dogs. No text read here says which stars they are.</sub>
+
+### दिव्य श्वन् (Divya śvan (divyau śvānau)) — unidentified
+
+**Modern identification:** unidentified — —, — (*unidentified*)
+
+**Atharvaveda (Śaunaka) 6.80.3** — [Sanskrit e-text](https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_६/सूक्तम्_०८०?oldid=228251)
+
+> अप्सु ते जन्म दिवि ते सधस्थं समुद्रे अन्तर्महिमा ते पृथिव्याम् । शुनो दिव्यस्य यन् महस्तेना ते हविषा विधेम
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *In the waters is your birth, in the sky your station, in the ocean your greatness, and on the earth. What is the greatness of the heavenly dog, with that oblation would we worship you.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/अथर्ववेदः/काण्डं_६/सूक्तम्_०८०?oldid=228251))
+
+<sub>**Identification notes (Survey of December 2026):** 'The heavenly dog', whose greatness is worshipped with an oblation. The text gives no position. Not to be merged with the held Mṛgavyādha (Sirius).</sub>
+
+**Taittirīya Brāhmaṇa 1.1.2.5–6** — [Sanskrit e-text](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986)
+
+> द्वावुद॑पतताम् ।। … तौ दि॒व्यौ श्वाना॑वभवताम् ।
+>
+> *Accents as in the e-text.*
+>
+> — *Two flew up. … Those two became the two heavenly dogs.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986))
+
+<sub>**Identification notes (Survey of December 2026):** Here there are two dogs, made from two of the fallen Kālakāñjas; the passage explains why Citrā suits a man with rivals.</sub>
 
 ## Other names for the nakshatras
 
@@ -5201,6 +5597,329 @@ Every one of these is a real attested name for an asterism that also appears abo
 
 <sub>**Identification notes (Vaṭeśvara & Sāmanta):** 'Wealth', i.e. the Vasus/Kubera, deity of Dhaniṣṭhā, used for the asterism at XII.21 ('of Vitta (23) and of Abhijit (0), [the junction star is] the western one'). The database already has Vāsava for the same asterism. Sāmanta's verses XII.19–22, which say for each asterism WHICH member star is the yogatārā (northern, middle, eastern, western, southern or north-eastern), refer to the asterisms almost entirely by their presiding deities, and so preserve a compact list of deity-epithet star names.</sub>
 
+### श्रोणा (Śroṇā) — Altair
+
+**Modern identification:** Altair — α Aquilae, Aquila (*certain*)
+
+*See also:* `shravana`, `shruti-shravana`
+
+**Taittirīya Brāhmaṇa 1.5.1.4** — [Sanskrit e-text](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986)
+
+> विष्णोश्श्रो॒णा पृ॒च्छमा॑नाः ।
+>
+> *Accents as in the e-text.*
+>
+> — *Śroṇā is Viṣṇu’s; those who ask [are above].*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986))
+
+<sub>**Identification notes (Survey of December 2026):** The older Vedic name of Śravaṇa, here as Viṣṇu's asterism. The database mentions it in notes but has no entry.</sub>
+
+### अपभरणी (Apabharaṇī) — 35 Arietis (Musca Borealis)
+
+**Modern identification:** 35 Arietis (Musca Borealis) — 35 Arietis, Aries (*certain*)
+
+*See also:* `bharani`, `antaka-bharani`
+
+**Taittirīya Brāhmaṇa 1.5.1.5** — [Sanskrit e-text](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986)
+
+> य॒मस्या॑प॒भर॑णीः । अ॒प॒कऱ्ष॑न्त प॒रस्ता॑दप॒वह॑न्तो॒ऽवस्तात् ।
+>
+> *Accents as in the e-text.*
+>
+> — *The Apabharaṇīs are Yama’s: the draggers-away above, the carriers-off below.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986))
+
+<sub>**Identification notes (Survey of December 2026):** 'Those who carry away': the older Vedic name of Bharaṇī, Yama's asterism. The database mentions it in notes but has no entry.</sub>
+
+### ऐन्द्राग्न (Aindrāgna) — ι Librae
+
+**Modern identification:** ι Librae — ι Librae, Libra (*certain*)
+
+*See also:* `vishakha`, `dvidaivatya-vishakha`, `shurpa-vishakha`
+
+**Viṣṇudharmottara Purāṇa 1.88.5** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८८?oldid=108033)
+
+> आदित्यं च तथा मूलं चैन्द्राग्नं चाश्विनं तथा।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *…[of two stars are] Āditya, Mūla, Aindrāgna and Āśvina.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८८?oldid=108033))
+
+<sub>**Identification notes (Survey of December 2026):** 'Indra-and-Agni's: Viśākhā'. From a list of how many stars each mansion has, so the name is used of the stars themselves.</sub>
+
+### ब्राह्म (Brāhma) — Vega
+
+**Modern identification:** Vega — α Lyrae, Lyra (*certain*)
+
+*See also:* `abhijit`, `brahma-nakshatra`
+
+**Viṣṇudharmottara Purāṇa 1.88.6** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८८?oldid=108033)
+
+> त्रितारं भरणी सौम्यमैन्द्रं ब्राह्मं सवैष्णवम् ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Of three stars are Bharaṇī, Saumya, Aindra and Brāhma, with Vaiṣṇava.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८८?oldid=108033))
+
+<sub>**Identification notes (Survey of December 2026):** 'Brahmā's: Abhijit'. From a list of how many stars each mansion has, so the name is used of the stars themselves. The same work calls Abhijit brāhmī at 1.83.19. Elsewhere brāhma can mean Rohiṇī (Brahmāṇḍa Purāṇa 3.2.3.48), which this list counts separately as Prājāpatya.</sub>
+
+### पित्र्य (Pitrya) — Regulus
+
+**Modern identification:** Regulus — α Leonis, Leo (*certain*)
+
+*See also:* `magha`
+
+**Viṣṇudharmottara Purāṇa 1.88.7** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८८?oldid=108033)
+
+> सार्पं पित्र्यमथाग्नेयं षट्तारं परिकीर्तितम् ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Sārpa, Pitrya and Āgneya are declared to have six stars.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८८?oldid=108033))
+
+<sub>**Identification notes (Survey of December 2026):** 'the Fathers': Maghā'. From a list of how many stars each mansion has, so the name is used of the stars themselves.</sub>
+
+### आर्यम्ण (Āryamṇa) — Denebola
+
+**Modern identification:** Denebola — β Leonis, Leo (*certain*)
+
+*See also:* `uttara-phalguni`
+
+**Bṛhat Saṃhitā 11.56** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> औज्जयिनिकम् आर्यम्णे सावित्रे दण्डकाधिपतिम् ।।
+>
+> *Second half of the verse. The e-text notes the variant औज्जयनिकम्.*
+>
+> — *…the king of Ujjayinī in Āryamṇa; in Sāvitra the lord of Daṇḍaka.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** 'Aryaman's': Uttara-Phalgunī. Used here for the mansion that a comet attacks: the passage tells which king dies.</sub>
+
+### सावित्र (Sāvitra) — Gienah
+
+**Modern identification:** Gienah — γ Corvi, Corvus (*certain*)
+
+*See also:* `hasta`
+
+**Bṛhat Saṃhitā 11.56** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> औज्जयिनिकम् आर्यम्णे सावित्रे दण्डकाधिपतिम् ।।
+>
+> *Second half of the verse. The e-text notes the variant औज्जयनिकम्.*
+>
+> — *…the king of Ujjayinī in Āryamṇa; in Sāvitra the lord of Daṇḍaka.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** 'Savitṛ's': Hasta. Used here for the mansion that a comet attacks: the passage tells which king dies.</sub>
+
+### भौजङ्ग (Bhaujaṅga) — Ashlesha (head of Hydra)
+
+**Modern identification:** Ashlesha (head of Hydra) — —, Hydra (*certain*)
+
+*See also:* `ashlesha`, `sarpa`
+
+**Bṛhat Saṃhitā 11.56** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> असिकेशं भौजङ्गे पित्र्ये +अङ्गं पाण्ड्यनाथं अपि भाग्ये ।
+>
+> *The + marks and bracketed variants, where present, are the e-text’s own.*
+>
+> — *In Bhaujaṅga the lord of the Asikas, in Pitrya the Aṅga king, and in Bhāgya the lord of the Pāṇḍyas.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** 'The serpent's': Āśleṣā. A synonym of the held Sārpa; not the held Bhujaṅga, a southern star. Used here for the mansion that a comet attacks: the passage tells which king dies.</sub>
+
+### प्राभञ्जन (Prābhañjana) — Arcturus
+
+**Modern identification:** Arcturus — α Bootis, Boötes (*certain*)
+
+*See also:* `svati`, `pavana-svati`
+
+**Bṛhat Saṃhitā 11.57** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> काश्मीरककाम्बोजौ नृपती प्राभञ्जने न स्तः ।।
+>
+> *The + marks and bracketed variants, where present, are the e-text’s own.*
+>
+> — *In Prābhañjana the kings of Kashmir and Kāmboja cease to be.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** 'Prabhañjana's' (the wind's): Svātī. Used here for the mansion that a comet attacks: the passage tells which king dies.</sub>
+
+### जलदेव (Jaladeva) — Kaus Media
+
+**Modern identification:** Kaus Media — δ Sagittarii, Sagittarius (*certain*)
+
+*See also:* `purva-ashadha`, `apya-purva-ashadha`, `jalabha-purva-ashadha`
+
+**Bṛhat Saṃhitā 11.59** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> मूले +अन्ध्रमद्रकपती जलदेवे काशिपो मरणं एति ।
+>
+> *The + marks and bracketed variants, where present, are the e-text’s own.*
+>
+> — *In Mūla the lords of the Andhras and Madras, in Jaladeva the king of Kāśi meets death.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** 'Having the Waters for its deity': Pūrvāṣāḍhā. Used here for the mansion that a comet attacks: the passage tells which king dies.</sub>
+
+### वैश्वदेव (Vaiśvadeva) — Nunki
+
+**Modern identification:** Nunki — σ Sagittarii, Sagittarius (*certain*)
+
+*See also:* `uttara-ashadha`
+
+**Bṛhat Saṃhitā 11.59** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> यौधेयकार्जुनायनशिविचैद्यान्वैश्वदेवे च ।।
+>
+> *The + marks and bracketed variants, where present, are the e-text’s own.*
+>
+> — *…and in Vaiśvadeva the Yaudheyas, Ārjunāyanas, Śibis and Caidyas.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** 'All-the-gods'': Uttarāṣāḍhā. Used here for the mansion that a comet attacks: the passage tells which king dies.</sub>
+
+### आप्य (Āpya) — Kaus Media
+
+**Modern identification:** Kaus Media — δ Sagittarii, Sagittarius (*certain*)
+
+*See also:* `purva-ashadha`, `jaladeva-purva-ashadha`
+
+**Viṣṇudharmottara Purāṇa 1.83.18** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८३?oldid=108018)
+
+> आप्यस्त्वाषाढपूर्वाः स्युश्चोत्तरा वैश्वदैवताः ।।
+>
+> *The e-text reads thus; the grammar is loose.*
+>
+> — *The former Āṣāḍhās are Āpya, the latter have the All-gods for deity.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८३?oldid=108018))
+
+<sub>**Identification notes (Survey of December 2026):** 'The Waters'': Pūrvāṣāḍhā, in a roll of the mansions with their deities.</sub>
+
+### दस्र (Dasra) — Sheratan
+
+**Modern identification:** Sheratan — β Arietis, Aries (*likely*)
+
+*See also:* `ashvini`, `ashvinidaivata`
+
+**Karaṇapaddhati 9.7** — sa.wikisource proofread scan करणपद्धतिः.pdf (first revid 378951; no per-page revid)
+
+> दस्रान्तकार्यमभगादिति वह्नि वायु- वस्वेकपाद्विहरिशूर्पगताश्च सौम्याः | याम्याः परे वरुणनैऋतशूर्पभानां क्षेपास्तु दिव्यनगनागकलान्वितास्ते ॥ ७॥
+>
+> *The numbers are written in letters (divya, naga, nāga); reading them as 18, 30 and 30 is ours. The list is not in the order of the mansions.*
+>
+> — *[The latitudes] of Dasra, Antaka, Aryaman, Bhaga, Aditi, Vahni, Vāyu, Vasu, the Ekapād pair, Hari and Śūrpa are northern; the rest are southern; but the latitudes of the asterisms Varuṇa, Nairṛta and Śūrpa are increased by 18, 30 and 30 minutes.*
+> <br>— Literal rendering by the compiler (sa.wikisource proofread scan करणपद्धतिः.pdf (first revid 378951; no per-page revid))
+
+<sub>**Identification notes (Survey of December 2026):** 'The wonder-worker', one of the Aśvins: Aśvinī. From a rule on the latitudes of the junction stars, so the name means the star. Identified by the deity, and by the verse before (9.6), which counts the latitudes 'in order from Dasra', that is from the first mansion.</sub>
+
+### अन्तक (Antaka) — 35 Arietis (Musca Borealis)
+
+**Modern identification:** 35 Arietis (Musca Borealis) — 35 Arietis, Aries (*likely*)
+
+*See also:* `bharani`, `yamya-bharani`
+
+**Karaṇapaddhati 9.7** — sa.wikisource proofread scan करणपद्धतिः.pdf (first revid 378951; no per-page revid)
+
+> दस्रान्तकार्यमभगादिति वह्नि वायु- वस्वेकपाद्विहरिशूर्पगताश्च सौम्याः | याम्याः परे वरुणनैऋतशूर्पभानां क्षेपास्तु दिव्यनगनागकलान्वितास्ते ॥ ७॥
+>
+> *The numbers are written in letters (divya, naga, nāga); reading them as 18, 30 and 30 is ours. The list is not in the order of the mansions.*
+>
+> — *[The latitudes] of Dasra, Antaka, Aryaman, Bhaga, Aditi, Vahni, Vāyu, Vasu, the Ekapād pair, Hari and Śūrpa are northern; the rest are southern; but the latitudes of the asterisms Varuṇa, Nairṛta and Śūrpa are increased by 18, 30 and 30 minutes.*
+> <br>— Literal rendering by the compiler (sa.wikisource proofread scan करणपद्धतिः.pdf (first revid 378951; no per-page revid))
+
+<sub>**Identification notes (Survey of December 2026):** 'The ender', Yama: Bharaṇī. From a rule on the latitudes of the junction stars, so the name means the star. Identified by the deity.</sub>
+
+### शूर्प (Śūrpa) — ι Librae
+
+**Modern identification:** ι Librae — ι Librae, Libra (*likely*)
+
+*See also:* `vishakha`
+
+**Karaṇapaddhati 9.7** — sa.wikisource proofread scan करणपद्धतिः.pdf (first revid 378951; no per-page revid)
+
+> दस्रान्तकार्यमभगादिति वह्नि वायु- वस्वेकपाद्विहरिशूर्पगताश्च सौम्याः | याम्याः परे वरुणनैऋतशूर्पभानां क्षेपास्तु दिव्यनगनागकलान्वितास्ते ॥ ७॥
+>
+> *The numbers are written in letters (divya, naga, nāga); reading them as 18, 30 and 30 is ours. The list is not in the order of the mansions. Śūrpa occurs twice in the verse.*
+>
+> — *[The latitudes] of Dasra, Antaka, Aryaman, Bhaga, Aditi, Vahni, Vāyu, Vasu, the Ekapād pair, Hari and Śūrpa are northern; the rest are southern; but the latitudes of the asterisms Varuṇa, Nairṛta and Śūrpa are increased by 18, 30 and 30 minutes.*
+> <br>— Literal rendering by the compiler (sa.wikisource proofread scan करणपद्धतिः.pdf (first revid 378951; no per-page revid))
+
+<sub>**Identification notes (Survey of December 2026):** 'The winnowing-basket': Viśākhā. From a rule on the latitudes of the junction stars, so the name means the star. The identification is ours; no text read here says it. Śūrpa is not a deity, and the minutes given to it (30) fit Viśākhā, whose latitude is one and a half degrees in the Sūrya Siddhānta (8.8). But that text puts Viśākhā south, while this verse, as printed, lists Śūrpa among the northern ones.</sub>
+
+### जलभ (Jalabha) — Kaus Media
+
+**Modern identification:** Kaus Media — δ Sagittarii, Sagittarius (*likely*)
+
+*See also:* `purva-ashadha`, `jaladeva-purva-ashadha`
+
+**Devībhāgavata Purāṇa 8.17.19** — [Sanskrit e-text](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१७?oldid=73369)
+
+> यथासंख्यं च देवर्षे श्रुतिश्च जलभं तथा । कल्पिते कल्पनाविद्भिर्नेत्रयोर्दक्षवामयोः ॥
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *In order, O divine sage, Śruti and Jalabha are placed by those who know the arrangement in the right and left eyes.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१७?oldid=73369))
+
+<sub>**Identification notes (Survey of December 2026):** 'Water-asterism': Pūrvāṣāḍhā, whose deity is the Waters. In the Śiśumāra it is one eye, paired with Śravaṇa.</sub>
+
+### श्रुति (Śruti) — Altair
+
+**Modern identification:** Altair — α Aquilae, Aquila (*likely*)
+
+*See also:* `shravana`, `shrona`
+
+**Devībhāgavata Purāṇa 8.17.19** — [Sanskrit e-text](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१७?oldid=73369)
+
+> यथासंख्यं च देवर्षे श्रुतिश्च जलभं तथा । कल्पिते कल्पनाविद्भिर्नेत्रयोर्दक्षवामयोः ॥
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *In order, O divine sage, Śruti and Jalabha are placed by those who know the arrangement in the right and left eyes.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१७?oldid=73369))
+
+<sub>**Identification notes (Survey of December 2026):** 'Hearing', a synonym of Śravaṇa.</sub>
+
+### शततारा (Śatatārā) — Hydor
+
+**Modern identification:** Hydor — λ Aquarii, Aquarius (*certain*)
+
+*See also:* `shatabhishaj`
+
+**Devībhāgavata Purāṇa 8.17.22** — [Sanskrit e-text](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१७?oldid=73369)
+
+> शततारा तथा ज्येष्ठा स्कन्धयोर्दक्षवामयोः ॥
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Śatatārā and Jyeṣṭhā are on the right and left shoulders.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१७?oldid=73369))
+
+<sub>**Identification notes (Survey of December 2026):** 'Having a hundred stars': Śatabhiṣaj.</sub>
+
+### द्विदैवत्य (Dvidaivatya) — ι Librae
+
+**Modern identification:** ι Librae — ι Librae, Libra (*certain*)
+
+*See also:* `vishakha`, `aindragna-vishakha`
+
+**Nārada Purāṇa 1.56.177** — [Sanskrit e-text](https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_५६?oldid=402478)
+
+> साधारणं द्विदैवत्यं वह्निभं च प्रकीर्तितम्
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Dvidaivatya and Vahnibha are declared common.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_५६?oldid=402478))
+
+<sub>**Identification notes (Survey of December 2026):** 'Having two deities' (Indra and Agni): Viśākhā, classed with Kṛttikā as a 'common' mansion.</sub>
+
 ## The vocabulary of 'star' itself
 
 Not names of stars but the words for them, with the oldest Indian etymologies. Yāska derives ṛkṣa from height and stṛ from scattering; the Amarakośa treats nakṣatra, ṛkṣa, bha, tārā, tārakā and uḍu as interchangeable. *tārā* is the element in *yoga-tārā*, 'junction star', on which every identification in this database depends.
@@ -5334,6 +6053,21 @@ Not names of stars but the words for them, with the oldest Indian etymologies. Y
 
 <sub>**Identification notes (Lexicons, Nirukta & Buddhist):** The oldest Sanskrit word for 'stars', and the one the Nighaṇṭu pairs with ṛkṣāḥ. Yāska derives it from stṛ 'to scatter/strew' — 'they appear as if strewn'. Cognate with Greek astēr, Latin stella, English star. Attested at RV 4.7.3, quoted by Yāska.</sub>
 
+### उपनक्षत्र (Upanakṣatra) — the lesser stars attending each nakṣatra
+
+**Modern identification:** the lesser stars attending each nakṣatra — —, — (*certain*)
+
+**Śatapatha Brāhmaṇa 10.5.4.5** — [Sanskrit e-text](https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१०/अध्यायः_५/ब्राह्मण_४?oldid=322049)
+
+> तानि वा एतानि सप्तविंशतिर्नक्षत्राणि सप्तविंशतिः सप्तविंशतिर्होपनक्षत्राण्येकैकं नक्षत्रमनूपतिष्ठन्ते
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *These are the twenty-seven nakṣatras; and twenty-seven by-asterisms attend each single nakṣatra.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/शतपथब्राह्मणम्/काण्डम्_१०/अध्यायः_५/ब्राह्मण_४?oldid=322049))
+
+<sub>**Identification notes (Survey of December 2026):** 'By-asterisms': 27 to each of the 27 nakṣatras, 729 in all; the count is made to fit the bricks of the fire-altar and a thirteenth month.</sub>
+
 ## Sky-figures
 
 Whole figures drawn in the stars, rather than single points.
@@ -5353,6 +6087,30 @@ Whole figures drawn in the stars, rather than single points.
 
 <sub>**Identification notes (Purāṇas):** Two quite different figures share the name. (a) The older, compact Śiśumāra of Viṣṇu P. 2.9/2.12, Vāyu 52, Matsya 125/127 and Brahmāṇḍa 1,23 is explicitly a FOURTEEN-star figure (Matsya 125.5 caturdaśarkṣeṣu) with Dhruva in the tail; R.N. Iyengar and R.S. Hariharan identify it with Draco, and al-Bīrūnī (c. 1030 CE) independently reports that Hindus placed the pole star in a four-footed aquatic animal called Śiśumāra, glossing it with Persian susumār, the Great Lizard = Draco. (b) The Bhāgavata's Śiśumāra (5.23.4-7) carries all 28 nakṣatras and all the planets along its flanks, so it cannot be a compact circumpolar constellation — it is the whole celestial sphere given porpoise shape. Interpreters who identify it with Ursa Minor alone are reading (a) into (b). The one structural fact both share, and the strongest argument for the Draco/Ursa Minor core, is the run from the tail-tip inward: Dhruva → Agni/Indra/Prajāpati/Dharma → Dhātā/Vidhātā → Saptarṣi (Ursa Major), which traces exactly the path from the pole down the Draco/UMi tail to the Big Dipper.</sub>
 
+**Atharvaveda-Pariśiṣṭa 52.10.4** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> śiśumāreṇa sahitā dhruveṇa ca mahātmanā | pulastyaḥ pulahaḥ somo bhṛgur aṅgirasā saha ||
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition (Bolling and von Negelein), in roman.*
+>
+> — *together with the Śiśumāra and great-souled Dhruva; Pulastya, Pulaha, Soma, Bhṛgu with Aṅgiras*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** Śiśumāra and Dhruva named side by side as separate members of the northern sky.</sub>
+
+**Viṣṇudharmottara Purāṇa 1.106.10–11** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_१०६?oldid=108129)
+
+> शिशुमारनिबद्धानां तारकाणां पृथक्पृथक् ।। नामधेयानि विज्ञाय दृष्ट्वा च विमलेऽम्बरे ।। … आयुरभ्यधिकं जीवेद्वर्षाणि तु चतुर्दश ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Having learnt the names of the stars bound to the Śiśumāra one by one, and seen them in a clear sky, one lives fourteen years longer.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_१०६?oldid=108129))
+
+<sub>**Identification notes (Survey of December 2026):** Its stars are to be learnt by name and looked at one by one, so they were meant as real stars.</sub>
+
 ### सक्वर (?) (Sakvara) — the circumpolar 14-star figure (a second name for the Śiśumāra)
 
 **Modern identification:** the circumpolar 14-star figure (a second name for the Śiśumāra) — —, Ursa Minor / Draco (*disputed*)
@@ -5367,6 +6125,17 @@ Whole figures drawn in the stars, rather than single points.
 > <br>— E. Sachau (1910) ([source](https://archive.org/download/alberunisindiaac01biru/alberunisindiaac01biru_djvu.txt))
 
 <sub>**Identification notes (Later siddhāntas & al-Bīrūnī):** Al-Bīrūnī records TWO Sanskrit names for the circumpolar aquatic figure: 'a four-footed aquatic animal, which they call Sakvara, and also Śiśumāra.' Sakvara is otherwise unattested and no Sanskrit source for it could be found; the underlying form may be śākvara ('bull-like, mighty') or a corruption of śiśumāra itself — treat as unverified. The Devanagari above is a transliteration of Sachau's Latin-script form, marked (?) like Śūla's, and is NOT an attested spelling. His etymological note is the prize: 'I suppose that the latter animal is the great lizard, for in Persia it is called Susmār, which sounds much like the Indian Śiśumāra' — independent support for the Draco reading already on file. He then gives the Viṣṇu-Dharma's fourteen-star roster, which differs from the Purāṇic versions on file by putting NĀRĀYAṆA ON THE BREAST and the two Aśvins on the hands. He closes with a jab — 'How simple those people are! Among us there are scholars who know between 1020 to 1030 stars' — and a methodological admission that explains why his own nakshatra guesses are weak: 'If I had found a Hindu able to point out to me with his finger the single stars, I should have been able to identify them with the star-figures known among Greeks and Arabs.'</sub>
+
+**Taittirīya Āraṇyaka 2.19** — [Sanskrit e-text](https://sa.wikisource.org/wiki/तैत्तिरीयारण्यकम्(विस्वर)
+
+> दिव्यः शाक्वरः शिशुमारस्
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *the heavenly Śākvara, the Śiśumāra*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/तैत्तिरीयारण्यकम्(विस्वर))
+
+<sub>**Identification notes (Survey of December 2026):** The Vedic passage itself; the word qualifies the celestial Śiśumāra.</sub>
 
 ### त्रिशङ्कु (Triśaṅku) — Triśaṅku — a king fixed head-downward in the southern sky
 
@@ -5404,6 +6173,120 @@ Whole figures drawn in the stars, rather than single points.
 > <br>— Ralph T. H. Griffith (1870-74) and Manmatha Nath Dutt (1892) ([source](https://web.archive.org/web/2020id_/https://www.sacred-texts.com/hin/rama/ry060.htm) · [mirror](https://archive.org/download/in.ernet.dli.2015.217233/2015.217233.The-Ramayana_djvu.txt))
 
 <sub>**Identification notes (Mahābhārata & Rāmāyaṇa):** The Rāmāyaṇa is the primary source for Triśaṅku as a sky-figure — the database currently records him only from the Purāṇas. THREE distinct celestial data. (a) Bāla 1.59.20-31: after Indra throws him out of heaven, Viśvāmitra fixes him head-downward (avākśirāḥ) 'among those lights', and the gods concede that his stars shall stand in the sky 'OUTSIDE THE VAIŚVĀNARA PATH' (vaiśvānarapathād bahiḥ) — i.e. outside the middle/solar road, in the far south. (b) Yuddha 6.4.44: in Lakṣmaṇa's omen list, between Brahmarāśi and Viśākhā, 'Triśaṅku the rājarṣi, our Ikṣvāku forefather, shines spotless WITH HIS PUROHITA' — a two-object configuration (king + priest), which is the closest thing to a shape description anywhere in the epic. (c) Ayodhyā 2.36.10: at Rāma's exile 'Triśaṅku, Lohitāṅga (Mars), Bṛhaspati and Budha — all the grahas, cruel, having approached the Moon, stood still', i.e. Triśaṅku is listed AMONG THE GRAHAS, not among the nakṣatras — an anomalous classification worth flagging. Griffith's footnote to Yuddha IV: 'Tris'anku was raised to the skies to form a constellation in the southern hemisphere.' No identification is possible from the text; Gorresio's note (quoted by Griffith at Bāla LX) is the standard historical conjecture.</sub>
+
+**Atharvaveda-Pariśiṣṭa 52.10.1-2** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> prabhāsaś candrabhāsaś ca tathāgastyaḥ pratāpavān | dṛḍhavratas triśaṅkuś ca ajau vaiśvānare mṛḍaḥ || aruṇaś ca danuś caiva yāmyāyāṃ sthāvarāḥ smṛtāḥ |
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition (Bolling and von Negelein), in roman.*
+>
+> — *Prabhāsa and Candrabhāsa, and mighty Agastya, Dṛḍhavrata and Triśaṅku, … are held to be the fixed ones in the south.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** Triśaṅku listed among the fixed stars of the south, beside Agastya: a star list, not a legend.</sub>
+
+### ध्रुवमत्स्य (Dhruvamatsya) — the polar fish
+
+**Modern identification:** the polar fish — —, Ursa Minor (*likely*)
+
+*See also:* `dhruva`, `shishumara`, `dhruva-mukhatara`, `dhruva-pucchatara`
+
+**Siddhāntaśiromaṇi, Golādhyāya, Bhuvanakośa 10 (e-text 1.5.10)** — sa.wikisource proofread scan गोलाध्यायः (सिद्धान्तशिरोमणेः प्रथमो भागः).pdf (first revid 177940; no per-page revid)
+
+> किं गण्यं तव वैगुण्यं दगुण्यं यो वृथाऽकृथाः । भावेंन्दूनां विलोक्याह्ना ध्रुवमत्स्यपरिभ्रमम् ॥ १० ॥
+>
+> *E-text spellings kept (दगुण्यं is evidently a misprint for द्वैगुण्यं, भावेंन्दूनां for भार्केन्दूनां); the rendering follows the evident readings. The verse uses the fish's daily turn against the Jain doctrine of two suns.*
+>
+> — *What fault of yours is to be reckoned, who have vainly made a doubling of stars, sun and moon, though you have seen the polar fish go round in a day?*
+> <br>— Literal rendering by the compiler (sa.wikisource proofread scan गोलाध्यायः (सिद्धान्तशिरोमणेः प्रथमो भागः).pdf (first revid 177940; no per-page revid))
+
+<sub>**Identification notes (Survey of December 2026):** The 'polar fish', a star figure turning about the pole. S. R. Sarma, 'The Dhruvabhrama-Yantra of Padmanābha', Sanskrit-Vimarśaḥ (2012) takes its mouth-star as Polaris and its tail-star as Kochab, says the other ten 'should include some of the stars in Ursa Minor', and adds that no Sanskrit text seems to describe the figure in detail. The texts disagree on the number of stars: 13 in the Vāsanāvārttika, 12 in Padmanābha. Sarma also prints an older witness, Brahmagupta's Brāhmasphuṭasiddhānta 11.3 (628 CE); the corpus copy of that line is damaged, so it is not quoted.</sub>
+
+### तारामृग (Tārāmṛga) — the celestial deer (Orion, with the deer’s head at Mṛgaśīrṣa)
+
+**Modern identification:** the celestial deer (Orion, with the deer’s head at Mṛgaśīrṣa) — —, Orion (*likely*)
+
+*See also:* `mriga`, `mrigashirsha`, `mrigavyadha`
+
+**Viṣṇudharmottara Purāṇa 1.234.9–10** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायाः_२३१-२३५?oldid=109014)
+
+> तारामृगश्च गगने महादेवानुगः सदा ।। … दृश्यते स महाभाग रात्रौ गगनभूषणः
+>
+> *Two adjoining units of the e-text, joined at the ellipsis.*
+>
+> — *And the star-deer in the sky, ever followed by Mahādeva, … is seen at night, O fortunate one, an ornament of the sky.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायाः_२३१-२३५?oldid=109014))
+
+<sub>**Identification notes (Survey of December 2026):** 'The star-deer': the sacrifice, or Prajāpati, that fled as a deer and is chased across the sky by Rudra. The deer is the held name mṛga; the compound tārāmṛga is a separate name for it. The Orion reading rests on the same story in Aitareya Brāhmaṇa 3.33 (held under mriga).</sub>
+
+**Mahābhārata 3.279.19 (vulgate; Rāmopākhyāna)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/महाभारतम्-03-आरण्यकपर्व-279?oldid=51915)
+
+> अन्वधावन्मृगं रामो रुद्रस्तारामृगं यथा
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Rāma ran after the deer as Rudra after the star-deer.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/महाभारतम्-03-आरण्यकपर्व-279?oldid=51915))
+
+<sub>**Identification notes (Survey of December 2026):** 'The star-deer': the sacrifice, or Prajāpati, that fled as a deer and is chased across the sky by Rudra. The deer is the held name mṛga; the compound tārāmṛga is a separate name for it.</sub>
+
+**Vālmīki Rāmāyaṇa 3.43.37 (Araṇya Kāṇḍa)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/रामायणम्/अरण्यकाण्डम्/सर्गः_४३?oldid=351697)
+
+> एष चैव मृगः श्रीमान् यश्च दिव्यो नभश्चरः। उभावेतौ मृगौ दिव्यौ तारामृगमहीमृगौ॥
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *This splendid deer and the heavenly one that moves in the sky: both these deer are divine, the star-deer and the earth-deer.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/रामायणम्/अरण्यकाण्डम्/सर्गः_४३?oldid=351697))
+
+<sub>**Identification notes (Survey of December 2026):** 'The star-deer': the sacrifice, or Prajāpati, that fled as a deer and is chased across the sky by Rudra. The deer is the held name mṛga; the compound tārāmṛga is a separate name for it.</sub>
+
+### नक्षत्रिय प्रजापति (Nakṣatriya Prajāpati) — a figure from Corvus and Virgo to Scorpius
+
+**Modern identification:** a figure from Corvus and Virgo to Scorpius — —, — (*likely*)
+
+**Taittirīya Brāhmaṇa 1.5.2.2** — [Sanskrit e-text](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986)
+
+> हस्त॑ ए॒वास्य॒ हस्तः॑ । चि॒त्रा शिरः॑ । निष्ट्या॒ हृद॑यम् । ऊ॒रू विशा॑खे । प्र॒ति॒ष्ठाऽनू॑रा॒धाः । ए॒ष वै न॑क्ष॒त्रिय॑ प्र॒जाप॑तिः ।
+>
+> *Accents as in the e-text.*
+>
+> — *Hasta is his hand, Citrā his head, Niṣṭyā his heart, the two Viśākhās his thighs, the Anūrādhās his feet. This is the Prajāpati of the nakṣatras.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986))
+
+<sub>**Identification notes (Survey of December 2026):** 'The Prajāpati made of nakṣatras': hand = Hasta, head = Citrā, heart = Niṣṭyā, thighs = Viśākhā, feet = Anūrādhā. The body-parts are named by known mansions; it is separate from the held Prajāpati (δ Aurigae) and from the Śiśumāra joint.</sub>
+
+### विष्णोस्त्रीणि पदानि (Viṣṇos trīṇi padāni) — unidentified
+
+**Modern identification:** unidentified — —, — (*unidentified*)
+
+**Skanda Purāṇa 4.42.13 (Kāśī Khaṇḍa)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_४_(काशीखण्डः)
+
+> अरुंधतीं ध्रुवं चैव विष्णोस्त्रीणिपदानि च ।। आसन्नमृत्युर्नोपश्येच्चतुर्थं मातृमंडलम् ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Arundhatī, Dhruva, the three steps of Viṣṇu and, fourth, the circle of the Mothers: one near death does not see them.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_४_(काशीखण्डः))
+
+<sub>**Identification notes (Survey of December 2026):** 'The three steps of Viṣṇu', named with Arundhatī and Dhruva as things in the sky. The held Trivikrama (three star-pairs in Ursa Major, from the Sarvasiddhāntarāja) may be the same figure; no text read here says so. The next verse reads the four as parts of the body: tongue, tip of the nose, the space between the brows, and the eyes.</sub>
+
+### मातृमण्डल (Mātṛmaṇḍala) — unidentified
+
+**Modern identification:** unidentified — —, — (*unidentified*)
+
+**Skanda Purāṇa 4.42.13 (Kāśī Khaṇḍa)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_४_(काशीखण्डः)
+
+> अरुंधतीं ध्रुवं चैव विष्णोस्त्रीणिपदानि च ।। आसन्नमृत्युर्नोपश्येच्चतुर्थं मातृमंडलम् ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Arundhatī, Dhruva, the three steps of Viṣṇu and, fourth, the circle of the Mothers: one near death does not see them.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_४_(काशीखण्डः))
+
+<sub>**Identification notes (Survey of December 2026):** 'The circle of the Mothers', named with Arundhatī and Dhruva. The Pleiades (as the mothers of Skanda) or the held Mātṛcakra are possible; no text read here says which. The next verse reads the four as parts of the body: tongue, tip of the nose, the space between the brows, and the eyes.</sub>
 
 ## Positions on the Śiśumāra
 
@@ -5469,6 +6352,17 @@ Names the Purāṇas place on the body of the celestial porpoise. These are genu
 
 <sub>**Identification notes (Purāṇas):** A recension-specific addition worth recording: Vāyu 52.95 and Brahmāṇḍa 1,23.104 insert Marīci into the tail-list (Agni, Mahendra, Marīci, Kaśyapa, Dhruva) where Viṣṇu P. 2.12.34 has only four names. Since the very next line still says only FOUR stars never set, the five-name list is in tension with its own following verse — evidence of textual growth. Distinct from Marīci as a Saptarṣi (Alkaid).</sub>
 
+**Viṣṇudharmottara Purāṇa 1.106.8** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_१०६?oldid=108129)
+
+> पुच्छेग्निश्च महेन्द्रश्च मारीचः कश्यपो ध्रुवः ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *In the tail Agni, Mahendra, Kaśyapa son of Marīci, Dhruva.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_१०६?oldid=108129))
+
+<sub>**Identification notes (Survey of December 2026):** Weakens a separate star Marīci: the text can be read as one star, 'Kaśyapa son of Marīci'. The chapter's own count of fourteen stars (1.106.4) supports this (our count): the names in 1.106.5–8 come to fourteen if he is one and sādhyau is not taken as a name.</sub>
+
 ### उत्तानपाद (Uttānapāda) — the upper jaw of the Śiśumāra
 
 **Modern identification:** the upper jaw of the Śiśumāra — —, Draco (head region) on the Draco identification (*disputed*)
@@ -5483,6 +6377,17 @@ Names the Purāṇas place on the body of the celestial porpoise. These are genu
 > <br>— H.H. Wilson (1840; public domain) ([source](https://www.sacred-texts.com/hin/vp/vp070.htm))
 
 <sub>**Identification notes (Purāṇas):** A genuine sky-position term, distinct from Uttānapāda as Dhruva's father in the narrative. NOTE THE CONFLICT: the older recension puts Uttānapāda on the upper jaw, whereas Bhāgavata 5.23.7 puts Agasti (Canopus) there — the two Śiśumāra traditions are not reconcilable at this point, which is itself evidence that the Bhāgavata reworked an inherited figure.</sub>
+
+**Viṣṇudharmottara Purāṇa 1.106.5** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_१०६?oldid=108129)
+
+> उत्तानपादस्तस्याथ विज्ञेयः सोत्तरो हनुः ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Uttānapāda is to be known as its upper jaw.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_१०६?oldid=108129))
+
+<sub>**Identification notes (Survey of December 2026):** Counted among fourteen named stars at the place of Dhruva (1.106.4).</sub>
 
 ### यज्ञ, धर्म, वरुण, अर्यमा, संवत्सर, मित्र (Yajña, Dharma, Varuṇa, Aryaman, Saṃvatsara, Mitra) — six further body-positions of the Śiśumāra: lower jaw, head, the two hind thighs, the sexual organ, the anus
 
@@ -5544,6 +6449,34 @@ Names the Purāṇas place on the body of the celestial porpoise. These are genu
 
 <sub>**Identification notes (Purāṇas):** An obscure but real Purāṇic star: the mūla says only that Sunīti 'shall become a star (tārakā) in a vimāna and dwell near thee' — a stellar apotheosis exactly parallel to Arundhatī's beside Vasiṣṭha. Wilson's note 8 to VP 1.12 records the commentator's identification of her with a specific star at the pole, but the mūla itself names none. A companion of Polaris is structurally attractive but this is inference; the name is recorded, not an identification.</sub>
 
+### अभय (Abhaya) — the pole star of the Śiśumāra figure
+
+**Modern identification:** the pole star of the Śiśumāra figure — —, — (*likely*)
+
+*See also:* `dhruva`, `shishumara`
+
+**Taittirīya Āraṇyaka 2.19** — [Sanskrit e-text](https://sa.wikisource.org/wiki/तैत्तिरीयारण्यकम्(विस्वर)
+
+> पुच्छस्य प्रथमं काण्डं तत इन्द्रस्ततः प्रजापतिरभयं चतुर्थꣳ
+>
+> *Verbatim; the hymn ends by hailing Dhruva as the one round whom the beings turn.*
+>
+> — *[Agni is] the first joint of the tail, then Indra, then Prajāpati; Abhaya is the fourth.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/तैत्तिरीयारण्यकम्(विस्वर))
+
+<sub>**Identification notes (Survey of December 2026):** 'Freedom from fear, safety' (a neuter noun; the gloss is ours): the fourth and last joint of the Śiśumāra's tail. The Mahābhārata (14.115.60) says this same one 'bears the name Dhruva'. So Abhaya is another name for the pole star of this figure.</sub>
+
+**Mahābhārata 14.115.59–60 (vulgate; Āśvamedhika Parva, Vaiṣṇavadharma)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/महाभारतम्-14-आश्वमेधिकपर्व-115?oldid=56685)
+
+> ततः पश्चाद्भवेदिन्द्रस्ततः पश्चात्प्रजापतिः।। … अभयं च ततः पश्चात्स एव ध्रुवसंज्ञिकः।
+>
+> *From a passage of the vulgate; whether the critical edition keeps it was not checked.*
+>
+> — *After that is Indra, after that Prajāpati, … and after that Abhaya; that very one bears the name Dhruva.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/महाभारतम्-14-आश्वमेधिकपर्व-115?oldid=56685))
+
+<sub>**Identification notes (Survey of December 2026):** 'Freedom from fear, safety' (a neuter noun; the gloss is ours): the fourth and last joint of the Śiśumāra's tail. The Mahābhārata (14.115.60) says this same one 'bears the name Dhruva'. So Abhaya is another name for the pole star of this figure.</sub>
+
 ## Star-roads (vīthī) and belts (mārga)
 
 The Purāṇic road-system: three great belts (Airāvata, Jaradgava, Vaiśvānara), each holding three vīthīs of three nakshatras — 27 in all. On the chart each road is drawn as a dashed line through its own nakshatras. Matsya 124 is the only full source and it contradicts itself twice, which the entries record.
@@ -5599,6 +6532,28 @@ The Purāṇic road-system: three great belts (Airāvata, Jaradgava, Vaiśvānar
 > <br>— Literal rendering by the compiler ([source](https://archive.org/download/dhSS_brihat-samhita-of-bhattotpal-with-vimala-hindi-commentary-by-pt.-achyuta-nand-jh/Brihat%20Samhita%20of%20Bhattotpal%20With%20VImala%20Hindi%20Commentary%20By%20Pt.%20Achyuta%20Nand%20Jha%2C%20Vol%201%2C%20Vidya%20Bhavan%20Prachya%20Vidya%20Series%20156%20-%20Chaukhamba%20Vidya%20Bhavan%2C%20Varanasi_djvu.txt))
 
 <sub>**Identification notes (Utpala's commentary):** FIVE INDEPENDENT SCHEMES, four of them pre-Varāhamihira, are set side by side by Utpala in ch. 9 — this is the single densest surviving witness to the vīthī system, and the database's vīthī entries hitherto rest on the Purāṇas alone. (a) DEVALA and others: nine triads straight from Aśvinī, Nāgā to Dahanā. (b) KĀŚYAPA: the same triads, given asterism by asterism. (c) VARĀHAMIHIRA'S OWN (BS 9.2–3), which starts the Nāgā with Svātī instead of Aśvinī and gives the Go-vīthī four asterisms and the Dahanā two. (d) PARĀŚARA, differing again (Airāvatī four, Vṛṣabhā two, Mṛga-vīthī two, Ājī = Anurādhā/Viśākhā/Jyeṣṭhā, Vaiśvānarī = Mūla + the two Āṣāḍhās). (e) GARGA, close to Varāhamihira. Plus (f) the SAMĀSA-SAṂHITĀ, Varāhamihira's own lost epitome, agreeing with (c). Utpala explicitly notes the clash — 'atra varāhamihireṇa saha bhedaḥ', 'here there is a difference with Varāhamihira' — and Varāhamihira himself refuses to adjudicate at 9.7. The Gaja-vīthī is the ONE vīthī on which every authority Utpala quotes agrees: Rohiṇī, Mṛgaśiras, Ārdrā. The database's entry for it rests on a conjectural emendation of Matsya 124.55; Utpala's five witnesses put the content beyond doubt.</sub>
+
+**Brahmāṇḍa Purāṇa 3.2.3.48** — [Sanskrit e-text](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_३?oldid=363463)
+
+> ब्राह्मं सौम्यं तथार्द्रा च गजवीथीति शब्दिता ।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Brāhma (Rohiṇī), Saumya (Mṛgaśiras) and Ārdrā are called the Elephant Road.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः_३?oldid=363463))
+
+<sub>**Identification notes (Survey of December 2026):** Clean list for the Elephant Road: Rohiṇī, Mṛgaśiras, Ārdrā. Supports mending the damaged Matsya reading.</sub>
+
+**Devībhāgavata Purāṇa 8.15.4** — [Sanskrit e-text](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१५?oldid=73371)
+
+> रोहिण्यार्द्रा मृगशिरो गजवीथ्यभिधीयते ।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Rohiṇī, Ārdrā, Mṛgaśiras are named the Elephant Road.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१५?oldid=73371))
+
+<sub>**Identification notes (Survey of December 2026):** A second clean witness for the same three mansions.</sub>
 
 ### ऐरावती (Airāvatī) — the road of Airāvata
 
@@ -5795,6 +6750,17 @@ The Purāṇic road-system: three great belts (Airāvata, Jaradgava, Vaiśvānar
 
 <sub>**Identification notes (Mahābhārata & Rāmāyaṇa):** The database carries Vaiśvānarī only from the Purāṇas; the Rāmāyaṇa attestation is materially earlier and, more usefully, it is used as an OPERATIVE boundary rather than a catalogue heading: Viśvāmitra's new asterisms are to stand 'outside the Vaiśvānara path'. That presupposes a three-road (or at least an inside/outside) division of the sky already in force when the Bāla Kāṇḍa was composed, with the Vaiśvānara road as the reference band beyond which the far-southern stars lie. This is the clearest early functional use of the mārga concept the database has. The identification with the middle/solar road follows the Purāṇic scheme already recorded (margas, jaradgava, airavati).</sub>
 
+**Viṣṇudharmottara Purāṇa 1.85.6** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८५?oldid=108020)
+
+> वैश्वानरपथं प्राहुस्तमेवात्यन्तदारुणम् ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *they call that same one the Path of Vaiśvānara, exceedingly dreadful*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८५?oldid=108020))
+
+<sub>**Identification notes (Survey of December 2026):** The form 'Path of Vaiśvānara', with a different set of mansions from the held list.</sub>
+
 ### ऐरावत / जरद्गव / वैश्वानर (मार्गाः) (Airāvata / Jaradgava / Vaiśvānara (the three mārgas)) — the three great celestial belts — northern, middle, southern
 
 **Modern identification:** the three great celestial belts — northern, middle, southern — —, the three latitude-bands of the ecliptic, each subdivided into three vīthīs (*likely*)
@@ -5872,9 +6838,28 @@ The Purāṇic road-system: three great belts (Airāvata, Jaradgava, Vaiśvānar
 
 <sub>**Identification notes (Utpala's commentary):** A SIXTH sky-division scheme, parallel to the nine vīthīs and three mārgas but named nowhere in Varāhamihira's own text. BS 9.10–9.21 describes six maṇḍalas by their opening asterism only ('bharaṇī-pūrvam ṛkṣa-catuṣkam', 'ārdrādyaṃ bha-catuṣṭayam', …); the NAMES survive solely in the Parāśara passage Utpala quotes on BS 9.22. Utpala's own prose confirms the count: 'atha śukrasya ṣaṇ-maṇḍalāni bhavanti' (comm. on 9.10). Varāhamihira's own lost Samāsa-saṃhitā, also quoted by Utpala here, lists the six by their initial asterisms with deity-synonyms: 'bharaṇī-raudra-maghā-anila-śakra-dhaniṣṭhādi-sampravṛtteṣu' — i.e. Bharaṇī, Raudra (=Ārdrā), Maghā, Anila (=Svātī), Śakra (=Jyeṣṭhā), Dhaniṣṭhā. Assignment of each name to each maṇḍala follows the order of the two lists; Parāśara's further remark ('the first four maṇḍalas they call Vāta; Tīkṣṇa the Vyāḍa-road; Ūrdhvadaṇḍa Vaiśvānara, excepting Śravaṇa') is elliptical and its exact force is uncertain — flagged as such.</sub>
 
+### राजवीथी (Rājavīthī) — a road north of the Pleiades, Regulus, Aldebaran and Libra
+
+**Modern identification:** a road north of the Pleiades, Regulus, Aldebaran and Libra — —, — (*likely*)
+
+*See also:* `margas`
+
+**Atharvaveda-Pariśiṣṭa 50.4.2 (Candraprātipadika)** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> kṛttikānāṃ maghānāṃ ca rohiṇyāś ca viśākhayoḥ | eteṣām uttaro mārgo rājavīthīti tāṃ viduḥ ||
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition, in roman; the vulgate is corrupt in places and bracketed letters are the editors’. The Devanagari form of the name is our transcription of the roman e-text.*
+>
+> — *The way to the north of Kṛttikā, Maghā, Rohiṇī and the two Viśākhās: that they know as the king's road.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** 'The king's road': the Moon's northern way past four mansions. If the Moon turns back on it, rain and safety follow. Not one of the nine held star-roads.</sub>
+
 ## The Milky Way
 
-Three Purāṇic names for the galactic band. On the chart they are attached to the galactic equator, computed from the J2000 galactic pole.
+Names for the galactic band. On the chart they are attached to the galactic equator, computed from the J2000 galactic pole.
 
 ### आकाशगङ्गा (Ākāśagaṅgā) — the Milky Way (lit. 'sky-Ganges')
 
@@ -5914,6 +6899,28 @@ Three Purāṇic names for the galactic band. On the chart they are attached to 
 > <br>— Literal rendering by the compiler ([source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mAgha-zizupAlavadha.txt))
 
 <sub>**Identification notes (Classical kāvya):** Magha's use is the most visual of all the celestial-river passages found: the comparison requires the Akasaganga's water to fall 'in the sky' (vyomni) in TWO SEPARATE STREAMS, which is how the poet renders the dark rift down the Milky Way - as the two strands of Krsna's pearl necklace against his dark chest. This is the closest anything in the survey comes to describing the actual appearance of the band.</sub>
+
+**Suśruta Saṃhitā 1.30.20** — [Sanskrit e-text](https://sa.wikisource.org/wiki/सुश्रुतसंहिता/सूत्रस्थानम्/अध्याय_१६-३०?oldid=75780)
+
+> ध्रुवमाकाशगङ्गां वा तं वदन्ति गतायुषम्
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *[who does not see] Dhruva or the Ākāśagaṅgā, him they call one whose life is gone*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/सुश्रुतसंहिता/सूत्रस्थानम्/अध्याय_१६-३०?oldid=75780))
+
+<sub>**Identification notes (Survey of December 2026):** A physician's sight test: the sky-Gaṅgā is listed with Arundhatī and Dhruva as a thing in the night sky that a dying man no longer sees. That it is the Milky Way is our inference.</sub>
+
+**Viṣṇudharmottara Purāṇa 1.22.4–5** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०२२?oldid=107238)
+
+> आकाशगंगा कथिता तत्र सा रतिवर्धिनी ।। … तस्यास्तु दृश्यते पन्थाः सततं व्योम्नि निर्मले ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *There she is called Ākāśagaṅgā, increaser of delight. … Her path is seen always in the clear sky.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०२२?oldid=107238))
+
+<sub>**Identification notes (Survey of December 2026):** Says that her path is seen in the clear sky.</sub>
 
 ### छायापथ (Chāyāpatha) — the Milky Way (lit. 'the shadow-path')
 
@@ -6078,6 +7085,57 @@ Three Purāṇic names for the galactic band. On the chart they are attached to 
 
 <sub>**Identification notes (Classical kāvya):** Second, and probably earlier, attestation of Nabhonadi. Indra's army pouring down onto the peak of Mount Indrakila 'shone like the Sky-River falling on the head of the lord of the earth' - the Ganga descending from heaven onto Siva's head, i.e. the celestial river seen as falling out of the sky. Bharavi antedates Magha by roughly a century.</sub>
 
+### आकाशसरित् (Ākāśasarit) — the Milky Way
+
+**Modern identification:** the Milky Way — —, — (*likely*)
+
+*See also:* `akashaganga`, `nabhonadi`
+
+**Devībhāgavata Purāṇa 8.17.17** — [Sanskrit e-text](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१७?oldid=73369)
+
+> अजवीथी पृष्ठभागे आकाशसरिदौदरे ।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Ajavīthī is on its back, the sky-river in its belly.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/देवीभागवतपुराणम्/स्कन्धः_०८/अध्यायः_१७?oldid=73369))
+
+<sub>**Identification notes (Survey of December 2026):** 'Sky-river', in the belly of the Śiśumāra, where the parallel in the Bhāgavata (5.23.5) has ākāśagaṅgā.</sub>
+
+### महापथ (Mahāpatha) — the Milky Way
+
+**Modern identification:** the Milky Way — —, — (*likely*)
+
+*See also:* `akashaganga`, `devamarga-milky-way`
+
+**Vāyu Purāṇa 1.19.2** — [Sanskrit e-text](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_१९?oldid=47254)
+
+> अरुन्धतीं ध्रुवञ्चैव सोमच्छायां महापथम्। यो न पश्येत्स नो जीवेन्नरः संवत्सरात्परम् ।।
+>
+> *The same verse is in Liṅga Purāṇa 1.91.2.*
+>
+> — *A man who does not see Arundhatī, Dhruva, the shadow of the Moon and the Great Path will not live beyond a year.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_१९?oldid=47254))
+
+<sub>**Identification notes (Survey of December 2026):** One of the things a man near death can no longer see, with Arundhatī and Dhruva. No text read here says what it is. The identification is ours: the medical list of the same kind has ākāśagaṅgā beside Arundhatī and Dhruva (Suśruta 1.30.20), so the Milky Way is the likely sense. The Mārkaṇḍeya Purāṇa (43.2) has devamārga, 'road of the gods', in the same verse.</sub>
+
+### देवमार्ग (Devamārga) — the Milky Way
+
+**Modern identification:** the Milky Way — —, — (*likely*)
+
+*See also:* `akashaganga`, `mahapatha-milky-way`
+
+**Mārkaṇḍeya Purāṇa 43.2 (e-text locus 41.43.2)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः_०४१-०४५?oldid=130582)
+
+> देवमार्गं ध्रुवं शुक्रं सोमच्छायामरुन्धतीम् । यो न पश्येन्न जीवेत् स नरः संवत्सरात् परम्॥
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *A man who does not see the road of the gods, Dhruva, Venus, the shadow of the Moon and Arundhatī will not live beyond a year.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्/अध्यायः_०४१-०४५?oldid=130582))
+
+<sub>**Identification notes (Survey of December 2026):** 'Road of the gods' (the gloss is ours), standing where the Vāyu Purāṇa (1.19.2) and Liṅga Purāṇa (1.91.2) have Mahāpatha. One of the things a man near death can no longer see, with Dhruva and Arundhatī. No text read here says what it is. The identification is ours: the medical list of the same kind has ākāśagaṅgā beside Arundhatī and Dhruva (Suśruta 1.30.20), so the Milky Way is the likely sense.</sub>
+
 ## Sky-regions and mechanisms
 
 Named zones and the machinery of rotation — not stars, and not plottable as points.
@@ -6121,6 +7179,17 @@ Named zones and the machinery of rotation — not stars, and not plottable as po
 
 <sub>**Identification notes (Purāṇas):** A technical term for the pole, built on a vivid agricultural image: as oxen tied to a central post tread out grain in circles, so the stars circle Dhruva. Bhāgavata 5.23.3 develops the simile at length (meḍhīstambha, 'the post', with the ākramaṇa-paśavaḥ, treading cattle); the Matsya/Brahmāṇḍa/Vāyu group uses meḍhībhūta as an epithet of Dhruva directly.</sub>
 
+**Baudhāyana Gṛhyasūtra 1.1.5.13** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बौधायनगृह्यसूत्रम्/प्रश्नः_१?oldid=343498)
+
+> त्वं नक्षत्राणां मेथ्यसि
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *you are the threshing-post of the nakṣatras*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बौधायनगृह्यसूत्रम्/प्रश्नः_१?oldid=343498))
+
+<sub>**Identification notes (Survey of December 2026):** A wedding mantra to the pole star: an older witness for the post than the purāṇas. The word here is methī (मेथी). The same mantra is in the Hiraṇyakeśi Gṛhyasūtra 1.22.14.</sub>
+
 ### प्रवह (Pravaha) — the wind that carries the stars around the pole
 
 **Modern identification:** the wind that carries the stars around the pole — —, — (*certain*)
@@ -6150,6 +7219,21 @@ Named zones and the machinery of rotation — not stars, and not plottable as po
 > <br>— H.T. Colebrooke (1808) ([source](https://archive.org/download/AmaraKosha/amara_english_colebrook_djvu.txt))
 
 <sub>**Identification notes (Lexicons, Nirukta & Buddhist):** NOT a star: the Vyoma-varga lists tārāpatha among synonyms of the sky, alongside antarikṣa, meghādhvan and mahābila. Recorded because it is the lexicon's own term for the star-bearing region, and because it is easily confused with the Milky-Way words Chāyāpatha and Tripathagā already on file.</sub>
+
+### ब्रह्मद्वार (Brahmadvāra) — the circle of the pole (dhruva-maṇḍala)
+
+**Modern identification:** the circle of the pole (dhruva-maṇḍala) — —, — (*likely*)
+
+**Vīramitrodaya, Āhnikaprakāśa, quoting the Gāruḍa** — [Sanskrit e-text](https://sa.wikisource.org/wiki/वीरमित्रोदयः_-_आह्निकप्रकाशः?oldid=399613)
+
+> ब्रह्मद्वारं ध्रुवमण्डलम्। मण्डलस्यास्य पुच्छे तु शिशुमाराकृतिर्ध्रुवः। मध्ये नारायणश्चेति ब्रह्मद्वारमिदं जगुः ।।
+>
+> *The first sentence is the digest's own gloss on the word brahmadvāra in a rule of Paiṭhīnasi; the verse after it is what the digest quotes as 'from the Gāruḍa' (इति गारुडात्). The verse was not found in the corpus copy of the Garuḍa Purāṇa.*
+>
+> — *The door of Brahman is the circle of the pole. At the tail of this circle is Dhruva, shaped as the Śiśumāra, and Nārāyaṇa is in the middle: this they call the door of Brahman.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/वीरमित्रोदयः_-_आह्निकप्रकाशः?oldid=399613))
+
+<sub>**Identification notes (Survey of December 2026):** 'The door of Brahman', given as a name of the circle of the pole, with the Śiśumāra-shaped Dhruva at its tail and Nārāyaṇa in the middle. The digest uses it to mean 'north'.</sub>
 
 ## Collective catalogs
 
@@ -6419,6 +7503,17 @@ Star-catalog passages that treat the yogatārās as a set.
 
 <sub>**Identification notes (Utpala's commentary):** A NAMED STAR-FIGURE, not a single star: the V of the Hyades read as a cart or wain. Varāhamihira names it twice (BS 9.25 'prājāpatye śakaṭe bhinne'; BS 24.30 'rohiṇī-śakaṭa-madhya-saṃsthite'; also BS 47.14). Utpala supplies two things the mūla does not. (i) A STAR COUNT: 'ṣaṭ-tārakatvād rohiṇyāḥ śakaṭaḥ samūhaḥ' — 'because it has six stars, Rohiṇī's group is [called] a cart' (comm. on 24.30). This is a SIX-star figure, against the FIVE stars of the Śārdūlakarṇāvadāna's śakaṭākṛti already in the database — a genuine textual divergence in the count, worth recording. (ii) A COORDINATE: he says the criterion for 'splitting the cart' is a matter for the computers, and quotes the Brahmasiddhānta (Brahmagupta) and one Bhānubhaṭṭa — a planet at Taurus 17° with south latitude greater than 2° splits Rohiṇī's cart. Taurus 17° in the Indian sidereal frame with about 2° south latitude falls on the southern arm of the Hyades V, which fixes the figure on the Hyades independently of the name. NAME-COLLISION: 'prājāpatya' here means Rohiṇī (deity Prajāpati), the same usage as Prājeśa/Paitāmaha, and NOT the separate star Prajāpati (δ Aurigae) of Sūrya-siddhānta 8, nor the circumpolar Prajāpati on the Śiśumāra's tail.</sub>
 
+**Viṣṇudharmottara Purāṇa 1.85.10** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८५?oldid=108020)
+
+> रोहिणीशकटं भिन्द्युर्ग्रहा यदि भवेत्तदा ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *If planets should split the Cart of Rohiṇī …*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०८५?oldid=108020))
+
+<sub>**Identification notes (Survey of December 2026):** Any planet, not only Saturn, may split the cart; the outcome is ruin of the people.</sub>
+
 ### ब्रह्मराशिः (Brahmarāśi) — unidentified circumpolar star-group, listed between Dhruva and the Saptarṣis
 
 **Modern identification:** unidentified circumpolar star-group, listed between Dhruva and the Saptarṣis — —, — (*unidentified*)
@@ -6486,6 +7581,648 @@ Star-catalog passages that treat the yogatārās as a set.
 > <br>— Ralph T. H. Griffith (1870-74) and Manmatha Nath Dutt (1892) ([source](https://web.archive.org/web/2020id_/https://www.sacred-texts.com/hin/rama/ry060.htm) · [mirror](https://archive.org/download/in.ernet.dli.2015.217233/2015.217233.The-Ramayana_djvu.txt))
 
 <sub>**Identification notes (Mahābhārata & Rāmāyaṇa):** A second, SOUTHERN set of seven ṛṣis 'situated on the southern path' created by Viśvāmitra in fury — an explicit doubling of the Saptarṣi into a northern and a southern seven. This is a distinct sky-group name and has no counterpart anywhere else in the database. Griffith's footnote (quoting Gorresio) gives the standard reading: the seven original ṛṣis are Ursa Major, and 'the seven other new saints … should be seven new southern stars, a sort of new Ursa', the mythical fiction reflecting the fact that these southern stars became known to Indians only when they colonised the south. That is a conjecture, not a textual identification, and is recorded as such. The passage continues into a second nakṣatramālā (see the nakshatramala entry).</sub>
+
+### देवनक्षत्राणि (Devanakṣatrāṇi) — the 14 nakṣatras from Kṛttikā to Viśākhā
+
+**Modern identification:** the 14 nakṣatras from Kṛttikā to Viśākhā — —, — (*certain*)
+
+*See also:* `yama-nakshatra`
+
+**Taittirīya Brāhmaṇa 1.5.2.7** — [Sanskrit e-text](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986)
+
+> कृत्ति॑का प्रथ॒मम् । विशा॑खे उत्त॒मम् । तानि॑ देवनक्ष॒त्राणि॑ ।
+>
+> *Accents as in the e-text.*
+>
+> — *Kṛttikā is the first, Viśākhā the last: these are the nakṣatras of the gods.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986))
+
+<sub>**Identification notes (Survey of December 2026):** 'The nakṣatras of the gods'.</sub>
+
+### यमनक्षत्राणि (Yamanakṣatrāṇi) — the nakṣatras from Anurādhā to Bharaṇī
+
+**Modern identification:** the nakṣatras from Anurādhā to Bharaṇī — —, — (*certain*)
+
+*See also:* `deva-nakshatra`
+
+**Taittirīya Brāhmaṇa 1.5.2.7** — [Sanskrit e-text](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986)
+
+> अ॒नू॒रा॒धा प्र॑थ॒मम् । अ॒प॒भर॑णीरुत्त॒मम् । तानि॑ यमनक्ष॒त्राणि॑ ।
+>
+> *Accents as in the e-text.*
+>
+> — *Anūrādhā is the first, Apabharaṇī the last: these are the nakṣatras of Yama.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/तैत्तिरीयब्राह्मणम्?oldid=417986))
+
+<sub>**Identification notes (Survey of December 2026):** 'The nakṣatras of Yama', the other half of the circle. Separate from the held Yāmya, which is Bharaṇī alone.</sub>
+
+### नक्षत्रपुरुष (Nakṣatrapuruṣa) — the lunar mansions as one body
+
+**Modern identification:** the lunar mansions as one body — —, — (*certain*)
+
+**Bṛhat Saṃhitā 104.5** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_१०४?oldid=29421)
+
+> चित्रा ललाटसंस्था शिरो भरण्यः शिरोरुहाश्चऽर्द्रा । नक्षत्रपुरुषको +अयं कर्तव्यो रूपं इच्छद्भिः ।।
+>
+> *The + marks are the e-text’s own.*
+>
+> — *Citrā is set on the forehead, the Bharaṇīs are the head, and Ārdrā the hair. This man of nakṣatras is to be made by those who want beauty.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_१०४?oldid=29421))
+
+<sub>**Identification notes (Survey of December 2026):** The 'man of nakṣatras': the lunar mansions laid on a body from the feet (Mūla) up. A ritual figure for a vow, not a shape seen in the sky.</sub>
+
+### यवक्रीत, उष, रैभ्य, नारद, कर्ण, अर्वावसु, परावसु (Yavakrīta, Uṣa, Raibhya, Nārada, Karṇa, Arvāvasu, Parāvasu) — seven fixed stars that move with the Sun
+
+**Modern identification:** seven fixed stars that move with the Sun — —, — (*unidentified*)
+
+**Atharvaveda-Pariśiṣṭa 52.9.3-5 (Grahasaṃgraha)** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> yavakrītoṣaraibhyāś ca nāradaḥ sarvatas tathā || karṇaś ca raibhyasya putrau cārvāvasuparāvasū | saptaite sthāvarā jñeyāḥ saha sūryeṇa sarpiṇaḥ || sthāvarāṇāṃ narendrāṇāṃ prācyānāṃ pakṣam āśritāḥ |
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition, in roman; the vulgate is corrupt in places and bracketed letters are the editors’. The Devanagari form of the name is our transcription of the roman e-text.*
+>
+> — *Yavakrīta, Uṣa and Raibhya, and Nārada on all sides (?), and Karṇa, and Raibhya's two sons Arvāvasu and Parāvasu: these seven are to be known as fixed, moving together with the Sun; they side with the settled kings of the east.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** Sages as stars, 'seven fixed ones moving with the Sun', siding with the kings of the east. The text counts seven, and seven come out if the first compound is taken as three names and sarvatas as 'on all sides' (our reading; the line may be corrupt). The Mahābhārata (12.207.28-29, vulgate) has a like set of seven sages of the east with Yavakrīta, Raibhya, Arvāvasu and Parāvasu, but does not call them stars. From a list of 'fixed' ones (sthāvara) set in the four quarters and described as bright, white and clear (52.11.1), so fixed stars are meant; the text says no more about which.</sub>
+
+### स्वस्त्यात्रेय, ऋमुचु, प्रमृचु, प्रभास, चन्द्रभास, दृढव्रत, मृड, अरुण, दनु (Svastyātreya, Ṛmucu, Pramṛcu, Prabhāsa, Candrabhāsa, Dṛḍhavrata, Mṛḍa, Aruṇa, Danu) — fixed stars of the southern sky
+
+**Modern identification:** fixed stars of the southern sky — —, — (*unidentified*)
+
+**Atharvaveda-Pariśiṣṭa 52.9.5-10.2 (Grahasaṃgraha)** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> svastyātreyo mṛgavyādha ṛmucuḥ pramṛcus tathā || … prabhāsaś candrabhāsaś ca tathāgastyaḥ pratāpavān | dṛḍhavratas triśaṅkuś ca ajau vaiśvānare mṛḍaḥ || … aruṇaś ca danuś caiva yāmyāyāṃ sthāvarāḥ smṛtāḥ |
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition, in roman; the vulgate is corrupt in places and bracketed letters are the editors’. The Devanagari form of the name is our transcription of the roman e-text.*
+>
+> — *Svastyātreya, Mṛgavyādha, Ṛmucu and Pramṛcu, … Prabhāsa and Candrabhāsa, and mighty Agastya, Dṛḍhavrata and Triśaṅku, Mṛḍa at Aja and Vaiśvānara (?), … Aruṇa and Danu are held to be the fixed ones in the south.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** Named beside Mṛgavyādha, Agastya and Triśaṅku as the fixed ones of the south (yāmyā). The three known names are in the database; the rest are new and unidentified. The words 'ajau vaiśvānare mṛḍaḥ' are unclear: vaiśvānare is a locative, 'at Vaiśvānara', so neither it nor aja is given here as a star name. The Mahābhārata (12.207.30-31, vulgate) sets Unmuca, Vimuca, Svastyātreya, Pramuca, Dṛḍhavrata and Agastya in the south as sages, so Ṛmucu and Pramṛcu are probably damaged forms of such names; it does not call them stars. From a list of 'fixed' ones (sthāvara) set in the four quarters and described as bright, white and clear (52.11.1), so fixed stars are meant; the text says no more about which.</sub>
+
+### हाहा, हूहू (Hāhā, Hūhū) — two fixed stars, listed after those of the north
+
+**Modern identification:** two fixed stars, listed after those of the north — —, — (*unidentified*)
+
+**Atharvaveda-Pariśiṣṭa 52.10.4-5 (Grahasaṃgraha)** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> śiśumāreṇa sahitā dhruveṇa ca mahātmanā | pulastyaḥ pulahaḥ somo bhṛgur aṅgirasā saha || hāhāhūhū ca vijñeyau viṣṇoś ca padam uttamam | madhyāntasthāvarāṇāṃ tu niyatāv iti buddhimān ||
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition, in roman; the vulgate is corrupt in places and bracketed letters are the editors’. The Devanagari form of the name is our transcription of the roman e-text.*
+>
+> — *…together with the Śiśumāra and great-souled Dhruva; Pulastya, Pulaha, Soma, and Bhṛgu with Aṅgiras; and Hāhā and Hūhū are to be known, and the highest step of Viṣṇu; the wise man [holds] these two to be assigned to the fixed ones of the middle and the end (?).*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** Two gandharvas (our note; the text does not say so), named after the Seven Sages, the Śiśumāra, Dhruva, Pulastya, Pulaha, Soma, Bhṛgu and Aṅgiras, together with 'the highest step of Viṣṇu'. The next words seem to assign the two to 'the fixed ones of the middle and the end', so the north is not certain for them. From a list of 'fixed' ones (sthāvara) set in the four quarters and described as bright, white and clear (52.11.1), so fixed stars are meant; the text says no more about which.</sub>
+
+## Comets (ketu)
+
+Comets, and classes of comets, that the omen texts name one by one, nearly all from Varāhamihira's chapter on them. A ketu is not a star and none of these has been matched to a recorded comet; they are here because they are names given to things seen in the sky.
+
+### किरण (Kiraṇa) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.10 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> हारमणिहेमरूपाः किरणऽख्याः पञ्चविंशतिः सशिखाः । प्रागपरदिशोर्दृश्या नृपतिविरोधावहा रविजाः ।।
+>
+> *Verbatim from the e-text; whitespace normalised. The e-text's ऽ stands for a sandhi long vowel (किरणाख्याः).*
+>
+> — *Like pearl necklaces, gems and gold, the twenty-five called Kiraṇa, with crests, seen in the eastern and western quarters, bring strife of kings; they are born of the Sun.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 25 comets, sons of the Sun.</sub>
+
+### ब्रह्मदण्ड (Brahmadaṇḍa) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.15 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> ब्रह्मसुत एक एव त्रिशिखो वर्णैस्त्रिभिर्युगान्तकरः । अनियतदिक्सम्प्रभवो विज्ञेयो ब्रह्मदण्डाख्यः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *The son of Brahmā, one only, three-crested, with three colours, maker of the age's end, arising in no fixed quarter, is to be known as the one called Brahmadaṇḍa ('Brahmā's staff').*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. A single comet, son of Brahmā. The Nārada Saṃhitā (2.8.11-12) has the same comet and parentage.</sub>
+
+### कनक (Kanaka) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.18 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> स्निग्धाः प्रभासमेता द्विशिखाः षष्टिः शनैश्चराङ्गरुहाः । अतिकष्टफला दृश्याः सर्वत्रैते कनकसंज्ञाः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Glossy, radiant, two-crested, sixty, the offspring of Saturn, of most grievous fruit, to be seen everywhere: these are named Kanaka (gold).*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 60 comets, sons of Saturn.</sub>
+
+### विकच (Vikaca) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.19 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> विकचा नाम गुरुसुताः सितएकताराः शिखापरित्यक्ताः । षष्टिः पञ्चभिरधिका स्निग्धा याम्याश्रिताः पापाः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *The sons of Jupiter named Vikaca ('hairless'), each a single white star without a crest, sixty and five more, glossy, keeping to the south, are evil.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 65 tailless comets, sons of Jupiter: single white stars in the south.</sub>
+
+### तस्कर (Taskara) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.20 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> नातिव्यक्ताः सूक्ष्मा दीर्घाः शुक्ला यथाइष्टदिक्प्रभवाः । बुधजास्तस्करसंज्ञाः पापफलास्त्वेकपञ्चाशत् ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Not very distinct, faint, long, white, arising in any quarter they please, those born of Mercury are named Taskara ('thief'); of evil fruit, they are fifty-one.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 51 comets, sons of Mercury.</sub>
+
+### कौङ्कुम (Kauṅkuma) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.21 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> क्षतजानलानुरूपास्त्रिचूलताराः कुजात्मजाः षष्टिः । नाम्ना च कौङ्कुमास्ते सौम्याशासंस्थिताः पापाः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Like blood and fire, stars of three crests, the sons of Mars are sixty; by name they are Kauṅkuma (saffron-coloured), standing in the northern quarter, evil.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 60 comets, sons of Mars.</sub>
+
+### तामसकीलक (Tāmasakīlaka) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.22 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> त्रिंशत्यधिका राहोस्ते तामसकीलका इति ख्याताः । रविशशिगा दृश्यन्ते तेषां फलं अर्कचारोक्तम् ।।
+>
+> *Verbatim from the e-text; whitespace normalised. The e-text prints त्रिंशत्यधिका. Thirty-three is our reading, from the chapter's own arithmetic: 11.16 promises 899 more comets, and the classes of 11.17–28 add up to that only if these are 33.*
+>
+> — *Thirty and three more are Rāhu's, known as Tāmasakīlaka ('dark wedges'); they are seen upon the Sun and Moon; their fruit is told in the Course of the Sun.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 33 sons of Rāhu, seen on the discs of the Sun and Moon. The description fits spots on a disc rather than comets; the text files them among the ketus.</sub>
+
+### विश्वरूप (Viśvarūpa) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.23 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> विंशत्यधिकं अन्यत्शतं अग्नेर्विश्वरूपसंज्ञानाम् । तीव्रानलभयदानां ज्वालामालाकुलतनूनाम् ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Another hundred and twenty are Fire's, named Viśvarūpa (of every form), giving fear of fierce fire, their bodies crowded with garlands of flame.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 120 comets, sons of Fire.</sub>
+
+### अरुण (Aruṇa) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.24 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> श्यामारुणा विताराश्चामररूपा विकीर्णदीधितयः । अरुणाख्या वायोः सप्तसप्ततिः पापदाः परुषाः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Dark red, without a star, shaped like a yak-tail whisk, with scattered rays, the Wind's seventy-seven called Aruṇa (ruddy), rough, give evil.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 77 comets without a nucleus, sons of the Wind.</sub>
+
+### गणक (Gaṇaka) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.25 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> तारापुञ्जनिकाशा गणका नाम प्रजापतेरष्टौ । द्वे च शते चतुरधिके *चतुरस्रा[क्.चतुरश्रा] ब्रह्मसन्तानाः ।।
+>
+> *Verbatim from the e-text; whitespace normalised. The bracket is the e-text apparatus (Kern reads चतुरश्रा).*
+>
+> — *Like clusters of stars, the eight of Prajāpati are named Gaṇaka; two hundred and four, four-cornered, are the progeny of Brahmā.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 8 comets like star-clusters, sons of Prajāpati. The 204 square ones of the same verse have no name.</sub>
+
+### कङ्क (Kaṅka) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.26 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> कङ्का नाम वरुणजा द्वात्रिंशद्वंशगुल्मसंस्थानाः । शशिवत्प्रभासमेतास्तीव्रफलाः केतवः प्रोक्ताः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Those named Kaṅka (heron), born of Varuṇa, thirty-two, shaped like a clump of bamboo, bright like the Moon, are declared comets of harsh fruit.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 32 comets, sons of Varuṇa.</sub>
+
+### कबन्ध (Kabandha) — a class of comets
+
+**Modern identification:** a class of comets — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.27 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> षण्णवतिः कालसुताः कबन्धसंज्ञाः कबन्धसंस्थानाः ।
+>
+> *Verbatim from the e-text; whitespace normalised. First half of the verse.*
+>
+> — *Ninety-six are the sons of Time, named Kabandha (headless trunk), shaped like a headless trunk.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A class of comets in Varāhamihira's list of a thousand ketus, not a fixed star; no modern counterpart. 96 comets with a misshapen nucleus, sons of Time (Kāla).</sub>
+
+### वसाकेतु (Vasāketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.29 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> उदगायतो महान्स्निग्धमूर्तिरपरोदयी वसाकेतुः । सद्यः करोति मरकं सुभिक्षं अप्युत्तमं कुरुते ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Stretched northward, large, of glossy form, rising in the west, is Vasāketu ('fat-comet'); it makes pestilence at once and also the best abundance.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### अस्थिकेतु (Asthiketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.30 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> तल्लक्षणो +अस्थिकेतुः स तु रूक्षः क्षुद्भयऽवहः प्रोक्तः ।
+>
+> *Verbatim from the e-text; whitespace normalised. First half of the verse.*
+>
+> — *Of the same marks is Asthiketu ('bone-comet'), but rough; it is declared to bring fear of famine.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### शस्त्र (Śastra) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.30 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> स्निग्धस्तादृक्प्राच्यां शस्त्राख्यो डमरमरकाय ।।
+>
+> *Verbatim from the e-text; whitespace normalised. Second half of the verse.*
+>
+> — *A glossy one of the same kind, in the east, called Śastra ('blade'), is for riot and pestilence.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### कपालकेतु (Kapālaketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.31 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> दृश्यो +अमावास्यायां कपालकेतुः सधूम्ररश्मिशिखः । प्राङ्नभसो +अर्धविचारी क्षुत्मरकावृष्टिरोगकरः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Seen at new moon is Kapālaketu ('skull-comet'), its rays and crest smoky, ranging over half the sky in the east, maker of hunger, pestilence, drought and disease.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### रौद्र (Raudra) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.32 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> प्राग्*वैश्वानर[क्.वश्वानर, क्ऽस्त्र्. वैश्वानर]मार्गे शूलाग्रः श्यावरूक्षताम्रार्चिः । नभसस्त्रिभागगामी रौद्र इति कपालतुल्यफलः ।।
+>
+> *Verbatim from the e-text; whitespace normalised. The bracket is the e-text apparatus.*
+>
+> — *In the east, on the Vaiśvānara road, spike-tipped, with dusky, rough, coppery flame, going over a third of the sky, is the one called Raudra ('Rudra's'), with the same fruit as Kapāla.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. Placed on the Vaiśvānara road (held here as vaishvanari).</sub>
+
+### चलकेतु (Calaketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.33-34 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> अपरस्यां चलकेतुः शिखया याम्याग्रयाङ्गुलौच्छ्रितया । गच्छेद्यथा यथोदक्तथा तथा दैर्घ्यं आयाति ।। … सप्तमुनीन्संस्पृश्य ध्रुवं अभिजितं एव च प्रतिनिवृत्तः । नभसो +अर्धमात्रं इत्वा याम्येनास्तं समुपयाति ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *In the west is Calaketu ('moving comet'), its crest pointing south and raised a finger; the farther it goes north, the longer it grows. ... Having touched the Seven Sages, Dhruva and Abhijit, it turns back, and after covering half the sky sets in the south.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. The only comet of the chapter whose path is plotted against named stars: the Seven Sages, Dhruva and Abhijit.</sub>
+
+### श्वेतकेतु (Śvetaketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.37 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> प्रागर्धरात्रदृश्यो याम्याग्रः श्वेतकेतुरन्यश्च । क इति युगाकृतिरपरे युगपत्तौ सप्तदिनदृश्यौ ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Seen in the east at midnight, its tip to the south, is Śvetaketu ('white comet'); and another, called Ka, yoke-shaped, in the west; the two are seen together for seven days.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. The verse pairs it with Ka. The Nārada Saṃhitā (2.8.6) also names a Śvetaketu, short and glossy, against the Dīrghaketu. BS 11.39 describes a rough 'Śveta' like a matted lock; the text leaves open whether it is the same comet.</sub>
+
+### क (Ka) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.37-38 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> प्रागर्धरात्रदृश्यो याम्याग्रः श्वेतकेतुरन्यश्च । क इति युगाकृतिरपरे युगपत्तौ सप्तदिनदृश्यौ ।। … स्निग्धौ सुभिक्षशिवदावथाधिकं दृश्यते कनामा यः ।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *... and another, called Ka, yoke-shaped, in the west; the two are seen together for seven days. ... Glossy, both give abundance and well-being; but if the one named Ka is seen longer [it brings ten years of distress].*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### रश्मिकेतु (Raśmiketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.40 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> आधूम्रया तु शिखया दर्शनं आयाति कृत्तिकासंस्थः । ज्ञेयः स रश्मिकेतुः श्वेतसमानं फलं धत्ते ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *With a smoky crest it comes into view standing in Kṛttikā; it is to be known as Raśmiketu ('ray-comet'); it bears the same fruit as Śveta.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. Placed at the Pleiades (Kṛttikā).</sub>
+
+### ध्रुवकेतु (Dhruvaketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.41 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> ध्रुवकेतुरनियतगतिप्रमाणवर्णऽकृतिर्भवति विष्वक् । दिव्यान्तरिक्षभौमो भवत्ययं स्निग्ध इष्टफलः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Dhruvaketu, of no fixed course, size, colour or shape, occurs on all sides; it is celestial, atmospheric and terrestrial; glossy, it gives the wished-for fruit.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. Not the pole star Dhruva.</sub>
+
+### कुमुद (Kumuda) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.43 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> कुमुद इति कुमुदकान्तिर्वारुण्यां प्राक्शिखो निशां एकाम् । दृष्टः सुभिक्षं अतुलं दश किल वर्षाणि स करोति ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *The one called Kumuda, bright as the night-lotus, seen in the west with its crest to the east for a single night, makes matchless abundance, they say, for ten years.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. Also in the Nārada Saṃhitā (2.8.19).</sub>
+
+### मणिकेतु (Maṇiketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.44 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> सकृदेकयामदृश्यः सुसूक्ष्मतारो +अपरेण मणिकेतुः । ऋज्वी शिखास्य शुक्ला स्तनोद्गता क्षीरधारेव ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Seen once, for one watch, with a very faint star, in the west, is Maṇiketu ('gem-comet'); its crest is straight and white, like a stream of milk sprung from a breast.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### जलकेतु (Jalaketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.46 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> जलकेतुरपि च पश्चात्स्निग्धः शिखयापरेण चौन्नतया । नव मासान्स सुभिक्षं करोति शान्तिं च लोकस्य ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Jalaketu ('water-comet') too is in the west, glossy, with a crest raised westward; for nine months it makes abundance and peace for the world.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### भवकेतु (Bhavaketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.47 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> भवकेतुरेकरात्रं दृश्यः प्राक्सूक्ष्मतारकः स्निग्धः । हरिलाङ्गूलौपमया प्रदक्षिणावर्तया शिखया ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *Bhavaketu is seen for one night in the east, with a faint star, glossy, its crest curling to the right like a lion's tail.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### पद्मकेतु (Padmaketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.49 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> अपरेण पद्मकेतुर्मृणालगौरो भवेन्निशां एकाम् । सप्त करोति सुभिक्षं वर्षाण्यतिहर्षयुक्तानि ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *In the west Padmaketu ('lotus-comet'), white as a lotus fibre, may appear for one night; it makes seven years of abundance full of joy.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. </sub>
+
+### आवर्त (Āvarta) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.50 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> आवर्त इति निशार्धे सव्यशिखो +अरुणनिभो +अपरे स्निग्धः । यावत्क्षणान्स दृश्यस्तावन्मासान्सुभिक्षकरः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *The one called Āvarta ('whorl'), at midnight in the west, its crest to the left, reddish, glossy, makes abundance for as many months as the moments for which it is seen.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. The Nārada Saṃhitā's parallel (2.8.19) is printed आर्तकेतुः, 'resembling an āvarta', evidently a misprint for this name; the Nārada Purāṇa (1.56.108) has आवर्तकेतु.</sub>
+
+### संवर्त (Saṃvarta) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Bṛhat Saṃhitā 11.51 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246)
+
+> पश्चात्सन्ध्याकाले संवर्तो नाम धूम्रताम्रशिखः । आक्रम्य वियत्त्र्यंशं शूलाग्रावस्थितो रौद्रः ।।
+>
+> *Verbatim from the e-text; whitespace normalised.*
+>
+> — *In the west at twilight is the one named Saṃvarta, its crest smoky and coppery; having covered a third of the sky it stands spike-tipped, fearsome.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_११?oldid=29246))
+
+<sub>**Identification notes (Survey of December 2026):** A comet described by Varāhamihira after older authorities (Garga, Parāśara, Asita-Devala, named in BS 11.1). BS 11.2 says comets cannot be known by calculation; no historical comet is identified here. Also in the Nārada Saṃhitā (2.8.20) as Saṃvartaketu, three-headed, at twilight.</sub>
+
+### दीर्घकेतु (Dīrghaketu) — a comet
+
+**Modern identification:** a comet — —, — (*unidentified*)
+
+**Nārada Saṃhitā 2.8.6 (Ketucāra)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/नारदसंहिता)
+
+> ह्रस्वः स्निग्धः सुप्रसन्नः श्वेतकेतुः सुभिक्षकृत् । क्षिप्रादस्तमयं याति दीर्घकेतुः सुवृष्टिकृत्
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *Short, glossy, very clear, Śvetaketu makes abundance; it goes quickly to its setting. Dīrghaketu makes good rain.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/नारदसंहिता))
+
+<sub>**Identification notes (Survey of December 2026):** 'Long comet', set against the short Śvetaketu; possibly a description turned into a name. The Nārada Purāṇa's version (1.56.97) reverses the omen (अवृष्टिकृत्, 'maker of drought').</sub>
+
+### धूमकेतु (Dhūmaketu) — a comet (generic, and as a named being)
+
+**Modern identification:** a comet (generic, and as a named being) — —, — (*unidentified*)
+
+**Kauśika Sūtra 13.35.1 (e-text numbering)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/कौशिकसूत्रम्/अध्यायः_१३?oldid=131310)
+
+> अथ यत्रैतद्धूमकेतुः सप्तर्षीनुपधूपयति तदयोगक्षेमाशङ्कमित्युक्तम्
+>
+> *Verbatim; locus in the e-text numbering.*
+>
+> — *Now when the smoke-bannered one (dhūmaketu) smokes the Seven Sages, that is said to threaten want of livelihood and safety.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/कौशिकसूत्रम्/अध्यायः_१३?oldid=131310))
+
+<sub>**Identification notes (Survey of December 2026):** 'Smoke-bannered'. First an epithet of Agni (Atharvaveda 18.1.30), then the common word for a comet. This passage is an early one where it is plainly a comet, because it smokes the Seven Sages. Atharvaveda 19.9.10 (मृत्युर्धूमकेतुः) may be older but could mean Death himself.</sub>
+
+**Mahābhārata 6.3.13 (vulgate; Bhīṣma Parva)** — [Sanskrit e-text](https://sa.wikisource.org/wiki/महाभारतम्-06-भीष्मपर्व-003?oldid=315290)
+
+> धूमकेतुर्महाघोरः पुष्यं चाक्रम्य तिष्ठति । सेनयोरशिवं घोरं करिष्यति महाग्रहः ।।
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *A most dreadful Dhūmaketu stands having attacked Puṣya; the great graha will work dire evil on both armies.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/महाभारतम्-06-भीष्मपर्व-003?oldid=315290))
+
+<sub>**Identification notes (Survey of December 2026):** At Puṣya in the omens before the war, and at Kṛttikā in the same chapter (6.3.30). Treated as a mahāgraha, a great seizer, like a planet.</sub>
+
+**Viṣṇudharmottara Purāṇa 1.106.106–107** — [Sanskrit e-text](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_१०६?oldid=108129)
+
+> धूमकेतुरयं नाम्ना भविष्यति जगत्त्रये ।। … दिव्यन्तरिक्षे भुवि चैक एषः सन्दृश्यते धूमकेतुर्महात्मा
+>
+> *Verbatim from the e-text; whitespace and line breaks normalised.*
+>
+> — *By name this one shall be Dhūmaketu in the three worlds. … In heaven, in mid-air and on earth this great-souled Dhūmaketu is seen, one and alone.*
+> <br>— Literal rendering by the compiler ([source](https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_१०६?oldid=108129))
+
+<sub>**Identification notes (Survey of December 2026):** The passage tells how the comet got its name: Brahmā names him, and he is said to be seen alone in sky, mid-air and on earth.</sub>
+
+### अधिकच (Adhikaca) — a class of comets or meteoric bodies
+
+**Modern identification:** a class of comets or meteoric bodies — —, — (*unidentified*)
+
+**Atharvaveda-Pariśiṣṭa 52.6.4 (Grahasaṃgraha)** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> vyālakasya tu ye putrāḥ saptaṣaṣṭiḥ samantataḥ | nāmato 'dhikacā nāma tattvajñaiḥ parikīrtitāḥ ||
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition, in roman; the vulgate is corrupt in places and bracketed letters are the editors’. The Devanagari form of the name is our transcription of the roman e-text.*
+>
+> — *The sixty-seven sons of Vyālaka on every side are named Adhikaca by those who know.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** A class in the same roll of comets as Bṛhat Saṃhitā 11, with a different set of names. 'With hair above' (our gloss). The verse before places them in the northern part of the nakṣatravaṃśa, single-starred and large. The text itself calls the members of this list grahas ('seizers', wandering bodies), some of them sons of Dhūmaketu; 'comets or meteoric bodies' is our reading.</sub>
+
+### कार्मुक (Kārmuka) — a class of comets or meteoric bodies
+
+**Modern identification:** a class of comets or meteoric bodies — —, — (*unidentified*)
+
+**Atharvaveda-Pariśiṣṭa 52.7.3 (Grahasaṃgraha)** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> pariveṣeṣu jāteṣu grahāṇāṃ maṇḍaleṣu ca | dṛśyante kārmukā nāma saptatyekā samāḥ smṛtāḥ ||
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition, in roman; the vulgate is corrupt in places and bracketed letters are the editors’. The Devanagari form of the name is our transcription of the roman e-text.*
+>
+> — *When haloes have formed, and in the discs of the grahas, those named Kārmuka are seen; they are held to be seventy-one, all alike.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** A class in the same roll of comets as Bṛhat Saṃhitā 11, with a different set of names. 'Bow' (our gloss), seen when haloes form and in the discs of the grahas; perhaps arcs of a halo and not comets. The text itself calls the members of this list grahas ('seizers', wandering bodies), some of them sons of Dhūmaketu; 'comets or meteoric bodies' is our reading.</sub>
+
+### अतिसंतानक (Atisaṃtānaka) — a class of comets or meteoric bodies
+
+**Modern identification:** a class of comets or meteoric bodies — —, — (*unidentified*)
+
+**Atharvaveda-Pariśiṣṭa 52.5.5 (Grahasaṃgraha)** — [Sanskrit e-text](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt)
+
+> *(IAST — the e-text carries no Devanagari copy)*
+>
+> atisaṃtānakāś tv anye ṣaṣṭir vāyoḥ sutā grahāḥ | vikesarāḥ prakāśante kṛṣṇalohitaraśmayaḥ ||
+>
+> *Verbatim from the GRETIL e-text of the 1909-1910 edition, in roman; the vulgate is corrupt in places and bracketed letters are the editors’. The Devanagari form of the name is our transcription of the roman e-text.*
+>
+> — *Others are the Atisaṃtānakas, sixty grahas, sons of the Wind; they shine without a mane, with dark red rays.*
+> <br>— Literal rendering by the compiler ([source](https://zenodo.org/records/6466333/files/sa_atharvavedapariziSTas.txt))
+
+<sub>**Identification notes (Survey of December 2026):** A class in the same roll of comets as Bṛhat Saṃhitā 11, with a different set of names. The text itself calls the members of this list grahas ('seizers', wandering bodies), some of them sons of Dhūmaketu; 'comets or meteoric bodies' is our reading.</sub>
 
 ## Caveats, per source
 
@@ -6698,3 +8435,9 @@ These are the working caveats recorded during compilation — read them before t
 - Public-domain translations quoted here come from archive.org OCR of nineteenth-century prints. Where the OCR mangled diacritics or words, the correction is stated in the translator field of the entry concerned; nothing was silently normalised. Griffith (1879) and Wilson (1843) are free verse renderings, not literal; Nandargikar (1897), Cowell (1894, 1897) and Monier Williams (1856) are close. No copyrighted translation (Ingalls, Mallinson, Clay Sanskrit Library) was consulted or quoted.
 - Not recorded as separate entries but worth noting: Bana dates an event to the month JYESTHAMULIYA (Harsacarita ch. VI), a month-name built from the naksatras Jyestha and Mula; Magha 3.60 calls the moon ROHINISA, 'Rohini's lord', in a slesa on Balarama; Raghuvamsa 6.22 distinguishes naksatra, tara and graha in a single line ('though crowded with asterisms, stars and planets, night is luminous only by the moon'); Kiratarjuniya 6.1 has TRIPATHAGA, but of the Ganga at her Himalayan source, so it was not counted as a Milky-Way attestation; and Bana's ch. I description of the heavenly Ganga has 'the clear stars tremulous as they crossed its high-leaping waves'.
 - The Rtusamhara, though it contains a full autumn (sarad) canto, names no star at all - no Agastya, no naksatra, no saptarsi, only generic candra/tara words. That is one more small reason to doubt its ascription to the poet of Raghuvamsa 4.21.
+
+### Survey of December 2026
+
+- Comets are entered as names, not as stars: none has a modern counterpart, and none is claimed.
+- The Atharvaveda-Pariśiṣṭa was read in a romanised e-text of the 1909-1910 edition, so its verses are given in roman. The Devanagari of names taken only from it is our transcription.
+- Purāṇic verses follow the e-texts' own numbering, which differs between editions.

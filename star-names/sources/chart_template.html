@@ -281,6 +281,9 @@ const CAT_META = {
   "milky-way":       { color: "var(--c-saptarshi)", hex: "#d55181", label: "Milky Way",           shape: "circle" },
   "shishumara-position": { color: "var(--ink-3)",   hex: "#5d6a88", label: "Śiśumāra positions",  shape: "circle" },
   "sky-region":      { color: "var(--ink-3)",       hex: "#5d6a88", label: "Sky-regions",         shape: "circle" },
+  "star-word":       { color: "var(--ink-3)",       hex: "#5d6a88", label: "Words for 'star'",    shape: "circle" },
+  "late-asterism":   { color: "var(--c-individual)", hex: "#3987e5", label: "Late asterism",      shape: "circle" },
+  "comet":           { color: "var(--ink-3)",       hex: "#5d6a88", label: "Comets (ketu)",       shape: "circle" },
   "collective":      { color: "var(--ink-3)",       hex: "#5d6a88", label: "Collective catalog",  shape: "circle" }
 };
 const EPS = 23.4393 * Math.PI / 180;   // obliquity, J2000
@@ -646,7 +649,7 @@ function openGroup(d) { openEntries(groupOf(d)); }
 function openIndex() {
   const cats = ["nakshatra", "nakshatra-alias", "individual-star", "saptarshi", "vedic-asterism", "sky-figure",
                 "star-road", "milky-way", "shishumara-position", "sky-region",
-                "star-word", "collective"];
+                "star-word", "late-asterism", "comet", "collective"];
   let html = "";
   for (const c of cats) {
     const items = DB.items.filter(i => i.cat === c);

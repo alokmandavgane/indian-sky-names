@@ -1,4 +1,4 @@
-"""Merge the nine research files into the vernacular database.
+"""Merge the research files into the vernacular database.
 
 Reads sources/*.json, writes ../star-names-local.json and ../README.md.
 Grouping is by sky OBJECT (see canon.py), because the question is what the
@@ -18,23 +18,27 @@ SANSKRIT = os.path.join(OUT, "..", "star-names", "star-names.json")
 
 FILES = ["hindi_urdu_punjabi", "northwest", "marathi_gujarati", "bengali_assamese_odia",
          "tamil", "telugu_kannada", "malayalam_tulu_sinhala", "northeast", "himalaya", "maritime_peninsular", "occupational", "tribal",
-         "tribal_fieldwork"]
+         "tribal_fieldwork",
+         # The survey of December 2026, by region. Every entry was checked against its source by a
+         # second reader, on the page image wherever the source is a scan.
+         "survey2026_south", "survey2026_coast", "survey2026_west", "survey2026_northwest", "survey2026_north",
+         "survey2026_himalaya", "survey2026_northeast", "survey2026_central", "survey2026_east"]
 
 REGISTER_ORDER = ["vernacular", "folk", "tribal", "borrowed"]
 REGISTER_BLURB = {
     "vernacular": "formed in the language itself, not a loan from the prestige tradition",
     "folk": "rural or colloquial usage, from a dictionary's own usage note or from ethnography",
     "tribal": "from a distinct Adivasi tradition",
-    "borrowed": "the prestige tradition's name in this language's script and phonology — "
-                "in every entry here, Sanskrit's",
+    "borrowed": "a prestige tradition's name in this language's script and phonology — "
+                "Sanskrit's in most entries, Arabic, Persian or Tibetan in the others",
 }
-# Which tradition a `borrowed` name was borrowed from. One value so far, and the
-# field exists because the register must not name it: `sanskritic` described the
-# only prestige tradition this database has met, and a database of the world's sky
-# cultures meets others. `register` says whether a language formed a name or took
+# Which tradition a `borrowed` name was borrowed from. The field exists because the
+# register must not name it: until December 2026 every borrowed name here was
+# Sanskrit's, and the sailors' compass and the north-west then brought Arabic and
+# Persian ones, and the Himalaya Tibetan. `register` says whether a language formed a name or took
 # it; `borrowed_from` says where from. Splitting those two questions is what lets
 # the same four registers describe a Vietnamese name against literary Chinese.
-TRADITIONS = ["sanskrit"]
+TRADITIONS = ["sanskrit", "arabic", "persian", "tibetan"]
 CONF_RANK = {"certain": 0, "likely": 1, "disputed": 2, "unidentified": 3, "rejected": 4}
 
 
@@ -126,7 +130,7 @@ def main():
 
     db = {
         "title": "Star names in the languages of India",
-        "generated": "2026-08-12",
+        "generated": "2026-12-24",
         "method": (
             "Compiled from public-domain lexicography and ethnography, chiefly the Digital Dictionaries of "
             "South Asia (dsal.uchicago.edu) and archive.org: Platts 1884, Fallon 1879 and Shakespear 1834 for "
@@ -147,7 +151,10 @@ def main():
             "a source printed only a romanization, no script is supplied and nothing was back-transliterated. "
             "Work still in copyright — the six field surveys, Turner 1931, Jorgensen, Malla, Manandhar, "
             "Maniku 2000, Sharma 2006, Baloch, Grignard, Samsad 2000, Candrakanta 1962 and Lalas 2013 — is "
-            "paraphrased and cited, never quoted, and every entry now says which it is in `source_access`. Wikipedia was not used as a source."
+            "paraphrased and cited, never quoted, and every entry now says which it is in `source_access`. Wikipedia was not used as a source. "
+            "A third layer, the files named survey2026_*, was added in December 2026: printed trade glossaries of Telugu and Tamil "
+            "farmers and fishers, pilots' compasses, frontier gazetteers and grammars, Himalayan and north-eastern vocabularies, and recent "
+            "field papers. A second reader checked each of those entries against its source, on the page image where the source is a scan."
         ),
         "register_note": (
             "Every name is tagged by register. That is the point of the database rather than a detail: most "
@@ -156,9 +163,9 @@ def main():
             "layer from names the languages made themselves. " +
             "; ".join(f"**{r}** — {REGISTER_BLURB[r]}" for r in REGISTER_ORDER) + ". "
             "A `borrowed` name also carries `borrowed_from`, naming the tradition it came from. "
-            "Every one of them here says `sanskrit`; the field exists so that the register need "
-            "not, because the question *did this language form this name or take it* is the same "
-            "question outside South Asia, and only the answer's source changes."
+            "Most say `sanskrit`; the others say `arabic`, `persian` or `tibetan`. The field exists so that the "
+            "register need not, because the question *did this language form this name or take it* is the same "
+            "question everywhere, and only the answer's source changes."
         ),
         "counts": {
             "entries": len(all_entries),

@@ -57,6 +57,8 @@ P = {
     "revati":           (18.44,   7.57, 5.21, "star", None, None),  # zeta Psc
     # ---- individually named stars ----
     # ---- the astrolabe-era catalogues (Yantrakiraṇāvalī 1423, Sarvasiddhāntarāja 1639) ----
+    "dhruva-mukhatara": (37.95,  89.26, 1.98, "star", None, None),   # α UMi Polaris
+    "dhruva-pucchatara":(222.68, 74.16, 2.08, "star", None, None),   # β UMi Kochab
     "nadyantaka":       (22.09, -43.32, 3.41, "star", None, None),   # γ Phe
     "matsyodara":       (17.43,  35.62, 2.05, "star", None, None),   # β And Mirach
     "aptapani":         (10.13,  56.54, 2.24, "star", None, None),   # α Cas Schedar
@@ -189,6 +191,13 @@ P = {
 # Alias names plot on the very star they denote, so clicking a point stacks every
 # name any text gives it. Target ids, not coordinates, so the two stay in step.
 ALIAS_OF = {
+    "shrona": "shravana", "shruti-shravana": "shravana", "apabharani": "bharani", "antaka-bharani": "bharani",
+    "aindragna-vishakha": "vishakha", "shurpa-vishakha": "vishakha", "dvidaivatya-vishakha": "vishakha",
+    "brahma-abhijit": "abhijit", "pitrya-magha": "magha", "aryamna-uttara-phalguni": "uttara-phalguni",
+    "savitra-hasta": "hasta", "bhaujanga-ashlesha": "ashlesha", "prabhanjana-svati": "svati",
+    "jaladeva-purva-ashadha": "purva-ashadha", "apya-purva-ashadha": "purva-ashadha",
+    "jalabha-purva-ashadha": "purva-ashadha", "vaishvadeva-uttara-ashadha": "uttara-ashadha",
+    "dasra-ashvini": "ashvini", "shatatara": "shatabhishaj",
     "bahula": "krittika", "kattika-karttika": "krittika", "anala-krittika": "krittika",
     "paitamaha": "rohini", "svayambhuva": "rohini", "prajapatya": "rohini",
     "yamya-bharani": "bharani", "paushna": "revati", "bhagya": "purva-phalguni",
@@ -245,7 +254,8 @@ ROAD_NOTE = {
 
 # Milky Way names, pinned to the galactic equator at these galactic longitudes
 # (chosen so the three labels sit apart along the band).
-GALACTIC = {"akashaganga": 35.0, "mandakini": 80.0, "viyadganga": 135.0,
+GALACTIC = {"akashasarit": 20.0, "mahapatha-milky-way": 60.0, "devamarga-milky-way": 110.0,
+            "akashaganga": 35.0, "mandakini": 80.0, "viyadganga": 135.0,
             "chayapatha": 195.0, "svarnadi": 250.0, "tripathaga": 300.0,
             "suradirghika": 340.0, "vyomaganga": 60.0, "nabhonadi": 220.0}
 
@@ -260,6 +270,21 @@ UNPLOTTED_NOTE = {
                     "has been made; recorded unemended rather than guessed at.",
     "suravithi": "A road of the gods named at Mahābhārata 3.44.12 with no asterisms attached — it does not belong "
                  "to the nine-vīthī set and cannot be traced on the sky.",
+    "northern-sages-gautama": "A second list of seven northern sages. The text does not say which star is whose, so "
+                              "they are not placed on the stars of the Bear.",
+    "dhruvamatsya": "The polar fish of the astronomers, a small figure round the pole. Its mouth-star and tail-star "
+                    "are on the chart.",
+    "taramriga": "The celestial deer, the same figure as Mṛga in the Orion region; its hunter and arrow are on the chart.",
+    "nakshatriya-prajapati": "A giant figure spread over the mansions from Hasta to Anurādhā, too large for one point.",
+    "vishnu-trini-padani": "Three steps of Viṣṇu in the sky, which the text does not place.",
+    "matrimandala": "The circle of the Mothers, which the text does not place.",
+    "kalakanja": "Three beings set in the sky. The hymn does not call them stars, and nothing identifies them.",
+    "divya-shvan": "One or two heavenly dogs. No text says which stars they are.",
+    "pratishravana": "A star used beside Śravaṇa to find the east. Which star it is has not been settled.",
+    "pratikrittika": "A star used beside Kṛttikā to find the east. Which star it is has not been settled.",
+    "jivanti": "Named among the stars shown to a bride, and identified with nothing.",
+    "dhara-star": "Said to stand close beside Arundhatī. The text does not say which star it is.",
+    "rajavithi": "A road north of four mansions, told in one text only.",
     "shukra-shanmandala": "Six named blocks of consecutive nakshatras spanning the whole ecliptic. The names survive "
                           "only in the Parāśara passage Utpala quotes; Varāhamihira describes the six but names none.",
     "rohini-shakata": "The Wain of Rohiṇī — the Hyades cluster, a V-shaped group rather than a single point. "
@@ -293,6 +318,8 @@ UNPLOTTED_NOTE = {
 STAR_WORD_NOTE = ("A word for 'star' rather than the name of one. Kept in the database because the vocabulary is "
                   "itself evidence — tārā is the element in yoga-tārā, 'junction star', on which every "
                   "identification here depends.")
+COMET_NOTE = ("A comet, or a class of comets, named in the omen texts. Comets have no fixed place, and none of these has "
+              "been matched to a recorded comet.")
 SHISHUMARA_NOTE = ("A named position on the body of the Śiśumāra. No Purāṇa equates it with a visible star, so it "
                    "is deliberately left off the chart rather than pinned to a guess — every limb-to-star chart in "
                    "circulation is modern reconstruction.")
@@ -318,6 +345,8 @@ for s in DB["stars"]:
             plotnote = SHISHUMARA_NOTE
         elif s["category"] == "star-word":
             plotnote = STAR_WORD_NOTE
+        elif s["category"] == "comet":
+            plotnote = COMET_NOTE
         else:
             plotnote = UNPLOTTED_NOTE.get(sid)
     refs = [{
@@ -346,7 +375,7 @@ for s in DB["stars"]:
 
 # Sanity: everything is either a point, a road, on the galaxy, or an explicitly
 # non-plottable category — nothing falls through silently.
-NON_PLOT_CATS = {"collective", "shishumara-position", "sky-region", "star-road", "star-word"}
+NON_PLOT_CATS = {"collective", "comet", "shishumara-position", "sky-region", "star-road", "star-word"}
 stray = [s["id"] for s in DB["stars"]
          if s["id"] not in P and s["id"] not in ROADS and s["id"] not in GALACTIC
          and s["category"] not in NON_PLOT_CATS and s["id"] not in UNPLOTTED_NOTE]

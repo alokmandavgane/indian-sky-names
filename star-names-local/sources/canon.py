@@ -126,6 +126,8 @@ EXTRA = [
 ]
 COMPILED_EXTRA = [(k, re.compile(p, re.I)) for k, p in EXTRA]
 TITLES.update({
+    "halo": "Haloes round the Sun and Moon", "achernar": "Achernar",
+    "nak-vishakha": "Viśākhā (Alpha Librae region)",
     "vega": "Vega", "capella": "Capella", "altair": "Altair", "spica": "Spica",
     "corvus": "Corvus", "regulus": "Regulus", "castor-pollux": "Castor and Pollux",
     "praesepe": "Praesepe and Cancer", "scorpius": "Scorpius", "lyra": "Lyra",
@@ -196,7 +198,13 @@ def canon(entry, sanskrit_names=None):
     Falls back to the entry's own `sanskrit_db_id` before giving up, so an
     individual nakshatra that no rule names still groups with its fellows
     rather than landing in a bucket called 'other'.
+
+    An entry may state its group outright in `object_key`. The survey2026 files do,
+    because their descriptions ("a star that rises after the Pleiades") name objects
+    they are not.
     """
+    if entry.get("object_key"):
+        return entry["object_key"]
     hay = " ".join(str(entry.get(k) or "") for k in ("sky_object", "literal_meaning"))
     mod = entry.get("modern_star") or {}
     hay += " " + " ".join(str(mod.get(k) or "") for k in ("common_name", "bayer", "constellation"))

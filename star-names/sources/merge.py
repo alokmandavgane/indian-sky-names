@@ -45,6 +45,7 @@ SOURCES = {
     "xiuyao": "Chinese Buddhist witnesses",
     "epics": "Mahābhārata & Rāmāyaṇa",
     "kavya": "Classical kāvya",
+    "survey2026_sanskrit": "Survey of December 2026",
 }
 
 # (source_key, name_iast) -> canonical entry id.  Entries sharing an id merge
@@ -127,7 +128,7 @@ CANON = {
 # older four are mapped through CANON above.
 DB_ID_SOURCES = {"vedic_expansion", "puranas", "lexicons_buddhist", "later_siddhantas", "sarvasiddhantaraja", "yantrakiranavali",
                  "utpala", "panini", "vatesvara_samanta", "kerala", "xiuyao",
-                 "epics", "kavya"}
+                 "epics", "kavya", "survey2026_sanskrit"}
 
 NAKSHATRAS = [
     "ashvini", "bharani", "krittika", "rohini", "mrigashirsha", "ardra",
@@ -141,7 +142,8 @@ INDIVIDUAL = ["agastya", "mrigavyadha", "lubdhaka", "agni", "brahmahridaya",
               "prajapati", "apamvatsa", "apas", "dhruva",
               # further names for the same few bright stars, plus one unidentified
               "kumbhasambhava", "maitravaruni", "muni", "mrigahartri",
-              "lopamudravallabha", "auttanapadi", "shula", "kumbhayoni", "yama-samanta"]
+              "lopamudravallabha", "auttanapadi", "shula", "kumbhayoni", "yama-samanta",
+              "dhruva-mukhatara", "dhruva-pucchatara", "pratishravana", "pratikrittika", "jivanti", "dhara-star"]
 # The astrolabe-era catalogues (Yantrakiraṇāvalī 1423, Sarvasiddhāntarāja 1639):
 # stars the nakṣatra tradition never listed, entering through the Persian-Ptolemaic frame.
 LATE_CATALOGUE = ["nadyantaka", "matsyodara", "aptapani", "manusha-shirsha", "skanda",
@@ -152,9 +154,9 @@ LATE_CATALOGUE = ["nadyantaka", "matsyodara", "aptapani", "manusha-shirsha", "sk
 LATE_ASTERISM = ["trivikrama"]
 
 SAPTARSHI = ["saptarshi", "marichi", "vasishtha", "angiras", "atri",
-             "pulastya", "pulaha", "kratu", "arundhati"]
+             "pulastya", "pulaha", "kratu", "arundhati", "northern-sages-gautama"]
 # Asterisms of the Vedic star-lore proper (the Orion tableau, the Bears)
-VEDIC_EXTRA = ["rksha", "krittika-seven", "mriga", "ishus-trikanda", "vichritau"]
+VEDIC_EXTRA = ["rksha", "krittika-seven", "mriga", "ishus-trikanda", "vichritau", "kalakanja", "divya-shvan"]
 
 # Alternative, archaic and deity-epithet names for the 28 nakshatras. These are
 # real attested names, kept separate from the nakshatra they denote so the reader
@@ -176,24 +178,39 @@ NAKSHATRA_ALIAS = [
     "aditya-punarvasu", "aditidaivatya", "devamatri", "vishnubha",
     "govinda-shravana", "brahma-nakshatra", "nairrita", "jiva-pushya",
     "vitta-dhanishtha",
+    # Brāhmaṇa forms, and further deity-names from the purāṇas, Varāhamihira and the Karaṇapaddhati
+    "shrona", "apabharani", "aindragna-vishakha", "brahma-abhijit", "pitrya-magha", "aryamna-uttara-phalguni",
+    "savitra-hasta", "bhaujanga-ashlesha", "prabhanjana-svati", "jaladeva-purva-ashadha",
+    "vaishvadeva-uttara-ashadha", "apya-purva-ashadha", "dasra-ashvini", "antaka-bharani", "shurpa-vishakha",
+    "jalabha-purva-ashadha", "shruti-shravana", "shatatara", "dvidaivatya-vishakha",
 ]
 
 # The generic vocabulary of "star" itself
-STAR_WORD = ["nakshatra-generic", "bha", "tara", "taraka", "udu", "dhishnya", "str"]
-SKY_FIGURE = ["shishumara", "sakvara", "trishanku"]
+STAR_WORD = ["nakshatra-generic", "bha", "tara", "taraka", "udu", "dhishnya", "str", "upanakshatra"]
+SKY_FIGURE = ["shishumara", "sakvara", "trishanku", "dhruvamatsya", "taramriga", "nakshatriya-prajapati",
+              "vishnu-trini-padani", "matrimandala"]
 SHISHUMARA_POS = ["dhata-vidhata", "indra-mahendra", "kashyapa", "marichi-tail",
                   "uttanapada", "yajna-group", "yama-shishumara",
-                  "prajapati-circumpolar", "suniti"]
+                  "prajapati-circumpolar", "suniti", "abhaya-dhruva"]
 STAR_ROAD = ["nagavithi", "gajavithi", "airavati", "arshabhi", "govithi",
              "jaradgava", "ajavithi", "mrigavithi", "vaishvanari",
-             "margas", "pitryana-devayana", "suravithi", "shukra-shanmandala"]
+             "margas", "pitryana-devayana", "suravithi", "shukra-shanmandala", "rajavithi"]
 MILKY_WAY = ["akashaganga", "chayapatha", "tripathaga",
              "mandakini", "viyadganga", "svarnadi", "suradirghika",
-             "vyomaganga", "nabhonadi"]
-SKY_REGION = ["vishnupada", "medhi", "pravaha", "tarapatha"]
+             "vyomaganga", "nabhonadi",
+             "akashasarit", "mahapatha-milky-way", "devamarga-milky-way"]
+SKY_REGION = ["vishnupada", "medhi", "pravaha", "tarapatha", "brahmadvara"]
 COLLECTIVE = ["yogatara-catalog", "dakshayanyah", "citrashikhandin",
               "ashtavimshati-nakshatrani", "nakshatra-catur-dvarika", "taragraha",
-              "rohini-shakata", "brahmarashi", "nakshatramala", "dakshina-saptarshi"]
+              "rohini-shakata", "brahmarashi", "nakshatramala", "dakshina-saptarshi",
+              "deva-nakshatra", "yama-nakshatra", "nakshatra-purusha", "yavakrita-group", "svastyatreya-group", "haha-huhu"]
+# The ketus: comets, and classes of comets, that the omen texts name one by one. Not stars.
+COMET = ["kirana-ketu", "brahmadanda", "kanaka-ketu", "vikaca-ketu", "taskara-ketu", "kaunkuma-ketu",
+         "tamasakilaka", "vishvarupa-ketu", "aruna-ketu", "ganaka-ketu", "kanka-ketu", "kabandha-ketu",
+         "vasaketu", "asthiketu", "shastraketu", "kapalaketu", "raudra-ketu", "calaketu", "shvetaketu",
+         "ka-ketu", "rashmiketu", "dhruvaketu", "kumuda-ketu", "maniketu", "jalaketu", "bhavaketu",
+         "padmaketu", "avarta-ketu", "samvarta-ketu", "dirghaketu", "dhumaketu", "adhikaca-ketu",
+         "karmuka-ketu", "atisantanaka-ketu"]
 
 CATEGORY = {}
 for i in NAKSHATRAS: CATEGORY[i] = "nakshatra"
@@ -210,8 +227,40 @@ for i in STAR_ROAD: CATEGORY[i] = "star-road"
 for i in MILKY_WAY: CATEGORY[i] = "milky-way"
 for i in SKY_REGION: CATEGORY[i] = "sky-region"
 for i in COLLECTIVE: CATEGORY[i] = "collective"
+for i in COMET: CATEGORY[i] = "comet"
 
 SEE_ALSO = {
+    "northern-sages-gautama": ["saptarshi", "dakshina-saptarshi"],
+    "dhruvamatsya": ["dhruva", "shishumara", "dhruva-mukhatara", "dhruva-pucchatara"],
+    "dhruva-mukhatara": ["dhruvamatsya", "dhruva"],
+    "dhruva-pucchatara": ["dhruvamatsya"],
+    "abhaya-dhruva": ["dhruva", "shishumara"],
+    "taramriga": ["mriga", "mrigashirsha", "mrigavyadha"],
+    "deva-nakshatra": ["yama-nakshatra"],
+    "yama-nakshatra": ["deva-nakshatra"],
+    "shrona": ["shravana", "shruti-shravana"],
+    "apabharani": ["bharani", "antaka-bharani"],
+    "antaka-bharani": ["bharani", "yamya-bharani"],
+    "dasra-ashvini": ["ashvini", "ashvinidaivata"],
+    "prabhanjana-svati": ["svati", "pavana-svati"],
+    "savitra-hasta": ["hasta"],
+    "pitrya-magha": ["magha"],
+    "aryamna-uttara-phalguni": ["uttara-phalguni"],
+    "bhaujanga-ashlesha": ["ashlesha", "sarpa"],
+    "brahma-abhijit": ["abhijit", "brahma-nakshatra"],
+    "aindragna-vishakha": ["vishakha", "dvidaivatya-vishakha", "shurpa-vishakha"],
+    "dvidaivatya-vishakha": ["vishakha", "aindragna-vishakha"],
+    "shurpa-vishakha": ["vishakha"],
+    "jaladeva-purva-ashadha": ["purva-ashadha", "apya-purva-ashadha", "jalabha-purva-ashadha"],
+    "apya-purva-ashadha": ["purva-ashadha", "jaladeva-purva-ashadha"],
+    "jalabha-purva-ashadha": ["purva-ashadha", "jaladeva-purva-ashadha"],
+    "vaishvadeva-uttara-ashadha": ["uttara-ashadha"],
+    "shruti-shravana": ["shravana", "shrona"],
+    "shatatara": ["shatabhishaj"],
+    "akashasarit": ["akashaganga", "nabhonadi"],
+    "mahapatha-milky-way": ["akashaganga", "devamarga-milky-way"],
+    "devamarga-milky-way": ["akashaganga", "mahapatha-milky-way"],
+    "rajavithi": ["margas"],
     "bahula": ["krittika", "anala-krittika", "kattika-karttika", "krittika-seven"],
     "kattika-karttika": ["krittika", "bahula"],
     "anala-krittika": ["krittika", "agni", "bahula"],
@@ -386,7 +435,7 @@ def main():
     block = (NAKSHATRAS + NAKSHATRA_ALIAS + INDIVIDUAL + LATE_CATALOGUE + LATE_ASTERISM
              + SAPTARSHI + VEDIC_EXTRA
              + SKY_FIGURE + SHISHUMARA_POS + STAR_ROAD + MILKY_WAY + SKY_REGION
-             + STAR_WORD + COLLECTIVE)
+             + STAR_WORD + COLLECTIVE + COMET)
     ordered = [stars[i] for i in block if i in stars]
     missing = set(stars) - set(block)
     assert not missing, f"ids not placed in any category block: {sorted(missing)}"
@@ -394,7 +443,7 @@ def main():
 
     db = {
         "title": "Sanskrit star names: an annotated source database",
-        "generated": "2026-08-02",
+        "generated": "2026-12-24",
         "method": "Compiled from primary e-texts — Sanskrit Wikisource and GRETIL for Sanskrit, CBETA for the Chinese Buddhist canon — and, where no keyed e-text exists (Utpala, Vaṭeśvara, Sāmanta, every Kerala work), from archive.org page facsimiles read directly, the Devanagari OCR of those scans being unusable. Devanagari is copied verbatim from the cited source; no verse was reconstructed from memory, and a verse that could not be fetched is recorded as absent rather than supplied. Public-domain translations (Burgess 1860, Iyer 1884, Keith 1914/1920, Eggeling 1882, Oldenberg 1886, Whitney 1905, Wilson 1840, Colebrooke 1805/1808, Ganguli 1883-96, Dutt 1892-94, Cowell, Vasu 1891, Wilkinson & Sastri 1861, Tawney 1880) are quoted verbatim with a URL; copyrighted work (Bhat 1981, Arkasomayaji, Dumont 1954, Kuppanna Sastry, Shukla, K.V. Sarma, Pingree, Ramasubramanian, Goldman) is paraphrased and cited, never quoted. Where no published translation exists the rendering is labelled as the compiler's own. Negative findings — texts searched that yielded no star name — are recorded per source rather than omitted. See FORMAT.md for the schema and the full editorial rules.",
         "unit": "One entry per attested Sanskrit name (synonyms cross-linked via see_also), grouped: 28 nakshatra junction stars (yogatārā), individually named stars, the Saptarṣi and Arundhatī, Vedic asterisms of the Orion tableau and archaic names, and Bhāskara's collective catalog.",
         "aryabhatiya_finding": data["siddhanta_shiromani"]["aryabhatiya_finding"],
@@ -483,12 +532,16 @@ def write_markdown(db):
          "vīthīs of three nakshatras — 27 in all. On the chart each road is drawn as a dashed line through its "
          "own nakshatras. Matsya 124 is the only full source and it contradicts itself twice, which the entries record."),
         ("milky-way", "The Milky Way",
-         "Three Purāṇic names for the galactic band. On the chart they are attached to the galactic equator, "
+         "Names for the galactic band. On the chart they are attached to the galactic equator, "
          "computed from the J2000 galactic pole."),
         ("sky-region", "Sky-regions and mechanisms",
          "Named zones and the machinery of rotation — not stars, and not plottable as points."),
         ("collective", "Collective catalogs",
          "Star-catalog passages that treat the yogatārās as a set."),
+        ("comet", "Comets (ketu)",
+         "Comets, and classes of comets, that the omen texts name one by one, nearly all from Varāhamihira's chapter "
+         "on them. A ketu is not a star and none of these has been matched to a recorded comet; they are here because "
+         "they are names given to things seen in the sky."),
     ]
 
     # summary table

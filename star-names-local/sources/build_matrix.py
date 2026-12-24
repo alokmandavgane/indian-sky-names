@@ -16,15 +16,24 @@ FAMILY = {
                    "Konkani", "Gujarati", "Bengali", "Assamese", "Odia", "Sinhala",
                    "Lambadi (Banjara)", "Bhili", "Mavchi", "Vasavi (Vasave Bhil)",
                    "Pauri Bareli (Pawra)", "Kukna (Kokna)", "Nepali", "Kumaoni", "Divehi (Mahl)",
-                   "Pardhi"],
+                   "Pardhi", "Western Punjabi", "Kutchi", "Gujarati or Kutchi", "Jatki (Kachhi)", "Haryanvi", "Bhojpuri",
+                   "Magahi", "Maithili", "Kului", "Sambalpuri", "Rohingya", "Vedda",
+                   "Shina", "Khowar", "Kalasha", "Gawar-Bati", "Phalura"],
+    "Iranian": ["Pashto", "Balochi", "Wakhi", "Yidgha"],
+    "Nuristani": ["Kati", "Ashkun", "Waigali"],
     "Dravidian": ["Tamil", "Telugu", "Kannada", "Malayalam", "Tulu", "Kodava",
-                  "Gondi", "Kolami", "Kurukh", "Toda", "Cholanaikkan", "Kui"],
-    "Munda": ["Santali", "Mundari", "Ho", "Korku", "Sora"],
+                  "Gondi", "Kolami", "Kurukh", "Toda", "Cholanaikkan", "Kui", "Kuvi", "Brahui"],
+    "Munda": ["Santali", "Mundari", "Ho", "Korku", "Sora", "Kharia", "Birhor"],
     "Austroasiatic": ["Khasi", "Nicobarese", "Central Nicobarese (Camorta)",
-                      "Chaura (Chowra)", "Teressa"],
+                      "Chaura (Chowra)", "Teressa", "Car Nicobarese"],
     "Tibeto-Burman": ["Mizo (Lushai)", "Mara (Lakher)", "Meitei (Manipuri)",
                       "Newar (Nepal Bhasa)", "Garo", "Angami Naga", "Sema (Sumi) Naga",
-                      "Rengma Naga", "Ao Naga", "Tibetan"],
+                      "Rengma Naga", "Ao Naga", "Tibetan", "Ladakhi", "Sherpa", "Dzongkha", "Kinnauri",
+                      "Lepcha", "Limbu", "Bantawa", "Dumi", "Thulung", "Hayu", "Chepang", "Magar", "Gurung",
+                      "Tamang", "Thakali", "Bodo", "Dimasa", "Kokborok (Tripuri)", "Karbi (Mikir)", "Adi",
+                      "Mising", "Nyishi", "Galo", "Tagin", "Hill Miri", "Idu Mishmi", "Singpho", "Lotha Naga",
+                      "Maring Naga", "Thadou", "Rangkhol", "Marma", "Kumi"],
+    "Tai": ["Khamti"],
     "Andamanese": ["Andamanese"],
 }
 # Least-borrowed wins the cell; a language that has both a loan and its own word
@@ -35,7 +44,7 @@ REG_LABEL = {
     "tribal": "a distinct Adivasi tradition",
     "folk": "rural or colloquial usage",
     "vernacular": "formed in the language itself",
-    "borrowed": "the prestige tradition's name, adapted — here always Sanskrit's",
+    "borrowed": "a prestige tradition's name, adapted — mostly Sanskrit's, some Arabic, Persian or Tibetan",
 }
 
 

@@ -73,16 +73,18 @@ reason is recorded — `mulabarhana` is *"the Scorpion's tail as a whole"*, and 
 source here draws that boundary. Inventing one is the single thing this database
 has never done.
 
-**48 figures, clusters and roads carry members; 295 distinct HIP numbers are
+**48 figures, clusters and roads carry members; 291 distinct HIP numbers are
 referenced in all.** Every designation token resolved; none were left dangling.
 
 ## What is deliberately not here
 
-Of 65 vernacular objects, 25 have no identity record, and of 168 Sanskrit ids, 46
-do not. That is correct, not a gap. They are the planets, the sun and moon, comets,
-meteors, eclipses, the rainbow, the many names for the Milky Way — and the generic
-words for *star*, *asterism*, *constellation* and *zodiac*. None of them is a
-star, and the position tables do not place them either.
+Of 120 vernacular objects, 78 have no identity record, and of 268 Sanskrit ids, 106
+do not. Most of these are not stars: the planets, the sun and moon, comets, meteors,
+eclipses, the rainbow, the many names for the Milky Way, and the generic words for
+*star*, *asterism*, *constellation* and *zodiac*. The rest are of two kinds. Whole
+modern constellations, many with translated names, are left out because their
+outlines are the IAU's, not a South Asian source's. And some Sanskrit stars and
+groups are named in a text that does not say which star is meant; those stay unplaced.
 
 ## What this found
 
@@ -116,7 +118,7 @@ Two things it deliberately does not do:
   that is usually a footnote would mint a dozen near-empty cultures and bury the
   real ones. Community stays an annotation on the name, where the source put it.
 
-58 cultures, no slug collisions. Three carry no single ISO 639-3 code, and are
+121 cultures, no slug collisions. Five carry no single ISO 639-3 code, and are
 recorded that way rather than resolved — inventing one would be a claim no source
 made:
 
@@ -125,6 +127,8 @@ made:
 | `nicobarese` | a cover term; Central Nicobarese, Chaura and Teressa are also here as languages in their own right |
 | `andamanese` | a cover term for two distinct languages (`abj`, `akj`) that no source separates |
 | `cholanaikkan` | no code in the sources |
+| `gujarati-or-kutchi` | one pilots’ star card whose language the source does not settle |
+| `jatki` | the source's own name for the speech of Kachhi; no code in it |
 
 ## Running it
 

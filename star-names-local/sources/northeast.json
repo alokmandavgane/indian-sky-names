@@ -309,7 +309,7 @@
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "certain",
-      "notes": "Lorrain's dictionary is public domain (he died in 1944) and is quoted verbatim from DSAL's page view. Compare Mundari siṭan ipil 'the ploughman' and Korku Doba 1 'the first bullock' for the same star in tribal.json and tribal_fieldwork.json — three unrelated languages, three unrelated readings."
+      "notes": "Lorrain's dictionary is public domain (he died in 1944) and is quoted verbatim from DSAL's page view. Compare Mundari sītan ipil 'the ploughman' and Korku Doba 1 'the first bullock' for the same star in tribal.json and tribal_fieldwork.json — three unrelated languages, three unrelated readings."
     },
     {
       "sky_object": "part of Orion",
@@ -1256,7 +1256,7 @@
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "certain",
-      "notes": "THE CATTLE-ROAD MILKY WAY, and the sharpest version of it in the database. Elsewhere it is the road cattle are driven along — Mundari gaiko hora, Kurukh gāy-chour, Santali hat dahar. Garo keeps the animal but drops the road: what is in the sky is not the path but the hoofprints, left by one particular buffalo on one particular day. Playfair prints a raised dot for the Garo glottal stop; the two archive.org scans render it as ° and as \", and it is written here as ·. The two scans were read against each other and agree on every name in the list except this one, noted where it occurs."
+      "notes": "THE CATTLE-ROAD MILKY WAY, and the sharpest version of it in the database. Elsewhere it is the road cattle are driven along — Mundari gaiko hora, Kurukh gāy-chour, Santali haṭ ḍahar. Garo keeps the animal but drops the road: what is in the sky is not the path but the hoofprints, left by one particular buffalo on one particular day. Playfair prints a raised dot for the Garo glottal stop; the two archive.org scans render it as ° and as \", and it is written here as ·. The two scans were read against each other and agree on every name in the list except this one, noted where it occurs."
     },
     {
       "sky_object": "Venus as morning star",
@@ -1806,7 +1806,7 @@
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "certain",
-      "notes": "ORION AS THE CLOCK OF THE AGRICULTURAL YEAR, stated three times in the book. This is the same use the Mundas make of it in ordinary speech — araṛ ipilko hāṛeṇnate, 'about two hours after Orion had crossed the meridian' — and it is the strongest evidence in the database for why Orion is the most densely named object in it. Hutton's spelling of the name varies between pages and both forms are given."
+      "notes": "ORION AS THE CLOCK OF THE AGRICULTURAL YEAR, stated three times in the book. This is the same use the Mundas make of it in ordinary speech — arâṛâ ipilko hāṛeṇnate, 'about two hours after Orion had crossed the meridian' — and it is the strongest evidence in the database for why Orion is the most densely named object in it. Hutton's spelling of the name varies between pages and both forms are given."
     },
     {
       "sky_object": "star (generic)",
@@ -2168,15 +2168,15 @@
       "iso639_3": "njo",
       "region": "the Ao country, Naga Hills (now Nagaland)",
       "name_native": null,
-      "name_roman": "petinu (C); peli (M)",
+      "name_roman": "petinu (C); peti (M)",
       "literal_meaning": null,
       "register": "tribal",
       "usage_note": null,
       "citation": "J.P. Mills, The Ao Nagas (London: Macmillan, 1926), p. 302",
       "source_type": "ethnographic monograph",
       "source_date": "1926",
-      "source_url": "https://archive.org/details/in.ernet.dli.2015.143112",
-      "quote": "Stars (petinu C., peli M.) are too small and remote to interest the Ao much, and none of the constellations seem to have names.",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.143112/page/n323",
+      "quote": "Stars (petinu C., peti M.) are too small and remote to interest the Ao much, and none of the constellations seem to have names.",
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "certain",
@@ -2190,19 +2190,19 @@
       "iso639_3": "njo",
       "region": "the Ao country, Naga Hills (now Nagaland)",
       "name_native": null,
-      "name_roman": "Atu nü isüt (C); Atümi isüt (M)",
+      "name_roman": "Atu nü tsuk (C); Atu mi tsük (M)",
       "literal_meaning": "'Atu taro-roasting'",
       "register": "tribal",
       "usage_note": "A man called Atu used to get up and cook taro for his breakfast when this star rose.",
       "citation": "J.P. Mills, The Ao Nagas (London: Macmillan, 1926), p. 302",
       "source_type": "ethnographic monograph",
       "source_date": "1926",
-      "source_url": "https://archive.org/details/in.ernet.dli.2015.143112",
-      "quote": "Venus, when a morning star, is called Atu nü isüt (C) or Atümi isüt (M) (\"Atu taro-roasting\") because, the story goes, a man called Atu used to get up and cook taro for his breakfast when this star rose.",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.143112/page/n323",
+      "quote": "Venus, when a morning star, is called Atu nü tsuk (C) or Atu mi tsük (M) (\"Atu taro-roasting\") because, the story goes, a man called Atu used to get up and cook taro for his breakfast when this star rose.",
       "quote_lang": "en",
       "source_access": "public-domain",
-      "confidence": "likely",
-      "notes": "The final consonant of isüt is set in a form the scan does not resolve cleanly and is given as printed in the Chungli column; hence `likely` rather than `certain`. THE MORNING STAR AS A BREAKFAST BELL is the same class of name as Garo Pringpang, which wakes the cocks, and Mundari aṅgo ipil. Where a people names only three or four things in the sky, one of them is nearly always the star that says when to get up. Mills letters the two Ao dialects (C) Chungli and (M) Mongsen."
+      "confidence": "certain",
+      "notes": "THE MORNING STAR AS A BREAKFAST BELL is the same class of name as Garo Pringpang, which wakes the cocks, and Mundari aŋo̭ ipil. Where a people names only three or four things in the sky, one of them is nearly always the star that says when to get up. Mills letters the two Ao dialects (C) Chungli and (M) Mongsen."
     },
     {
       "sky_object": "an unidentified star, the soul of a hero",
@@ -2212,19 +2212,19 @@
       "iso639_3": "njo",
       "region": "the Ao country, Naga Hills (now Nagaland)",
       "name_native": null,
-      "name_roman": "Longja pehnu (C); Longcha peli (M)",
+      "name_roman": "Lungja petinu (C); Longcha peti (M)",
       "literal_meaning": null,
       "register": "tribal",
-      "usage_note": "Seen close beside the lunar disc, and said to be the soul of a mythical hero called Chungpichanglangba, who according to the Aos became a star after his death.",
+      "usage_note": "Seen close beside the lunar disc, and said to be the soul of a mythical hero, Champichanglangba, who according to the Aos became a star after his death.",
       "citation": "J.P. Mills, The Ao Nagas (London: Macmillan, 1926), p. 302",
       "source_type": "ethnographic monograph",
       "source_date": "1926",
-      "source_url": "https://archive.org/details/in.ernet.dli.2015.143112",
-      "quote": "A star close to the moon is called Longja pehnu (C) or Longcha peli (M) and is said to be the soul of a mythical hero called Chungpichanglangba.",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.143112/page/n323",
+      "quote": "A star close to the moon is called Lungja petinu (C) or Longcha peti (M) and is said to be the soul of a mythical hero",
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "unidentified",
-      "notes": "'Close to the moon' is a description of a conjunction, not of a position, so no star can be assigned and none is. Mills cross-refers to his own pages on the magician Chungpichanglangba. Mills letters the two Ao dialects (C) Chungli and (M) Mongsen."
+      "notes": "'Close to the moon' is a description of a conjunction, not of a position, so no star can be assigned and none is. petinu / peti is the word for 'star' on the same page. The hero's name is badly printed here (Chang-pichanglangba, with a broken vowel); Mills spells him Champichanglangba on p. 326 and refers to p. 327. Mills letters the two Ao dialects (C) Chungli and (M) Mongsen."
     },
     {
       "sky_object": "the Milky Way",
@@ -2234,19 +2234,19 @@
       "iso639_3": "njo",
       "region": "the Ao country, Naga Hills (now Nagaland)",
       "name_native": null,
-      "name_roman": "chunglam mesü sitangba (C); tsungtam mezü tithangba (M)",
+      "name_roman": "chungkam mezü sitangba (C); tsungkam mezü tithangba (M)",
       "literal_meaning": "'cold-weather rains-divider'",
       "register": "tribal",
       "usage_note": "As it moves from north to south across the sky the earth comes under the cold half of the firmament, and as it moves back comes under the warm half again.",
       "citation": "J.P. Mills, The Ao Nagas (London: Macmillan, 1926), p. 302",
       "source_type": "ethnographic monograph",
       "source_date": "1926",
-      "source_url": "https://archive.org/details/in.ernet.dli.2015.143112",
-      "quote": "The Milky Way is called chunglam mesü sitangba (C) or tsungtam mezü tithangba (M), meaning \" Cold-weather rains-divider,\"",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.143112/page/n323",
+      "quote": "The Milky Way is called chungkam mezü sitangba (C) or tsungkam mezü tithangba (M), meaning \"Cold-weather rains-divider,\" because as it moves from north to south across the sky the earth comes under the cold half of the firmament, and as it moves back comes under the warm half again",
       "quote_lang": "en",
       "source_access": "public-domain",
       "confidence": "certain",
-      "notes": "THE MILKY WAY AS A SEASONAL BOUNDARY, which Parry independently records for the Lakhers as Sonatachhiarari, 'rains and dry weather boundary', and for the Lusheis as Thlasik Kong, 'the cold weather road'. Parry's footnote adds the Miri of the Brahmaputra valley, the Abors and the Chang Nagas to the same list. Four unrelated languages read the same band of light as the line between the wet half of the year and the dry — an observationally exact reading, since the Milky Way's orientation does track the season. Mills letters the two Ao dialects (C) Chungli and (M) Mongsen."
+      "notes": "THE MILKY WAY AS A SEASONAL BOUNDARY, which Parry independently records for the Lakhers as Sonatachhiarari, 'rains and dry weather boundary', and for the Lusheis as Thlasik Kong, 'the cold weather road'. Parry's footnote adds the Miri of the Brahmaputra valley, the Abors and the Chang Nagas to the same list. Four unrelated languages read the same band of light as the line between the wet half of the year and the dry — an observationally exact reading, since the Milky Way's orientation does track the season. Mills letters the two Ao dialects (C) Chungli and (M) Mongsen. The k of chungkam and tsungkam is broken in the scan read; it has the same shape as the k of tsuk and ongnak on that page."
     },
     {
       "sky_object": "Venus as evening star",

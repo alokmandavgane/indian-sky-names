@@ -23,7 +23,7 @@ The obvious design is a polyline per culture: a list of star pairs to draw. Read
 the material first is what stopped that.
 
 **The sources almost never assign stars to parts.** They say *"the seven stars are a
-cot"*, not *"Dubhe and Merak are the head-posts"*. Of 975 names, 136 describe a
+cot"*, not *"Dubhe and Merak are the head-posts"*. Of the first 975 names, 136 describe a
 shape at all, and only ~31 name both a part of a figure and an identifiable star.
 Authoring polylines from the rest would have meant inventing the vertex assignments
 — which is precisely the thing this research has never done.
