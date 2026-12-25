@@ -6,7 +6,7 @@ What speakers of the different Indian languages call a star, an asterism or a co
 
 > **This file is generated — do not edit it.** The originals are the research files in [`sources/`](sources/). See [`FORMAT.md`](FORMAT.md) for the schema and the editorial rules.
 
-**2185 names** across **228 languages** for **121 sky objects**. 760 link to an entry in the separate Sanskrit database at [`../star-names/`](../star-names/); the rest have no Sanskrit counterpart, which is the interesting part.
+**2185 names** across **227 languages** for **121 sky objects**. 760 link to an entry in the separate Sanskrit database at [`../star-names/`](../star-names/); the rest have no Sanskrit counterpart, which is the interesting part.
 
 **Register.** Every name is tagged by register. That is the point of the database rather than a detail: most Indian languages inherited the 27 Sanskrit nakshatra names and adapted them phonologically, and a table of those adaptations would be large and nearly uninformative. The tags separate that borrowed layer from names the languages made themselves. **vernacular** — formed in the language itself, not a loan from the prestige tradition; **folk** — rural or colloquial usage, from a dictionary's own usage note or from ethnography; **tribal** — from a distinct Adivasi tradition; **borrowed** — a prestige tradition's name in this language's script and phonology — Sanskrit's in most entries, Arabic, Persian or Tibetan in the others. A `borrowed` name also carries `borrowed_from`, naming the tradition it came from. Most say `sanskrit`; the others say `arabic`, `persian` or `tibetan`. The field exists so that the register need not, because the question *did this language form this name or take it* is the same question everywhere, and only the answer's source changes.
 
@@ -41,9 +41,9 @@ Of 2185 names, **1764 are not borrowed** — 673 vernacular, 414 folk, 677 triba
 | Bhili | 25 | Vedda | 2 |
 | Tibetan | 23 | Ahom | 1 |
 | Lepcha | 22 | Bahing | 1 |
-| Kutchi | 21 | Balti | 1 |
-| Chhattisgarhi | 21 | Braj | 1 |
-| Urdu | 20 | Burushaski | 1 |
+| Urdu | 21 | Balti | 1 |
+| Kutchi | 21 | Braj | 1 |
+| Chhattisgarhi | 21 | Burushaski | 1 |
 | Kuvi | 20 | Chambeali | 1 |
 | Kurukh | 19 | Chittagonian | 1 |
 | Balochi | 19 | Dakhini | 1 |
@@ -119,19 +119,19 @@ Of 2185 names, **1764 are not borrowed** — 673 vernacular, 414 folk, 677 triba
 | Padari | 3 | Hazaragi | 1 |
 | Pangwali | 3 | Ashkun | 1 |
 | Karbi (Mikir) | 3 | Gawar-Bati | 1 |
-| Kurumba (Nilgiri, group not stated) | 3 | Phalura | 1 |
+| Kurumba (Nilgiri) | 3 | Phalura | 1 |
 | Malto | 3 | Waigali | 1 |
 | Kumaoni | 3 | Hill Miri | 1 |
 | Sambalpuri | 3 | Idu Mishmi | 1 |
 | Shina | 3 | Thadou | 1 |
 | Yidgha | 3 | Haryanvi | 1 |
 | Galo | 3 | Dzongkha | 1 |
-| Kodava | 3 | Hindustani | 1 |
-| Bagheli | 2 | Pahari (not further named) | 1 |
-| Bantawa | 2 | Churahi | 1 |
-| Chamling | 2 | Kului | 1 |
-| Chintang | 2 | Dumi | 1 |
-| Dungmali | 2 | Vasavi (Vasave Bhil) | 1 |
+| Kodava | 3 | Pahari (not further named) | 1 |
+| Bagheli | 2 | Churahi | 1 |
+| Bantawa | 2 | Kului | 1 |
+| Chamling | 2 | Dumi | 1 |
+| Chintang | 2 | Vasavi (Vasave Bhil) | 1 |
+| Dungmali | 2 |  |  |
 
 ## Sky objects, most widely named first
 
@@ -263,7 +263,7 @@ Of 2185 names, **1764 are not borrowed** — 673 vernacular, 414 folk, 677 triba
 
 **Modern:**   
 **Sanskrit database:** `tara` — Tārā (star (generic)) ([entry](../star-names/star-names.json))  
-**Named in 167 languages:** Ahom, Aimol, Anal, Andamanese, Angami Naga, Ao Naga, Awadhi, Badaga, Bagheli, Bahing, Balti, Bantawa, Bawm (Banjogi), Bengali, Bhadarwahi, Birhor, Bodo, Braj, Bundeli, Burushaski, Car Nicobarese, Chakma, Chambeali, Chamling, Chang Naga, Chaura (Chowra), Chepang, Chintang, Chiru, Chittagonian, Cholanaikkan, Dakhini, Deori, Dhimal, Digaro Mishmi, Dimasa, Divehi (Mahl), Dogri, Dungmali, Gadaba, Gaddi, Garhwali, Garo, Ghisadi, Gojri, Gurung, Hayu, Hindi, Hindko, Ho, Hruso (Aka), Indus Kohistani, Irula, Ishkashimi (Zebaki), Jaunsari, Juang, Kagate, Kaikadi, Kalami (Gawri), Kanashi, Kangri, Kannada, Kannauji, Karbi (Mikir), Kashmiri, Khaling, Khamti, Khandeshi, Kharia, Khasi, Khezha Naga, Kinnauri, Koireng (Kolhreng), Kokborok (Tripuri), Kom, Konkani, Konyak Naga, Kota, Kui, Kulung, Kumaoni, Kumi, Kurukh, Kurumba (Nilgiri, group not stated), Lamkang, Lepcha, Liangmai (Kwoireng) Naga, Lohorung, Lotha Naga, Magar, Maithili, Malayalam, Malto, Malvi, Mandeali, Mao Naga, Maram Naga, Marma, Meitei (Manipuri), Mewati, Miju Mishmi, Mising, Mizo (Lushai), Mru, Munji, Nachiring, Nepali, Newar (Nepal Bhasa), Nicobarese, Nimadi, Nocte Naga, Nyishi, Odia, Ormuri, Padari, Pangkhua, Pangwali, Pardhi, Pashai, eastern, Pashto, Pattani (Manchati), Phom Naga, Pothwari, Prasun (Wasi-wari), Purik, Purum, Rajasthani, Rangkhol, Ranglong (Langrong), Rengma Naga, Rohingya, Rongmei (Kabui) Naga, Sadri (Nagpuria), Sampang, Sema (Sumi) Naga, Sherpa, Shughni, Sikkimese Bhutia (Denjongke), Sindhi, Sinhala, Sirmauri, Sora, Spiti Bhoti, Sunwar, Sylheti, Tamang, Tamil, Tangkhul Naga, Telugu, Thakali, Thami (Thangmi), Thangal (Khoirao) Naga, Tibetan, Tiwa (Lalung), Toda, Torwali, Toto, Tulu, Urdu, Waling, Wambule (Chaurasia), Wancho Naga, War (Khasi group), Yakkha, Yerukula (Korava), Yimkhiung (Yimchungru) Naga, Zeme Naga
+**Named in 167 languages:** Ahom, Aimol, Anal, Andamanese, Angami Naga, Ao Naga, Awadhi, Badaga, Bagheli, Bahing, Balti, Bantawa, Bawm (Banjogi), Bengali, Bhadarwahi, Birhor, Bodo, Braj, Bundeli, Burushaski, Car Nicobarese, Chakma, Chambeali, Chamling, Chang Naga, Chaura (Chowra), Chepang, Chintang, Chiru, Chittagonian, Cholanaikkan, Dakhini, Deori, Dhimal, Digaro Mishmi, Dimasa, Divehi (Mahl), Dogri, Dungmali, Gadaba, Gaddi, Garhwali, Garo, Ghisadi, Gojri, Gurung, Hayu, Hindi, Hindko, Ho, Hruso (Aka), Indus Kohistani, Irula, Ishkashimi (Zebaki), Jaunsari, Juang, Kagate, Kaikadi, Kalami (Gawri), Kanashi, Kangri, Kannada, Kannauji, Karbi (Mikir), Kashmiri, Khaling, Khamti, Khandeshi, Kharia, Khasi, Khezha Naga, Kinnauri, Koireng (Kolhreng), Kokborok (Tripuri), Kom, Konkani, Konyak Naga, Kota, Kui, Kulung, Kumaoni, Kumi, Kurukh, Kurumba (Nilgiri), Lamkang, Lepcha, Liangmai (Kwoireng) Naga, Lohorung, Lotha Naga, Magar, Maithili, Malayalam, Malto, Malvi, Mandeali, Mao Naga, Maram Naga, Marma, Meitei (Manipuri), Mewati, Miju Mishmi, Mising, Mizo (Lushai), Mru, Munji, Nachiring, Nepali, Newar (Nepal Bhasa), Nicobarese, Nimadi, Nocte Naga, Nyishi, Odia, Ormuri, Padari, Pangkhua, Pangwali, Pardhi, Pashai, eastern, Pashto, Pattani (Manchati), Phom Naga, Pothwari, Prasun (Wasi-wari), Purik, Purum, Rajasthani, Rangkhol, Ranglong (Langrong), Rengma Naga, Rohingya, Rongmei (Kabui) Naga, Sadri (Nagpuria), Sampang, Sema (Sumi) Naga, Sherpa, Shughni, Sikkimese Bhutia (Denjongke), Sindhi, Sinhala, Sirmauri, Sora, Spiti Bhoti, Sunwar, Sylheti, Tamang, Tamil, Tangkhul Naga, Telugu, Thakali, Thami (Thangmi), Thangal (Khoirao) Naga, Tibetan, Tiwa (Lalung), Toda, Torwali, Toto, Tulu, Urdu, Waling, Wambule (Chaurasia), Wancho Naga, War (Khasi group), Yakkha, Yerukula (Korava), Yimkhiung (Yimchungru) Naga, Zeme Naga
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -418,7 +418,7 @@ Of 2185 names, **1764 are not borrowed** — 673 vernacular, 414 folk, 677 triba
 | Kumi | — | *Asi* | — | tribal |
 | Kurukh | — | *binkō* | — | tribal |
 | Kurukh | — | *bīnkō* | star | tribal |
-| Kurumba (Nilgiri, group not stated) | — | *mīnu* | — | tribal |
+| Kurumba (Nilgiri) | — | *mīnu* | — | tribal |
 | Lamkang | — | *būr-si* | — | tribal |
 | Liangmai (Kwoireng) Naga | — | *chā-g‘ān* | — | tribal |
 | Lotha Naga | — | *shāntīwō* | star | tribal |
@@ -1602,7 +1602,7 @@ Word for "Star" in the comparative vocabulary.
 > bīnkō S. star.
 > <br>— Grignard, An Oraon-English Dictionary (1924), s.v. bīnkō, p. 85 ([source](https://archive.org/download/in.ernet.dli.2015.211105/2015.211105.Tome-Ii_djvu.txt))
 
-**mīnu** — Kurumba (Nilgiri, group not stated) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+**mīnu** — Kurumba (Nilgiri) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
 
 > Star … mīnu
 > <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
@@ -4562,7 +4562,7 @@ The same phrase means a path on the shady side of a mountain or in the valley.
 
 **Modern:** Sun  
 **Sanskrit database:** `surya` — None ([entry](../star-names/star-names.json))  
-**Named in 52 languages:** Adi, Andamanese, Awadhi, Badaga, Bhadarwahi, Bhili, Bhojpuri, Central Nicobarese (Camorta), Chakma, Chaura (Chowra), Cholanaikkan, Divehi (Mahl), Dogri, Dungmali, Gaddi, Galo, Garhwali, Garo, Gojri, Gondi, Hill Miri, Hindko, Idu Mishmi, Irula, Jaunsari, Kaikadi, Kharia, Kokborok (Tripuri), Korku, Kota, Kumi, Kurumba (Nilgiri, group not stated), Lambadi (Banjara), Magahi, Malayalam, Malto, Marma, Mising, Padari, Pangwali, Pardhi, Rengma Naga, Rohingya, Santali, Sema (Sumi) Naga, Singpho, Sora, Sylheti, Tagin, Telugu, Toda, Yerukula (Korava)
+**Named in 52 languages:** Adi, Andamanese, Awadhi, Badaga, Bhadarwahi, Bhili, Bhojpuri, Central Nicobarese (Camorta), Chakma, Chaura (Chowra), Cholanaikkan, Divehi (Mahl), Dogri, Dungmali, Gaddi, Galo, Garhwali, Garo, Gojri, Gondi, Hill Miri, Hindko, Idu Mishmi, Irula, Jaunsari, Kaikadi, Kharia, Kokborok (Tripuri), Korku, Kota, Kumi, Kurumba (Nilgiri), Lambadi (Banjara), Magahi, Malayalam, Malto, Marma, Mising, Padari, Pangwali, Pardhi, Rengma Naga, Rohingya, Santali, Sema (Sumi) Naga, Singpho, Sora, Sylheti, Tagin, Telugu, Toda, Yerukula (Korava)
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -4613,7 +4613,7 @@ The same phrase means a path on the shady side of a mountain or in the valley.
 | Kota | — | *potte* | — | tribal |
 | Kota | — | *potte* | — | tribal |
 | Kumi | — | *Ka-ní* | — | tribal |
-| Kurumba (Nilgiri, group not stated) | — | *hottu* | — | tribal |
+| Kurumba (Nilgiri) | — | *hottu* | — | tribal |
 | Lambadi (Banjara) | — | *Dan / Dado* | — | tribal |
 | Malto | — | *bēruθ* | — | tribal |
 | Marma | — | *Ni* | — | tribal |
@@ -4996,7 +4996,7 @@ Word for "Sun" in the comparative vocabulary.
 > Sun. Ka-ní.
 > <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
 
-**hottu** — Kurumba (Nilgiri, group not stated) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+**hottu** — Kurumba (Nilgiri) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
 
 > Sun … hottu
 > <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
@@ -5135,7 +5135,7 @@ Maniku glosses it 'sun, daystar' and gives the archaic form އިރަ ira at its 
 
 **Modern:** Moon  
 **Sanskrit database:** `chandra` — None ([entry](../star-names/star-names.json))  
-**Named in 50 languages:** Adi, Andamanese, Awadhi, Badaga, Bhadarwahi, Bhili, Bhojpuri, Bundeli, Central Nicobarese (Camorta), Chakma, Chaura (Chowra), Cholanaikkan, Divehi (Mahl), Dogri, Galo, Garhwali, Garo, Gojri, Gondi, Hindko, Irula, Jaunsari, Kaikadi, Kannada, Kannauji, Kharia, Kinnauri, Kokborok (Tripuri), Korku, Kota, Kumi, Kurumba (Nilgiri, group not stated), Lambadi (Banjara), Malto, Marathi, Marma, Mising, Nicobarese, Padari, Pangwali, Pardhi, Rohingya, Sema (Sumi) Naga, Singpho, Sinhala, Sirmauri, Sylheti, Tagin, Telugu, Toda
+**Named in 50 languages:** Adi, Andamanese, Awadhi, Badaga, Bhadarwahi, Bhili, Bhojpuri, Bundeli, Central Nicobarese (Camorta), Chakma, Chaura (Chowra), Cholanaikkan, Divehi (Mahl), Dogri, Galo, Garhwali, Garo, Gojri, Gondi, Hindko, Irula, Jaunsari, Kaikadi, Kannada, Kannauji, Kharia, Kinnauri, Kokborok (Tripuri), Korku, Kota, Kumi, Kurumba (Nilgiri), Lambadi (Banjara), Malto, Marathi, Marma, Mising, Nicobarese, Padari, Pangwali, Pardhi, Rohingya, Sema (Sumi) Naga, Singpho, Sinhala, Sirmauri, Sylheti, Tagin, Telugu, Toda
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -5190,7 +5190,7 @@ Maniku glosses it 'sun, daystar' and gives the archaic form އިރަ ira at its 
 | Kota | — | *tiggale* | — | tribal |
 | Kota | — | *tiggulē* | — | tribal |
 | Kumi | — | *H'lá* | — | tribal |
-| Kurumba (Nilgiri, group not stated) | — | *tingḷa* | — | tribal |
+| Kurumba (Nilgiri) | — | *tingḷa* | — | tribal |
 | Lambadi (Banjara) | — | *tala; khala* | 'broken'; 'complete' — the two states of the ring | tribal |
 | Lambadi (Banjara) | — | *yadi* | 'the old lady' — she sits under a banyan tree in the face of the Moon, spinning cotton yarn | tribal |
 | Malto | — | *bilpuθ* | — | tribal |
@@ -5608,7 +5608,7 @@ Word for "Moon" in the comparative vocabulary.
 > Moon. H'lá.
 > <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
 
-**tingḷa** — Kurumba (Nilgiri, group not stated) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+**tingḷa** — Kurumba (Nilgiri) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
 
 > Moon … chandra, tingḷa
 > <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
@@ -13397,7 +13397,7 @@ Appears soon after sunset before the other stars.
 ## The rainbow
 
 **Modern:** the rainbow  
-**Named in 35 languages:** Balochi, Bengali, Bhili, Brahui, Chepang, Churahi, Dimasa, Divehi (Mahl), Gondi, Gujarati, Gurung, Hindi, Hindustani, Khamti, Kinnauri, Kolami, Konkani, Kukna (Kokna), Kului, Lambadi (Banjara), Lepcha, Mara (Lakher), Meitei (Manipuri), Nyishi, Odia, Pahari (not further named), Pashto, Punjabi, Rohingya, Sema (Sumi) Naga, Shina, Sylheti, Telugu, Tibetan, Toda
+**Named in 35 languages:** Balochi, Bengali, Bhili, Brahui, Chepang, Churahi, Dimasa, Divehi (Mahl), Gondi, Gujarati, Gurung, Hindi, Khamti, Kinnauri, Kolami, Konkani, Kukna (Kokna), Kului, Lambadi (Banjara), Lepcha, Mara (Lakher), Meitei (Manipuri), Nyishi, Odia, Pahari (not further named), Pashto, Punjabi, Rohingya, Sema (Sumi) Naga, Shina, Sylheti, Telugu, Tibetan, Toda, Urdu
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -13407,7 +13407,6 @@ Appears soon after sunset before the other stars.
 | Divehi (Mahl) | — | *igirisá, or wáredúni* | — | vernacular |
 | Gurung | — | *xyaagõ* | — | vernacular |
 | Hindi | — | *Dhanus* | bow | vernacular |
-| Hindustani | — | *(figure recorded, name not)* | the bow of Father Adam (Baba Adam) | vernacular |
 | Kinnauri | — | *brāmĕts* | — | vernacular |
 | Konkani | — | *ḍoṁḍû bâla* | — | vernacular |
 | Lepcha | — | *tŭṅ-kuṅ* | — | vernacular |
@@ -13422,6 +13421,7 @@ Appears soon after sunset before the other stars.
 | Rohingya | — | *dónú* | — | vernacular |
 | Shina | — | *biẓon* | bow in the clear sky (CDIAL etymology) | vernacular |
 | Telugu | హరివిల్లు | *harivillu* | Hari's bow | vernacular |
+| Urdu | — | *(figure recorded, name not)* | the bow of Father Adam (Baba Adam) | vernacular |
 | Bengali | কাঁড় | *kā̃ṛ* | — | folk |
 | Bengali | আরা | *ārā* | — | folk |
 | Bengali | আরাখেচা | *ārākhecā* | rainbow + to draw out | folk |
@@ -13489,13 +13489,6 @@ Word for the rainbow, glossed against Nepali indrenī.
 > <br>— W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25 ([source](https://archive.org/details/popularreligionf01croouoft))
 
 <sub>Crooke explains the name as the bow of Rama Chandra. The word itself means only “bow”; it is Sanskrit, long at home in Hindi. The language label is ours.</sub>
-
-**(figure recorded, name not)** — Hindustani (northern India) · *vernacular* · confidence: certain
-
-> by Muhammadans the bow of Bâbâ Âdam or father Adam
-> <br>— W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25 ([source](https://archive.org/details/popularreligionf01croouoft))
-
-<sub>Only the English meaning is printed. The language label is ours.</sub>
 
 **brāmĕts** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
 
@@ -13600,6 +13593,13 @@ Rainbow; variant arillu.
 > <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. హరివిల్లు, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
 <sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**(figure recorded, name not)** — Urdu (northern India) · *vernacular* · confidence: certain
+
+> by Muhammadans the bow of Bâbâ Âdam or father Adam
+> <br>— W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25 ([source](https://archive.org/details/popularreligionf01croouoft))
+
+<sub>Only the English meaning is printed. Crooke says that Muslims of the north use it, not in what language; the language label is ours.</sub>
 
 **কাঁড় · kā̃ṛ** — Bengali (Bengal) · *folk* · confidence: likely
 

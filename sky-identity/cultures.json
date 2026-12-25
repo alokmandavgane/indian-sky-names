@@ -1137,23 +1137,6 @@
    ],
    "source": "star-names-local"
   },
-  "hindustani": {
-   "slug": "hindustani",
-   "name": "Hindustani",
-   "iso639_3": "urd",
-   "entries": 1,
-   "objects": 1,
-   "registers": {
-    "vernacular": 1
-   },
-   "regions": [
-    "northern India"
-   ],
-   "source": "star-names-local",
-   "communities": [
-    "Muslims of northern India"
-   ]
-  },
   "ho": {
    "slug": "ho",
    "name": "Ho",
@@ -1847,7 +1830,7 @@
   },
   "kurumba": {
    "slug": "kurumba",
-   "name": "Kurumba (Nilgiri, group not stated)",
+   "name": "Kurumba (Nilgiri)",
    "iso639_3": null,
    "entries": 3,
    "objects": 3,
@@ -3662,10 +3645,10 @@
    "slug": "urdu",
    "name": "Urdu",
    "iso639_3": "urd",
-   "entries": 20,
-   "objects": 12,
+   "entries": 21,
+   "objects": 13,
    "registers": {
-    "vernacular": 18,
+    "vernacular": 19,
     "folk": 2
    },
    "regions": [
@@ -3675,9 +3658,13 @@
     "Urdu, from Persian",
     "Urdu, from Persian/Arabic",
     "marked dakh. (Deccani) by Shakespear on Harris's authority; unmarked in Platts and Fallon",
-    "marked dakh. (Deccani) by Shakespear; unmarked in Platts and Fallon, so also northern"
+    "marked dakh. (Deccani) by Shakespear; unmarked in Platts and Fallon, so also northern",
+    "northern India"
    ],
-   "source": "star-names-local"
+   "source": "star-names-local",
+   "communities": [
+    "Muslims of northern India"
+   ]
   },
   "vasavi": {
    "slug": "vasavi",

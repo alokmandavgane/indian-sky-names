@@ -6,13 +6,12 @@
   "Churahi",
   "Galo",
   "Hindi",
-  "Hindustani",
   "Irula",
   "Kharia",
   "Khasi",
   "Konkani",
   "Kota",
-  "Kurumba (Nilgiri, group not stated)",
+  "Kurumba (Nilgiri)",
   "Kuvi",
   "Marathi",
   "Mizo (Lushai)",
@@ -23,7 +22,8 @@
   "Sora",
   "Sylheti",
   "Tamil",
-  "Toda"
+  "Toda",
+  "Urdu"
  ],
  "entries": [
   {
@@ -344,35 +344,6 @@
    "source_access": "public-domain",
    "confidence": "certain",
    "notes": "Crooke explains the name as the bow of Rama Chandra. The word itself means only “bow”; it is Sanskrit, long at home in Hindi. The language label is ours."
-  },
-  {
-   "sky_object": "rainbow",
-   "object_key": "rainbow",
-   "sanskrit_db_id": null,
-   "modern_star": {
-    "common_name": null,
-    "bayer": null,
-    "constellation": null
-   },
-   "language": "Hindustani",
-   "iso639_3": "urd",
-   "region": "northern India",
-   "community": "Muslims of northern India",
-   "name_native": null,
-   "name_roman": null,
-   "literal_meaning": "the bow of Father Adam (Baba Adam)",
-   "register": "vernacular",
-   "borrowed_from": null,
-   "usage_note": null,
-   "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25",
-   "source_type": "folklore collection",
-   "source_date": "1896",
-   "source_url": "https://archive.org/details/popularreligionf01croouoft",
-   "quote": "by Muhammadans the bow of Bâbâ Âdam or father Adam",
-   "quote_lang": "en",
-   "source_access": "public-domain",
-   "confidence": "certain",
-   "notes": "Only the English meaning is printed. The language label is ours."
   },
   {
    "sky_object": "the Moon",
@@ -808,7 +779,7 @@
     "bayer": null,
     "constellation": null
    },
-   "language": "Kurumba (Nilgiri, group not stated)",
+   "language": "Kurumba (Nilgiri)",
    "iso639_3": null,
    "region": "Nilgiri Hills, Tamil Nadu",
    "community": "Kurumba",
@@ -837,7 +808,7 @@
     "bayer": null,
     "constellation": null
    },
-   "language": "Kurumba (Nilgiri, group not stated)",
+   "language": "Kurumba (Nilgiri)",
    "iso639_3": null,
    "region": "Nilgiri Hills, Tamil Nadu",
    "community": "Kurumba",
@@ -866,7 +837,7 @@
     "bayer": null,
     "constellation": null
    },
-   "language": "Kurumba (Nilgiri, group not stated)",
+   "language": "Kurumba (Nilgiri)",
    "iso639_3": null,
    "region": "Nilgiri Hills, Tamil Nadu",
    "community": "Kurumba",
@@ -2484,6 +2455,35 @@
    "source_access": "public-domain",
    "confidence": "certain",
    "notes": "The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983."
+  },
+  {
+   "sky_object": "rainbow",
+   "object_key": "rainbow",
+   "sanskrit_db_id": null,
+   "modern_star": {
+    "common_name": null,
+    "bayer": null,
+    "constellation": null
+   },
+   "language": "Urdu",
+   "iso639_3": "urd",
+   "region": "northern India",
+   "community": "Muslims of northern India",
+   "name_native": null,
+   "name_roman": null,
+   "literal_meaning": "the bow of Father Adam (Baba Adam)",
+   "register": "vernacular",
+   "borrowed_from": null,
+   "usage_note": null,
+   "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25",
+   "source_type": "folklore collection",
+   "source_date": "1896",
+   "source_url": "https://archive.org/details/popularreligionf01croouoft",
+   "quote": "by Muhammadans the bow of Bâbâ Âdam or father Adam",
+   "quote_lang": "en",
+   "source_access": "public-domain",
+   "confidence": "certain",
+   "notes": "Only the English meaning is printed. Crooke says that Muslims of the north use it, not in what language; the language label is ours."
   }
  ],
  "summary_findings": "Names from four kinds of book not used before. The Maharashtra Shabdakosh (1932-38) records what Marathi farmers call the rains under each lunar mansion: an old man and a young prince, the beaters, the blind ones, the rats and the cats. The village survey monographs of the 1961 Census add Kuvi and Kannada names collected in single villages. Breeks's word lists of 1873 give the Nilgiri languages side by side, and Hutton's article of 1925 gives names from Assam and the Naga Hills. A few more come from Thurston, Crooke, Marshall and Bhaduri. NEGATIVE FINDINGS. In the parts of the Shabdakosh searched, no folk name was found for the rainbow, or for a constellation outside the lunar mansions, beyond the textbook names already held. The Census monographs seldom name a star at all: most give only the rules for an eclipse and the pole star shown to a bride.",
