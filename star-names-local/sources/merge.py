@@ -22,7 +22,9 @@ FILES = ["hindi_urdu_punjabi", "northwest", "marathi_gujarati", "bengali_assames
          # The survey of December 2026, by region. Every entry was checked against its source by a
          # second reader, on the page image wherever the source is a scan.
          "survey2026_south", "survey2026_coast", "survey2026_west", "survey2026_northwest", "survey2026_north",
-         "survey2026_himalaya", "survey2026_northeast", "survey2026_central", "survey2026_east"]
+         "survey2026_himalaya", "survey2026_northeast", "survey2026_central", "survey2026_east",
+         # The second round, by kind of source, read twice in the same way.
+         "survey2026_vocabulary", "survey2026_villages", "survey2026_central_asia"]
 
 REGISTER_ORDER = ["vernacular", "folk", "tribal", "borrowed"]
 REGISTER_BLURB = {
@@ -130,7 +132,7 @@ def main():
 
     db = {
         "title": "Star names in the languages of India",
-        "generated": "2026-12-24",
+        "generated": "2026-12-25",
         "method": (
             "Compiled from public-domain lexicography and ethnography, chiefly the Digital Dictionaries of "
             "South Asia (dsal.uchicago.edu) and archive.org: Platts 1884, Fallon 1879 and Shakespear 1834 for "
@@ -150,11 +152,13 @@ def main():
             "verbatim from a source that was actually fetched, with the page cited and the URL recorded; where "
             "a source printed only a romanization, no script is supplied and nothing was back-transliterated. "
             "Work still in copyright — the six field surveys, Turner 1931, Jorgensen, Malla, Manandhar, "
-            "Maniku 2000, Sharma 2006, Baloch, Grignard, Samsad 2000, Candrakanta 1962 and Lalas 2013 — is "
+            "Maniku 2000, Sharma 2006, Baloch, Grignard, Samsad 2000, Candrakanta 1962, Lalas 2013, the Maharashtra Shabdakosh 1932-38 and the village monographs of the 1961 Census — is "
             "paraphrased and cited, never quoted, and every entry now says which it is in `source_access`. Wikipedia was not used as a source. "
             "A third layer, the files named survey2026_*, was added in December 2026: printed trade glossaries of Telugu and Tamil "
             "farmers and fishers, pilots' compasses, frontier gazetteers and grammars, Himalayan and north-eastern vocabularies, and recent "
-            "field papers. A second reader checked each of those entries against its source, on the page image where the source is a scan."
+            "field papers. A second reader checked each of those entries against its source, on the page image where the source is a scan. "
+            "A second round in the same month, read twice in the same way, added the words for star, Sun and Moon in Grierson's Linguistic Survey "
+            "of India, names from village surveys, older books and the Marathi dictionary, and a few from field papers on the Hazara and the Tajiks."
         ),
         "register_note": (
             "Every name is tagged by register. That is the point of the database rather than a detail: most "

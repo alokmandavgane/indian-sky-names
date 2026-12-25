@@ -6,20 +6,64 @@
    "slug": "adi",
    "name": "Adi",
    "iso639_3": "adi",
-   "entries": 4,
-   "objects": 3,
+   "entries": 7,
+   "objects": 6,
    "registers": {
-    "tribal": 4
+    "tribal": 7
    },
    "regions": [
     "Abor Hills, Arunachal Pradesh",
-    "Riga, Siang Frontier Division (Arunachal Pradesh)"
+    "Riga, Siang Frontier Division (Arunachal Pradesh)",
+    "Siang hills, Arunachal Pradesh"
    ],
    "source": "star-names-local",
    "communities": [
     "Adi (Abor)",
-    "Minyong (an Adi people)"
+    "Minyong (an Adi people)",
+    "Pasi, Padam and Minyong Adi (Abor)"
    ]
+  },
+  "ahom": {
+   "slug": "ahom",
+   "name": "Ahom",
+   "iso639_3": "aho",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "upper Assam"
+   ],
+   "source": "star-names-local"
+  },
+  "aimol": {
+   "slug": "aimol",
+   "name": "Aimol",
+   "iso639_3": "aim",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Manipur"
+   ],
+   "source": "star-names-local"
+  },
+  "anal": {
+   "slug": "anal",
+   "name": "Anal",
+   "iso639_3": "anm",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Chandel, Manipur"
+   ],
+   "source": "star-names-local"
   },
   "andamanese": {
    "slug": "andamanese",
@@ -108,6 +152,66 @@
    ],
    "source": "star-names-local"
   },
+  "awadhi": {
+   "slug": "awadhi",
+   "name": "Awadhi",
+   "iso639_3": "awa",
+   "entries": 5,
+   "objects": 3,
+   "registers": {
+    "vernacular": 5
+   },
+   "regions": [
+    "Awadh, Uttar Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "badaga": {
+   "slug": "badaga",
+   "name": "Badaga",
+   "iso639_3": "bfq",
+   "entries": 8,
+   "objects": 4,
+   "registers": {
+    "vernacular": 8
+   },
+   "regions": [
+    "Nilgiri Hills, Tamil Nadu"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Badaga",
+    "Udaya section of the Badaga"
+   ]
+  },
+  "bagheli": {
+   "slug": "bagheli",
+   "name": "Bagheli",
+   "iso639_3": "bfy",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Baghelkhand, Madhya Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "bahing": {
+   "slug": "bahing",
+   "name": "Bahing",
+   "iso639_3": "bhj",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Okhaldhunga, eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
   "balochi": {
    "slug": "balochi",
    "name": "Balochi",
@@ -123,6 +227,20 @@
     "Baluchistan",
     "Makran, Baluchistan",
     "Sulaiman hills and Derajat (northern Balochi)"
+   ],
+   "source": "star-names-local"
+  },
+  "balti": {
+   "slug": "balti",
+   "name": "Balti",
+   "iso639_3": "bft",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Baltistan"
    ],
    "source": "star-names-local"
   },
@@ -142,6 +260,20 @@
    "communities": [
     "Bantawa"
    ]
+  },
+  "bawm": {
+   "slug": "bawm",
+   "name": "Bawm (Banjogi)",
+   "iso639_3": "bgr",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Chittagong Hill Tracts, Bangladesh"
+   ],
+   "source": "star-names-local"
   },
   "bengali": {
    "slug": "bengali",
@@ -166,16 +298,31 @@
    ],
    "source": "star-names-local"
   },
+  "bhadarwahi": {
+   "slug": "bhadarwahi",
+   "name": "Bhadarwahi",
+   "iso639_3": "bhd",
+   "entries": 4,
+   "objects": 3,
+   "registers": {
+    "vernacular": 4
+   },
+   "regions": [
+    "Bhadarwah, Jammu"
+   ],
+   "source": "star-names-local"
+  },
   "bhili": {
    "slug": "bhili",
    "name": "Bhili",
    "iso639_3": "bhb",
-   "entries": 23,
-   "objects": 16,
+   "entries": 25,
+   "objects": 17,
    "registers": {
-    "tribal": 23
+    "tribal": 25
    },
    "regions": [
+    "Bhil country of western India",
     "Bhil village 2, north-western Maharashtra",
     "Bhil villages 2 and 4, and Pawra villages 5 and 6, north-western Maharashtra",
     "Bhil villages 9 and 11, Mavchi Bhil 7 and 12, Kokna 10, north-western Maharashtra",
@@ -203,14 +350,16 @@
    "slug": "bhojpuri",
    "name": "Bhojpuri",
    "iso639_3": "bho",
-   "entries": 2,
-   "objects": 2,
+   "entries": 4,
+   "objects": 4,
    "registers": {
+    "vernacular": 2,
     "folk": 2
    },
    "regions": [
     "Bhojpuri region",
-    "Bhojpuri region (UP-Bihar)"
+    "Bhojpuri region (UP-Bihar)",
+    "northern Bhojpuri country, Bihar and Uttar Pradesh"
    ],
    "source": "star-names-local"
   },
@@ -268,6 +417,48 @@
    ],
    "source": "star-names-local"
   },
+  "braj": {
+   "slug": "braj",
+   "name": "Braj",
+   "iso639_3": "bra",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Mathura and Agra, Uttar Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "bundeli": {
+   "slug": "bundeli",
+   "name": "Bundeli",
+   "iso639_3": "bns",
+   "entries": 4,
+   "objects": 2,
+   "registers": {
+    "vernacular": 4
+   },
+   "regions": [
+    "Bundelkhand"
+   ],
+   "source": "star-names-local"
+  },
+  "burushaski": {
+   "slug": "burushaski",
+   "name": "Burushaski",
+   "iso639_3": "bsk",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Hunza, Nagar and Yasin, Gilgit-Baltistan"
+   ],
+   "source": "star-names-local"
+  },
   "car-nicobarese": {
    "slug": "car-nicobarese",
    "name": "Car Nicobarese",
@@ -297,6 +488,62 @@
    },
    "regions": [
     "Camorta, Nancowry group, Central Nicobars"
+   ],
+   "source": "star-names-local"
+  },
+  "chakma": {
+   "slug": "chakma",
+   "name": "Chakma",
+   "iso639_3": "ccp",
+   "entries": 4,
+   "objects": 3,
+   "registers": {
+    "tribal": 4
+   },
+   "regions": [
+    "Chittagong Hill Tracts, Bangladesh"
+   ],
+   "source": "star-names-local"
+  },
+  "chambeali": {
+   "slug": "chambeali",
+   "name": "Chambeali",
+   "iso639_3": "cdh",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Chamba, Himachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "chamling": {
+   "slug": "chamling",
+   "name": "Chamling",
+   "iso639_3": "rab",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Khotang and Udayapur, eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
+  "chang-naga": {
+   "slug": "chang-naga",
+   "name": "Chang Naga",
+   "iso639_3": "nbc",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Tuensang, Nagaland"
    ],
    "source": "star-names-local"
   },
@@ -353,6 +600,48 @@
     "Dhuri (rice-parchers)"
    ]
   },
+  "chintang": {
+   "slug": "chintang",
+   "name": "Chintang",
+   "iso639_3": "ctn",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Dhankuta, eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
+  "chiru": {
+   "slug": "chiru",
+   "name": "Chiru",
+   "iso639_3": "cdf",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Manipur"
+   ],
+   "source": "star-names-local"
+  },
+  "chittagonian": {
+   "slug": "chittagonian",
+   "name": "Chittagonian",
+   "iso639_3": "ctg",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Chittagong, Bangladesh"
+   ],
+   "source": "star-names-local"
+  },
   "cholanaikkan": {
    "slug": "cholanaikkan",
    "name": "Cholanaikkan",
@@ -364,6 +653,79 @@
    },
    "regions": [
     "the reserved forests of Nilambur, Malappuram district, Kerala"
+   ],
+   "source": "star-names-local"
+  },
+  "churahi": {
+   "slug": "churahi",
+   "name": "Churahi",
+   "iso639_3": "cdj",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "folk": 1
+   },
+   "regions": [
+    "Devi Kothi, Chaurah, Chamba district, Himachal Pradesh"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "villagers of Devi Kothi"
+   ]
+  },
+  "dakhini": {
+   "slug": "dakhini",
+   "name": "Dakhini",
+   "iso639_3": "dcc",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Deccan"
+   ],
+   "source": "star-names-local"
+  },
+  "deori": {
+   "slug": "deori",
+   "name": "Deori",
+   "iso639_3": "der",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "upper Assam"
+   ],
+   "source": "star-names-local"
+  },
+  "dhimal": {
+   "slug": "dhimal",
+   "name": "Dhimal",
+   "iso639_3": "dhi",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "eastern Tarai, Nepal and north Bengal"
+   ],
+   "source": "star-names-local"
+  },
+  "digaro-mishmi": {
+   "slug": "digaro-mishmi",
+   "name": "Digaro Mishmi",
+   "iso639_3": "mhu",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Lohit, Arunachal Pradesh"
    ],
    "source": "star-names-local"
   },
@@ -405,6 +767,20 @@
     "Maldivians"
    ]
   },
+  "dogri": {
+   "slug": "dogri",
+   "name": "Dogri",
+   "iso639_3": "dgo",
+   "entries": 3,
+   "objects": 3,
+   "registers": {
+    "vernacular": 3
+   },
+   "regions": [
+    "Jammu"
+   ],
+   "source": "star-names-local"
+  },
   "dumi": {
    "slug": "dumi",
    "name": "Dumi",
@@ -422,6 +798,20 @@
     "Dumi"
    ]
   },
+  "dungmali": {
+   "slug": "dungmali",
+   "name": "Dungmali",
+   "iso639_3": "raa",
+   "entries": 2,
+   "objects": 2,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Bhojpur, eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
   "dzongkha": {
    "slug": "dzongkha",
    "name": "Dzongkha",
@@ -436,22 +826,66 @@
    ],
    "source": "star-names-local"
   },
+  "gadaba": {
+   "slug": "gadaba",
+   "name": "Gadaba",
+   "iso639_3": "gbj",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Koraput, Odisha, and Bastar, Chhattisgarh"
+   ],
+   "source": "star-names-local"
+  },
+  "gaddi": {
+   "slug": "gaddi",
+   "name": "Gaddi",
+   "iso639_3": "gbk",
+   "entries": 3,
+   "objects": 2,
+   "registers": {
+    "vernacular": 3
+   },
+   "regions": [
+    "Bharmaur, Himachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
   "galo": {
    "slug": "galo",
    "name": "Galo",
    "iso639_3": "adl",
-   "entries": 2,
-   "objects": 2,
+   "entries": 3,
+   "objects": 3,
    "registers": {
-    "tribal": 2
+    "tribal": 3
    },
    "regions": [
-    "Don, Subansiri Frontier Division (Arunachal Pradesh)"
+    "Don, Subansiri Frontier Division (Arunachal Pradesh)",
+    "Siang hills, Arunachal Pradesh"
    ],
    "source": "star-names-local",
    "communities": [
-    "Gallong"
+    "Gallong",
+    "Galo (Hutton’s Galong Abor)"
    ]
+  },
+  "garhwali": {
+   "slug": "garhwali",
+   "name": "Garhwali",
+   "iso639_3": "gbm",
+   "entries": 4,
+   "objects": 3,
+   "registers": {
+    "vernacular": 4
+   },
+   "regions": [
+    "Garhwal, Uttarakhand"
+   ],
+   "source": "star-names-local"
   },
   "garo": {
    "slug": "garo",
@@ -478,6 +912,37 @@
    },
    "regions": [
     "Chitral-Kunar"
+   ],
+   "source": "star-names-local"
+  },
+  "ghisadi": {
+   "slug": "ghisadi",
+   "name": "Ghisadi",
+   "iso639_3": null,
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Belgaum, Karnataka; also Poona, Satara and Berar, Maharashtra"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Ghisadi (Tarimuk), wandering blacksmiths"
+   ]
+  },
+  "gojri": {
+   "slug": "gojri",
+   "name": "Gojri",
+   "iso639_3": "gju",
+   "entries": 3,
+   "objects": 3,
+   "registers": {
+    "vernacular": 3
+   },
+   "regions": [
+    "Hazara"
    ],
    "source": "star-names-local"
   },
@@ -584,6 +1049,23 @@
     "Hayu"
    ]
   },
+  "hazaragi": {
+   "slug": "hazaragi",
+   "name": "Hazaragi",
+   "iso639_3": "haz",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "folk": 1
+   },
+   "regions": [
+    "Hazarajat, central Afghanistan"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Hazara"
+   ]
+  },
   "hill-miri": {
    "slug": "hill-miri",
    "name": "Hill Miri",
@@ -605,14 +1087,15 @@
    "slug": "hindi",
    "name": "Hindi",
    "iso639_3": "hin",
-   "entries": 100,
-   "objects": 79,
+   "entries": 102,
+   "objects": 80,
    "registers": {
-    "vernacular": 68,
-    "folk": 25,
+    "vernacular": 69,
+    "folk": 26,
     "borrowed": 7
    },
    "regions": [
+    "Betul district, Madhya Pradesh",
     "Bihar (Bhojpuri- and Magahi-speaking districts); the couplet is ascribed to the peasant weather-prophet Ghāgh",
     "Bihar (Bhojpuri/Magahi); the same forms in Fallon for Hindustani generally",
     "Hindustani generally",
@@ -634,7 +1117,41 @@
    ],
    "source": "star-names-local",
    "communities": [
-    "cultivators — Crooke's 'fairly well-to-do rustic'"
+    "Hindus of northern India",
+    "cultivators — Crooke's 'fairly well-to-do rustic'",
+    "people of Betul district, where Gonds and Korkus abound"
+   ]
+  },
+  "hindko": {
+   "slug": "hindko",
+   "name": "Hindko",
+   "iso639_3": "hno",
+   "entries": 3,
+   "objects": 3,
+   "registers": {
+    "vernacular": 3
+   },
+   "regions": [
+    "Tanawal Hills, western Hazara, Pakistan",
+    "Tanawal hills, Hazara, Pakistan (Tinauli dialect)"
+   ],
+   "source": "star-names-local"
+  },
+  "hindustani": {
+   "slug": "hindustani",
+   "name": "Hindustani",
+   "iso639_3": "urd",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "northern India"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Muslims of northern India"
    ]
   },
   "ho": {
@@ -655,6 +1172,20 @@
     "Ho"
    ]
   },
+  "hruso": {
+   "slug": "hruso",
+   "name": "Hruso (Aka)",
+   "iso639_3": "hru",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "West Kameng, Arunachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
   "idu-mishmi": {
    "slug": "idu-mishmi",
    "name": "Idu Mishmi",
@@ -672,6 +1203,52 @@
     "Idu Mishmi"
    ]
   },
+  "indus-kohistani": {
+   "slug": "indus-kohistani",
+   "name": "Indus Kohistani",
+   "iso639_3": "mvy",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Indus Kohistan"
+   ],
+   "source": "star-names-local"
+  },
+  "irula": {
+   "slug": "irula",
+   "name": "Irula",
+   "iso639_3": "iru",
+   "entries": 7,
+   "objects": 3,
+   "registers": {
+    "tribal": 7
+   },
+   "regions": [
+    "Nilgiri Hills, Tamil Nadu",
+    "Nilgiri slopes, Tamil Nadu"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Irula"
+   ]
+  },
+  "ishkashimi": {
+   "slug": "ishkashimi",
+   "name": "Ishkashimi (Zebaki)",
+   "iso639_3": null,
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Zebak, Badakhshan, Afghanistan"
+   ],
+   "source": "star-names-local"
+  },
   "jatki": {
    "slug": "jatki",
    "name": "Jatki (Kachhi)",
@@ -684,6 +1261,76 @@
    },
    "regions": [
     "Kachhi, Baluchistan"
+   ],
+   "source": "star-names-local"
+  },
+  "jaunsari": {
+   "slug": "jaunsari",
+   "name": "Jaunsari",
+   "iso639_3": "jns",
+   "entries": 5,
+   "objects": 3,
+   "registers": {
+    "vernacular": 5
+   },
+   "regions": [
+    "Jaunsar-Bawar, Uttarakhand"
+   ],
+   "source": "star-names-local"
+  },
+  "juang": {
+   "slug": "juang",
+   "name": "Juang",
+   "iso639_3": "jun",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Keonjhar and Dhenkanal, Odisha"
+   ],
+   "source": "star-names-local"
+  },
+  "kagate": {
+   "slug": "kagate",
+   "name": "Kagate",
+   "iso639_3": "syw",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Ramechhap, Nepal"
+   ],
+   "source": "star-names-local"
+  },
+  "kaikadi": {
+   "slug": "kaikadi",
+   "name": "Kaikadi",
+   "iso639_3": "kep",
+   "entries": 3,
+   "objects": 3,
+   "registers": {
+    "vernacular": 3
+   },
+   "regions": [
+    "Maharashtra"
+   ],
+   "source": "star-names-local"
+  },
+  "kalami": {
+   "slug": "kalami",
+   "name": "Kalami (Gawri)",
+   "iso639_3": "gwc",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Upper Swat and Dir Kohistan"
    ],
    "source": "star-names-local"
   },
@@ -706,6 +1353,34 @@
     "Kalasha"
    ]
   },
+  "kanashi": {
+   "slug": "kanashi",
+   "name": "Kanashi",
+   "iso639_3": "xns",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Malana, Kullu, Himachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "kangri": {
+   "slug": "kangri",
+   "name": "Kangri",
+   "iso639_3": "xnr",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Kangra, Himachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
   "kannada": {
    "slug": "kannada",
    "name": "Kannada",
@@ -722,6 +1397,20 @@
     "Karnataka (Mysore)",
     "Karnataka (Mysore, Canara, Deccan)",
     "Karnataka (epigraphic: Mysuru, Maṇḍya, Tumakūru, Chāmarājanagara districts)"
+   ],
+   "source": "star-names-local"
+  },
+  "kannauji": {
+   "slug": "kannauji",
+   "name": "Kannauji",
+   "iso639_3": "bjj",
+   "entries": 2,
+   "objects": 2,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Kannauj and Farrukhabad, Uttar Pradesh"
    ],
    "source": "star-names-local"
   },
@@ -772,6 +1461,20 @@
    ],
    "source": "star-names-local"
   },
+  "khaling": {
+   "slug": "khaling",
+   "name": "Khaling",
+   "iso639_3": "klr",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Solukhumbu, eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
   "khamti": {
    "slug": "khamti",
    "name": "Khamti",
@@ -789,16 +1492,31 @@
     "Tai Khamti"
    ]
   },
+  "khandeshi": {
+   "slug": "khandeshi",
+   "name": "Khandeshi",
+   "iso639_3": "khn",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Khandesh, Maharashtra"
+   ],
+   "source": "star-names-local"
+  },
   "kharia": {
    "slug": "kharia",
    "name": "Kharia",
    "iso639_3": "khr",
-   "entries": 10,
+   "entries": 11,
    "objects": 9,
    "registers": {
-    "tribal": 10
+    "tribal": 11
    },
    "regions": [
+    "Central Indian hills (Chota Nagpur)",
     "Chota Nagpur and adjoining hills"
    ],
    "source": "star-names-local",
@@ -810,19 +1528,34 @@
    "slug": "khasi",
    "name": "Khasi",
    "iso639_3": "kha",
-   "entries": 6,
-   "objects": 5,
+   "entries": 7,
+   "objects": 6,
    "registers": {
-    "tribal": 6
+    "tribal": 7
    },
    "regions": [
     "Khasi Hills",
+    "Khasi Hills, Meghalaya",
     "Khasi and Jaintia hills, Meghalaya"
    ],
    "source": "star-names-local",
    "communities": [
     "Khasi"
    ]
+  },
+  "khezha-naga": {
+   "slug": "khezha-naga",
+   "name": "Khezha Naga",
+   "iso639_3": "nkh",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Nagaland"
+   ],
+   "source": "star-names-local"
   },
   "khowar": {
    "slug": "khowar",
@@ -870,6 +1603,20 @@
    ],
    "source": "star-names-local"
   },
+  "koireng": {
+   "slug": "koireng",
+   "name": "Koireng (Kolhreng)",
+   "iso639_3": "nkd",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Manipur"
+   ],
+   "source": "star-names-local"
+  },
   "kokborok": {
    "slug": "kokborok",
    "name": "Kokborok (Tripuri)",
@@ -903,19 +1650,48 @@
    ],
    "source": "star-names-local"
   },
+  "kom": {
+   "slug": "kom",
+   "name": "Kom",
+   "iso639_3": "kmm",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Manipur"
+   ],
+   "source": "star-names-local"
+  },
   "konkani": {
    "slug": "konkani",
    "name": "Konkani",
    "iso639_3": "kok",
-   "entries": 12,
-   "objects": 8,
+   "entries": 18,
+   "objects": 9,
    "registers": {
-    "borrowed": 9,
-    "vernacular": 2,
+    "borrowed": 13,
+    "vernacular": 4,
     "folk": 1
    },
    "regions": [
+    "Goa",
     "South Kanara / Mangalore"
+   ],
+   "source": "star-names-local"
+  },
+  "konyak-naga": {
+   "slug": "konyak-naga",
+   "name": "Konyak Naga",
+   "iso639_3": "nbe",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Mon, Nagaland"
    ],
    "source": "star-names-local"
   },
@@ -933,6 +1709,23 @@
     "Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh"
    ],
    "source": "star-names-local"
+  },
+  "kota": {
+   "slug": "kota",
+   "name": "Kota",
+   "iso639_3": "kfe",
+   "entries": 6,
+   "objects": 3,
+   "registers": {
+    "tribal": 6
+   },
+   "regions": [
+    "Nilgiri Hills, Tamil Nadu"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Kota"
+   ]
   },
   "kui": {
    "slug": "kui",
@@ -987,6 +1780,20 @@
    ],
    "source": "star-names-local"
   },
+  "kulung": {
+   "slug": "kulung",
+   "name": "Kulung",
+   "iso639_3": "kle",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Solukhumbu, eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
   "kumaoni": {
    "slug": "kumaoni",
    "name": "Kumaoni",
@@ -1038,6 +1845,23 @@
     "Oraon"
    ]
   },
+  "kurumba": {
+   "slug": "kurumba",
+   "name": "Kurumba (Nilgiri, group not stated)",
+   "iso639_3": null,
+   "entries": 3,
+   "objects": 3,
+   "registers": {
+    "tribal": 3
+   },
+   "regions": [
+    "Nilgiri Hills, Tamil Nadu"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Kurumba"
+   ]
+  },
   "kutchi": {
    "slug": "kutchi",
    "name": "Kutchi",
@@ -1063,18 +1887,20 @@
    "slug": "kuvi",
    "name": "Kuvi",
    "iso639_3": "kxv",
-   "entries": 5,
-   "objects": 4,
+   "entries": 20,
+   "objects": 18,
    "registers": {
-    "borrowed": 4,
-    "tribal": 1
+    "borrowed": 14,
+    "tribal": 6
    },
    "regions": [
+    "Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh",
     "Kond hills, southern Odisha and northern Andhra Pradesh"
    ],
    "source": "star-names-local",
    "communities": [
-    "Kond"
+    "Kond",
+    "Samanthu (Samantha Kondh)"
    ]
   },
   "ladakhi": {
@@ -1112,6 +1938,20 @@
    ],
    "source": "star-names-local"
   },
+  "lamkang": {
+   "slug": "lamkang",
+   "name": "Lamkang",
+   "iso639_3": "lmk",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Chandel, Manipur"
+   ],
+   "source": "star-names-local"
+  },
   "lepcha": {
    "slug": "lepcha",
    "name": "Lepcha",
@@ -1130,6 +1970,20 @@
     "Lepcha"
    ]
   },
+  "liangmai-naga": {
+   "slug": "liangmai-naga",
+   "name": "Liangmai (Kwoireng) Naga",
+   "iso639_3": "njn",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Tamenglong, Manipur"
+   ],
+   "source": "star-names-local"
+  },
   "limbu": {
    "slug": "limbu",
    "name": "Limbu",
@@ -1146,6 +2000,20 @@
    "communities": [
     "Limbu"
    ]
+  },
+  "lohorung": {
+   "slug": "lohorung",
+   "name": "Lohorung",
+   "iso639_3": "lbr",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Sankhuwasabha, eastern Nepal"
+   ],
+   "source": "star-names-local"
   },
   "lotha-naga": {
    "slug": "lotha-naga",
@@ -1168,13 +2036,15 @@
    "slug": "magahi",
    "name": "Magahi",
    "iso639_3": "mag",
-   "entries": 1,
-   "objects": 1,
+   "entries": 2,
+   "objects": 2,
    "registers": {
+    "vernacular": 1,
     "folk": 1
    },
    "regions": [
-    "Magadh, Bihar"
+    "Magadh, Bihar",
+    "south Bihar"
    ],
    "source": "star-names-local"
   },
@@ -1233,6 +2103,62 @@
     "traditional kattumaram fishers"
    ]
   },
+  "malto": {
+   "slug": "malto",
+   "name": "Malto",
+   "iso639_3": "mjt",
+   "entries": 3,
+   "objects": 3,
+   "registers": {
+    "tribal": 3
+   },
+   "regions": [
+    "Rajmahal Hills, Jharkhand"
+   ],
+   "source": "star-names-local"
+  },
+  "malvi": {
+   "slug": "malvi",
+   "name": "Malvi",
+   "iso639_3": "mup",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Malwa, Madhya Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "mandeali": {
+   "slug": "mandeali",
+   "name": "Mandeali",
+   "iso639_3": "mjl",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Mandi, Himachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "mao-naga": {
+   "slug": "mao-naga",
+   "name": "Mao Naga",
+   "iso639_3": "nbi",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Senapati, Manipur"
+   ],
+   "source": "star-names-local"
+  },
   "mara": {
    "slug": "mara",
    "name": "Mara (Lakher)",
@@ -1248,16 +2174,30 @@
    ],
    "source": "star-names-local"
   },
+  "maram-naga": {
+   "slug": "maram-naga",
+   "name": "Maram Naga",
+   "iso639_3": "nma",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Senapati, Manipur"
+   ],
+   "source": "star-names-local"
+  },
   "marathi": {
    "slug": "marathi",
    "name": "Marathi",
    "iso639_3": "mar",
-   "entries": 91,
-   "objects": 41,
+   "entries": 116,
+   "objects": 43,
    "registers": {
+    "vernacular": 47,
     "folk": 35,
-    "borrowed": 28,
-    "vernacular": 28
+    "borrowed": 34
    },
    "regions": [
     "Bombay Presidency",
@@ -1265,16 +2205,20 @@
     "Dharwar district (Deshasth Brahman community, Marathi-speaking)",
     "Kolaba, Konkan",
     "Konkan",
+    "Kudal, Konkan",
     "Maharashtra",
     "Rajapur / southern Konkan",
     "Ratnagiri, Konkan",
-    "Satara district, Deccan"
+    "Satara district, Deccan",
+    "Varhad (Berar)"
    ],
    "source": "star-names-local",
    "communities": [
     "Deshasth Brahman",
     "Konkan and Deccan Hindu families of the higher castes",
-    "Konkan and Deccan Hindu households; Enthoven's informants are not further specified"
+    "Konkan and Deccan Hindu households; Enthoven's informants are not further specified",
+    "Vani traders",
+    "farmers"
    ]
   },
   "maring-naga": {
@@ -1353,6 +2297,34 @@
    ],
    "source": "star-names-local"
   },
+  "mewati": {
+   "slug": "mewati",
+   "name": "Mewati",
+   "iso639_3": "wtm",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Mewat, Rajasthan and Haryana"
+   ],
+   "source": "star-names-local"
+  },
+  "miju-mishmi": {
+   "slug": "miju-mishmi",
+   "name": "Miju Mishmi",
+   "iso639_3": "mxj",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "tribal": 2
+   },
+   "regions": [
+    "Lohit, Arunachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
   "mising": {
    "slug": "mising",
    "name": "Mising",
@@ -1376,13 +2348,14 @@
    "slug": "mizo",
    "name": "Mizo (Lushai)",
    "iso639_3": "lus",
-   "entries": 50,
+   "entries": 51,
    "objects": 27,
    "registers": {
-    "tribal": 50
+    "tribal": 51
    },
    "regions": [
     "Lushai Hills (Mizoram)",
+    "Lushai Hills, Mizoram",
     "Mizoram",
     "the Lushai Hills (now Mizoram)",
     "the Lushai Hills, Assam (now Mizoram)"
@@ -1390,21 +2363,37 @@
    "source": "star-names-local",
    "communities": [
     "Lushai",
+    "Lushai (Mizo)",
     "Mizo"
    ]
+  },
+  "mru": {
+   "slug": "mru",
+   "name": "Mru",
+   "iso639_3": "mro",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "tribal": 2
+   },
+   "regions": [
+    "Chittagong Hill Tracts, Bangladesh"
+   ],
+   "source": "star-names-local"
   },
   "mundari": {
    "slug": "mundari",
    "name": "Mundari",
    "iso639_3": "unr",
-   "entries": 40,
-   "objects": 19,
+   "entries": 41,
+   "objects": 20,
    "registers": {
-    "tribal": 38,
+    "tribal": 39,
     "borrowed": 2
    },
    "regions": [
     "Chota Nagpur",
+    "Chota Nagpur (Jharkhand)",
     "Chota Nagpur plateau, Ranchi district, Jharkhand",
     "Chota Nagpur, Jharkhand"
    ],
@@ -1412,6 +2401,34 @@
    "communities": [
     "Munda"
    ]
+  },
+  "munji": {
+   "slug": "munji",
+   "name": "Munji",
+   "iso639_3": "mnj",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Munjan valley, Badakhshan"
+   ],
+   "source": "star-names-local"
+  },
+  "nachiring": {
+   "slug": "nachiring",
+   "name": "Nachiring",
+   "iso639_3": "ncd",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Khotang, eastern Nepal"
+   ],
+   "source": "star-names-local"
   },
   "nepali": {
    "slug": "nepali",
@@ -1468,6 +2485,34 @@
     "Nicobarese"
    ]
   },
+  "nimadi": {
+   "slug": "nimadi",
+   "name": "Nimadi",
+   "iso639_3": "noe",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Nimar, Madhya Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "nocte-naga": {
+   "slug": "nocte-naga",
+   "name": "Nocte Naga",
+   "iso639_3": "njb",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Tirap, Arunachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
   "nyishi": {
    "slug": "nyishi",
    "name": "Nyishi",
@@ -1504,6 +2549,76 @@
    ],
    "source": "star-names-local"
   },
+  "ormuri": {
+   "slug": "ormuri",
+   "name": "Ormuri",
+   "iso639_3": "oru",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Kaniguram, Waziristan"
+   ],
+   "source": "star-names-local"
+  },
+  "padari": {
+   "slug": "padari",
+   "name": "Padari",
+   "iso639_3": null,
+   "entries": 3,
+   "objects": 3,
+   "registers": {
+    "vernacular": 3
+   },
+   "regions": [
+    "Padar, Kishtwar"
+   ],
+   "source": "star-names-local"
+  },
+  "pahari": {
+   "slug": "pahari",
+   "name": "Pahari (not further named)",
+   "iso639_3": null,
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "“the hills” of northern India"
+   ],
+   "source": "star-names-local"
+  },
+  "pangkhua": {
+   "slug": "pangkhua",
+   "name": "Pangkhua",
+   "iso639_3": "pkh",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "tribal": 2
+   },
+   "regions": [
+    "Chittagong Hill Tracts, Bangladesh"
+   ],
+   "source": "star-names-local"
+  },
+  "pangwali": {
+   "slug": "pangwali",
+   "name": "Pangwali",
+   "iso639_3": "pgg",
+   "entries": 3,
+   "objects": 3,
+   "registers": {
+    "vernacular": 3
+   },
+   "regions": [
+    "Pangi, Himachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
   "pardhi": {
    "slug": "pardhi",
    "name": "Pardhi",
@@ -1521,6 +2636,20 @@
     "Phase Pardhi (hunter-gatherer villages) and Gaon Pardhi (the settled cultivators)"
    ]
   },
+  "pashai-eastern": {
+   "slug": "pashai-eastern",
+   "name": "Pashai, eastern",
+   "iso639_3": null,
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Kunar valley, Afghanistan"
+   ],
+   "source": "star-names-local"
+  },
   "pashto": {
    "slug": "pashto",
    "name": "Pashto",
@@ -1535,6 +2664,20 @@
     "Afghanistan and Pashtun districts",
     "Quetta-Pishin",
     "Waziristan and Bannu"
+   ],
+   "source": "star-names-local"
+  },
+  "pattani": {
+   "slug": "pattani",
+   "name": "Pattani (Manchati)",
+   "iso639_3": "lae",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Lahul, Himachal Pradesh"
    ],
    "source": "star-names-local"
   },
@@ -1571,15 +2714,57 @@
    ],
    "source": "star-names-local"
   },
+  "phom-naga": {
+   "slug": "phom-naga",
+   "name": "Phom Naga",
+   "iso639_3": "nph",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Longleng, Nagaland"
+   ],
+   "source": "star-names-local"
+  },
+  "pothwari": {
+   "slug": "pothwari",
+   "name": "Pothwari",
+   "iso639_3": "phr",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Rawalpindi and the Pothwar plateau"
+   ],
+   "source": "star-names-local"
+  },
+  "prasun": {
+   "slug": "prasun",
+   "name": "Prasun (Wasi-wari)",
+   "iso639_3": "prn",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Parun valley, Nuristan"
+   ],
+   "source": "star-names-local"
+  },
   "punjabi": {
    "slug": "punjabi",
    "name": "Punjabi",
    "iso639_3": "pan",
-   "entries": 16,
-   "objects": 10,
+   "entries": 17,
+   "objects": 11,
    "registers": {
     "folk": 7,
-    "vernacular": 5,
+    "vernacular": 6,
     "borrowed": 4
    },
    "regions": [
@@ -1587,6 +2772,7 @@
     "Jhang District, western Punjab",
     "Multan and Dera Ghazi Khan (Multani/Saraiki); Jhang District",
     "Multan and Dera Ghazi Khan (Multani/Saraiki, western Punjab)",
+    "Panjab",
     "Punjab",
     "Punjab (contributed from Ambala by Chaina Mall)",
     "Punjab (contributed from Kasur by Ghulam Hussain Khan)",
@@ -1597,6 +2783,34 @@
    "communities": [
     "Hindu households of Sialkot district; Rose's informants are not further specified"
    ]
+  },
+  "purik": {
+   "slug": "purik",
+   "name": "Purik",
+   "iso639_3": "prx",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Kargil, Ladakh"
+   ],
+   "source": "star-names-local"
+  },
+  "purum": {
+   "slug": "purum",
+   "name": "Purum",
+   "iso639_3": "pub",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Manipur"
+   ],
+   "source": "star-names-local"
   },
   "rajasthani": {
    "slug": "rajasthani",
@@ -1633,6 +2847,20 @@
     "Rangkhol (Old Kuki)"
    ]
   },
+  "ranglong": {
+   "slug": "ranglong",
+   "name": "Ranglong (Langrong)",
+   "iso639_3": "rnl",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Tripura and Assam"
+   ],
+   "source": "star-names-local"
+  },
   "rengma-naga": {
    "slug": "rengma-naga",
    "name": "Rengma Naga",
@@ -1665,6 +2893,34 @@
    ],
    "source": "star-names-local"
   },
+  "rongmei-naga": {
+   "slug": "rongmei-naga",
+   "name": "Rongmei (Kabui) Naga",
+   "iso639_3": "nbu",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Manipur"
+   ],
+   "source": "star-names-local"
+  },
+  "sadri": {
+   "slug": "sadri",
+   "name": "Sadri (Nagpuria)",
+   "iso639_3": "sck",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Chota Nagpur, Jharkhand"
+   ],
+   "source": "star-names-local"
+  },
   "sambalpuri": {
    "slug": "sambalpuri",
    "name": "Sambalpuri",
@@ -1677,6 +2933,20 @@
    },
    "regions": [
     "Sambalpur"
+   ],
+   "source": "star-names-local"
+  },
+  "sampang": {
+   "slug": "sampang",
+   "name": "Sampang",
+   "iso639_3": "rav",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Khotang, eastern Nepal"
    ],
    "source": "star-names-local"
   },
@@ -1717,15 +2987,19 @@
    "slug": "sema-naga",
    "name": "Sema (Sumi) Naga",
    "iso639_3": "nsm",
-   "entries": 10,
-   "objects": 10,
+   "entries": 11,
+   "objects": 11,
    "registers": {
-    "tribal": 10
+    "tribal": 11
    },
    "regions": [
+    "Naga Hills (Nagaland)",
     "the Sema country, Naga Hills (now Nagaland)"
    ],
-   "source": "star-names-local"
+   "source": "star-names-local",
+   "communities": [
+    "Sema (Sumi)"
+   ]
   },
   "sherpa": {
    "slug": "sherpa",
@@ -1756,6 +3030,34 @@
    "regions": [
     "Gilgit",
     "Shina-speaking area (place not given by Turner)"
+   ],
+   "source": "star-names-local"
+  },
+  "shughni": {
+   "slug": "shughni",
+   "name": "Shughni",
+   "iso639_3": "sgh",
+   "entries": 2,
+   "objects": 1,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Badakhshan, upper Oxus"
+   ],
+   "source": "star-names-local"
+  },
+  "sikkimese-bhutia": {
+   "slug": "sikkimese-bhutia",
+   "name": "Sikkimese Bhutia (Denjongke)",
+   "iso639_3": "sip",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Sikkim"
    ],
    "source": "star-names-local"
   },
@@ -1814,19 +3116,86 @@
     "Sinhalese"
    ]
   },
+  "sirmauri": {
+   "slug": "sirmauri",
+   "name": "Sirmauri",
+   "iso639_3": "srx",
+   "entries": 2,
+   "objects": 2,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Sirmaur, Himachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
   "sora": {
    "slug": "sora",
    "name": "Sora",
    "iso639_3": "srb",
-   "entries": 9,
-   "objects": 8,
+   "entries": 12,
+   "objects": 9,
    "registers": {
-    "tribal": 9
+    "tribal": 12
    },
    "regions": [
+    "Ganjam and Vizagapatam agencies (southern Odisha, northern Andhra Pradesh)",
+    "Kalliti, Parvathipuram, northern Andhra Pradesh",
     "the Sora country of the Ganjam and Koraput hills, Odisha and northern Andhra"
    ],
+   "source": "star-names-local",
+   "communities": [
+    "Savara",
+    "Savara (Saora)"
+   ]
+  },
+  "spiti-bhoti": {
+   "slug": "spiti-bhoti",
+   "name": "Spiti Bhoti",
+   "iso639_3": "spt",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Spiti, Himachal Pradesh"
+   ],
    "source": "star-names-local"
+  },
+  "sunwar": {
+   "slug": "sunwar",
+   "name": "Sunwar",
+   "iso639_3": "suz",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Ramechhap, Nepal"
+   ],
+   "source": "star-names-local"
+  },
+  "sylheti": {
+   "slug": "sylheti",
+   "name": "Sylheti",
+   "iso639_3": "syl",
+   "entries": 5,
+   "objects": 5,
+   "registers": {
+    "vernacular": 3,
+    "folk": 2
+   },
+   "regions": [
+    "Cachar, Assam",
+    "Sylhet district (now Bangladesh)"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "people of Sylhet"
+   ]
   },
   "tagin": {
    "slug": "tagin",
@@ -1843,6 +3212,25 @@
    "source": "star-names-local",
    "communities": [
     "Tagin"
+   ]
+  },
+  "tajik": {
+   "slug": "tajik",
+   "name": "Tajik",
+   "iso639_3": "tgk",
+   "entries": 7,
+   "objects": 4,
+   "registers": {
+    "folk": 7
+   },
+   "regions": [
+    "Khingou valley, Tajikistan",
+    "upper Zeravshan valley, Tajikistan"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Tajiks of the Khingou valley",
+    "Tajiks of the upper Zeravshan"
    ]
   },
   "tamang": {
@@ -1866,11 +3254,11 @@
    "slug": "tamil",
    "name": "Tamil",
    "iso639_3": "tam",
-   "entries": 113,
+   "entries": 114,
    "objects": 26,
    "registers": {
     "folk": 54,
-    "vernacular": 42,
+    "vernacular": 43,
     "borrowed": 17
    },
    "regions": [
@@ -1887,16 +3275,32 @@
     "Tamil Nadu (Potiyil/Podigai hills)",
     "Tamil Nadu (coast)",
     "Tamil Nadu coast",
+    "Tamil country",
     "coastal Tamil Nadu"
    ],
    "source": "star-names-local",
    "communities": [
+    "Agamudaiyan",
     "Paradavar (coastal fishers)",
     "Paravar fishers",
     "Pattanavar fishers",
     "Tamil seamen",
     "marine fishers (33 villages)"
    ]
+  },
+  "tangkhul-naga": {
+   "slug": "tangkhul-naga",
+   "name": "Tangkhul Naga",
+   "iso639_3": "nmf",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Ukhrul, Manipur"
+   ],
+   "source": "star-names-local"
   },
   "telugu": {
    "slug": "telugu",
@@ -2114,6 +3518,34 @@
     "Thakali"
    ]
   },
+  "thami": {
+   "slug": "thami",
+   "name": "Thami (Thangmi)",
+   "iso639_3": "thf",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Dolakha, Nepal, and Darjeeling"
+   ],
+   "source": "star-names-local"
+  },
+  "thangal-naga": {
+   "slug": "thangal-naga",
+   "name": "Thangal (Khoirao) Naga",
+   "iso639_3": "nki",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Senapati, Manipur"
+   ],
+   "source": "star-names-local"
+  },
   "thulung": {
    "slug": "thulung",
    "name": "Thulung",
@@ -2150,18 +3582,64 @@
    ],
    "source": "star-names-local"
   },
+  "tiwa": {
+   "slug": "tiwa",
+   "name": "Tiwa (Lalung)",
+   "iso639_3": "lax",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "central Assam"
+   ],
+   "source": "star-names-local"
+  },
   "toda": {
    "slug": "toda",
    "name": "Toda",
    "iso639_3": "tcx",
-   "entries": 8,
-   "objects": 8,
+   "entries": 13,
+   "objects": 11,
    "registers": {
-    "tribal": 8
+    "tribal": 13
    },
    "regions": [
     "Nilgiri Hills",
+    "Nilgiri Hills, Tamil Nadu",
     "Nilgiri hills, Tamil Nadu"
+   ],
+   "source": "star-names-local",
+   "communities": [
+    "Toda"
+   ]
+  },
+  "torwali": {
+   "slug": "torwali",
+   "name": "Torwali",
+   "iso639_3": "trw",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Swat Kohistan"
+   ],
+   "source": "star-names-local"
+  },
+  "toto": {
+   "slug": "toto",
+   "name": "Toto",
+   "iso639_3": "txo",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Totopara, Alipurduar district (formerly Jalpaiguri), West Bengal"
    ],
    "source": "star-names-local"
   },
@@ -2260,6 +3738,62 @@
    ],
    "source": "star-names-local"
   },
+  "waling": {
+   "slug": "waling",
+   "name": "Waling",
+   "iso639_3": "wly",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
+  "wambule": {
+   "slug": "wambule",
+   "name": "Wambule (Chaurasia)",
+   "iso639_3": "wme",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "Okhaldhunga, eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
+  "wancho-naga": {
+   "slug": "wancho-naga",
+   "name": "Wancho Naga",
+   "iso639_3": "nnp",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "Longding, Arunachal Pradesh"
+   ],
+   "source": "star-names-local"
+  },
+  "war": {
+   "slug": "war",
+   "name": "War (Khasi group)",
+   "iso639_3": "aml",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "between Jowai and Jaintiapur, Jaintia Hills, Meghalaya"
+   ],
+   "source": "star-names-local"
+  },
   "western-punjabi": {
    "slug": "western-punjabi",
    "name": "Western Punjabi",
@@ -2275,6 +3809,34 @@
    ],
    "source": "star-names-local"
   },
+  "yakkha": {
+   "slug": "yakkha",
+   "name": "Yakkha",
+   "iso639_3": "ybh",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "vernacular": 1
+   },
+   "regions": [
+    "eastern Nepal"
+   ],
+   "source": "star-names-local"
+  },
+  "yerukula": {
+   "slug": "yerukula",
+   "name": "Yerukula (Korava)",
+   "iso639_3": "yeu",
+   "entries": 2,
+   "objects": 2,
+   "registers": {
+    "vernacular": 2
+   },
+   "regions": [
+    "Andhra Pradesh, Karnataka and Tamil Nadu"
+   ],
+   "source": "star-names-local"
+  },
   "yidgha": {
    "slug": "yidgha",
    "name": "Yidgha",
@@ -2287,6 +3849,34 @@
    },
    "regions": [
     "Lutkuh valley, Chitral"
+   ],
+   "source": "star-names-local"
+  },
+  "yimkhiung-naga": {
+   "slug": "yimkhiung-naga",
+   "name": "Yimkhiung (Yimchungru) Naga",
+   "iso639_3": "yim",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "eastern Nagaland"
+   ],
+   "source": "star-names-local"
+  },
+  "zeme-naga": {
+   "slug": "zeme-naga",
+   "name": "Zeme Naga",
+   "iso639_3": "nzm",
+   "entries": 1,
+   "objects": 1,
+   "registers": {
+    "tribal": 1
+   },
+   "regions": [
+    "North Cachar, Assam, and Nagaland"
    ],
    "source": "star-names-local"
   }

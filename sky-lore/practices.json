@@ -802,6 +802,403 @@
   "notes": null
  },
  {
+  "id": "roshorv-seven-stars-say-when-the-oxen-go-out",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Roshorv: seven stars say when the oxen go out",
+  "statement": "The khalifa, the village's religious leader, finds in a time-book when to look, then watches which way a group of seven stars is turned. Three of the stars are good, three are bad and one, merikeh, is neutral. When he sees two good ones in one corner it is time for the oxen. They are fed milk bread, their horns are oiled, and a small strip is ploughed and sown as a rite. The real ploughing waits for good weather.",
+  "observed": "how a group of seven stars is turned",
+  "when": "about February",
+  "decides": "the day of the ceremonial first ploughing",
+  "detail": "The oxen are brought into the house and eat the bread first.",
+  "place": "Roshorv, Bartang",
+  "region": "Roshorv, Bartang valley, Tajikistan",
+  "community": "people of Roshorv",
+  "language": "Bartangi",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "khuj pokhta",
+    "meaning": "the rite of the first ploughing, and its bread"
+   },
+   {
+    "native": null,
+    "roman": "soat noma",
+    "meaning": "time-keeping book; literally clock and letter"
+   },
+   {
+    "native": null,
+    "roman": "merikeh",
+    "meaning": "the neutral star"
+   }
+  ],
+  "modern_basis": "a group of seven stars; the thesis suggests the Pleiades, with doubt",
+  "sky_test": "Cannot be tested: the stars are not identified; the Pleiades, which the thesis suggests with doubt, stand about 75 degrees up at dusk in mid-February at 38.3° N.",
+  "citation": "Talia Claire Chorover, Ecological Calendars for Climate Adaptation in Savnob and Roshorv, Bartang Valley, Tajikistan, MSc thesis, Cornell University, May 2018, pp. 44–45",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2018",
+  "source_url": "https://ecommons.cornell.edu/server/api/core/bitstreams/d253222d-ff34-4b5c-ae73-57f3c64af2ea/content",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "From one speaker at a workshop, Saradbek; page numbers as printed. The author says more research is needed. The rite belongs to Boj ayom, kept about 8–15 February. Merikeh sounds like Mirrikh, the Persian name of Mars, so the seven may be the planets of the hour-book and not a constellation; that is our guess."
+ },
+ {
+  "id": "shibar-hazara-the-moon-at-the-pleiades-tells-the-farmer",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades",
+   "Moon"
+  ],
+  "subject": "Shibar Hazara: the Moon at the Pleiades tells the farmer when winter ends",
+  "statement": "The Shibar Hazara have sayings that read the winter off the falling count. Nine means snow and cold, and seven the worst of it. By five it rains and goods get cheaper. At three strength returns, the days turn fine and the fields can be worked. For the author this is the count's chief worth: it is a farmer's calendar.",
+  "observed": "the Moon's age when it stands by the Pleiades",
+  "when": "January to March",
+  "decides": "when the hard cold is over and farm work can start",
+  "detail": "The 5th meeting also tells people that prices will fall.",
+  "place": "Shibar, Afghanistan",
+  "region": "Shibar, Afghanistan",
+  "community": "Hazara of Shibar",
+  "language": "Hazaragi",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "toghal",
+    "meaning": "a meeting of the Moon and the Pleiades"
+   }
+  ],
+  "modern_basis": "the Moon meets the Pleiades at 9, 7, 5 and 3 days old through the late winter",
+  "sky_test": "Fits: taken as days after first crescent, meetings 9, 7, 5 and 3 fall on average about 11 January, 4 February, 1 March and 25 March, two weeks either way.",
+  "citation": "Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, p. 43",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1959",
+  "source_url": "http://publ.royalacademy.dk/books/242/1470",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Fieldwork 1953–55. The author gives the general sense of the sayings, not their words. The months are our reckoning."
+ },
+ {
+  "id": "hazara-the-wider-the-gap-between-moon-and-pleiades-the",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades",
+   "Moon"
+  ],
+  "subject": "Hazara: the wider the gap between Moon and Pleiades, the colder it will be",
+  "statement": "A meeting of the Moon and the Pleiades is held to be a crisis in the sky that brings cold, snow or rain. In winter people judge the weather by it: the farther apart the two appear, the colder it will be.",
+  "observed": "the visible gap between the Moon and the Pleiades",
+  "when": "at each winter meeting",
+  "decides": "how cold the coming days will be",
+  "detail": "The larger the gap, the harder the cold.",
+  "place": "Hazarajat, central Afghanistan",
+  "region": "Hazarajat, central Afghanistan",
+  "community": "Hazara",
+  "language": "Hazaragi",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the Moon's distance from the Pleiades at a meeting changes slowly over 18.6 years",
+  "sky_test": "The gap is real and visible, but it follows an 18.6-year cycle and has no known tie to the cold.",
+  "citation": "Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, p. 43",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1959",
+  "source_url": "http://publ.royalacademy.dk/books/242/1470",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Fieldwork 1953–55."
+ },
+ {
+  "id": "hazara-wheat-sown-after-the-pleiades-vanish-will-fail",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades"
+  ],
+  "subject": "Hazara: wheat sown after the Pleiades vanish will fail",
+  "statement": "Wheat has to be sown before the Pleiades disappear; the Hazara hold that seed put in later comes to nothing.",
+  "observed": "the disappearance of the Pleiades",
+  "when": "about the start of May, by our reading",
+  "decides": "the last day for sowing wheat",
+  "detail": "A deadline, not a starting sign.",
+  "place": "Hazarajat, central Afghanistan",
+  "region": "Hazarajat, central Afghanistan",
+  "community": "Hazara",
+  "language": "Hazaragi",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "mechid shista",
+    "meaning": "the disappearance of the Pleiades"
+   }
+  ],
+  "modern_basis": "most likely the last evening sight of the Pleiades, about 1 May; the source says only \"disappearance\"",
+  "sky_test": "At 34° N the Pleiades are last seen in the evening about 1 May, a fair last date for spring wheat in high valleys.",
+  "citation": "Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, p. 44",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1959",
+  "source_url": "http://publ.royalacademy.dk/books/242/1470",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The author does not say which sowing or which disappearance is meant. The evening sky, the date and spring wheat are our reading."
+ },
+ {
+  "id": "kyrgyz-herders-when-the-pleiades-return-the-mare-s-milk-is",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades"
+  ],
+  "subject": "Kyrgyz herders: when the Pleiades return, the mare's milk is no longer medicine",
+  "statement": "One speaker in Naryn explained that kumis, fermented mare's milk, is taken as a medicine from mid-May to 20 June. Then Urkur, the Pleiades, comes out, the grass ripens and the drink turns alcoholic, so only those in good health go on with it. Winter fodder, too, has to wait for Urkur.",
+  "observed": "the Pleiades' first dawn appearance",
+  "when": "about 20 June",
+  "decides": "when to stop drinking kumis as a cure and when hay may be cut",
+  "detail": "A star tells people when a drink stops being medicine.",
+  "place": "Naryn and parts of Osh region, Kyrgyzstan",
+  "region": "Naryn region and Tokbay-Talaa in Osh region; less so Chüy and the Alay valley, Kyrgyzstan",
+  "community": "Kyrgyz herders",
+  "language": "Kyrgyz",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Urkur",
+    "meaning": "the Pleiades"
+   }
+  ],
+  "modern_basis": "first dawn sight of the Pleiades",
+  "sky_test": "Fits: at 41.4° N the Pleiades are first seen at dawn about 18 June.",
+  "citation": "N. A. Dubova, T. K. Kadyrbekova and M. G. Nikiforov, 'The starry sky of the Kyrgyz' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2026, no. 2, 302–321, doi 10.33876/2311-0546/2026-2/302-321, p. 308",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2026",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1764/2201/4370",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Outside the catalogue's home region: kept for comparison with the Hazara count. The paper calls the link between Urkur and kumis widespread in these districts; the details are one person's words."
+ },
+ {
+  "id": "kyrgyz-farmers-finish-sowing-before-the-pleiades-set",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades"
+  ],
+  "subject": "Kyrgyz farmers: finish sowing before the Pleiades set",
+  "statement": "Four people, in Naryn, Jalal-Abad and Talas, gave the rule that all seed must be in the ground before Urkur, the Pleiades, is lost in the evening glow; a later crop would not be ripe by autumn. Two others, in Naryn, take the same setting as the start of the farming year. It comes at the end of April, at lambing time, and Urkur's return at dawn is their sign for the first hay.",
+  "observed": "the Pleiades' last evening appearance",
+  "when": "end of April",
+  "decides": "the end of sowing, or the start of field work",
+  "detail": "Two opposite rules hang on the same evening.",
+  "place": "Kyrgyzstan",
+  "region": "Naryn, Jalal-Abad and Talas regions, Kyrgyzstan",
+  "community": "Kyrgyz farmers",
+  "language": "Kyrgyz",
+  "status": "remembered",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Urkur",
+    "meaning": "the Pleiades"
+   }
+  ],
+  "modern_basis": "last evening sight of the Pleiades",
+  "sky_test": "Fits: at 41.4° N the Pleiades are last seen in the evening about 1 May and first seen at dawn about 18 June.",
+  "citation": "N. A. Dubova, T. K. Kadyrbekova and M. G. Nikiforov, 'The starry sky of the Kyrgyz' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2026, no. 2, 302–321, doi 10.33876/2311-0546/2026-2/302-321, p. 308",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2026",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1764/2201/4370",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Outside the catalogue's home region: kept for comparison with the Hazara count. The likeness to the Hazara wheat rule is our remark."
+ },
+ {
+  "id": "kyrgyz-herders-livestock-must-not-see-sirius-on-its-first",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sirius"
+  ],
+  "subject": "Kyrgyz herders: livestock must not see Sirius on its first mornings",
+  "statement": "Sumbulo, which is Sirius, is thought to do harm when it first comes out at dawn, to mares most of all. An animal that sees it then is expected to ail and may not live through the winter. The danger passes in three to ten days, and grazing goes on as before.",
+  "observed": "Sirius's first dawn appearance",
+  "when": "late August to early September",
+  "decides": "keeping the herd from seeing it for 3 to 10 days",
+  "detail": "The danger is in the animal seeing the star, and it wears off.",
+  "place": "Kyrgyzstan",
+  "region": "mainly north-west Kyrgyzstan",
+  "community": "Kyrgyz herders",
+  "language": "Kyrgyz",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Sumbulo",
+    "meaning": "Sirius"
+   }
+  ],
+  "modern_basis": "first dawn sight of Sirius",
+  "sky_test": "First dawn sight at 41.4° N is about 15 August on an open skyline; the paper's late August to early September suits high mountains.",
+  "citation": "N. A. Dubova, T. K. Kadyrbekova and M. G. Nikiforov, 'The starry sky of the Kyrgyz' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2026, no. 2, 302–321, doi 10.33876/2311-0546/2026-2/302-321, p. 310",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2026",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1764/2201/4370",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Outside the catalogue's home region: kept for comparison with the Hazara count. The authors did not find this belief among Tajiks. They identify Sumbulo as Sirius and reject an older reading as Capella."
+ },
+ {
+  "id": "khingou-valley-the-cold-star-calls-the-harvest",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sirius"
+  ],
+  "subject": "Khingou valley: the Cold Star calls the harvest",
+  "statement": "Sirius is the Cold Star. Its coming out in the south-east at dawn, about the turn of August to September, is taken as the warning of autumn: time to harvest and to make ready for winter.",
+  "observed": "Sirius's first dawn appearance",
+  "when": "late August to early September",
+  "decides": "the harvest and preparing for winter",
+  "detail": "49 of 56 people knew the star, more than any other.",
+  "place": "Khingou valley, Tajikistan",
+  "region": "Khingou valley, Tajikistan",
+  "community": "Tajiks of the Khingou valley",
+  "language": "Tajik",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Sitorai khunuk",
+    "meaning": "\"cold star\": Sirius"
+   }
+  ],
+  "modern_basis": "first dawn sight of Sirius",
+  "sky_test": "First dawn sight at 38.8° N is about 12 August on an open skyline; the later date suits a deep valley.",
+  "citation": "N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 291–292",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2025",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Interviews with 56 people in 21 villages, 2023. The authors judge that 13 of those who described the star were repeating what they had heard, not what they had seen."
+ },
+ {
+  "id": "tashkent-the-barley-ripens-when-the-three-day-moon-meets",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades",
+   "Moon"
+  ],
+  "subject": "Tashkent: the barley ripens when the three-day Moon meets the Pleiades",
+  "statement": "A Tashkent man named Yusuf told M. S. Andreev of five meetings of the young Moon with the Pleiades that mark the year. They fall on the 9th, 8th, 7th, 5th and 3rd day of the Moon. By the last of them, he said, the barley is ripe.",
+  "observed": "the young Moon's meetings with the Pleiades",
+  "when": "late winter to spring",
+  "decides": "the ripening of barley",
+  "detail": "Yusuf's list keeps an 8th day, which breaks the run of odd numbers found elsewhere.",
+  "place": "Tashkent",
+  "region": "Tashkent, Uzbekistan",
+  "community": "a resident of Tashkent (early 20th century)",
+  "language": "Uzbek",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "uch tokush",
+    "meaning": "the meeting on the 3rd day of the Moon"
+   },
+   {
+    "native": null,
+    "roman": "besh-tokush",
+    "meaning": "the meeting on the 5th day of the Moon"
+   }
+  ],
+  "modern_basis": "the Moon meets the Pleiades at 3 days old in spring",
+  "sky_test": "Doubtful: a three-day Moon meets the Pleiades about 25 March on average, two weeks either way, too early for ripe barley at Tashkent.",
+  "citation": "N. A. Dubova, T. K. Kadyrbekova and M. G. Nikiforov, 'Kyrgyz star calendar' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2024, no. 2, 246–262, doi 10.33876/2311-0546/2024-2/246-262, pp. 248–249",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2024",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1272/1589/3081",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "disputed",
+  "notes": "Quoted in this paper from M. S. Andreev 1958, pp. 174–175; Andreev not seen. Uzbek is the paper's label for the word tokush. The date does not suit ripe barley (our remark). Outside the catalogue's home region: kept for comparison with the Hazara count."
+ },
+ {
+  "id": "zeravshan-the-frost-star-ends-the-growing-year",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sirius"
+  ],
+  "subject": "Zeravshan: the Frost Star ends the growing year",
+  "statement": "When Sirius appears the cold comes and plants stop growing or lose their taste. People start or hurry the harvest, sow winter wheat, stop gathering healing herbs and stop watering. In the upper valley it is the Frost Star, lower down the Cold Star.",
+  "observed": "Sirius's first dawn appearance",
+  "when": "August",
+  "decides": "harvest, winter wheat, the end of herb-gathering and watering",
+  "detail": "Three people said that healing herbs are not gathered once the star is out.",
+  "place": "upper Zeravshan valley, Tajikistan",
+  "region": "upper Zeravshan valley, Tajikistan",
+  "community": "Tajiks of the upper Zeravshan",
+  "language": "Tajik",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Sitorai sarmo",
+    "meaning": "\"frost star\": Sirius, upper valley"
+   },
+   {
+    "native": null,
+    "roman": "Sitorai khunuk",
+    "meaning": "\"cold star\": Sirius, from Padrog down"
+   }
+  ],
+  "modern_basis": "first dawn sight of Sirius",
+  "sky_test": "First dawn sight at 39.4° N is about 13 August on an open skyline, which suits the wheat cut by 10 August and the field resown about 25 August.",
+  "citation": "N. A. Antonova, N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Stars in the life of the population of the Zeravshan river valley' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2023, no. 3, 26–41, doi 10.33876/2311-0546/2023-3/26-41, pp. 34–35",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2023",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1127/1354/2567",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Interviews with 39 people in 23 villages, summer 2022. Most often named were the cold and the harvest (13 people each), then plants that stop growing (7) and winter wheat (5). The paper does not date the star's appearance; August is our reckoning."
+ },
+ {
   "id": "harni-rises-and-the-kas-flowers-too-late-to-sow-urad",
   "section": "Stars that time sowing, rain and harvest",
   "region_group": "Punjab and the northern plains",
@@ -1171,6 +1568,54 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": "Sky test: at 32 N the Pleiades cross about 8 deg from the zenith and stand there at dawn in early September, which fits the saying. The Great Bear passes about 25 deg north of the zenith and is highest at dusk around June or at dawn around January, which does not."
+ },
+ {
+  "id": "azamgarh-rain-as-adra-comes-in-and-as-hast-goes-out",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Punjab and the northern plains",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Azamgarh: rain as Adra comes in and as Hast goes out",
+  "statement": "Farmers of Azamgarh reckon the rains by nakhats. The good year begins with rain at the start of Adra and ends with rain at the end of Hast; then, says the rhyme, the householder is happy however much the landlord takes. Long rain is unwelcome in Punarbas and in Pukh, also called Chiraiya; heavy rain is wanted in Asrekha and Magha; in Puraba and Uttara they hope for sun with days of rain between; Chittra matters little.",
+  "observed": "rain or no rain early in Adra and at the end of Hast (star periods of the calendar)",
+  "when": "19 June to 7 October",
+  "decides": "whether the harvest will carry the family through the year",
+  "detail": "heavy rain is unwelcome in Pukh but looked for in Magha",
+  "place": "Azamgarh district, Uttar Pradesh",
+  "region": "Azamgarh district, Uttar Pradesh (quoted in the survey of Sumbhadih)",
+  "community": "farmers of Azamgarh district",
+  "language": "Hindi",
+  "status": "unstated",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Charhat barse Adra, utrai barse Hast, Kitno Raja dand de, sukhi rahe girhast",
+    "meaning": "if it rains as Adra comes in and as Hast goes out, the householder is happy whatever the landlord takes"
+   },
+   {
+    "native": null,
+    "roman": "Pukh or Chiraiya",
+    "meaning": "Pushya, 17–30 July"
+   },
+   {
+    "native": null,
+    "roman": "Hast or Hatia",
+    "meaning": "Hasta, 24 September–7 October"
+   }
+  ],
+  "modern_basis": "Sun in Ardra to Chitra",
+  "sky_test": "The dates printed (Adra 19 June–2 July, Hast 24 September–7 October) run two or three days earlier than we calculate for 1961; we cannot say why. The stars are not seen in their own fortnights.",
+  "citation": "Census of India 1961, Vol. XV, Uttar Pradesh, Part VI, no. 7, Village Survey Monograph: Sumbhadih, Tahsil Phoolpur, District Azamgarh (1964), p. 22, a passage printed in quotation marks with no source named",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32871",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The passage stands in quotation marks without a source. The quotations beside it are from the Gazetteer of District Azamgarh, so this one may be too, and may be older than the survey."
  },
  {
   "id": "mahua-fall-read-from-the-big-dipper-at-sunrise",
@@ -1977,6 +2422,44 @@
   "notes": "The sun is in Hasta from about 26 September to 10 October, so the Gazetteer's dates run a few days late and give only one week."
  },
  {
+  "id": "ramnagar-kanjar-settlers-sow-by-three-stars",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Ramnagar: Kanjar settlers sow by three stars",
+  "statement": "The Kanjars settled at Ramnagar open the ploughing year on Akshaya Tritiya. They sow the rains crop in Ardra after one or two good showers, gram in Hasta and wheat in Svati. Part of this calendar they took from the farmers around them. For the rest, says the survey, they keep star rules of their own and mind where the planets stand among the constellations; it gives no example.",
+  "observed": "the star periods of Ardra, Hasta and Svati, reckoned by the calendar, and the places of the planets",
+  "when": "late June; late September to early November",
+  "decides": "when the rains crop, gram and wheat are sown",
+  "detail": "settled on the land in 1933, they mixed the local farmers’ star calendar with rules of their own",
+  "place": "Ramnagar Kanjar Colony, Rajasthan",
+  "region": "Ramnagar Kanjar Colony, Bundi district, Rajasthan",
+  "community": "Kanjar",
+  "language": "Hadoti (Rajasthani)",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Akshya-tritiya",
+    "meaning": "the third day of the bright half of Baisakh"
+   }
+  ],
+  "modern_basis": "Sun in Ardra, Hasta and Svati",
+  "sky_test": "By calculation the Sun is in Ardra 21 June–5 July, Hasta 26 September–9 October and Svati 23 October–5 November.",
+  "citation": "Census of India 1961, Vol. XIV, Rajasthan, Part VI-C, no. 6, Village Survey Monograph: Ramnagar Kanjar Colony (1967), p. 18–19",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1967",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32756",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The survey says the sowing in Ardra may go on “by the end of July”, a month after the star’s own fortnight. The survey says that the Kanjars speak the common Hadoti dialect of the region, and Hindi, and have a speech of their own."
+ },
+ {
   "id": "canopus-deer-graze-only-while-it-is-up",
   "section": "Stars that time sowing, rain and harvest",
   "region_group": "Central India and Chota Nagpur",
@@ -2704,6 +3187,54 @@
   "notes": "Kolam villages visited 5-8 May 2013. In Janguguda a bright Samdur itself promises good rain."
  },
  {
+  "id": "munda-adra-the-time-for-sowing-in-mud",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "Central India and Chota Nagpur",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Munda: adra, the time for sowing in mud",
+  "statement": "No paddy may be planted out until the village priest has held the Kadleta rite, in the first or second week of July. Mundas who mix more with Hindus link this time with adra, “wet”, when sowing in mud (lewa) has to be done. Bhaduri adds that the Sun is in Ardra, which he takes as Betelgeuse, until about 8 July.",
+  "observed": "the time called adra, the Sun’s stay in Ardra; no star is watched",
+  "when": "about the first or second week of July",
+  "decides": "when wet paddy land must be sown",
+  "detail": "the name of the star period is understood simply as “wet”",
+  "place": "Chota Nagpur",
+  "region": "Chota Nagpur (Jharkhand)",
+  "community": "some Mundas living close to Hindus",
+  "language": "Mundari",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "adra",
+    "meaning": "wet; the time for sowing in mud"
+   },
+   {
+    "native": null,
+    "roman": "lewa",
+    "meaning": "sowing in mud"
+   },
+   {
+    "native": null,
+    "roman": "Kadleta",
+    "meaning": "worship of the field spirit, before paddy is planted out"
+   }
+  ],
+  "modern_basis": "Sun in Ardra (Betelgeuse), late June to early July",
+  "sky_test": "By calculation the Sun is in Ardra from about 21–22 June to 5–6 July, so the “8 July” in the text is two or three days late; Betelgeuse cannot be seen in these weeks, so this is the almanac’s star, not a star watched.",
+  "citation": "M. B. Bhaduri, \"Some Munda Religious Ceremonies and their System of Reckoning Time\", Man in India, vol. XXIV (Ranchi, 1944), pp. 148–149",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1944",
+  "source_url": "https://archive.org/details/in.gov.ignca.33429",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
   "id": "summer-judged-from-the-plank-cot-stars",
   "section": "Stars that time sowing, rain and harvest",
   "region_group": "South India",
@@ -3031,6 +3562,521 @@
   "source_type": "dictionary",
   "source_date": "1963",
   "source_url": "https://archive.org/details/in.ernet.dli.2015.388892",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
+  "id": "cochin-rice-by-the-star-periods",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Cochin: rice by the star periods",
+  "statement": "Growers in Cochin time the rice crop by the Nattu velas, the fortnights of the Sun’s stay with each star. Dry seed is sown in Bharani and Karthika (14 Medam to 10 Edavam), sprouted seed in Makiram (23 Edavam to 7 Mithunam), and seedlings are planted out in Thiruvathira (7 to 21 Mithunam). For other crops: Pooram for small gingelly, Makam for large, Ayilyam also for gingelly, Bharani for pulses, Rohini for cheru modan. A story gives each of three kings his own rain from Indra, and the rains begin on their birthdays: the Chera king’s south-west monsoon on Thiruvathira in Mithunam, the Chola king’s north-east monsoon on Swathi in Thulam, and the Pandya king’s on Moolam in Kumbham. Seed sown in the two weeks from those days gives a rich harvest.",
+  "observed": "the Sun’s stay with each star",
+  "when": "late April to September",
+  "decides": "which kind of rice is sown or planted, and which gingelly or pulse",
+  "detail": "small gingelly has its own star and large gingelly another",
+  "place": "Cochin State, Kerala",
+  "region": "Cochin State, Kerala",
+  "community": "farmers of Cochin, the Izhuvans among them",
+  "language": "Malayalam",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Nattu velas",
+    "meaning": "the best time for planting"
+   },
+   {
+    "native": null,
+    "roman": "Thula varsham",
+    "meaning": "the north-east monsoon"
+   }
+  ],
+  "modern_basis": "Sun in Bharani to Purva Phalguni",
+  "sky_test": "By calculation the Sun entered Bharani on 26–27 April, Mrigashira on 7–8 June and Ardra on 21–22 June, which match 14 Medam, 23 Edavam and 7 Mithunam. Thiruvathira in Mithunam and Swathi in Thulam also fit the Sun. Moolam in Kumbham does not: the Sun is in Moolam in the second half of December, so in February–March it can only be the Moon’s day.",
+  "citation": "L. K. Anantha Krishna Iyer, The Cochin Tribes and Castes, vol. I, Madras: Higginbotham, 1909, ch. XVII (Izhuvans), pp. 327–337",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.47736",
+  "quote": "These periods are called Nattu velas (the best time for planting)",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Iyer sets this in his chapter on the Izhuvans, but speaks of the farming classes, and says that all castes of Hindus hold the belief about seed sown on these days. He takes the rules from an old Malayalam poem in manuscript, a translation of a Sanskrit work called Kerala Kalpam. Children of farming families in the north of the State learned the poem at village schools, and he says that practice mostly followed it. He explains Nattu velas as “the best time for planting”; that they are the Sun’s fortnights is ours. The general njattuvela sowing sayings are already in the catalogue; the split of dry, sprouted and transplanted rice, and the gingelly stars, are the new detail."
+ },
+ {
+  "id": "mysore-the-farmer-s-year-by-the-star-rains",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Mysore: the farmer’s year by the star rains",
+  "statement": "The Mysore farmer’s year runs by the rain under each star. Rain in Bharani promises a good year. Sowing goes on from Mrigashira to Ashlesha, food grains first and horse gram later. Svati and Vishakha end the rains. From Anuradha to Mula is reaping, with nothing falling but dew, and in those weeks the clouds are said to conceive the next year’s rain. Sugar-cane is planted in the two Bhadrapadas.",
+  "observed": "rain under each star’s fortnight",
+  "when": "late April to December, and March for sugar-cane",
+  "decides": "the time to sow food grains, then horse gram, to reap, and to plant cane",
+  "detail": "next year’s rain is conceived in the clouds while the harvest is cut",
+  "place": "Mysore State, Karnataka",
+  "region": "Mysore State, Karnataka",
+  "community": "farmers of Mysore",
+  "language": "Kannada",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Bharani vaste dharani pandudu",
+    "meaning": "Telugu proverb: if Bharani comes, the earth will bring forth"
+   }
+  ],
+  "modern_basis": "Sun’s passage through the nakshatras",
+  "sky_test": "By calculation the Sun is in Bharani 26 April–10 May, in Mrigashira to Ashlesha 7 June–16 August, in Svati and Vishakha 23 October–18 November, in Anuradha to Mula 18 November–28 December, and in the Bhadrapadas 3–30 March, which matches the seasons given. None of these stars can be seen while the Sun is in it.",
+  "citation": "L. K. Ananthakrishna Iyer, The Mysore Tribes and Castes, Mysore University, vol. I (1935), pp. 392–393, after L. Rice, Mysore Gazetteer, vol. I, pp. 101–102",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1935",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.22883",
+  "quote": "the future rains are supposed to be engendered in the womb of the clouds",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "The only words quoted are a Telugu proverb, printed in roman; the language label Kannada is ours. The volume is of 1935, but its footnote gives L. Rice’s Mysore Gazetteer, vol. I, pp. 101–102, for this passage, so it is a nineteenth-century account."
+ },
+ {
+  "id": "bellary-what-to-sow-in-each-star-s-rain",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Bellary: what to sow in each star’s rain",
+  "statement": "Lingayat farmers of the Bellary country judge each fortnight’s rain by its star. Rain in Rohini is good for sowing; Rohini, Mrigashira and Ardra all suit cholam. Punarvasu, Pushya and Ashlesha suit korra, saju and savi; Purva and Uttara Phalguni suit cotton, korra and horse gram; Hasta and Chitra suit wheat, cholam, Bengal gram and the oil-seed kusumulu. Rain in Vishakha kills worms and helps pulses, rain in Anuradha spoils them. Lightning as Ardra ends promises good showers, and the saying is that if it flashes in Ardra six showers will fall. No weeding is done in Magha. Wind in Uttara Phalguni leaves the ears hollow, and lightning in Svati brings a pest called benkihula, so that the grain does not set.",
+  "observed": "rain, wind and lightning in each star’s fortnight",
+  "when": "late May to early December",
+  "decides": "which crop is sown, and when fields are not weeded",
+  "detail": "lightning in Svati means the benkihula pest and empty ears",
+  "place": "Bellary district, Karnataka",
+  "region": "Bellary district, Karnataka",
+  "community": "Lingayat",
+  "language": "Kannada",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Karte",
+    "meaning": "one of the twenty-seven asterisms in which rain falls"
+   },
+   {
+    "native": null,
+    "roman": "benkihula",
+    "meaning": "a crop pest that comes if lightning flashes in Svati"
+   }
+  ],
+  "modern_basis": "Sun’s passage through Rohini to Anuradha, late May to early December",
+  "sky_test": "By calculation the Sun is in Rohini 24–25 May to 7 June, Ardra 21 June to 5 July, Hasta 26 September to 9 October, Vishakha 5–18 November and Anuradha 18 November to 1 December, which fits the south-west monsoon sowings and the north-east monsoon’s last showers.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. IV, s.v. Lingāyat, p. 290",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso04thuruoft",
+  "quote": "Rain in Visakha destroys worms, and is good for pulses.",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "The passage stands in the article on the Lingayats, which Thurston says he owes mainly to R. C. C. Carr, once Collector of Bellary; that these are Bellary farmers is taken from this. Thurston does not explain the star periods; that they are the Sun’s fortnights is ours. None of these stars can be seen while the Sun is in it."
+ },
+ {
+  "id": "lokkanahally-seek-out-adi-and-sow",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Lokkanahally: seek out Adi and sow",
+  "statement": "Ragi is sown at Lokkanahally in the Punarvasu rains, between 10 and 20 July. The Goundars, who keep the Tamil months, say the same with a Tamil proverb: look for the Adi season and sow. Rain in Makha or Pubba in August and in Uttara or Haste in September makes the ragi grow.",
+  "observed": "the rains of the Punarvasu star period, or the start of the month Adi (calendar dates)",
+  "when": "10–20 July",
+  "decides": "when ragi is sown",
+  "detail": "one sowing is named in two ways, by a star’s rain and by a Tamil month",
+  "place": "Lokkanahally, Kollegal, Karnataka",
+  "region": "Lokkanahally, Kollegal (then Mysore district), Karnataka",
+  "community": "cultivators of Lokkanahally; the proverb is of the Goundars, who speak Tamil",
+  "language": "Tamil",
+  "status": "current",
+  "terms": [
+   {
+    "native": "ಆಡಿ ಪಟ್ಟಂ ತೇಡಿ ವಿದೈ",
+    "roman": "Adi pattam thedi vidai",
+    "meaning": "sow in the season of Adi"
+   }
+  ],
+  "modern_basis": "Sun in Punarvasu, July; the solar month Adi",
+  "sky_test": "By calculation the Sun is in Punarvasu about 5–19 July and enters Adi about 16–17 July, so the two calendars meet in the third week of July.",
+  "citation": "Census of India 1971, Series 14, Mysore, Part VI-C, Survey Reports on Selected Villages, Monograph no. 5 (no. 39 of the 1961 series): Lokkanahally, Kollegal Taluk, Mysore District (undated, printed about 1976), p. 40",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1976",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32200",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The Tamil proverb is printed in Kannada letters. The book translates it “sow during Adi”; the word thedi, “having sought”, is ours. The survey was made for the 1961 census, with figures of 1961–65; the title page has no date and the printer’s marks are of 1976."
+ },
+ {
+  "id": "tallasingaram-millet-castor-and-five-rices-each-at-its-star",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Tallasingaram: millet, castor and five rices, each at its star",
+  "statement": "At Tallasingaram, a toddy tappers’ village, sorghum and pearl millet are sown on the first rain, which usually comes under Rohini, and the sorghum is cut under Chitta in October. Cucumber seed is scattered under Rohini and hoed for the first time twenty days later. Castor is sown on rain falling between Arudra and Pushya. Each rice has its own star, or run of stars, for the seed bed: domasannavari under Bharani and Krittika, the red rice under Rohini, kichidisambal from Rohini to Arudra, numbarlu under Mrigasira and akumasarlu under Arudra. Seed beds for the summer rice are made ready, as the page prints it, under Arudra, Jyeshtha or Moola.",
+  "observed": "the first rain under Rohini, and the star periods of the calendar (the Sun’s place)",
+  "when": "late April to early August, and again in December",
+  "decides": "when each millet, oilseed and rice is sown",
+  "detail": "five kinds of rice, each with its own star or run of stars for the seed bed",
+  "place": "Tallasingaram, Telangana",
+  "region": "Tallasingaram, Ramannapet, Nalgonda (now Yadadri Bhuvanagiri) district, Telangana",
+  "community": "farmers of Tallasingaram",
+  "language": "Telugu",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "karthi",
+    "meaning": "the Sun’s stay in one star"
+   },
+   {
+    "native": null,
+    "roman": "punasa pantalu",
+    "meaning": "crops sown in May and cut by October"
+   },
+   {
+    "native": null,
+    "roman": "maagi pantalu",
+    "meaning": "crops sown in October–November and cut in February–March, in the month of Magha"
+   },
+   {
+    "native": null,
+    "roman": "vesangi panta",
+    "meaning": "the summer crop"
+   }
+  ],
+  "modern_basis": "Sun in Bharani, 26 April–10 May, to Pushya, to 2 August; Chitra, 10–23 October; Jyeshtha and Mula, 2–28 December",
+  "sky_test": "By calculation the Sun is in Rohini 24 May–7 June, just when the first storms before the monsoon come, in Mrigashira 7–21 June, Ardra 21 June–5 July and Chitra 10–23 October, so the survey’s months fit the stars.",
+  "citation": "Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 46, Village Survey Monograph: Tallasingaram, Ramannapet Taluk, Nalgonda District (1966), p. 46–48",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1966",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32710",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The archive lists this scan as “Mofusbandar, no. 7” and dates it 1964. The title page is Tallasingaram, no. 46, and the text gives figures up to 1966. For the summer rice the page prints “Arudra or Jyestha or Moola”; Arudra is in June, so it is probably a slip for Anuradha, the star before Jyeshtha. The published catalogue already holds a Telugu sowing calendar by karte; this one is an independent source from a named village."
+ },
+ {
+  "id": "malkapuram-two-sorghums-one-for-magha-or-uttara-one-for",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Malkapuram: two sorghums, one for Magha or Uttara, one for Swati",
+  "statement": "At Malkapuram the sorghum called mudurujonna is sown under Magha or Uttara and cut for Sankranti in January; the one called pyrujonna is sown under Swati and cut in February. Common millet is sown under Chitta or Visakha and is also cut for Sankranti. Chilli seedlings are planted out under Magha.",
+  "observed": "the star periods Magha, Uttara Phalguni, Chitra, Svati and Vishakha, reckoned by the calendar from the Sun’s place",
+  "when": "mid-August to mid-November",
+  "decides": "which sorghum to sow, and when to sow millet and plant out chillies",
+  "detail": "two sorghums told apart by the star they are sown under",
+  "place": "Malkapuram, Andhra Pradesh",
+  "region": "Malkapuram, Guntur district, Andhra Pradesh",
+  "community": "farmers of Malkapuram",
+  "language": "Telugu",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "mudurujonna",
+    "meaning": "the sorghum sown in Magha or Uttara"
+   },
+   {
+    "native": null,
+    "roman": "pyrujonna",
+    "meaning": "the sorghum sown in Swati"
+   },
+   {
+    "native": null,
+    "roman": "variga",
+    "meaning": "common millet"
+   }
+  ],
+  "modern_basis": "Sun in Magha, 16–30 August; Uttara Phalguni, 12–26 September; Chitra to Vishakha, 10 October–18 November",
+  "sky_test": "By calculation the Sun is in Magha 16–30 August, Uttara Phalguni 12–26 September, Chitra 10–23 October, Svati 23 October–5 November and Vishakha 5–18 November; the survey’s months are off by up to two weeks, its stars are in the right order.",
+  "citation": "Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 21, Village Survey Monograph: Malkapuram, Guntur Taluk, Guntur District (1969), p. 65",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1969",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32716",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The archive dates this book 1964, but it prints figures up to March 1969. The survey puts Magha once in the first week of August and once in September."
+ },
+ {
+  "id": "mahagaon-one-year-s-rain-set-out-star-by-star",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Mahagaon: one year’s rain set out star by star",
+  "statement": "The police patil of Mahagaon keeps the record of the village’s rain. For 1962 the survey prints the rain of each star period from Rohini to Jyeshtha, with the number of rainy days: Ardra gave 5.07 inches in 5 days, Purva Phalguni 7.85 inches in 7 days, Hasta only 0.29 inches in one day, and Vishakha none. The village sows its rains crops on the Mrigashira and Ardra rains, and its cold-weather crops on the Uttara Phalguni and Hasta rains.",
+  "observed": "rain, and the star period it falls in (reckoned by the calendar)",
+  "when": "late May to mid-December",
+  "decides": "sowing: Mrigashira and Ardra rain for the rains crops, Uttara Phalguni and Hasta rain for the cold-weather crops",
+  "detail": "one year’s rain printed star by star, down to the number of wet days",
+  "place": "Mahagaon, Kalaburagi district, Karnataka",
+  "region": "Mahagaon, Kalaburagi (then Gulbarga) district, Karnataka",
+  "community": "villagers of Mahagaon",
+  "language": "Kannada",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Pubbi",
+    "meaning": "the rain of Purva Phalguni"
+   },
+   {
+    "native": null,
+    "roman": "Uttari",
+    "meaning": "the rain of Uttara Phalguni"
+   }
+  ],
+  "modern_basis": "Sun in Rohini to Jyeshtha, late May to mid-December",
+  "sky_test": "By calculation the Sun is in Ardra 21 June–5 July, Purva Phalguni 30 August–12 September and Hasta 26 September–9 October. In 1962 the rain failed under Hasta, one of the two stars the village needs for its cold-weather sowing.",
+  "citation": "Census of India 1961, Vol. XI, Mysore, Part VI, no. 28, Village Survey Monograph: Mahagaon, Gulbarga Taluk, Gulbarga District (undated, printed about 1973), p. 2",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1973",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32717",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Printed figures for 1962, in inches and rainy days: Rohini 0.20 in 2; Mriga 2.04 in 2; Aridra 5.07 in 5; Punarvasu 3.17 in 5; Pushya 1.16 in 3; Aslesha 3.60 in 10; Makha 1.55 in 4; Pubbi 7.85 in 7; Uttari 3.08 in 5; Hastha 0.29 in 1; Chitha 0.34 in 2; Swathi 2.24 in 5; Vishakha none; Anuradha 0.48 in 1; Jyesta 3.44 in 4. They add up to 34.51, against 36.06 printed for the whole year. The survey does not say outright that the patil himself sorted the rain by star. Kannada is our label. The title page has no date; the printer’s marks are of 1973 and the fieldwork was in 1963–64. The archive’s “1964” is only the date of a general foreword."
+ },
+ {
+  "id": "kodagnur-the-whole-farm-year-laid-out-by-the-sun-s-star",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Kodagnur: the whole farm year laid out by the Sun’s star",
+  "statement": "The village keeps its farm year by the star the Sun is with. Fields are cleared under Ashwini and Bharani; groundnut and rains jowar may go in late in May under Rohini if early rain allows, and most groundnut is sown from the Mrigasira rains to the middle of Aridra; cotton is sown from Aslesha to Pubba; the cold-weather jowar, wheat, linseed and safflower are finished by Hasta; the rains crops are cut from Hasta and Chitta and threshed from Swati to Anuradha; gram, wheat and linseed are cut from Shravana. In fixing a job people commonly name the quarter of the star the Sun is in.",
+  "observed": "the Sun’s star period, and the quarter of it, as reckoned by the calendar",
+  "when": "all year",
+  "decides": "when each field job is done, from clearing to threshing",
+  "detail": "a job is fixed to the quarter of a star, a span of about three days",
+  "place": "Kodagnur, Kalaburagi district, Karnataka",
+  "region": "Kodagnur, Afzalpur, Kalaburagi (then Gulbarga) district, Karnataka",
+  "community": "farmers of Kodagnur",
+  "language": "Kannada",
+  "status": "current",
+  "terms": [],
+  "modern_basis": "Sun’s passage through the nakshatras",
+  "sky_test": "By calculation the Sun enters Ashvini about 13 April, Rohini 24 May, Mrigashira 7 June, Ardra 21 June, Ashlesha 2 August, Hasta 26 September, Svati 23 October and Shravana about 23 January. The months printed beside the stars agree within about two weeks. In each fortnight its own star is hidden by the Sun.",
+  "citation": "Census of India 1961, Vol. XI, Mysore, Part VI, no. 38, Village Survey Monograph: Kodagnur, Afzalpur Taluk, Gulbarga District (1964), p. 24–25",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32726",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The surveys of Kaginelli and Govinakovi print nearly the same words about the 27 parts and their quarters, so that part may be the survey office’s general account of Mysore farmers; the table of work is the village’s own. The title page has no date; the fieldwork was in May and June 1964."
+ },
+ {
+  "id": "dyampur-rain-under-ashwini-no-milk-for-the-child-rain-under",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Dyampur: rain under Ashwini, no milk for the child; rain under Bharani, gold",
+  "statement": "Farmers of Dyampur fear rain under Ashwini, which they take as a sign of scarcity, and say that if it rains then the child will have no milk, meaning that fodder will be short. Rain under Bharani is wanted, because the main rains crops begin to be sown then; they say it brings gold. Foxtail millet, groundnut and green gram are sown on the Krittika rains, the main groundnut crop in June under Rohini or Mrigashira, and jowar last of all, so that the rains sowing is over by 15 June.",
+  "observed": "rain while the Sun is in Ashwini, Bharani, Krittika, Rohini and Mrigashira",
+  "when": "mid-April to mid-June",
+  "decides": "whether fodder will be short, and when each rains crop is sown",
+  "detail": "the bad sign is put as a hungry child: rain in Ashwini, no milk",
+  "place": "Dyampur, Koppal district, Karnataka",
+  "region": "Dyampur, Yelburga, Koppal (then Raichur) district, Karnataka",
+  "community": "farmers of Dyampur",
+  "language": "Kannada",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Aswineyaga maleyadare shishuvige halilla",
+    "meaning": "if it rains in Ashwini, no milk for the child"
+   },
+   {
+    "native": null,
+    "roman": "Bharani bangarada tarani",
+    "meaning": "the rains of Bharani bring gold"
+   }
+  ],
+  "modern_basis": "Sun in Ashvini, 13–26 April; Bharani, 27 April–10 May; Krittika, 11–24 May; Rohini, 24 May–7 June; Mrigashira, 7–21 June",
+  "sky_test": "By calculation the Sun is in Ashvini 13–26 April, Bharani 26 April–10 May, Krittika 10–24 May, Rohini 24 May–7 June and Mrigashira 7–21 June, so sowing that ends by 15 June does fall within these stars.",
+  "citation": "Census of India 1961, Vol. XI, Mysore, Part VI, no. 27, Village Survey Monograph: Dyampur, Yelburga Taluk, Raichur District (1976), p. 22",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1976",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32742",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Fieldwork November 1964 to February 1965, printed in 1976. The sayings are printed in roman only. The survey calls the first millet navani, which is Kannada for foxtail millet; that gloss is ours. The same bad sign is recorded at Magadi, in the same part of Karnataka."
+ },
+ {
+  "id": "sirwar-no-rain-in-magha-means-hunger",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Sirwar: no rain in Magha means hunger",
+  "statement": "Farmers at Sirwar count Ardra, Punarvasu, Pushya, Ashlesha, Magha, Purva and Uttara as the good stars for rain, and are happiest with a good fall in Magha-Karti. If Magha passes dry they expect food and fodder to run short. Cotton is sown in Uttara-Karti, in the middle weeks of September; jowar, safflower and linseed in Hasta-Karti, from late September to the second week of October. Chitta and Swathi, 10 October to 6 November, bring the rain those crops need; rain after 13 November spoils them.",
+  "observed": "rain or no rain in the Magha period; the later star periods are reckoned by the calendar",
+  "when": "mid-August to mid-November",
+  "decides": "whether to expect scarcity; when cotton, jowar, safflower and linseed are sown",
+  "detail": "one star, Magha, carries the forecast for the year’s food and fodder",
+  "place": "Sirwar, Raichur district, Karnataka",
+  "region": "Sirwar, Raichur district, Karnataka",
+  "community": "farmers of Sirwar",
+  "language": "Kannada",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Magha-Karti",
+    "meaning": "the fortnight of the Sun in Magha"
+   },
+   {
+    "native": null,
+    "roman": "Uttara-Karti",
+    "meaning": "the fortnight of the Sun in Uttara Phalguni"
+   },
+   {
+    "native": null,
+    "roman": "Hasta-Karti",
+    "meaning": "the fortnight of the Sun in Hasta"
+   }
+  ],
+  "modern_basis": "Sun in Regulus’s mansion, 16–30 August, and the mansions around it",
+  "sky_test": "By calculation the Sun is in Magha about 16–29 August, in Uttara Phalguni 12–26 September, in Hasta 26 September–9 October, and in Chitra and Svati 9 October–5 November, which agrees with the dates printed. The stars themselves are behind the Sun then and cannot be seen.",
+  "citation": "Census of India 1961, Vol. XI, Mysore, Part VI, no. 26, Village Survey Monograph: Sirwar, Raichur District (undated, printed about 1973), p. 32–33",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1973",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32944",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The title page has no date; the printer’s mark on p. 33 is of 1973. The archive’s “1964” is only the date of a general foreword."
+ },
+ {
+  "id": "magadi-rain-under-ashwini-is-a-bad-sign-under-bharani-a",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Magadi: rain under Ashwini is a bad sign, under Bharani a good one",
+  "statement": "Farmers of Magadi expect water and fodder to run short if rain falls under Ashwini, plenty of water if it falls under Bharani, and a bumper crop if it falls under Rohini. They run the whole farm year by the place of the Sun among the 27 stars. A verse of the poet Sarvajna guides them too: when clouds climb in the south (the survey’s English says the west) and lightning shows in the north-east, the rain comes down at once.",
+  "observed": "rain, and the star period it falls in; clouds and lightning in the verse",
+  "when": "mid-April to early June",
+  "decides": "whether to expect scarcity, plenty of water or a bumper crop",
+  "detail": "two weeks turn a bad omen into a good one",
+  "place": "Magadi, Gadag district, Karnataka",
+  "region": "Magadi, Shirahatti, Gadag district (then Dharwar), Karnataka",
+  "community": "farmers of Magadi",
+  "language": "Kannada",
+  "status": "current",
+  "terms": [
+   {
+    "native": "ತೆಂಕಣಕೆ ಮುಗಿಲಡರೆ ಶಂಕರನ ದಿಶೆ ಮಿಂಚೆ ಭೊಂಕನೆ ಮಳೆ ಬಿಕ್ಕು ಸರ್ವಜ್ಞ",
+    "roman": "teṅkaṇake mugilaḍare śaṅkarana diśe miñce bhoṅkane maḷe bikku sarvajña",
+    "meaning": "when clouds rise in the south and lightning shows in Shankara’s quarter, down comes the rain, says Sarvajna"
+   }
+  ],
+  "modern_basis": "Sun in Ashvini, 13–26 April; Bharani, 27 April–10 May; Rohini, 24 May–7 June",
+  "sky_test": "By calculation the Sun is in Ashvini 13–26 April, Bharani 26 April–10 May and Rohini 24 May–7 June, so the three signs run from the first summer storms to the edge of the monsoon.",
+  "citation": "Census of India 1961, Vol. XI, Mysore, Part VI, no. 12, Village Survey Monograph: Magadi, Shirahatti Taluk, Dharwar District (1970), p. 34–35",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1970",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32945",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The verse is copied as printed. The book translates its first line as clouds “in the west”, but teṅkaṇa is the south; “Shankara’s quarter” is the north-east. The roman is ours."
+ },
+ {
+  "id": "umarani-which-star-rains-a-dry-crop-cannot-do-without",
+  "section": "Stars that time sowing, rain and harvest",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Umarani: which star rains a dry crop cannot do without",
+  "statement": "The people of Umarani know each spell of the monsoon by the star the Sun is with, and have names of their own for several: Mirgan for Mrigashira, the old man’s rain for Punarvasu, Hegadi for Pushya, Hubbi for Purva Phalguni, Kuddimale for Chitra. For a normal harvest without irrigation they need Ardra, at least light showers in Punarvasu and Pushya, either Magha or Purva Phalguni, and then Hasta and Svati.",
+  "observed": "rain, and the star period it falls in (reckoned from the Sun’s place)",
+  "when": "June to early November",
+  "decides": "whether an unirrigated crop will give a normal yield",
+  "detail": "one of two rains will do, Magha or Pubba, but Ardra has no substitute",
+  "place": "Umarani, Chikodi, Belagavi district, Karnataka",
+  "region": "Umarani, Chikodi, Belagavi district, Karnataka",
+  "community": "farmers of Umarani",
+  "language": "Kannada",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "addamale",
+    "meaning": "scattered thunder-showers of summer, which let the farmers begin work"
+   },
+   {
+    "native": null,
+    "roman": "Mudukana male",
+    "meaning": "the rain of Punarvasu; our gloss, the old man’s rain"
+   },
+   {
+    "native": null,
+    "roman": "Kuddimale",
+    "meaning": "the rain of Chitra"
+   }
+  ],
+  "modern_basis": "Sun in Mrigashira to Svati, June to early November",
+  "sky_test": "By calculation the Sun is in Mrigashira from 7–8 June and leaves Svati on 5–6 November, the span the village gives for its rains. The stars named are hidden by the Sun in their own fortnights.",
+  "citation": "Census of India 1961, Vol. XI, Mysore, Part VI, no. 23, Village Survey Monograph: Umarani, Chikodi Taluk, Belgaum District (1976), p. 3",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1976",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32951",
   "quote": null,
   "quote_lang": null,
   "source_access": "in-copyright-paraphrased",
@@ -5202,6 +6248,398 @@
   "notes": null
  },
  {
+  "id": "roshorv-spring-when-the-sun-rises-between-two-humps",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun on the skyline"
+  ],
+  "subject": "Roshorv: spring when the Sun rises between two humps",
+  "statement": "The people of Roshorv read the season from where the Sun comes up on the skyline: towards the south in winter, and in spring between two peaks called Bthanak, the V. Three farmers said they still look at such marks, though people relied on them more in the past.",
+  "observed": "sunrise between two peaks",
+  "when": "spring",
+  "decides": "that spring has come",
+  "detail": "Savnob, which cannot see its mountains so well, builds its mark out of rocks.",
+  "place": "Roshorv, Bartang",
+  "region": "Roshorv, Bartang valley, Tajikistan",
+  "community": "people of Roshorv",
+  "language": "Bartangi",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Bthanak",
+    "meaning": "the two peaks; from bthan, a V or two humps"
+   },
+   {
+    "native": null,
+    "roman": "varmoi",
+    "meaning": "a mark for reading the time of year from the Sun"
+   }
+  ],
+  "modern_basis": "the sunrise point moves north along the skyline",
+  "sky_test": "Sound in principle: the sunrise point moves north from December to June; the direction of the two peaks is not given.",
+  "citation": "Talia Claire Chorover, Ecological Calendars for Climate Adaptation in Savnob and Roshorv, Bartang Valley, Tajikistan, MSc thesis, Cornell University, May 2018, pp. 43–44",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2018",
+  "source_url": "https://ecommons.cornell.edu/server/api/core/bitstreams/d253222d-ff34-4b5c-ae73-57f3c64af2ea/content",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "From interviews with three farmers in Roshorv; page numbers as printed."
+ },
+ {
+  "id": "khingou-valley-forty-days-of-winter-from-the-sun-s",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun on the skyline"
+  ],
+  "subject": "Khingou valley: forty days of winter from the Sun's standstill",
+  "statement": "The great chilla, the forty days of winter, is counted from the solstice, which is known by the Sun keeping the same rising and setting place for several days. The small chilla that follows is the coldest time. A saying makes it boast that only the nearness of spring stops it from killing the young in the womb.",
+  "observed": "the Sun rising and setting in one place for days",
+  "when": "about 18–20 December",
+  "decides": "the start of the forty days of winter",
+  "detail": "The threatened young is a kid in one telling and a foal in another.",
+  "place": "Khingou valley, Tajikistan",
+  "region": "Khingou valley, Tajikistan",
+  "community": "Tajiks of the Khingou valley",
+  "language": "Tajik",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "chilai kalon",
+    "meaning": "the great forty days"
+   },
+   {
+    "native": null,
+    "roman": "chilai khurta",
+    "meaning": "the small chilla"
+   }
+  ],
+  "modern_basis": "winter solstice",
+  "sky_test": "Fits: around 18–21 December the sunrise point moves about 0.03 degrees a day or less.",
+  "citation": "N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 285–286",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2025",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Interviews with 56 people in 21 villages, 2023. As first day 30 people gave 18 December and 10 gave 20 December. Terms romanised from the Russian print."
+ },
+ {
+  "id": "khingou-valley-each-village-finds-new-year-by-its-own-named",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun on the skyline"
+  ],
+  "subject": "Khingou valley: each village finds New Year by its own named rock",
+  "statement": "One common way to fix Navruz was to watch the rising or setting Sun touch a certain rock or drop into a certain notch. Every village had its own rock, and each rock had a name: the Bag, the Guard of the Place, the Sun Stone, the Girl's Breast. Navruz fell between 16 and 23 March, most often on the 18th.",
+  "observed": "sunrise or sunset at a named rock or notch",
+  "when": "16–23 March",
+  "decides": "the day of Navruz",
+  "detail": "Most villagers no longer know the rock's name or place, yet all say there used to be one.",
+  "place": "Khingou valley, Tajikistan",
+  "region": "Khingou valley, Tajikistan",
+  "community": "Tajiks of the Khingou valley",
+  "language": "Tajik",
+  "status": "remembered",
+  "terms": [
+   {
+    "native": null,
+    "roman": "khavloi",
+    "meaning": "\"bag\", the rock at Kaftarguzar"
+   },
+   {
+    "native": null,
+    "roman": "karavul joyga",
+    "meaning": "\"guard of the place\", at Khipshon"
+   },
+   {
+    "native": null,
+    "roman": "oftobsang",
+    "meaning": "\"sun stone\", at Sabzikharv"
+   },
+   {
+    "native": null,
+    "roman": "sinai dukhtar",
+    "meaning": "\"girl's breast\", at Safedoron"
+   }
+  ],
+  "modern_basis": "the Sun's rising and setting point moves fastest along the skyline at the equinox",
+  "sky_test": "Sound: in mid-March at 38.8° N the sunrise point shifts by about half a degree, one Sun-width, a day.",
+  "citation": "N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 287–288",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2025",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Interviews with 56 people in 21 villages, 2023. Terms romanised from the Russian print. Others found the day by the count of the Sun through the parts of the body, or by marks inside the house."
+ },
+ {
+  "id": "khingou-valley-new-year-when-orion-s-belt-sets-behind-the",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Orion",
+   "Sun on the skyline"
+  ],
+  "subject": "Khingou valley: New Year when Orion's Belt sets behind the mountain",
+  "statement": "A man of upper Vakhio said Navruz was also known by the three stars of Tarozu, the Scales, going down behind a certain mountain.",
+  "observed": "Orion's Belt setting behind a mountain",
+  "when": "mid-March",
+  "decides": "the day of Navruz",
+  "detail": "The authors use it to explain the unnamed \"three stars\" of older books.",
+  "place": "Vakhio Bolo, Khingou valley",
+  "region": "Khingou valley, Tajikistan",
+  "community": "Tajiks of Vakhio Bolo",
+  "language": "Tajik",
+  "status": "remembered",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Tarozu",
+    "meaning": "the Scales: Orion's Belt"
+   }
+  ],
+  "modern_basis": "evening setting of Orion's Belt behind a high skyline",
+  "sky_test": "Possible: on 18 March at 38.8° N the Belt sets about 11:40 at night on a flat skyline and about 10 behind a 20-degree ridge; the source gives no hour.",
+  "citation": "N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 288, 293",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2025",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Interviews with 56 people in 21 villages, 2023. One informant; the authors give the full account in their 2024 paper on Yazgulem, not reached."
+ },
+ {
+  "id": "safedoron-the-mosque-windows-that-caught-the-equinox",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Safedoron: the mosque windows that caught the equinox",
+  "statement": "In Safedoron the village watched the Sun from the mosque. Two small windows high in the west wall and one in the east wall let people see it rise and set on the equinox; when it reached the middle of Mount Navruzgoh, about 21–22 March, the year began.",
+  "observed": "the Sun seen through the mosque windows against a peak",
+  "when": "about 21–22 March",
+  "decides": "New Year's Day",
+  "detail": "The windows also let the smoke out.",
+  "place": "Safedoron, Tajikistan",
+  "region": "Safedoron, Tavildara, Tajikistan",
+  "community": "Tajiks of Safedoron",
+  "language": "Tajik",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "daricha",
+    "meaning": "small window"
+   },
+   {
+    "native": null,
+    "roman": "Navruzgoh",
+    "meaning": "\"New Year's place\""
+   },
+   {
+    "native": null,
+    "roman": "Sari Sol",
+    "meaning": "the year's head"
+   }
+  ],
+  "modern_basis": "sunrise and sunset at the equinox",
+  "sky_test": "Fits: at the equinox the Sun rises due east and sets due west, so windows in the east and west walls catch both.",
+  "citation": "D. K. Rakhimi, 'The Start of the New Year According to the National Calendars of the Tajiks' (in Russian), Etnicheskaya kultura / Ethnic Culture 4, no. 2 (2022), 30–33, doi 10.31483/r-102791, p. 32",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2022",
+  "source_url": "https://doi.org/10.31483/r-102791",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Reported in a review article from Rakhimov 1957, p. 80, not seen."
+ },
+ {
+  "id": "yamg-the-stone-that-sees-the-sun",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Yamg: the stone that sees the Sun",
+  "statement": "At Yamg stands a stone known as the one that sees the Sun, put up in the late 19th century by the local scholar Mubarakqadam Wakhani. It has a hole as wide as a bowl. A person kneeling behind it sights through the hole to a window of squared stones on a hill, and the Sun appearing there announces Navruz. People look only from 18 to 21 March. The village of Rini has a similar one.",
+  "observed": "the Sun seen through a holed stone and a stone window",
+  "when": "18–21 March",
+  "decides": "whether Navruz has come",
+  "detail": "The watcher has to kneel.",
+  "place": "Yamg, Ishkashim district",
+  "region": "Yamg, Ishkashim district, Tajikistan",
+  "community": "villagers of Yamg",
+  "language": "Wakhi; Tajik",
+  "status": "current",
+  "terms": [],
+  "modern_basis": "the Sun in line with two fixed marks near the equinox",
+  "sky_test": "The two marks would fix the day well, but not looking north: in mid-March the Sun rises and sets within a few degrees of due east and west.",
+  "citation": "D. K. Rakhimi, 'The Start of the New Year According to the National Calendars of the Tajiks' (in Russian), Etnicheskaya kultura / Ethnic Culture 4, no. 2 (2022), 30–33, doi 10.31483/r-102791, p. 32",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2022",
+  "source_url": "https://doi.org/10.31483/r-102791",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Review article; the source for this passage is not given there. The languages are our addition. The article says the watcher looks north, where the Sun never stands in March, so the direction must be a slip. The village is printed Ямги."
+ },
+ {
+  "id": "khuf-new-year-when-the-peak-s-shadow-reaches-the-graveyard",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Shadow"
+  ],
+  "subject": "Khuf: New Year when the peak's shadow reaches the graveyard",
+  "statement": "In the Khuf valley the shadow of Chirok peak climbs the valley in spring. When it reached the Odna-Majad graveyard the new year had begun; at Vistuj the mark was a sheepfold by the road.",
+  "observed": "a peak's shadow reaching a graveyard or sheepfold",
+  "when": "March",
+  "decides": "the start of the new year",
+  "detail": "The two marks for the same shadow lie close together.",
+  "place": "Khuf valley, Tajikistan",
+  "region": "Khuf valley, Pamir, Tajikistan",
+  "community": "Khufi people",
+  "language": "Khufi (Shughni group)",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the shadow of a peak shifts as the Sun climbs in spring",
+  "sky_test": "Cannot be tested without the hour of watching and the lie of the peak.",
+  "citation": "D. K. Rakhimi, 'The Start of the New Year According to the National Calendars of the Tajiks' (in Russian), Etnicheskaya kultura / Ethnic Culture 4, no. 2 (2022), 30–33, doi 10.31483/r-102791, p. 32",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2022",
+  "source_url": "https://doi.org/10.31483/r-102791",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Reported in a review article from Andreev 1958, pp. 162–163, not seen. The language label is ours."
+ },
+ {
+  "id": "shahdara-the-sun-has-fallen-on-the-man",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Shahdara: \"the Sun has fallen on the man\"",
+  "statement": "A villager told how sunlight coming straight in at the window lights up the main pillar of the house. People then say that the Sun has fallen on the man, and begin to get ready for Navruz.",
+  "observed": "sunlight from the window on the main pillar",
+  "when": "before Navruz",
+  "decides": "when to prepare for New Year",
+  "detail": "Told by Khudoyorov Faizullo, aged 85.",
+  "place": "Sorj, Shahdara",
+  "region": "Sorj, Roshtqala district, Tajikistan",
+  "community": "Pamiris of the Shahdara valley",
+  "language": "Shughni (Shahdara)",
+  "status": "remembered",
+  "terms": [],
+  "modern_basis": "the patch of light from a window shifts as the Sun climbs in spring",
+  "sky_test": "Sound in principle: the noon Sun climbs about 0.4 degrees a day in March.",
+  "citation": "D. K. Rakhimi, 'The Start of the New Year According to the National Calendars of the Tajiks' (in Russian), Etnicheskaya kultura / Ethnic Culture 4, no. 2 (2022), 30–33, doi 10.31483/r-102791, p. 31",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2022",
+  "source_url": "https://doi.org/10.31483/r-102791",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Reported in a review article from Shakarmamadov 2011, p. 10, not seen. The language and the valley name are ours. We take the man to be the body on which the days are counted, a calendar the article describes on the same page. The village is printed Сорджи."
+ },
+ {
+  "id": "panjakent-the-new-year-cleft",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun on the skyline"
+  ],
+  "subject": "Panjakent: the New Year cleft",
+  "statement": "At Kuhi Darvesh in the Zeravshan country, by Panjakent, there is a cleft called Navruzgoh. Late in winter people began looking for the rising Sun in it, and the day it appeared they counted as the first of Navruz.",
+  "observed": "sunrise through a cleft",
+  "when": "March",
+  "decides": "the first day of Navruz",
+  "detail": "The cleft itself bears the name \"New Year's place\".",
+  "place": "Kuhi Darvesh, Panjakent",
+  "region": "Kuhi Darvesh, Panjakent, Tajikistan",
+  "community": "Tajiks of Panjakent",
+  "language": "Tajik",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Navruzgoh",
+    "meaning": "\"New Year's place\""
+   }
+  ],
+  "modern_basis": "sunrise in a cleft of the skyline",
+  "sky_test": "Sound in principle; the direction of the cleft is not given.",
+  "citation": "D. K. Rakhimi, 'The Start of the New Year According to the National Calendars of the Tajiks' (in Russian), Etnicheskaya kultura / Ethnic Culture 4, no. 2 (2022), 30–33, doi 10.31483/r-102791, p. 32",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2022",
+  "source_url": "https://doi.org/10.31483/r-102791",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Reported in a review article from Eshonkulov 2007, p. 392, not seen."
+ },
+ {
+  "id": "zeravshan-a-day-keeper-reads-new-year-off-the-skyline",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun on the skyline"
+  ],
+  "subject": "Zeravshan: a day-keeper reads New Year off the skyline",
+  "statement": "Each village fixed Navruz by the Sun rising or setting at a rock or cleft on its own skyline, so the day differed from village to village, from 5 to 31 March. It was usually the business of one person who kept the count of time, or of the mullah.",
+  "observed": "sunrise or sunset at a rock or cleft",
+  "when": "March",
+  "decides": "the day of Navruz",
+  "detail": "Neighbouring villages kept New Year on different days.",
+  "place": "upper Zeravshan valley, Tajikistan",
+  "region": "upper Zeravshan valley, Tajikistan",
+  "community": "Tajiks of the upper Zeravshan",
+  "language": "Tajik",
+  "status": "remembered",
+  "terms": [],
+  "modern_basis": "the Sun's rising and setting point against the skyline",
+  "sky_test": "The method is sound, but the marks were not all set to the equinox: some villages keep the day 9 to 16 days early.",
+  "citation": "N. A. Antonova, N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Stars in the life of the population of the Zeravshan river valley' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2023, no. 3, 26–41, doi 10.33876/2311-0546/2023-3/26-41, pp. 30–32",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2023",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1127/1354/2567",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Interviews with 39 people in 23 villages, summer 2022. The dates are from the paper's Table 2."
+ },
+ {
   "id": "kokna-shaman-reads-the-season-from-sunrise-markers",
   "section": "Sun marks on the skyline, and shadows that fix a date",
   "region_group": "Gujarat, Rajasthan and Maharashtra",
@@ -5368,6 +6806,38 @@
   "notes": null
  },
  {
+  "id": "chang-the-sunrise-is-watched-against-a-tree-or-post",
+  "section": "Sun marks on the skyline, and shadows that fix a date",
+  "region_group": "North-eastern hills",
+  "sky": [
+   "Sun on the skyline"
+  ],
+  "subject": "Chang: the sunrise is watched against a tree or post",
+  "statement": "The Changs take care to note where on the skyline the Sun comes up. They sight on it past a well-known tree or post in the village and read its place against the mountain tops behind.",
+  "observed": "the place of sunrise, lined up past a tree or post against the peaks",
+  "when": "at sunrise; no season is given",
+  "decides": "how far the year has gone (our reading; Hutton gives no use for it)",
+  "detail": "an ordinary tree or post does the work of a foresight, and the peaks are the scale",
+  "place": "Chang villages, Naga Hills",
+  "region": "Naga Hills (Nagaland)",
+  "community": "Chang Naga",
+  "language": "Chang Naga",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "sunrise point on the horizon",
+  "sky_test": "At 26° N the sunrise point swings about 26 degrees to either side of due east in the year, but by less than a degree in the two weeks either side of a solstice; the method is sound, and sharpest near the equinoxes.",
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 116",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Hutton does not say what the Changs use the mark for; that it shows the time of year is our reading. On the same page he says that the Chang, like the Angami, add a month to bring the moons into step with the Sun. The catalogue also holds J. E. Tanquist’s account of a like watch at Kohima (1927)."
+ },
+ {
   "id": "the-year-long-rite-is-timed-to-the-sun-standing-still-at",
   "section": "Sun marks on the skyline, and shadows that fix a date",
   "region_group": "Sanskrit and Pali texts",
@@ -5504,6 +6974,44 @@
   "notes": null
  },
  {
+  "id": "nachar-kinnaur-farm-work-in-the-bright-fortnight",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Nachar, Kinnaur: farm work in the bright fortnight",
+  "statement": "At Nachar the bright half of the month is held to be the lucky time for farm work. Tuesday and Saturday are held to be bad days for ploughing and for the first sowing of the year.",
+  "observed": "the bright fortnight, Shukla-paksha (a half-month of the calendar)",
+  "when": "at ploughing, and at the first sowing of the year",
+  "decides": "which fortnight to begin ploughing and sowing in",
+  "detail": null,
+  "place": "Nachar, Kinnaur district, Himachal Pradesh",
+  "region": "Nachar, Kinnaur district, Himachal Pradesh",
+  "community": "villagers of Nachar",
+  "language": "Kinnauri",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Shukla-paksha",
+    "meaning": "the bright half of the lunar month"
+   }
+  ],
+  "modern_basis": "waxing Moon",
+  "sky_test": "The Moon grows for about fifteen days in every month and is up in the evening then, so the rule can be kept by eye.",
+  "citation": "Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, Village Survey Monograph: Nachar, Kinnaur District (1966), p. 29",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1966",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/31347",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The Moon’s waxing half falls in every month, so this picks the days and not the season. The survey explains Shukla-paksha as “the period of full moon”; the word means the whole fortnight of the growing Moon. The survey calls the local speech a Kinnauri dialect."
+ },
+ {
   "id": "a-moon-for-taking-the-herds-up",
   "section": "The Moon: months, sowing days and rain signs",
   "region_group": "Hunza, Chitral and Baluchistan",
@@ -5540,6 +7048,143 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "hazara-the-summer-counted-by-the-moon-in-scorpius",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Scorpius",
+   "Moon"
+  ],
+  "subject": "Hazara: the summer counted by the Moon in Scorpius",
+  "statement": "The Hazara name the summer half of their year after the Moon's monthly stay of about two and a half days in Scorpius. The meetings are widely known in Afghanistan, but only a few specialists can work them; they use them to give every day of the year its place in astrology. It is not a calendar in the way the Pleiades count is.",
+  "observed": "the days the Moon is in Scorpius",
+  "when": "each month from Hammal to Aqrab (late March to November)",
+  "decides": "the astrological character of each day of the year",
+  "detail": "The central star of Scorpius is thought deadly to astronomers, and to astronomers only.",
+  "place": "Hazarajat, central Afghanistan",
+  "region": "Hazarajat, central Afghanistan",
+  "community": "Hazara (specialists)",
+  "language": "Hazaragi; Persian",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "qamar-i-‘aqrab",
+    "meaning": "the Moon in Scorpius"
+   }
+  ],
+  "modern_basis": "the Moon crosses Scorpius once in 27.3 days",
+  "sky_test": "Fits: Scorpius is in the evening sky through the summer, as the author says, and the Moon crosses a twelfth of the zodiac in about 2.3 days.",
+  "citation": "Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, pp. 40–41",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1959",
+  "source_url": "http://publ.royalacademy.dk/books/242/1470",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Terms as the author prints them. He thinks this count has a bookish, Arabic background. The central star would be Antares; he does not name it."
+ },
+ {
+  "id": "hazara-the-winter-counted-by-the-moon-s-meetings-with-the",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades",
+   "Moon"
+  ],
+  "subject": "Hazara: the winter counted by the Moon's meetings with the Pleiades",
+  "statement": "The Hazara count the year by the Moon's meetings with the Pleiades. Each is called a toghal and is numbered by the days since the visible new moon. The first, in early summer, is the 21st; the numbers then fall by twos, since each meeting comes about two days earlier in the Moon's month, down to the 1st in early spring. After that the Pleiades are lost to view. This stretch has no proper name, though some call it \"nothing\".",
+  "observed": "the Moon's age in days when it meets the Pleiades",
+  "when": "once a month, from summer to spring",
+  "decides": "which month of the year it is; how far the winter has gone",
+  "detail": "Some call the part of the year with no count simply \"nothing\".",
+  "place": "Hazarajat, central Afghanistan",
+  "region": "Hazarajat, central Afghanistan",
+  "community": "Hazara",
+  "language": "Hazaragi",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "toghal",
+    "meaning": "a meeting of the Moon and the Pleiades"
+   },
+   {
+    "native": null,
+    "roman": "mechid",
+    "meaning": "the Pleiades"
+   },
+   {
+    "native": null,
+    "roman": "bist-o-yakum",
+    "meaning": "the 21st"
+   },
+   {
+    "native": null,
+    "roman": "yak-toghal",
+    "meaning": "the 1st"
+   },
+   {
+    "native": null,
+    "roman": "hīch, hichum",
+    "meaning": "\"nothing\" and \"nothingth\": the gap in the count"
+   }
+  ],
+  "modern_basis": "the Moon passes the Pleiades every 27.3 days, about two days earlier in its own month each time",
+  "sky_test": "The falling count works and eleven meetings span about 273 days, solstice to equinox, but the Moon is then about 25 and 3 to 4 days past first crescent, not 21 and 1.",
+  "citation": "Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, pp. 41–43",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1959",
+  "source_url": "http://publ.royalacademy.dk/books/242/1470",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Fieldwork 1953–55. Terms as the author prints them. Shared with northern Chahar Aimaq and, he was told by a few, Uzbeks; not found among Afghans (Pashtuns) or the Tajiks around Kabul. Most people keep only the winter part, from the 9th on. The numbers are best read as labels: eleven meetings do span the time from early summer to the equinox, but the real Moon is then some two to four days older than its number."
+ },
+ {
+  "id": "kyrgyz-the-13th-moon-pleiades-meeting-opens-winter-the-5th",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades",
+   "Moon"
+  ],
+  "subject": "Kyrgyz: the 13th Moon–Pleiades meeting opens winter, the 5th opens spring",
+  "statement": "The count of togools is best kept in mind in the north-east, where many can still give the numbers in their order. Some people also remember which ones matter most: the 13th opens winter and the 5th opens spring.",
+  "observed": "the Moon's age when it meets the Pleiades",
+  "when": "from mid-October to early November, and from February to early March",
+  "decides": "the start of winter and of spring",
+  "detail": "The Hazara, about 1,000 km away, count down by the same odd numbers and look for rain at the 5th.",
+  "place": "north-east Kyrgyzstan",
+  "region": "north-east Kyrgyzstan",
+  "community": "Kyrgyz",
+  "language": "Kyrgyz",
+  "status": "remembered",
+  "terms": [
+   {
+    "native": null,
+    "roman": "togool",
+    "meaning": "a meeting of the Moon and the Pleiades"
+   }
+  ],
+  "modern_basis": "the Moon meets the Pleiades near full in autumn and as a waxing half Moon in late winter; the numbers are labels that run a few days behind its true age",
+  "sky_test": "The strict reading (Moon 13 days old, about 25 November) does not match the printed Kyrgyz calendars, whose 13th togool falls from 17 October to 10 November; the 5th, February to early March, fits.",
+  "citation": "N. A. Dubova, T. K. Kadyrbekova and M. G. Nikiforov, 'The starry sky of the Kyrgyz' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2026, no. 2, 302–321, doi 10.33876/2311-0546/2026-2/302-321, p. 308; dates from the same authors' 'Kyrgyz star calendar', Vestnik Antropologii 2024, no. 2, pp. 251–253",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2026",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1764/2201/4370",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Outside the catalogue's home region: kept for comparison with the Hazara count; the comparison is ours. 121 people interviewed in 2023–24. In the village calendars of 2017–21 the 13th falls between 17 October and 10 November and the 5th between 2 February and 10 March."
  },
  {
   "id": "no-ploughing-on-sankrant-and-new-moon",
@@ -6291,6 +7936,108 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "badaga-no-sowing-until-the-tuesday-before-the-march-crescent",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Badaga: no sowing until the Tuesday before the March crescent",
+  "statement": "In March, on a Tuesday before the crescent moon, the priest of the Devve temple goes out several hours before dawn with five or seven kinds of grain, a plough and, in some places, a Kurumba. He ploughs three furrows; the Kurumba kneels between them facing east, calls out three times and throws the grain three times. Until this has been done no Badaga may sow.",
+  "observed": "the wait for the new crescent of March",
+  "when": "a Tuesday, about 26 February to 29 March",
+  "decides": "the first sowing: nobody may sow before it",
+  "detail": "a Kurumba kneels between three furrows, facing east, several hours before dawn",
+  "place": "Nilgiri Hills, Tamil Nadu",
+  "region": "Nilgiri Hills, Tamil Nadu",
+  "community": "Badaga",
+  "language": "Badaga",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the new crescent Moon of March",
+  "sky_test": "By calculation for 1880–1909, the last Tuesday before the crescent shows falls between about 26 February and 29 March, in the dark nights at the end of the waning Moon, some weeks ahead of the April and May showers. The Moon sets the time and the weekday picks the day.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. I, s.v. Badaga, p. 94",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso01thuriala",
+  "quote": "This ceremony is an important one for the Badagas, as, until it has been performed, sowing may not commence.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Mekanad and Paranginad are named only as places where a Kurumba takes part."
+ },
+ {
+  "id": "badaga-of-melur-fire-walk-on-the-monday-after-the-march-new",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Badaga of Melur: fire-walk on the Monday after the March new moon",
+  "statement": "At Melur the Badaga of all Merkunad gather on the Monday after the March new moon, just before cultivation begins, and three, five or seven chosen men walk through the fire. Milk from cows that have calved for the first time that year is poured into the stream.",
+  "observed": "the new Moon of March",
+  "when": "the Monday after it, about 4 March to 4 April",
+  "decides": "the fire-walk that opens the cultivation season",
+  "detail": "three, five or seven men are chosen to walk",
+  "place": "Melur, Nilgiri Hills, Tamil Nadu",
+  "region": "Melur, Nilgiri Hills, Tamil Nadu",
+  "community": "Badaga of Merkunad",
+  "language": "Badaga",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the new Moon of March",
+  "sky_test": "By calculation for 1880–1909 this Monday falls between about 4 March and 4 April, with a thin young Moon in the evening sky.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. I, s.v. Badaga, p. 100",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso01thuriala",
+  "quote": "It takes place on the Monday after the March new moon, just before the cultivation season begins, and is attended by Badagas from all over Mērkunād.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Thurston quotes the Gazetteer of the Nilgiris."
+ },
+ {
+  "id": "nandigudi-chilli-seed-goes-in-at-the-full-moon-of-may-the",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Nandigudi: chilli seed goes in at the full moon of May, the seedlings go out under Aridra",
+  "statement": "At Nandigudi groundnut is sown under Rohini or Krittika. Chilli seed is sown on Age hunnime, a named full moon, and the seedlings are planted out under Aridra. Sorghum and finger millet are sown under Ashlesha and horsegram under Makha.",
+  "observed": "the full-moon day of Vaishakha, then the star period of Ardra (dates of the calendar)",
+  "when": "late April to late May, then late June",
+  "decides": "when chilli seed goes into the seed bed and when the seedlings are planted out",
+  "detail": "one crop timed by two clocks: the Moon for the seed bed, the Sun’s star for the field",
+  "place": "Nandigudi, Davanagere district, Karnataka",
+  "region": "Nandigudi, Harihar, Davanagere (then Chitradurga) district, Karnataka",
+  "community": "farmers of Nandigudi",
+  "language": "Kannada",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "age hunnime",
+    "meaning": "the full moon of Vaishakha"
+   }
+  ],
+  "modern_basis": "the full Moon of Vaishakha, late April to late May; Sun in Ardra, 21 June–5 July",
+  "sky_test": "By calculation the Vaishakha full Moon falls between about 28 April and 28 May, three and a half to nine and a half weeks before the Sun’s stay in Ardra, 21 June–5 July; that leaves time for a seed bed in most years. The Moon is up all night then, near the star Vishakha.",
+  "citation": "Census of India 1961, Vol. XI, Mysore, Part VI, no. 5, Village Survey Monograph: Nandigudi, Harihar Taluk, Chitradurga District (1965), p. 38",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1965",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32975",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "This survey does not explain the name. The survey of Hunnur, no. 22, p. 81 (catalogue no. 32735), says that Age-hunnime is the full moon day of Vaishakh. Another page here (p. 35) sows finger millet straight after the Aridra rains, so the village has two times for it. The same page puts the sowing of groundnut in April, before the Sun reaches Krittika."
  },
  {
   "id": "turtle-and-dugong-hunted-in-the-second-quarter-of-the-moon",
@@ -7100,6 +8847,107 @@
   "notes": "The Sema hold the opposite of the first view: seed sown on the wane does not sprout (Hutton, The Sema Nagas, p. 220)."
  },
  {
+  "id": "chakhesang-the-priest-watches-sun-and-moon-from-a-set-place",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "North-eastern hills",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Chakhesang: the priest watches Sun and Moon from a set place",
+  "statement": "From a chosen place the village priest watches where the Sun rises and sets and how large the Moon is, and from this fixes the rest day that opens and closes each month. A village elder makes known whether the month has 29 or 30 days. Days are counted by folding a bamboo strip kept high on the wall, out of the children's reach. After every three years comes a year of thirteen months, with the extra one between October and November.",
+  "observed": "the Sun's rising and setting place and the Moon's size",
+  "when": "monthly",
+  "decides": "the rest days that open and close each month",
+  "detail": "The day-count hangs on the wall where children cannot reach it.",
+  "place": "Chakhesang villages, Nagaland",
+  "region": "Nagaland",
+  "community": "Chakhesang Naga (Khezha)",
+  "language": "Khezha Naga",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "mewu",
+    "meaning": "priest who decides for the village"
+   },
+   {
+    "native": null,
+    "roman": "menyi",
+    "meaning": "day of rest"
+   },
+   {
+    "native": null,
+    "roman": "khrü",
+    "meaning": "moon, month"
+   },
+   {
+    "native": null,
+    "roman": "Relipfo khrü",
+    "meaning": "the thirteenth month"
+   },
+   {
+    "native": null,
+    "roman": "Khrüthse",
+    "meaning": "new moon"
+   },
+   {
+    "native": null,
+    "roman": "Khrümese",
+    "meaning": "Sun and Moon visible together morning and evening"
+   }
+  ],
+  "modern_basis": "twelve lunar months fall about 11 days short of the solar year",
+  "sky_test": "Fits: one extra month in three years leaves the lunar year only about three days behind the Sun.",
+  "citation": "'Chakhesang Naga Traditional Ways of Counting Months', Culture Study Centre, Baptist College, Kohima, 28 September 2023",
+  "also_cited": [],
+  "source_type": "web article",
+  "source_date": "2023",
+  "source_url": "https://www.baptistcollege.in/?p=4552",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Web article of the college's Culture Study Centre, with a book list; no author is named on the page. The month words are given as Khezha. The watching is described in the present tense, but the priest's control of farm work is put in the past."
+ },
+ {
+  "id": "angami-terhengi-and-the-month-added-after-a-quarrel",
+  "section": "The Moon: months, sowing days and rain signs",
+  "region_group": "North-eastern hills",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Angami: Terhengi and the month added after a quarrel",
+  "statement": "Terhengi, the feast that closes the harvest, starts on day sixteen of the twelfth moon. The Angami fit their moons to the Sun’s year by guessing: when the feast looks like coming far too soon they put in another month, but not before everyone in the village has argued about it. In Kohima six clans keep the Moon’s calendar. The seventh, the Cherama, has one of its own, which it seems to set by watching the Sun.",
+  "observed": "the day of the moon; among the Cherama, it seems, the Sun",
+  "when": "the sixteenth of the twelfth month",
+  "decides": "when Terhengi starts and, if that looks too early, whether to add a month",
+  "detail": "the extra month is settled by argument",
+  "place": "Angami villages; the two calendars at Kohima, Naga Hills",
+  "region": "Angami country and Kohima village, Naga Hills (Nagaland)",
+  "community": "Angami Naga",
+  "language": "Angami Naga",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Terhengi",
+    "meaning": "the feast for the end of the harvest, from the sixteenth of the twelfth moon"
+   }
+  ],
+  "modern_basis": "lunar months and the Sun’s yearly path",
+  "sky_test": "Twelve moons are about eleven days short of the Sun’s year, so without an added month the feast comes earlier by a month in about three years; the sixteenth of the moon falls just after the full moon.",
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 116",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Hutton had the guessing, the feast day and the argument from J. E. Tanquist; the separate Cherama calendar is his own finding."
+ },
+ {
   "id": "a-marked-stick-stood-in-a-river-overnight-foretells-the",
   "section": "The Moon: months, sowing days and rain signs",
   "region_group": "Sanskrit and Pali texts",
@@ -7323,6 +9171,44 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": "Word for word: 'One should fast on the former full moon', says Paiṅgya; 'on the latter', says Kauṣītaki. The former full moon is Anumati, the latter Rākā. The former new moon is Sinīvālī, the latter Kuhū."
+ },
+ {
+  "id": "devi-kothi-a-rainbow-means-more-rain",
+  "section": "Other weather and season signs",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Devi Kothi: a rainbow means more rain",
+  "statement": "A rainbow, Rukhal, is taken as a sign that more rain is coming.",
+  "observed": "a rainbow",
+  "when": "not stated; whenever a rainbow shows",
+  "decides": "that more rain is on the way",
+  "detail": null,
+  "place": "Devi Kothi, Chamba district, Himachal Pradesh",
+  "region": "Devi Kothi, Chaurah, Chamba district, Himachal Pradesh",
+  "community": "villagers of Devi Kothi",
+  "language": "Churahi",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Rukhal",
+    "meaning": "rainbow"
+   }
+  ],
+  "modern_basis": "rainbow",
+  "sky_test": "A rainbow needs rain on one side and the Sun on the other, so it shows broken showers; it can come before more rain or after the last of it.",
+  "citation": "Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, no. 4, Village Survey Monograph: Devi Kothi, Chaurah Tehsil, Chamba District (1964), p. 57",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/28588",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Compare Dabhla, in Bilaspur district, where the rainbow means that the rain has stopped. Either can be true of a mountain shower."
  },
  {
   "id": "evening-rainbow-brings-rain-morning-rainbow-does-not",
@@ -7835,6 +9721,91 @@
   "notes": null
  },
  {
+  "id": "betul-the-rainbow-is-two-balls-shot-from-two-snake-holes",
+  "section": "Other weather and season signs",
+  "region_group": "Central India and Chota Nagpur",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Betul: the rainbow is two balls shot from two snake holes",
+  "statement": "The rainbow, Dhaman-gota, is believed to shoot out of a snake’s hole, a bami. Two holes each throw up a ball at the same moment, and the two meet in the sky as one bow. The holes hold patal tumdi, an underground gourd, which is the origin of the bow and so cures bathar rog, the “cloud disease” of children. A man of sixty told Hiralal that he had once dug out the hole after a bow had faded, found a quarter seer of it and shared it round the village.",
+  "observed": "the foot of a rainbow at a snake’s hole",
+  "when": "after a rainbow has faded",
+  "decides": "where to dig for the medicine for a child’s “cloud disease”",
+  "detail": "one informant said he had dug up a quarter of a seer of it himself",
+  "place": "Betul district, Madhya Pradesh",
+  "region": "Betul district, Madhya Pradesh",
+  "community": "people of Betul district, where Gonds and Korkus abound",
+  "language": null,
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Dhaman-gota",
+    "meaning": "the rainbow, a ball of variegated colours"
+   },
+   {
+    "native": null,
+    "roman": "bami",
+    "meaning": "a snake’s hole"
+   },
+   {
+    "native": null,
+    "roman": "Patal tumdi",
+    "meaning": "underground gourd, taken from the hole as a medicine; also printed Patal tumbdi"
+   },
+   {
+    "native": null,
+    "roman": "Bathar rog, Dabba",
+    "meaning": "cloud disease of children"
+   }
+  ],
+  "modern_basis": "rainbow",
+  "sky_test": "A rainbow stands opposite the Sun and seems to have two feet on the ground, which fits two holes; the feet move with the watcher, so no spot can be the true one, and no season is involved.",
+  "citation": "Hiralal, \"The Rainbow\" (Ethnographic Notes and Queries), Man in India, vol. III (Ranchi, 1923), pp. 97–98",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1923",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.56125",
+  "quote": "It is believed to shoot forth from a bami ( snake’s hole ). Two bamis simultaneously throw out 2 golas, which meet in the sky and form one bow.",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Hiralal explains the cure as like acting on like: the bow and the disease are both thought to come from clouds."
+ },
+ {
+  "id": "chero-women-greet-the-rainbow-with-rice-jaggery-and-flowers",
+  "section": "Other weather and season signs",
+  "region_group": "Central India and Chota Nagpur",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Chero: women greet the rainbow with rice, jaggery and flowers",
+  "statement": "To the Chero the rainbow is God’s bow: he leaves his home in the sky to look at what his rain has brought forth below. When one shows, the women go outside and honour it, tossing it rice, jaggery (gur) and flowers.",
+  "observed": "a rainbow",
+  "when": "when one is seen",
+  "decides": "when the women go out and make an offering to it",
+  "detail": "the rice, jaggery and flowers are thrown towards the bow",
+  "place": "south of Mirzapur district, Uttar Pradesh",
+  "region": "south of Mirzapur district, Uttar Pradesh",
+  "community": "Chero",
+  "language": null,
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "rainbow",
+  "sky_test": "A rainbow stands opposite the Sun, so it is seen in the morning or late afternoon; no season is involved.",
+  "citation": "D. D. Agarwal, “Ethnographical Notes on the Cheros”, Man in India 9(4), December 1929, pp. 205–222, at p. 215",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1929",
+  "source_url": "https://archive.org/details/dli.ministry.16702/page/n229/mode/1up",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The author’s dates are not known, so the passage is paraphrased."
+ },
+ {
   "id": "red-sky-and-no-rain",
   "section": "Other weather and season signs",
   "region_group": "South India",
@@ -7948,6 +9919,44 @@
   "notes": null
  },
  {
+  "id": "sylhet-a-bow-in-the-east-brings-rain-a-bow-in-the-west",
+  "section": "Other weather and season signs",
+  "region_group": "Bengal, Odisha and Assam",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Sylhet: a bow in the east brings rain, a bow in the west dries a sea",
+  "statement": "A Sylhet rhyme reads the weather from the side of the sky on which the rainbow stands. In the east it promises rain day after day; in the west, a drying that would empty the sea.",
+  "observed": "which side of the sky a rainbow stands on",
+  "when": "whenever one is seen",
+  "decides": "whether to expect continuing rain or dry weather",
+  "detail": "the bow in the west is said to dry up a sea",
+  "place": "Sylhet district",
+  "region": "Sylhet district (now Bangladesh)",
+  "community": "people of Sylhet",
+  "language": "Sylheti",
+  "status": "unstated",
+  "terms": [
+   {
+    "native": "पूबे धेनु नित बरिषण, पश्चिमे धेनु सागर सोषण",
+    "roman": "Pūbē dhenu nit barishan, Paschimē dhenu sāgār shoshan",
+    "meaning": "a bow in the east, daily rain; a bow in the west, the sea dried up"
+   }
+  ],
+  "modern_basis": "rainbow",
+  "sky_test": "A rainbow stands opposite the Sun, so a bow in the east is always an afternoon bow and one in the west a morning bow. The rhyme therefore says afternoon bows go with lasting rain; whether that holds at Sylhet we have not checked against weather records.",
+  "citation": "Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), \"Folkcustom and Folklore of the Sylhet District in India\", Man in India, vol. X (Ranchi, 1930), pp. 120–121",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1930",
+  "source_url": "https://archive.org/details/dli.ministry.16698",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The rhyme is printed in Devanagari on p. 120 (with “&c.”, so it went on) and in roman on p. 121. The article does not name the language; Sylheti is our label. The catalogue holds a like saying in Bengali under the name of Khana."
+ },
+ {
   "id": "red-western-sky",
   "section": "Other weather and season signs",
   "region_group": "North-eastern hills",
@@ -7978,6 +9987,44 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "sema-a-warrior-dies-in-the-village-the-rainbow-touches",
+  "section": "Other weather and season signs",
+  "region_group": "North-eastern hills",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Sema: a warrior dies in the village the rainbow touches",
+  "statement": "The Sema call the rainbow the leg, or the bridge, of a sky spirit. They say it comes to earth where somebody has made a field offering to the spirits of the sky; should it come down on a village, one of its famous fighting men is going to die. The Angami call it a god’s road and think it deadly to go near its foot. Angami, Sema and Ao do not point at it, for fear that the finger will shrivel. The Ao and Chang put model rainbows on the graves of great men, but could give no reason for it except custom.",
+  "observed": "where the foot of a rainbow seems to stand",
+  "when": "whenever one is seen",
+  "decides": "among the Sema, which village will lose a warrior; among the Angami, who keeps away from its foot",
+  "detail": "in Ao and Chang country the graves of great men carry a made rainbow",
+  "place": "Naga Hills",
+  "region": "Naga Hills (Nagaland)",
+  "community": "Sema, Ao, Chang and Angami Naga",
+  "language": null,
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Kungumi ’phuku",
+    "meaning": "the sky spirit’s leg, or bridge"
+   }
+  ],
+  "modern_basis": "rainbow",
+  "sky_test": "The foot of a rainbow moves with the watcher, so two people see it touch different villages; no season is involved.",
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), pp. 120–121",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The word was translated to Hutton as leg; he argues for bridge. That the dead warrior climbs the rainbow to the sky, and that this explains the grave rainbows, is Hutton’s own guess. He had the Ao graves from J. P. Mills."
  },
  {
   "id": "a-flag-on-a-pole-watched-day-and-night-in-pausa-foretells",
@@ -8931,6 +10978,76 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "khingou-valley-noon-when-the-sun-shines-into-the-skullcap",
+  "section": "Telling the hour by day and night",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Khingou valley: noon when the Sun shines into the skullcap",
+  "statement": "Nine people gave an unusual rule: it is time for the midday meal when the Sun reaches the middle of a skullcap. More people went by a marked rock on the skyline, the \"dinner stone\", which sunlight or shadow reaches at midday, or by the shadow of a stick.",
+  "observed": "sunlight falling into a skullcap",
+  "when": "midday",
+  "decides": "the time of the midday meal",
+  "detail": "Found in no other valley the authors have studied.",
+  "place": "Khingou valley, Tajikistan",
+  "region": "Khingou valley, Tajikistan",
+  "community": "Tajiks of the Khingou valley",
+  "language": "Tajik",
+  "status": "remembered",
+  "terms": [],
+  "modern_basis": "the Sun's height at noon",
+  "sky_test": "Works only on certain dates: a cap 17 cm wide and 11.5 cm deep needs a noon Sun 53.5 degrees high, which at this latitude comes about 25 March and in mid-September.",
+  "citation": "N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, p. 291",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2025",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Interviews with 56 people in 21 villages, 2023. The rock was named 20 times, the stick 10 and the skullcap 9. The authors measured two caps and show that the rule can hold only on certain days, about 25 March and 14 September for one, 9 March and 30 September for the other."
+ },
+ {
+  "id": "zeravshan-the-seven-brothers-mark-the-dawn-prayer",
+  "section": "Telling the hour by day and night",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades"
+  ],
+  "subject": "Zeravshan: the Seven Brothers mark the dawn prayer",
+  "statement": "Among those who take the Seven Brothers to be the Pleiades it is often said that in summer the cluster gives the hour of the dawn prayer. One man added that the glaciers melt when it comes out.",
+  "observed": "the Pleiades rising in the dawn",
+  "when": "mid-June to July",
+  "decides": "the time of the dawn prayer",
+  "detail": "People do not look out for the very first dawn sight; the authors think the link holds for the month after it, when the cluster is plain in the dawn.",
+  "place": "upper Zeravshan valley, Tajikistan",
+  "region": "upper Zeravshan valley, Tajikistan",
+  "community": "Tajiks of the upper Zeravshan",
+  "language": "Tajik",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Haft barodaron",
+    "meaning": "\"seven brothers\": the Pleiades"
+   }
+  ],
+  "modern_basis": "the Pleiades in the dawn sky",
+  "sky_test": "Fits: first seen at dawn about 17 June at 39.4° N, then plain in the dawn for some weeks.",
+  "citation": "N. A. Antonova, N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Stars in the life of the population of the Zeravshan river valley' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2023, no. 3, 26–41, doi 10.33876/2311-0546/2023-3/26-41, p. 36",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2023",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1127/1354/2567",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Interviews with 39 people in 23 villages, summer 2022. Some people give the same name to Ursa Major. The months are the authors' reckoning."
  },
  {
   "id": "haryanvi-phag-song-moon-at-the-zenith-hirani-gone-up-the-sky",
@@ -11224,6 +13341,44 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "bellary-the-grain-heap-is-measured-just-before-sunset",
+  "section": "Telling the hour by day and night",
+  "region_group": "South India",
+  "sky": [
+   "Sun on the skyline"
+  ],
+  "subject": "Bellary: the grain heap is measured just before sunset",
+  "statement": "The winnowed heap is measured shortly before sunset, no earlier and no later. The measurers sit facing north; nobody on the threshing floor may speak and nobody may come in, or the grain in the heap will dwindle, a loss called wulusu.",
+  "observed": "the Sun just above the western horizon",
+  "when": "after threshing",
+  "decides": "the only time the grain may be measured",
+  "detail": "the measurers face north and nobody may speak or enter",
+  "place": "Bellary district, Karnataka",
+  "region": "Bellary district, Karnataka",
+  "community": "Lingayat",
+  "language": "Kannada",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "wulusu",
+    "meaning": "the unexplained dwindling of the grain heap"
+   }
+  ],
+  "modern_basis": "Sun near setting",
+  "sky_test": "This is a time of day and can be kept on any clear day of the year.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. IV, s.v. Lingāyat, p. 290",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso04thuruoft",
+  "quote": "It is measured just before sunset, neither sooner nor later",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "The passage stands in the article on the Lingayats, which Thurston says he owes mainly to R. C. C. Carr, once Collector of Bellary; that these are Bellary farmers is taken from this."
  },
  {
   "id": "time-of-day-by-sun-and-shadow-night-by-stars",
@@ -14050,6 +16205,38 @@
   "notes": null
  },
  {
+  "id": "vizhinjam-boats-steered-by-star-clusters-then-by-wind-and",
+  "section": "Finding the way, tides and fishing",
+  "region_group": "Coasts and islands",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Vizhinjam: boats steered by star clusters, then by wind and wave",
+  "statement": "Fishermen who work beyond sight of land, above all at night, keep their course by the bright stars and star clusters. A skilled man can bring the boat to any place he chooses. If cloud or fog covers the Sun and stars, he goes by wind and wave. Long practice has taught him which way they run in each season and at each time of day.",
+  "observed": "prominent stars and star clusters",
+  "when": "at night, out of sight of land",
+  "decides": "the direction the boat is steered",
+  "detail": "under a covered sky he goes by the wind and waves, whose directions he knows for each season and time of day",
+  "place": "Vizhinjam, Thiruvananthapuram district, Kerala",
+  "region": "Kottukal and Vizhinjam, Thiruvananthapuram district, Kerala",
+  "community": "fishermen of Vizhinjam",
+  "language": "Malayalam",
+  "status": "current",
+  "terms": [],
+  "modern_basis": "bright stars and star clusters, not named",
+  "sky_test": "At 8° N stars climb almost straight up from the horizon, so by calculation one that rises due east stays within about 5° of that bearing for two hours; a low star makes a steady guide there.",
+  "citation": "Census of India 1961, Vol. VII, Kerala, Part VI F, Village Survey Monograph: Trivandrum District, Kottukal (1963), p. 170",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1963",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32798",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The survey names none of the stars. That the stars help most is the survey’s own judgement."
+ },
+ {
   "id": "sailors-take-night-direction-from-the-pole-star",
   "section": "Finding the way, tides and fishing",
   "region_group": "Bengal, Odisha and Assam",
@@ -14628,6 +16815,93 @@
   "notes": null
  },
  {
+  "id": "darvaz-and-karategin-three-stars-in-the-west-announce-new",
+  "section": "Calendars and the people who keep them",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Darvaz and Karategin: three stars in the west announce New Year",
+  "statement": "In Ushkharv and Shkev in Darvaz people looked west before dawn, to the mark on Mount Navruzgoh, for three bright stars; if these showed, Navruz was kept for a week. At Kalai Labi Ob in Karategin the Sun was said to spend four days among the three stars, two of them in the middle one, before winter ended.",
+  "observed": "three bright stars in the west by a marked mountain",
+  "when": "March, before dawn as told",
+  "decides": "whether Navruz has come",
+  "detail": "If the stars did not show, people went on watching.",
+  "place": "Darvaz and Karategin",
+  "region": "Darvaz, Karategin and the Khingou basin, Tajikistan",
+  "community": "Tajiks of Darvaz and Karategin",
+  "language": "Tajik",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Navruzgoh",
+    "meaning": "\"New Year's place\", a peak or lookout"
+   }
+  ],
+  "modern_basis": "three bright stars in the west in March; the source does not name them",
+  "sky_test": "Does not fit Orion's Belt as told: on 18 March it sets before midnight, almost five hours before first light, so the watch was in the evening or other stars were meant.",
+  "citation": "D. K. Rakhimi, 'The Start of the New Year According to the National Calendars of the Tajiks' (in Russian), Etnicheskaya kultura / Ethnic Culture 4, no. 2 (2022), 30–33, doi 10.31483/r-102791, p. 31",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2022",
+  "source_url": "https://doi.org/10.31483/r-102791",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "disputed",
+  "notes": "Reported from Tajiks of Karategin and Darvaz (1966), p. 195, and Rakhimov 1957, p. 77; neither seen. Dubova and others (2025, p. 293) read the stars as Orion's Belt, which had set long before dawn in March."
+ },
+ {
+  "id": "eki-naryn-a-village-calendar-still-printed-from-the-moon",
+  "section": "Calendars and the people who keep them",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Pleiades",
+   "Moon"
+  ],
+  "subject": "Eki-Naryn: a village calendar still printed from the Moon and the Pleiades",
+  "statement": "Sharshenalli Cherekchiev, the star-reckoner of Eki-Naryn, says he has issued a calendar for his village since 2002. It is built on togools, the Moon's meetings with the Pleiades. He learnt the reckoning at Issyk-Kul in the 1980s from people of the Bugu (Deer) tribe, heirs of the famous reckoner Manake. He tells how Manake's neighbours once ignored a warning and drove the herd out; a snowstorm caught them and nearly all of it was lost.",
+  "observed": "the Moon's meetings with the Pleiades, in later years reckoned and not watched",
+  "when": "monthly, from the Pleiades' dawn return about the summer solstice",
+  "decides": "the months of the village calendar",
+  "detail": "The herd was lost because nobody listened to the star-reckoner.",
+  "place": "Eki-Naryn, Kyrgyzstan",
+  "region": "Eki-Naryn, Naryn region, Kyrgyzstan",
+  "community": "Kyrgyz",
+  "language": "Kyrgyz",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "togool",
+    "meaning": "a meeting of the Moon and the Pleiades"
+   },
+   {
+    "native": null,
+    "roman": "Urkur",
+    "meaning": "the Pleiades"
+   },
+   {
+    "native": null,
+    "roman": "esepchi",
+    "meaning": "star-reckoner"
+   }
+  ],
+  "modern_basis": "the Moon passes the Pleiades every 27.3 days",
+  "sky_test": "The authors' check shows the dates right to a day up to April 2017 and mostly 2 to 4 days early afterwards.",
+  "citation": "N. A. Dubova, T. K. Kadyrbekova and M. G. Nikiforov, 'Kyrgyz star calendar' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2024, no. 2, 246–262, doi 10.33876/2311-0546/2024-2/246-262, pp. 249–250, 259",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "2024",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1272/1589/3081",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Outside the catalogue's home region: kept for comparison with the Hazara count. Fieldwork May 2023; the authors were given the issues for 2017 and 2019–21. They find that his dates match the sky only until spring 2017 and later run about 2 to 4 days off, so they were worked out and not watched."
+ },
+ {
   "id": "saurashtra-rain-forecasting-experts-and-their-association",
   "section": "Calendars and the people who keep them",
   "region_group": "Gujarat, Rajasthan and Maharashtra",
@@ -14777,6 +17051,97 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": "The bulletin gives two explanations of the date, \"2 1/2 months\" from the end of Makaram and the day of Makara Sankranti, which do not agree."
+ },
+ {
+  "id": "lamthampadu-kondh-the-desari-looks-up-for-the-mother-and",
+  "section": "Calendars and the people who keep them",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Lamthampadu Kondh: the desari looks up for the “mother” and the star together",
+  "statement": "At Lamthampadu the desari is asked for an auspicious time and looks at the sky. A star is a chukka, and the month is talli, “mother”. He declares the day good if talli and chukka, the star of the day, are together. People believe that only a desari can see the two meet. He counts 27 stars, from Hastha to Uttara.",
+  "observed": "the sky: whether talli, the “month” (by our reading the Moon), is together with the star of the day",
+  "when": "when someone asks for a good time; the hour is not stated",
+  "decides": "whether the day is good for the event asked about",
+  "detail": "only the desari is believed able to see them unite",
+  "place": "Lamthampadu, Paderu, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh",
+  "region": "Lamthampadu, Paderu, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh",
+  "community": "Kondh, and the Kotia and Nooka Dora of the same village",
+  "language": "Kuvi",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "chukka",
+    "meaning": "star (Telugu)"
+   },
+   {
+    "native": null,
+    "roman": "talli",
+    "meaning": "the month; literally mother (Telugu)"
+   },
+   {
+    "native": null,
+    "roman": "Suda, Muda, Danasanna, Sathabishi, Bamji, Samada, Asini, Medisira, Adara, Brathai, Pushibilli, Maga",
+    "meaning": "names that differ from the Annavaram list"
+   }
+  ],
+  "modern_basis": "the Moon beside the star of the day (our reading)",
+  "sky_test": "The Moon passes each lunar-mansion star once in 27.3 days. The meeting can be seen on a clear night, except for about three days round new moon.",
+  "citation": "Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32719",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Our reading: “month” here is the Moon, as in many languages one word serves for both, and the union is the Moon standing beside the day’s star. The surveyor writes only “month”. The month names on the next page (p. 41) end in -lenji. The survey calls the language Kue; Kuvi is our label."
+ },
+ {
+  "id": "samanthu-kondh-the-desari-counts-28-stars-and-each-work-has",
+  "section": "Calendars and the people who keep them",
+  "region_group": "South India",
+  "sky": [
+   "Other stars"
+  ],
+  "subject": "Samanthu Kondh: the desari counts 28 stars, and each work has its star-day",
+  "statement": "Among the Samanthu Kondhs of Annavaram the desari, a priest who may be anyone who learns the verses and the names of the stars, looks at the stars to fix a day. He counts 28 of them, from Hastha to Uttara, where the plains almanac has 27 from Ashvini to Revati. Seed is broadcast on Aswani and Bharani, land is ploughed on Besanda, the forest is hunted on Pusabilli and Sarpa, the Vitting festival, a hunt, falls to Adra and Bedithi, a cattle shed is built on Lodda, the centre post of a house is raised on Uttara, marriage talks are begun on Reti and Dasi, and people marry on Uttara and Hastha.",
+  "observed": "the stars, which the desari looks at and counts from Hastha to Uttara",
+  "when": "when a day has to be fixed; by our reading each star-day comes round once a lunar month",
+  "decides": "when seed is broadcast, land ploughed, the forest hunted, sheds and houses begun and marriages made",
+  "detail": "the office is open to anyone who learns the verses and the star names",
+  "place": "Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh",
+  "region": "Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh",
+  "community": "Samanthu (Samantha Kondh)",
+  "language": "Kuvi",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "desari",
+    "meaning": "the priest who fixes days by the stars"
+   },
+   {
+    "native": null,
+    "roman": "Hastha, Chitra, Soda, Besanda, Lodda, Jatti, Suhada, Muhada, Makidi, Danosana, Satabisi, Bandi, Sanda, Reti, Dasi, Aswani, Bharani, Karthi, Rohini, Madigisira, Dangiri, Adra, Bedithi, Pusubilli, Sarpa, Magha, Randa, Uttara",
+    "meaning": "the 28 star-days in order"
+   }
+  ],
+  "modern_basis": "the Moon’s nightly place among the lunar-mansion stars (our reading)",
+  "sky_test": "The Moon moves about 13 degrees a night and comes back to the same star every 27.3 days, so a star-day comes round once a lunar month and can be read by looking at which star the Moon is near. It is a day in each month, not a season; the season for sowing is set by the month and the rain.",
+  "citation": "Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22, 39",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32753",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Three names (Suhada, Muhada, Makidi) stand where the plains list has four (Mula to Shravana), and two (Dasi before Aswani, Dangiri after Madigisira) have no match there, which makes 28. The book says that he “looks at the stars” but does not say that he looks for the Moon; the survey of Lamthampadu comes closer to saying it. The Vitting festival, Vittingpanduga, is described on p. 39 as a hunt for Sundarammatalli on a Saturday or Tuesday of Heeralenji, March–April. The seed festival is another one, Vittupanduga, kept on the star-day of Asvin or Bharani in April–May. The list prints Pusubilli; the same page also has Pusabilli. The names were learned from the uncle of the priest Gammela Chinnaiah."
  },
  {
   "id": "two-monsoons-moons-counted-in-nights-with-stopgap-dark",
@@ -15698,6 +18063,76 @@
   "notes": "Author is a Ladakhi paediatrician writing from local knowledge; no village or informant is named. Compare the Tibetan bathing time at the first sight of Canopus in Das 1902 and Jaschke 1881."
  },
  {
+  "id": "lower-himalaya-a-meal-without-salt-each-time-the-sun",
+  "section": "Rites, omens and stories",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Lower Himalaya: a meal without salt each time the Sun changes sign",
+  "statement": "In the lower ranges of the Himalaya the Sun is worshipped in December and January and at eclipses. People eat a meal without salt each time the Sun passes into a new sign, and on other days eat only once the Sun is up.",
+  "observed": "sunrise, and the reckoned entry of the Sun into a sign",
+  "when": "every morning, and once a month",
+  "decides": "when people may eat, and the day the meal goes without salt",
+  "detail": "no food before the Sun is up",
+  "place": "lower Himalaya",
+  "region": "lower Himalaya",
+  "community": "people of the lower Himalaya",
+  "language": null,
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the Sun’s entry into each sign; sunrise",
+  "sky_test": "The Sun’s entry into a sign cannot be seen, only reckoned, so this day comes from the almanac; sunrise can be watched.",
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 9",
+  "also_cited": [],
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "The principal observances are the eating of a meal without salt at each passage of the sun into a new sign of zodiac, and eating meals on other days only when the sun has risen.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Crooke names no district."
+ },
+ {
+  "id": "chaupal-a-stone-on-the-neighbour-s-roof",
+  "section": "Rites, omens and stories",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Chaupal: a stone on the neighbour’s roof",
+  "statement": "Whoever sees the Moon on the night of Pather Chauth, in the month of Bhadra, will fall out with people close to him. The cure is to throw a stone on a neighbour’s roof and be sworn at for it.",
+  "observed": "the Moon on the fourth night of Bhadra (by our reading, of the bright half)",
+  "when": "August–September",
+  "decides": "what to do if the Moon has been seen: throw a stone on a neighbour’s roof and take the abuse",
+  "detail": "being sworn at is the cure",
+  "place": "Chaupal, Shimla district, Himachal Pradesh",
+  "region": "Chaupal, Shimla district (then Mahasu), Himachal Pradesh",
+  "community": "villagers of Chaupal",
+  "language": "Mahasu Pahari",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Pather Chauth",
+    "meaning": "the night in Bhadra when the Moon should not be seen; literally “stone fourth” (our gloss)"
+   }
+  ],
+  "modern_basis": "the Moon four days old, August–September",
+  "sky_test": "The Moon four days old stands about 40° from the Sun and sets about two hours after it in August–September at 31° N, so it is easily seen by accident in the evening.",
+  "citation": "Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, Village Survey Monograph: Chaupal, Chaupal Tehsil, Mahasu District (1967 or later), p. 60",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1967",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32933",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The survey of Dabhla, in the same series, says that people avoid seeing the Moon that night; this page does not say so. That the night is in the bright half is our reading. The number of the monograph is left blank on its title page."
+ },
+ {
   "id": "the-great-bear-as-a-maiden-s-bier-alcor-as-the-star-of-life",
   "section": "Rites, omens and stories",
   "region_group": "Hunza, Chitral and Baluchistan",
@@ -15733,6 +18168,49 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": "Biddulph gives the names only in English and speaks of the Dards generally."
+ },
+ {
+  "id": "hazara-leaping-fires-at-the-new-moon",
+  "section": "Rites, omens and stories",
+  "region_group": "Afghanistan and Central Asia",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Hazara: leaping fires at the new moon",
+  "statement": "At the new moon of four lunar months each Day Zangi household set out a line of fires for its men to jump, with a cry for good luck to come and bad luck to go. Women on the roof threw down water pots to smash. In Jaghori it was done once a year, on 13 Safar, held to be the unluckiest day of the year.",
+  "observed": "the new moon",
+  "when": "four months a year in Day Zangi",
+  "decides": "the night of the fire-leaping",
+  "detail": "It had died out about thirty years before the book, condemned by the mullahs as fire-worship.",
+  "place": "Hazarajat, central Afghanistan",
+  "region": "Hazarajat, central Afghanistan",
+  "community": "Hazara of Day Zangi and Jaghori",
+  "language": "Hazaragi",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "åtesh algho",
+    "meaning": "fire leaping"
+   },
+   {
+    "native": null,
+    "roman": "mah-i-nawi",
+    "meaning": "new moon"
+   }
+  ],
+  "modern_basis": "the new moon that opens a lunar month",
+  "sky_test": "Needs only the new crescent; the Jaghori date, 13 Safar, is close to full moon.",
+  "citation": "Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, p. 45",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1959",
+  "source_url": "http://publ.royalacademy.dk/books/242/1470",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Terms as the author prints them. He does not say how the new moon was found."
  },
  {
   "id": "dhelwa-chauth-the-moon-not-to-be-seen-on-bhadrapada-bright",
@@ -15884,6 +18362,108 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "certain",
   "notes": "Almanac rules usually count Venus in front as unlucky for a bride's journey; the book says the opposite."
+ },
+ {
+  "id": "panjab-shepherds-honour-their-sheep-at-the-full-moon-of-july",
+  "section": "Rites, omens and stories",
+  "region_group": "Punjab and the northern plains",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Panjab: shepherds honour their sheep at the full moon of July",
+  "statement": "In the Panjab shepherds worship their sheep at the full moon of July. Farmers there worship their oxen in August and their plough at Dasahra, and hold a rite at the end of October to drive the ticks from their cattle.",
+  "observed": "the full Moon of July",
+  "when": "July",
+  "decides": "the day the sheep are honoured",
+  "detail": "each trade honours what it lives by: the shepherd his flock, at a full moon",
+  "place": "Panjab",
+  "region": "Panjab",
+  "community": "shepherds of the Panjab",
+  "language": null,
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the full Moon of July",
+  "sky_test": "Every July has a full Moon. At 31° N it stays low in the south, and is up all night.",
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. II, pp. 186–187",
+  "also_cited": [],
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf02croouoft",
+  "quote": "shepherds worship their sheep at the full moon of July",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Crooke’s footnote gives Panjâb Notes and Queries, ii. 20 sq. and 93, as his source, which we did not open. The sentence runs over from p. 186 to p. 187 Crooke does not say which shepherds, or where in the Panjab."
+ },
+ {
+  "id": "oudh-drinking-the-full-moon-out-of-a-silver-basin",
+  "section": "Rites, omens and stories",
+  "region_group": "Punjab and the northern plains",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Oudh: drinking the full moon out of a silver basin",
+  "statement": "Muslims in Oudh hold a silver basin of water so that the full moon is mirrored in it. The patient looks hard at the moon in the basin, shuts his eyes and drinks the water in one draught. Doctors advised it for nerves and for palpitation of the heart.",
+  "observed": "the full Moon mirrored in water",
+  "when": "any full Moon",
+  "decides": "when the draught is taken",
+  "detail": "the patient swallows the water that held the moon",
+  "place": "Oudh, Uttar Pradesh",
+  "region": "Oudh (Awadh), Uttar Pradesh",
+  "community": "Muslims of Oudh",
+  "language": null,
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the full Moon",
+  "sky_test": "At 27° N the full Moon is well placed for a basin held level from about two hours after sunset until two hours before dawn.",
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, pp. 14–15",
+  "also_cited": [],
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "Among Muhammadans in Oudh, “a silver basin being filled with water, is held in such a situation that the full moon may be reflected in it.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Crooke quotes Mrs Meer Hassan Ali, who lived in Lucknow in the 1820s and whose own book we did not open for this. Frazer repeats it in Adonis, Attis, Osiris, vol. II, p. 144."
+ },
+ {
+  "id": "northern-india-girls-pour-out-the-cold-weather-under-the",
+  "section": "Rites, omens and stories",
+  "region_group": "Punjab and the northern plains",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Northern India: girls pour out the cold weather under the autumn full moon",
+  "statement": "At the full moon of Kuar, September–October, people put food out on the house-tops to soak up the moonlight and then share it among their relations, to lengthen life. On the same night girls pour out water in the moonlight and say that they are pouring out the cold weather, which was hidden in the water jar.",
+  "observed": "the full Moon of Kuar",
+  "when": "about 1 to 30 October",
+  "decides": "the night food is set out in the moonlight and the cold weather is let out",
+  "detail": "the cold weather is hidden in the water jar until girls pour it out",
+  "place": "northern India",
+  "region": "northern India",
+  "community": "Hindus of northern India",
+  "language": "Hindi",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Kuâr",
+    "meaning": "the month of September–October"
+   }
+  ],
+  "modern_basis": "the full Moon of Ashvin (Kuar)",
+  "sky_test": "By calculation this full Moon falls between about 1 and 30 October, as the rains end and the nights begin to cool, so the girls’ words fit the season; it rises about sunset and is high at midnight.",
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 15",
+  "also_cited": [],
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "On the same night girls pour out water in the moonlight, and say that they are pouring out the cold weather, which was hidden in the water jar.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Crooke gives no district. The language label is ours."
  },
  {
   "id": "agastya-offering-within-seven-days-of-its-appearance",
@@ -16331,6 +18911,125 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "cattle-are-moved-on-the-inner-days",
+  "section": "Rites, omens and stories",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Cattle are moved on the inner days",
+  "statement": "A day is an inner day when its lunar mansion is among the first four counted from the one the sun is in, and an outer day when it is among the next three, and so on round. Inner days are held good for bringing or sending cows and buffaloes.",
+  "observed": "the lunar mansion of the moon counted from that of the sun",
+  "when": "any time of year",
+  "decides": "the day for moving cows and buffaloes",
+  "detail": "Four days in, three days out, all round the sky.",
+  "place": "Maharashtra",
+  "region": "Maharashtra",
+  "community": null,
+  "language": "Marathi",
+  "status": "unstated",
+  "terms": [
+   {
+    "native": "आंतचाल",
+    "roman": "āntacāla",
+    "meaning": "the inner run, four mansions"
+   },
+   {
+    "native": "बाहेरचाल",
+    "roman": "bāhēracāla",
+    "meaning": "the outer run, three mansions"
+   }
+  ],
+  "modern_basis": "The moon passes about one mansion a day, so the count is a rhythm of four good and three other days. It is worked from the almanac.",
+  "sky_test": "The Moon passes one mansion in about a day, so four good days and three others follow each other round the month. The day is read from the almanac; nothing has to be seen.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. आंतचाल, p. 237",
+  "also_cited": [],
+  "source_type": "dictionary",
+  "source_date": "1932",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.310468/page/n286/mode/1up",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The same dictionary explains the outer run at part 5, p. 2264."
+ },
+ {
+  "id": "a-thread-waved-before-the-new-moon-brings-clothes",
+  "section": "Rites, omens and stories",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "A thread waved before the new moon brings clothes",
+  "statement": "When the young moon shows on its second evening, a thread or a strand of cloth fringe is circled before it. New clothes are believed to follow.",
+  "observed": "the first crescent moon",
+  "when": "the second evening of the bright fortnight",
+  "decides": "nothing is read from the moon; its first sight is the moment for the rite, done in the belief that new clothes will come",
+  "detail": "A loose thread is offered and a garment expected.",
+  "place": "Maharashtra",
+  "region": "Maharashtra",
+  "community": null,
+  "language": "Marathi",
+  "status": "unstated",
+  "terms": [
+   {
+    "native": "चंद्र ओवाळणें",
+    "roman": "candra ōvāḷaṇēṃ",
+    "meaning": "to wave a thread before the moon"
+   }
+  ],
+  "modern_basis": "The moon of the second day is the first one easily seen, low in the west after sunset.",
+  "sky_test": "The second-day Moon is one to two days old and is seen low in the west for about an hour after sunset, so the rite can be done as described.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. चंद्र (चंद्र ओवाळणें), p. 1138",
+  "also_cited": [],
+  "source_type": "dictionary",
+  "source_date": "1934",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
+  "id": "bombay-wild-hogs-hide-from-the-moon-on-ganesh-s-birthday",
+  "section": "Rites, omens and stories",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Bombay: wild hogs hide from the moon on Ganesh’s birthday",
+  "statement": "Ganesh fell off his rat one evening and the Moon laughed. He vowed that nobody should ever see the Moon again. The Moon begged to be forgiven, and Ganesh agreed that it should be in disgrace only on his birthday, the bright fourth. On that night the wild hogs hide so as not to see the Moon, and the Kunbis hunt them down and kill them.",
+  "observed": "the four-day-old Moon of Bhadrapad",
+  "when": "late August to mid-September",
+  "decides": "the night the Kunbis hunt wild hogs",
+  "detail": "the hogs are believed to lie hidden so as not to see the Moon",
+  "place": "Thana country, Maharashtra",
+  "region": "Bombay Presidency (the note cites the Gazetteer volume for Thana), Maharashtra",
+  "community": "Kunbi",
+  "language": null,
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Ganesa Chaturthî",
+    "meaning": "Ganesh’s birthday, the fourth day of the bright half of Bhadrapad"
+   }
+  ],
+  "modern_basis": "the four-day-old Moon of August–September",
+  "sky_test": "The four-day-old Moon is a thin crescent in the west and sets about two to two and a half hours after the Sun, so the forbidden Moon is gone early and the rest of the night is dark.",
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 13",
+  "also_cited": [],
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "On this night the wild hogs hide themselves that they may not see the moon, and the Kunbis hunt them down and kill them.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Crooke takes it from the Bombay Gazetteer, vol. XIII, p. 93, which we did not open. That one must not look at this Moon is already in the catalogue for the north; the hogs and the hunt are new."
  },
  {
   "id": "nightly-bathing-of-the-hunt-stone-from-first-crescent-to",
@@ -16791,6 +19490,178 @@
   "notes": null
  },
  {
+  "id": "kota-the-day-of-the-second-funeral",
+  "section": "Rites, omens and stories",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Kota: the day of the second funeral",
+  "statement": "The Kotas burn their dead and bury the bones, and may put off the obsequies for twelve or fifteen years, until several families can share the cost. Then, on the night of the first Monday after the first new moon in March, the friends go with music to the burning place and each takes up the bones of his own family.",
+  "observed": "the first new moon of about March",
+  "when": "the first Monday after it",
+  "decides": "the night the bones of the dead are taken up",
+  "detail": "moon and weekday together fix the date",
+  "place": "Nilgiri Hills, Tamil Nadu",
+  "region": "Nilgiri Hills, Tamil Nadu",
+  "community": "Kota",
+  "language": "Kota",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "first new Moon in March",
+  "sky_test": "The first new Moon of March can fall on any day of the month, and the Monday after it up to a week later, so the night moves over about five weeks. The Moon is then a thin to half Moon in the evening sky.",
+  "citation": "H. Harkness, A Description of a Singular Aboriginal Race inhabiting the summit of the Neilgherry Hills, London: Smith, Elder, 1832, p. 81",
+  "also_cited": [],
+  "source_type": "ethnographic monograph",
+  "source_date": "1832",
+  "source_url": "https://archive.org/details/descriptionofsin00hark",
+  "quote": "On the night of the first Monday after the first new moon in the month of March, all the friends of the deceased assemble",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "March is Harkness’s calendar; the Kota month is not named."
+ },
+ {
+  "id": "kota-a-festival-from-new-moon-to-full-moon-about-march",
+  "section": "Rites, omens and stories",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Kota: a festival from new moon to full moon about March",
+  "statement": "The Kotas (Harkness’s Cohatars) hold a general festival about March, in every village at the same time. It begins at the new moon and runs to the full, and in that time all work stops; each evening there is dancing round a fire until towards midnight. On the day of the full moon the blacksmith and the silversmith each build a forge inside the temple and make something of their trade, a chopper or axe, a ring or other ornament.",
+  "observed": "the new moon and then the full moon",
+  "when": "about March",
+  "decides": "when work stops, and the day the smiths work in the temple",
+  "detail": "the smiths make one object each inside the temple on the full-moon day",
+  "place": "Nilgiri Hills, Tamil Nadu",
+  "region": "Nilgiri Hills, Tamil Nadu",
+  "community": "Kota",
+  "language": "Kota",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "new Moon to full Moon, about March",
+  "sky_test": "The Moon is a little fuller and sets later each evening from new to full, so the dancing has light for longer every night. The new Moon itself is not seen; the first crescent shows a day or two later.",
+  "citation": "H. Harkness, A Description of a Singular Aboriginal Race inhabiting the summit of the Neilgherry Hills, London: Smith, Elder, 1832, pp. 75–76",
+  "also_cited": [],
+  "source_type": "ethnographic monograph",
+  "source_date": "1832",
+  "source_url": "https://archive.org/details/descriptionofsin00hark",
+  "quote": "during the whole of this period all labour is suspended",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Harkness counts by the moon and gives “about the month of March”; which moon was chosen, and by whom, he does not say."
+ },
+ {
+  "id": "badaga-seclusion-ends-at-the-sight-of-the-crescent",
+  "section": "Rites, omens and stories",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Badaga: seclusion ends at the sight of the crescent",
+  "statement": "A few months before a Badaga girl is expected to come of age, she is sent for one night to the women’s hut, on a Friday four or five days before the new moon. Back at home, she may not go into the inner room until she has seen the crescent. After a first birth the mother stays in the outer room until she is freed from pollution by catching sight of the crescent.",
+  "observed": "the first sight of the new crescent",
+  "when": "at the first crescent after the girl’s night in the hut, or after a first birth",
+  "decides": "when a girl or a new mother may go back into the inner room",
+  "detail": "the girl is sent out four or five days before the new moon, so the wait is short",
+  "place": "Nilgiri Hills, Tamil Nadu",
+  "region": "Nilgiri Hills, Tamil Nadu",
+  "community": "Badaga",
+  "language": "Badaga",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the new crescent Moon",
+  "sky_test": "The crescent shows in the west one or two evenings after the new Moon, so a girl sent four or five days before new Moon waits about six or seven days; a mother may wait anything up to a month.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. I, s.v. Badaga, pp. 102–103 and 109",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso01thuriala",
+  "quote": "She may not enter the inner apartment of her house until she has seen the crescent moon.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "The hut is found in all Badaga villages except those of the Udayas. The second passage is on p. 109."
+ },
+ {
+  "id": "bellary-the-rain-god-is-drawn-at-the-crossroads-on",
+  "section": "Rites, omens and stories",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Bellary: the rain-god is drawn at the crossroads on September’s full moon",
+  "statement": "On the first full moon in September, and whenever the rains fail, the Barike, the village servants, draw rough human figures in charcoal at crossroads and along the big roads. They are Jokumara, the rain-god, and it is lucky to walk over them.",
+  "observed": "the first full Moon of September",
+  "when": "1 to 30 September",
+  "decides": "the day the rain-god is drawn on the roads",
+  "detail": "people walk over the god for luck",
+  "place": "Bellary district, Karnataka",
+  "region": "Bellary district, Karnataka",
+  "community": "Barike (village servants, mostly Kabbera)",
+  "language": "Kannada",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Jōkumāra",
+    "meaning": "the rain-god"
+   }
+  ],
+  "modern_basis": "the first full Moon of September",
+  "sky_test": "By calculation the first full Moon of September can fall on any date from the 1st to the 30th. September is usually the wettest month in the dry country round Bellary, so rain that fails then is badly missed.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. I, s.v. Bāriki, pp. 172–173",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso01thuriala",
+  "quote": "When the rains fail, and, in any case, on the first full moon in September, rude human figures drawn on the ground with powdered charcoal may be seen at cross-roads and along big thoroughfares.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Thurston quotes the Gazetteer of the Bellary district (named on p. 172)."
+ },
+ {
+  "id": "travancore-makam-the-lucky-day-of-the-star-regulus-and-its",
+  "section": "Rites, omens and stories",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Travancore: Makam, the lucky day of the star Regulus, and its sham fights",
+  "statement": "Makam, the day of the star Regulus that comes after Onam, is so lucky a day that people say one must enjoy it even at the cost of one’s children, and a girl born under it is born with a silver spoon in her mouth. Some say the gods churned the sea of milk on this day. At Wezhapra, between Changanacherry and Ambalapuzha, thousands of people, Pulayas and Pariahs above all, met every year on Makam and the day before it. They came armed to three banyan trees, with a low embankment between the two sides. If one side crossed it, a real fight followed. In 1908 the police made them put down their steel weapons before they could go in and worship. The fight at Pallam had been stopped by the British Resident about a hundred years before.",
+  "observed": "the Moon’s day at Regulus (Makam)",
+  "when": "about fifteen days after Onam, roughly September",
+  "decides": "the day of the feast and the sham fight",
+  "detail": "a low embankment parts the sides, and whoever crosses it starts a real fight",
+  "place": "Wezhapra, Kerala",
+  "region": "Wezhapra and Pallam, Travancore, Kerala",
+  "community": "Pulaya, Paraiya and other Hindus of Travancore",
+  "language": "Malayalam",
+  "status": "historical",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Macam",
+    "meaning": "the tenth star, Magha; Regulus"
+   }
+  ],
+  "modern_basis": "the Moon in Magha (Regulus)",
+  "sky_test": "Makam comes about fifteen days after Onam, when the Moon passes Regulus. By calculation that is one to three days before new Moon: a thin waning Moon low in the east before dawn, or lost in the glare.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. II, s.v. Cheruman, pp. 59–60",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso02thuriala",
+  "quote": "The day is considered to be so lucky that a girl born under the star Regulus is verily born with a silver spoon in her mouth.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Thurston quotes the Madras Mail of 1908."
+ },
+ {
   "id": "vedda-full-moon-feast-at-the-burying-place",
   "section": "Rites, omens and stories",
   "region_group": "Coasts and islands",
@@ -16969,6 +19840,118 @@
   "notes": null
  },
  {
+  "id": "domb-the-first-mangoes-go-to-the-full-moon-of-chaitra",
+  "section": "Rites, omens and stories",
+  "region_group": "Bengal, Odisha and Assam",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Domb: the first mangoes go to the full moon of Chaitra",
+  "statement": "The Dombs do not eat the new mangoes until the first of them have been offered to the Moon, at the full moon of the month Chitra.",
+  "observed": "the full Moon of Chaitra",
+  "when": "about 29 March to 28 April",
+  "decides": "when the new mangoes may first be eaten",
+  "detail": "the Moon gets the first fruit",
+  "place": "Vizagapatam hills, Odisha and Andhra Pradesh",
+  "region": "Vizagapatam hills (Koraput, Odisha, and northern Andhra Pradesh)",
+  "community": "Domb",
+  "language": null,
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "the full Moon of Chaitra",
+  "sky_test": "By calculation for 1870–1909 the Chaitra full Moon falls between about 29 March and 28 April, early in the mango season; the Moon rises about sunset, close to Spica.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. II, s.v. Dōmb, p. 179",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso02thuriala",
+  "quote": "Before the mangoes are eaten, the first-fruits are offered to the moon, at the full moon of the month Chitra.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Thurston quotes F. Fawcett (Man, 1901). The present-day places in brackets are ours."
+ },
+ {
+  "id": "sylhet-the-sun-vow-of-magh-with-a-lamp-turned-to-follow-the",
+  "section": "Rites, omens and stories",
+  "region_group": "Bengal, Odisha and Assam",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Sylhet: the sun vow of Magh, with a lamp turned to follow the sun",
+  "statement": "Sundays in the month of Magh are given up to the worship of the Sun. Those who keep the vow stay on their feet all day, eat nothing and do not go into the shade. In older days they went into navel-deep water at sunrise, lamp in hand, and turned with the Sun until it set. Later they stood on dry land, still holding the lamp. By 1930 most only kept from sitting, eating and going indoors, and some did no more than fast. The lamp now stood by a small pond dug in the yard, but its wick was still turned from east to south-east, south-south-west and west, after the winter Sun. As he is said to be toothless, his offering is only rice and milk. After sunset the women walk round the pond singing until dark, and then eat. Few men still kept the vow.",
+  "observed": "the Sun’s direction through the day",
+  "when": "each Sunday of Magh (mid-January to mid-February), sunrise to sunset",
+  "decides": "which way the lamp is turned, and when the fast may end",
+  "detail": "a toothless Sun is given soft food, rice and milk",
+  "place": "Sylhet district",
+  "region": "Sylhet district (now Bangladesh)",
+  "community": "Hindus of Sylhet, by 1930 mostly women",
+  "language": "Sylheti",
+  "status": "current",
+  "terms": [],
+  "modern_basis": "Sun",
+  "sky_test": "At Sylhet (24.9° N) on 1 February the Sun rises about 19° south of east and sets about 19° south of west, passing south at noon, so the lamp’s round by way of the south is right for the season.",
+  "citation": "Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), \"Folkcustom and Folklore of the Sylhet District in India\", Man in India, vol. X (Ranchi, 1930), p. 117",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1930",
+  "source_url": "https://archive.org/details/dli.ministry.16698",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The article does not name the language; Sylheti is our label."
+ },
+ {
+  "id": "sylhet-cakes-buried-in-the-yard-at-the-full-moon-of-magh",
+  "section": "Rites, omens and stories",
+  "region_group": "Bengal, Odisha and Assam",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Sylhet: cakes buried in the yard at the full moon of Magh",
+  "statement": "The full moon of Magh is called Agni-Pūrnimā. That night filled cakes, pulis, are buried in the yard and a jujube twig is set in the earth above them. The yard, or the part round the hole, is decorated with patterns in white rice-flour paste.",
+  "observed": "the full moon of Magh",
+  "when": "January–February",
+  "decides": "the night for burying the cakes",
+  "detail": "a jujube twig is planted over the hole",
+  "place": "Sylhet district",
+  "region": "Sylhet district (now Bangladesh)",
+  "community": "Hindus of Sylhet",
+  "language": "Sylheti",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Agni-Pūrnimā",
+    "meaning": "the full moon of Magh"
+   },
+   {
+    "native": null,
+    "roman": "Pulis",
+    "meaning": "cakes with a filling"
+   },
+   {
+    "native": null,
+    "roman": "A’lipanas",
+    "meaning": "patterns painted with rice-flour paste"
+   }
+  ],
+  "modern_basis": "full Moon, January–February",
+  "sky_test": "The full Moon of Magh falls between late January and late February; it rises about sunset and is up all night.",
+  "citation": "Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), \"Folkcustom and Folklore of the Sylhet District in India\", Man in India, vol. X (Ranchi, 1930), p. 119",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1930",
+  "source_url": "https://archive.org/details/dli.ministry.16698",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The article does not name the language; Sylheti is our label."
+ },
+ {
   "id": "a-star-close-to-the-moon-puts-the-kuki-village-under-arms",
   "section": "Rites, omens and stories",
   "region_group": "North-eastern hills",
@@ -17138,6 +20121,38 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "mock-suns-foretell-disaster",
+  "section": "Rites, omens and stories",
+  "region_group": "North-eastern hills",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Mock suns foretell disaster",
+  "statement": "The Sema, the Ao and the people of Manipur all take mock suns beside the Sun as a warning of disaster.",
+  "observed": "mock suns beside the Sun",
+  "when": "whenever they appear",
+  "decides": "an omen of disaster",
+  "detail": null,
+  "place": "Naga Hills and Manipur",
+  "region": "Naga Hills and Manipur",
+  "community": "Sema and Ao Naga; Manipuri (Meithei)",
+  "language": null,
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "parhelia",
+  "sky_test": "Mock suns stand about 22° to either side of the Sun, or a little more, when thin ice cloud is about; they can come in any season.",
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 120",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Hutton cites his own book for the Sema, J. P. Mills for the Ao, and T. C. Hodson, The Meitheis, p. 121, for Manipur."
  },
  {
   "id": "the-rising-of-agastya-canopus-foretold-by-the-astronomer",
@@ -17503,6 +20518,86 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "devi-kothi-two-kings-in-debt",
+  "section": "Eclipses, comets and meteors",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "sky": [
+   "Eclipse"
+  ],
+  "subject": "Devi Kothi: two kings in debt",
+  "statement": "Villagers put an eclipse down to debt. The Sun and Moon are kings who have borrowed from Rahu, a demon king, and cannot pay him back. In his anger he shames them by blackening their faces. People give away grain and money, and this charity is thought to help settle the debt and end the darkness.",
+  "observed": "an eclipse of the Sun or Moon",
+  "when": "at an eclipse; the page gives no hour",
+  "decides": "gifts of grain and money, as a payment on the two kings’ debt",
+  "detail": "the creditor paints the debtors’ faces black",
+  "place": "Devi Kothi, Chamba district, Himachal Pradesh",
+  "region": "Devi Kothi, Chaurah, Chamba district, Himachal Pradesh",
+  "community": "villagers of Devi Kothi",
+  "language": "Churahi",
+  "status": "current",
+  "terms": [],
+  "modern_basis": "solar and lunar eclipses",
+  "sky_test": "An eclipse of the Sun or Moon can be seen from one place about once a year on average.",
+  "citation": "Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, no. 4, Village Survey Monograph: Devi Kothi, Chaurah Tehsil, Chamba District (1964), p. 56",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/28588",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The survey glosses Rahu as Saturn; in Indian astronomy Rahu is not Saturn but the shadow planet of eclipses. The page does not describe anyone watching the eclipse."
+ },
+ {
+  "id": "chaupal-and-chergaon-let-go-rahu",
+  "section": "Eclipses, comets and meteors",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "sky": [
+   "Eclipse"
+  ],
+  "subject": "Chaupal and Chergaon: “Let go, Rahu”",
+  "statement": "At an eclipse people in these hill villages call out against Rahu and Ketu. At Chergaon they cry “chhod papiya chhod”, neither cook nor eat until it is over, give grain to Brahmans, and then wash the pots and cook afresh. At Chaupal some people shout a verse that tells Rahu to let go and offers him sesame, black gram and rice, and seven grains mixed together are given to the Rehars.",
+  "observed": "an eclipse of the Sun or Moon",
+  "when": "while it lasts",
+  "decides": "shouting at Rahu and Ketu, gifts of grain, no meal while it lasts, and washing the pots afterwards",
+  "detail": "the verse at Chaupal offers Rahu sesame, black gram and rice to let go",
+  "place": "Chaupal and Chergaon, Shimla district, Himachal Pradesh",
+  "region": "Chaupal and Chergaon, Shimla district (then Mahasu), Himachal Pradesh",
+  "community": "villagers of Chaupal and Chergaon",
+  "language": "Mahasu Pahari",
+  "status": "current",
+  "terms": [
+   {
+    "native": "छोड़ राहुआ छोड़",
+    "roman": "chhod Rahua chhod",
+    "meaning": "let go, Rahu, let go"
+   },
+   {
+    "native": null,
+    "roman": "chhod papiya chhod",
+    "meaning": "let go, sinner, let go (our translation; the survey has “rascal” and takes “them” to be the Sun and Moon)"
+   },
+   {
+    "native": null,
+    "roman": "satnaja",
+    "meaning": "seven grains mixed"
+   }
+  ],
+  "modern_basis": "solar and lunar eclipses",
+  "sky_test": "An eclipse of the Sun or Moon can be seen from one place about once a year on average.",
+  "citation": "Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, Village Survey Monograph: Chaupal, Chaupal Tehsil, Mahasu District (1967 or later), p. 60; Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, Village Survey Monograph: Chergaon, Rohru Tehsil, Mahasu District (1965), p. 73",
+  "also_cited": [],
+  "source_type": "field survey",
+  "source_date": "1967",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32933",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The number of the Chaupal monograph is left blank on its title page. The roman of the Chaupal verse is ours."
  },
  {
   "id": "1618-a-spear-of-light-before-sunrise-measured-by-astrolabe",
@@ -18096,6 +21191,44 @@
   "notes": "The idea that Rahu is himself of this caste is given as a Brahman one. The caste name is the Gazetteer's; it is now used as an insult, and the community is generally called Valmiki."
  },
  {
+  "id": "thar-a-shooting-star-is-the-bird-uppali",
+  "section": "Eclipses, comets and meteors",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "sky": [
+   "Comet or meteor"
+  ],
+  "subject": "Thar: a shooting star is the bird Uppali",
+  "statement": "Rajputs of Barna take a shooting star for Uppali, a mythical bird that carries sickness as it flies over. Children asleep outdoors are thought most at risk: their arms may turn out bent like wings. On seeing one, an old person will rise, clear the throat and drink some water before going back to bed.",
+  "observed": "a shooting star",
+  "when": "any night",
+  "decides": "a small rite against harm",
+  "detail": "Crooked arms in a child are put down to the bird's wings.",
+  "place": "Barna, western Rajasthan",
+  "region": "Barna, Thar desert, western Rajasthan",
+  "community": "Rajputs of Barna",
+  "language": "Rajasthani",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Uppali",
+    "meaning": "the bird of ill omen"
+   }
+  ],
+  "modern_basis": "meteors",
+  "sky_test": "Any clear night shows several meteors an hour, so the rite would be needed often.",
+  "citation": "E. A. Renkovskaya, '\"I give you a star!\" The wonders of the folk astronomy of the Indian Himalayas' (in Russian), Studia Religiosa Rossica 2021, no. 1, 154–163, doi 10.28995/2658-4158-2021-1-154-163, p. 156",
+  "also_cited": [],
+  "source_type": "study",
+  "source_date": "2021",
+  "source_url": "https://srr.rsuh.ru/jour/article/download/106/105",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Fieldwork 2016–18. The paper does not name the language; Rajasthani is our label. The bird's name is romanised from Russian Уппали. The author guesses that meteors were once held to be the bird's droppings (p. 162)."
+ },
+ {
   "id": "bailiffs-seize-the-debtor-sureties-iron-clanged-and-exposed",
   "section": "Eclipses, comets and meteors",
   "region_group": "Central India and Chota Nagpur",
@@ -18373,6 +21506,49 @@
   "notes": null
  },
  {
+  "id": "munda-the-doms-come-for-the-price-of-their-baskets",
+  "section": "Eclipses, comets and meteors",
+  "region_group": "Central India and Chota Nagpur",
+  "sky": [
+   "Eclipse"
+  ],
+  "subject": "Munda: the Doms come for the price of their baskets",
+  "statement": "Long ago the Sun and Moon stood surety for poor men who took baskets (tunki) from the Doms on credit and never paid. From time to time the heavenly Doms come for the money, and the Sun or Moon goes black with shame. So at an eclipse the Doms on earth call at every house, and each household gives rice and paddy, saying that it is paying the price of the basket and asking that the prisoner be let go. The eclipse then ends.",
+  "observed": "an eclipse of the Sun or Moon",
+  "when": "while it lasts",
+  "decides": "a gift of rice to the Doms, with set words",
+  "detail": "the household pays for a basket somebody else once took",
+  "place": "Chota Nagpur",
+  "region": "Chota Nagpur (Jharkhand)",
+  "community": "Munda",
+  "language": "Mundari",
+  "status": "current",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Ae au ledae tunki, enara gonong ing om jada, ara tai me",
+    "meaning": "he brought the basket, I am giving its price, so release him"
+   },
+   {
+    "native": null,
+    "roman": "Giu te hende tana",
+    "meaning": "turns black from shame"
+   }
+  ],
+  "modern_basis": "solar or lunar eclipse",
+  "sky_test": "An eclipse of the Sun or Moon can be seen from one place about once a year on average, so the Doms’ visit is irregular and cannot serve as a calendar.",
+  "citation": "M. B. Bhaduri, \"Some Munda Religious Ceremonies and their System of Reckoning Time\", Man in India, vol. XXIV (Ranchi, 1944), p. 151",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1944",
+  "source_url": "https://archive.org/details/in.gov.ignca.33429",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The catalogue has other tellings of this debt: the Birhor and the Chero say that the Sun and Moon stood surety, the Ghasiya of Mirzapur that they borrowed from a Dom. The baskets and the words said at the door are found only here."
+ },
+ {
   "id": "a-comet-means-trouble-for-the-country",
   "section": "Eclipses, comets and meteors",
   "region_group": "South India",
@@ -18550,6 +21726,38 @@
   "notes": null
  },
  {
+  "id": "beda-a-sheep-for-the-fields-after-an-eclipse",
+  "section": "Eclipses, comets and meteors",
+  "region_group": "South India",
+  "sky": [
+   "Eclipse"
+  ],
+  "subject": "Beda: a sheep for the fields after an eclipse",
+  "statement": "If the Sun or Moon is eclipsed when the crops stand full grown, the owners of the fields sometimes bathe and kill a sheep or goat to the field, then mix boiled rice with its blood and scatter it all over.",
+  "observed": "an eclipse of the Sun or Moon",
+  "when": "when crops are fully grown",
+  "decides": "a sacrifice to the field; the source gives no reason for it",
+  "detail": "rice mixed with the blood is given to the field",
+  "place": "Mysore State, Karnataka",
+  "region": "Mysore State, Karnataka",
+  "community": "Beda",
+  "language": "Kannada",
+  "status": "historical",
+  "terms": [],
+  "modern_basis": "solar or lunar eclipse",
+  "sky_test": "An eclipse of the Sun or Moon can be seen from one place about once a year on average, so few harvests would meet one; the source says “sometimes”.",
+  "citation": "H. V. Nanjundayya and L. K. Ananthakrishna Iyer, The Mysore Tribes and Castes, Mysore University, vol. II (1928), p. 229",
+  "also_cited": [],
+  "source_type": "ethnography",
+  "source_date": "1928",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.22884",
+  "quote": "the owners of the fields sometimes bathe, and sacrifice a sheep or goat to the field",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
   "id": "cross-stars-read-as-a-danger-sign",
   "section": "Eclipses, comets and meteors",
   "region_group": "Coasts and islands",
@@ -18586,6 +21794,38 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "likely",
   "notes": "Padath takes this from Nandakumar (2004), a study of shrimp stake nets at the Cochin bar mouth; it is not a finding from Alappuzha."
+ },
+ {
+  "id": "sylhet-an-iron-bar-stuck-in-the-ground-during-an-eclipse",
+  "section": "Eclipses, comets and meteors",
+  "region_group": "Bengal, Odisha and Assam",
+  "sky": [
+   "Eclipse"
+  ],
+  "subject": "Sylhet: an iron bar stuck in the ground during an eclipse",
+  "statement": "During an eclipse the housewife sticks an iron bar in the ground, and any pregnant woman in the house stays standing, so that the child will grow as straight as the bar. Hindus and Muslims both do this. People stop eating some time before the eclipse and wait until it is over, and for seven days afterwards they do not set out on a journey.",
+  "observed": "an eclipse of the Sun or Moon",
+  "when": "while it lasts; the fast starts some time before, and no journey for seven days after",
+  "decides": "what a pregnant woman does, when people eat, and when they travel",
+  "detail": "the straightness of the bar is meant to pass to the child",
+  "place": "Sylhet district",
+  "region": "Sylhet district (now Bangladesh)",
+  "community": "Hindus and Muslims of Sylhet",
+  "language": "Sylheti",
+  "status": "current",
+  "terms": [],
+  "modern_basis": "solar or lunar eclipse",
+  "sky_test": "An eclipse of the Sun or Moon can be seen from one place about once a year on average; no star or season is involved.",
+  "citation": "Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), \"Folkcustom and Folklore of the Sylhet District in India\", Man in India, vol. X (Ranchi, 1930), p. 120",
+  "also_cited": [],
+  "source_type": "signed article",
+  "source_date": "1930",
+  "source_url": "https://archive.org/details/dli.ministry.16698",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The author calls the fast and the seven days rules of the Shastras, so Hindu ones, and the iron bar the one custom that may be folklore. The article does not name the language; Sylheti is our label."
  },
  {
   "id": "frog-shaped-tamu-devours-sun-and-moon-noise-to-drive-him-off",

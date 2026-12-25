@@ -2940,7 +2940,7 @@
    "proper_name": "Arcturus",
    "spectral": "K2IIIp",
    "resolution": "position",
-   "hint": "Arcturus α Boötis",
+   "hint": "Arcturus α Boo",
    "agrees": true
   },
   "local:auriga": {
@@ -3053,7 +3053,7 @@
    "source": "local",
    "kind": "cluster",
    "resolution": "figure",
-   "hint": "Pollux β Geminorum",
+   "hint": "Pollux β Gem",
    "agrees": false,
    "member_hips": [
     36850,
@@ -3342,6 +3342,22 @@
    "hint": "Sheratan β Arietis",
    "agrees": true
   },
+  "local:nak-shatabhishaj": {
+   "source": "local",
+   "kind": "star",
+   "hip": 112961,
+   "separation_arcsec": 12.8,
+   "vmag": 3.73,
+   "designation": "λ Aqr",
+   "flamsteed": "73",
+   "proper_name": "",
+   "spectral": "M2IIIvar",
+   "resolution": "position",
+   "plotted_vmag": 3.74,
+   "vmag_agrees": true,
+   "hint": "Nak Shatabhishaj",
+   "agrees": false
+  },
   "local:nak-vishakha": {
    "source": "local",
    "kind": "star",
@@ -3600,7 +3616,7 @@
    "proper_name": "Spica",
    "spectral": "B1V",
    "resolution": "position",
-   "hint": "Spica alpha Vir",
+   "hint": "Spica α Vir",
    "agrees": true
   },
   "local:taurus": {

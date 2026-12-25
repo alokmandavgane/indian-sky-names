@@ -128,6 +128,7 @@ COMPILED_EXTRA = [(k, re.compile(p, re.I)) for k, p in EXTRA]
 TITLES.update({
     "halo": "Haloes round the Sun and Moon", "achernar": "Achernar",
     "nak-vishakha": "Viśākhā (Alpha Librae region)",
+    "nak-shatabhishaj": "Śatabhiṣaj (Lambda Aquarii region)",
     "vega": "Vega", "capella": "Capella", "altair": "Altair", "spica": "Spica",
     "corvus": "Corvus", "regulus": "Regulus", "castor-pollux": "Castor and Pollux",
     "praesepe": "Praesepe and Cancer", "scorpius": "Scorpius", "lyra": "Lyra",

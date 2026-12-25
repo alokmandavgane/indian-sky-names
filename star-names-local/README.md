@@ -2,163 +2,218 @@
 
 What speakers of the different Indian languages call a star, an asterism or a constellation — with the dictionary or ethnography each name comes from, quoted and cited.
 
-*Generated 2026-12-24. Machine-readable version: [`star-names-local.json`](star-names-local.json); research files: [`sources/`](sources/).*
+*Generated 2026-12-25. Machine-readable version: [`star-names-local.json`](star-names-local.json); research files: [`sources/`](sources/).*
 
 > **This file is generated — do not edit it.** The originals are the research files in [`sources/`](sources/). See [`FORMAT.md`](FORMAT.md) for the schema and the editorial rules.
 
-**1925 names** across **120 languages** for **120 sky objects**. 725 link to an entry in the separate Sanskrit database at [`../star-names/`](../star-names/); the rest have no Sanskrit counterpart, which is the interesting part.
+**2185 names** across **228 languages** for **121 sky objects**. 760 link to an entry in the separate Sanskrit database at [`../star-names/`](../star-names/); the rest have no Sanskrit counterpart, which is the interesting part.
 
 **Register.** Every name is tagged by register. That is the point of the database rather than a detail: most Indian languages inherited the 27 Sanskrit nakshatra names and adapted them phonologically, and a table of those adaptations would be large and nearly uninformative. The tags separate that borrowed layer from names the languages made themselves. **vernacular** — formed in the language itself, not a loan from the prestige tradition; **folk** — rural or colloquial usage, from a dictionary's own usage note or from ethnography; **tribal** — from a distinct Adivasi tradition; **borrowed** — a prestige tradition's name in this language's script and phonology — Sanskrit's in most entries, Arabic, Persian or Tibetan in the others. A `borrowed` name also carries `borrowed_from`, naming the tradition it came from. Most say `sanskrit`; the others say `arabic`, `persian` or `tibetan`. The field exists so that the register need not, because the question *did this language form this name or take it* is the same question everywhere, and only the answer's source changes.
 
-Of 1925 names, **1524 are not borrowed** — 529 vernacular, 402 folk, 593 tribal, 401 borrowed.
+Of 2185 names, **1764 are not borrowed** — 673 vernacular, 414 folk, 677 tribal, 421 borrowed.
 
-**Method.** Compiled from public-domain lexicography and ethnography, chiefly the Digital Dictionaries of South Asia (dsal.uchicago.edu) and archive.org: Platts 1884, Fallon 1879 and Shakespear 1834 for Hindi/Urdu; Molesworth 1857 for Marathi; Maffei 1883 and Dalgado 1893 for Konkani; the Madras Tamil Lexicon 1924-39 and Winslow 1862 for Tamil; Brown 1852/1903 for Telugu; Kittel for Kannada; Gundert 1872 for Malayalam; Männer 1886 for Tulu; Carter and Clough for Sinhala; Praharaj and Jñānendramohana Dāsa for Odia and Bengali; and for the Adivasi languages Hoffmann's Encyclopaedia Mundarica, Bodding and Campbell on Santali, Grignard on Kurukh, Rivers 1906 on the Toda, Man 1883 and Radcliffe-Brown 1922 on the Andamans, Ramamurti 1938 on Sora and Winfield 1929 on Kui; for the north-east, Lorrain 1940 on Mizo and the colonial monographs — Playfair 1909 on the Garos, Hutton 1921 on the Angamis and the Semas, Mills 1926 and 1937 on the Aos and the Rengmas, Parry 1932 on the Lakhers; Elwin 1939 on the Baiga, and Russell & Hiralal 1916; Macalister 1898 and Lalas 2013 for Rajasthani. A second layer, kept in its own source file, comes from MODERN FIELD SURVEYS that have no counterpart in the printed record: Vahia, Halkare and colleagues on the Gonds (2013), the Banjaras and Kolams (2014), the Korku (2016) and the Nicobarese (2018), and Shetye, Halkare and Sule on the Bhil, Pawra and Kokna (2023). Every name from a public-domain source is quoted verbatim from a source that was actually fetched, with the page cited and the URL recorded; where a source printed only a romanization, no script is supplied and nothing was back-transliterated. Work still in copyright — the six field surveys, Turner 1931, Jorgensen, Malla, Manandhar, Maniku 2000, Sharma 2006, Baloch, Grignard, Samsad 2000, Candrakanta 1962 and Lalas 2013 — is paraphrased and cited, never quoted, and every entry now says which it is in `source_access`. Wikipedia was not used as a source. A third layer, the files named survey2026_*, was added in December 2026: printed trade glossaries of Telugu and Tamil farmers and fishers, pilots' compasses, frontier gazetteers and grammars, Himalayan and north-eastern vocabularies, and recent field papers. A second reader checked each of those entries against its source, on the page image where the source is a scan.
+**Method.** Compiled from public-domain lexicography and ethnography, chiefly the Digital Dictionaries of South Asia (dsal.uchicago.edu) and archive.org: Platts 1884, Fallon 1879 and Shakespear 1834 for Hindi/Urdu; Molesworth 1857 for Marathi; Maffei 1883 and Dalgado 1893 for Konkani; the Madras Tamil Lexicon 1924-39 and Winslow 1862 for Tamil; Brown 1852/1903 for Telugu; Kittel for Kannada; Gundert 1872 for Malayalam; Männer 1886 for Tulu; Carter and Clough for Sinhala; Praharaj and Jñānendramohana Dāsa for Odia and Bengali; and for the Adivasi languages Hoffmann's Encyclopaedia Mundarica, Bodding and Campbell on Santali, Grignard on Kurukh, Rivers 1906 on the Toda, Man 1883 and Radcliffe-Brown 1922 on the Andamans, Ramamurti 1938 on Sora and Winfield 1929 on Kui; for the north-east, Lorrain 1940 on Mizo and the colonial monographs — Playfair 1909 on the Garos, Hutton 1921 on the Angamis and the Semas, Mills 1926 and 1937 on the Aos and the Rengmas, Parry 1932 on the Lakhers; Elwin 1939 on the Baiga, and Russell & Hiralal 1916; Macalister 1898 and Lalas 2013 for Rajasthani. A second layer, kept in its own source file, comes from MODERN FIELD SURVEYS that have no counterpart in the printed record: Vahia, Halkare and colleagues on the Gonds (2013), the Banjaras and Kolams (2014), the Korku (2016) and the Nicobarese (2018), and Shetye, Halkare and Sule on the Bhil, Pawra and Kokna (2023). Every name from a public-domain source is quoted verbatim from a source that was actually fetched, with the page cited and the URL recorded; where a source printed only a romanization, no script is supplied and nothing was back-transliterated. Work still in copyright — the six field surveys, Turner 1931, Jorgensen, Malla, Manandhar, Maniku 2000, Sharma 2006, Baloch, Grignard, Samsad 2000, Candrakanta 1962, Lalas 2013, the Maharashtra Shabdakosh 1932-38 and the village monographs of the 1961 Census — is paraphrased and cited, never quoted, and every entry now says which it is in `source_access`. Wikipedia was not used as a source. A third layer, the files named survey2026_*, was added in December 2026: printed trade glossaries of Telugu and Tamil farmers and fishers, pilots' compasses, frontier gazetteers and grammars, Himalayan and north-eastern vocabularies, and recent field papers. A second reader checked each of those entries against its source, on the page image where the source is a scan. A second round in the same month, read twice in the same way, added the words for star, Sun and Moon in Grierson's Linguistic Survey of India, names from village surveys, older books and the Marathi dictionary, and a few from field papers on the Hazara and the Tajiks.
 
 ## Languages
 
 | Language | Names | Language | Names |
 |---|--:|---|--:|
-| Telugu | 217 | Car Nicobarese | 7 |
-| Tamil | 113 | Jatki (Kachhi) | 7 |
-| Hindi | 100 | Kukna (Kokna) | 7 |
-| Marathi | 91 | Rohingya | 6 |
-| Kannada | 67 | Ao Naga | 6 |
-| Odia | 65 | Khasi | 6 |
-| Malayalam | 61 | Pauri Bareli (Pawra) | 6 |
-| Divehi (Mahl) | 58 | Cholanaikkan | 5 |
-| Gujarati | 53 | Kokborok (Tripuri) | 5 |
-| Mizo (Lushai) | 50 | Kui | 5 |
-| Kolami | 43 | Maring Naga | 5 |
-| Sindhi | 41 | Kuvi | 5 |
-| Mundari | 40 | Dimasa | 4 |
-| Bengali | 36 | Ho | 4 |
-| Sinhala | 33 | Kumi | 4 |
-| Pardhi | 33 | Marma | 4 |
-| Korku | 32 | Mising | 4 |
-| Gondi | 31 | Kalasha | 4 |
-| Lambadi (Banjara) | 26 | Kati | 4 |
-| Santali | 26 | Adi | 4 |
-| Tibetan | 23 | Limbu | 4 |
-| Bhili | 23 | Karbi (Mikir) | 3 |
-| Lepcha | 22 | Kumaoni | 3 |
-| Kutchi | 21 | Sambalpuri | 3 |
-| Chhattisgarhi | 21 | Shina | 3 |
-| Urdu | 20 | Yidgha | 3 |
-| Kurukh | 19 | Kodava | 3 |
-| Balochi | 19 | Bantawa | 2 |
-| Kashmiri | 18 | Gurung | 2 |
-| Garo | 18 | Tamang | 2 |
-| Mara (Lakher) | 18 | Bodo | 2 |
-| Pashto | 17 | Khamti | 2 |
-| Rengma Naga | 17 | Nyishi | 2 |
-| Gujarati or Kutchi | 17 | Wakhi | 2 |
-| Punjabi | 16 | Bhojpuri | 2 |
-| Nepali | 14 | Thulung | 2 |
-| Rajasthani | 14 | Vedda | 2 |
-| Ladakhi | 13 | Galo | 2 |
-| Konkani | 12 | Singpho | 2 |
-| Western Punjabi | 12 | Tagin | 2 |
-| Maithili | 11 | Hayu | 1 |
-| Meitei (Manipuri) | 11 | Magar | 1 |
-| Assamese | 11 | Sherpa | 1 |
-| Angami Naga | 10 | Thakali | 1 |
-| Chaura (Chowra) | 10 | Lotha Naga | 1 |
-| Kharia | 10 | Rangkhol | 1 |
-| Nicobarese | 10 | Khowar | 1 |
-| Sema (Sumi) Naga | 10 | Ashkun | 1 |
-| Kinnauri | 9 | Gawar-Bati | 1 |
-| Newar (Nepal Bhasa) | 9 | Phalura | 1 |
-| Birhor | 9 | Waigali | 1 |
-| Sora | 9 | Magahi | 1 |
-| Brahui | 9 | Thadou | 1 |
-| Central Nicobarese (Camorta) | 9 | Haryanvi | 1 |
-| Chepang | 8 | Dzongkha | 1 |
-| Tulu | 8 | Dumi | 1 |
-| Andamanese | 8 | Kului | 1 |
-| Mavchi | 8 | Hill Miri | 1 |
-| Toda | 8 | Idu Mishmi | 1 |
-| Teressa | 8 | Vasavi (Vasave Bhil) | 1 |
+| Telugu | 217 | Gurung | 2 |
+| Marathi | 116 | Ishkashimi (Zebaki) | 2 |
+| Tamil | 114 | Kannauji | 2 |
+| Hindi | 102 | Khandeshi | 2 |
+| Kannada | 67 | Lohorung | 2 |
+| Odia | 65 | Shughni | 2 |
+| Malayalam | 61 | Sirmauri | 2 |
+| Divehi (Mahl) | 58 | Tamang | 2 |
+| Gujarati | 53 | Yerukula (Korava) | 2 |
+| Mizo (Lushai) | 51 | Bodo | 2 |
+| Kolami | 43 | Khamti | 2 |
+| Sindhi | 41 | Miju Mishmi | 2 |
+| Mundari | 41 | Mru | 2 |
+| Bengali | 36 | Nyishi | 2 |
+| Sinhala | 33 | Pangkhua | 2 |
+| Pardhi | 33 | Wakhi | 2 |
+| Korku | 32 | Magahi | 2 |
+| Gondi | 31 | Singpho | 2 |
+| Lambadi (Banjara) | 26 | Tagin | 2 |
+| Santali | 26 | Thulung | 2 |
+| Bhili | 25 | Vedda | 2 |
+| Tibetan | 23 | Ahom | 1 |
+| Lepcha | 22 | Bahing | 1 |
+| Kutchi | 21 | Balti | 1 |
+| Chhattisgarhi | 21 | Braj | 1 |
+| Urdu | 20 | Burushaski | 1 |
+| Kuvi | 20 | Chambeali | 1 |
+| Kurukh | 19 | Chittagonian | 1 |
+| Balochi | 19 | Dakhini | 1 |
+| Kashmiri | 18 | Dhimal | 1 |
+| Garo | 18 | Ghisadi | 1 |
+| Konkani | 18 | Hayu | 1 |
+| Mara (Lakher) | 18 | Indus Kohistani | 1 |
+| Pashto | 17 | Kagate | 1 |
+| Rengma Naga | 17 | Kalami (Gawri) | 1 |
+| Punjabi | 17 | Kanashi | 1 |
+| Gujarati or Kutchi | 17 | Kangri | 1 |
+| Nepali | 14 | Khaling | 1 |
+| Rajasthani | 14 | Kulung | 1 |
+| Toda | 13 | Magar | 1 |
+| Ladakhi | 13 | Malvi | 1 |
+| Sora | 12 | Mandeali | 1 |
+| Western Punjabi | 12 | Mewati | 1 |
+| Maithili | 11 | Munji | 1 |
+| Meitei (Manipuri) | 11 | Nachiring | 1 |
+| Kharia | 11 | Nimadi | 1 |
+| Sema (Sumi) Naga | 11 | Ormuri | 1 |
+| Assamese | 11 | Pashai, eastern | 1 |
+| Angami Naga | 10 | Pattani (Manchati) | 1 |
+| Chaura (Chowra) | 10 | Pothwari | 1 |
+| Nicobarese | 10 | Prasun (Wasi-wari) | 1 |
+| Kinnauri | 9 | Purik | 1 |
+| Newar (Nepal Bhasa) | 9 | Sadri (Nagpuria) | 1 |
+| Birhor | 9 | Sampang | 1 |
+| Brahui | 9 | Sherpa | 1 |
+| Central Nicobarese (Camorta) | 9 | Sikkimese Bhutia (Denjongke) | 1 |
+| Badaga | 8 | Spiti Bhoti | 1 |
+| Chepang | 8 | Sunwar | 1 |
+| Tulu | 8 | Thakali | 1 |
+| Andamanese | 8 | Thami (Thangmi) | 1 |
+| Mavchi | 8 | Torwali | 1 |
+| Teressa | 8 | Waling | 1 |
+| Car Nicobarese | 7 | Wambule (Chaurasia) | 1 |
+| Irula | 7 | Yakkha | 1 |
+| Khasi | 7 | Aimol | 1 |
+| Jatki (Kachhi) | 7 | Anal | 1 |
+| Tajik | 7 | Bawm (Banjogi) | 1 |
+| Kukna (Kokna) | 7 | Chang Naga | 1 |
+| Adi | 7 | Chiru | 1 |
+| Rohingya | 6 | Deori | 1 |
+| Ao Naga | 6 | Digaro Mishmi | 1 |
+| Kota | 6 | Gadaba | 1 |
+| Pauri Bareli (Pawra) | 6 | Hruso (Aka) | 1 |
+| Awadhi | 5 | Juang | 1 |
+| Jaunsari | 5 | Khezha Naga | 1 |
+| Sylheti | 5 | Koireng (Kolhreng) | 1 |
+| Cholanaikkan | 5 | Kom | 1 |
+| Kokborok (Tripuri) | 5 | Konyak Naga | 1 |
+| Kui | 5 | Lamkang | 1 |
+| Maring Naga | 5 | Liangmai (Kwoireng) Naga | 1 |
+| Bhadarwahi | 4 | Lotha Naga | 1 |
+| Bundeli | 4 | Mao Naga | 1 |
+| Garhwali | 4 | Maram Naga | 1 |
+| Chakma | 4 | Nocte Naga | 1 |
+| Dimasa | 4 | Phom Naga | 1 |
+| Ho | 4 | Purum | 1 |
+| Kumi | 4 | Rangkhol | 1 |
+| Marma | 4 | Ranglong (Langrong) | 1 |
+| Mising | 4 | Rongmei (Kabui) Naga | 1 |
+| Kalasha | 4 | Tangkhul Naga | 1 |
+| Kati | 4 | Thangal (Khoirao) Naga | 1 |
+| Bhojpuri | 4 | Tiwa (Lalung) | 1 |
+| Limbu | 4 | Toto | 1 |
+| Dogri | 3 | Wancho Naga | 1 |
+| Gaddi | 3 | War (Khasi group) | 1 |
+| Gojri | 3 | Yimkhiung (Yimchungru) Naga | 1 |
+| Hindko | 3 | Zeme Naga | 1 |
+| Kaikadi | 3 | Khowar | 1 |
+| Padari | 3 | Hazaragi | 1 |
+| Pangwali | 3 | Ashkun | 1 |
+| Karbi (Mikir) | 3 | Gawar-Bati | 1 |
+| Kurumba (Nilgiri, group not stated) | 3 | Phalura | 1 |
+| Malto | 3 | Waigali | 1 |
+| Kumaoni | 3 | Hill Miri | 1 |
+| Sambalpuri | 3 | Idu Mishmi | 1 |
+| Shina | 3 | Thadou | 1 |
+| Yidgha | 3 | Haryanvi | 1 |
+| Galo | 3 | Dzongkha | 1 |
+| Kodava | 3 | Hindustani | 1 |
+| Bagheli | 2 | Pahari (not further named) | 1 |
+| Bantawa | 2 | Churahi | 1 |
+| Chamling | 2 | Kului | 1 |
+| Chintang | 2 | Dumi | 1 |
+| Dungmali | 2 | Vasavi (Vasave Bhil) | 1 |
 
 ## Sky objects, most widely named first
 
 | Object | Languages | Names | Sanskrit counterpart |
 |---|--:|--:|---|
-| ['Star' as a word](#star-as-a-word) | 63 | 85 | `tara` |
-| [The Pleiades](#the-pleiades) | 62 | 146 | `krittika` |
-| [The Milky Way](#the-milky-way) | 57 | 114 | `akashaganga` |
-| [Venus as morning star](#venus-as-morning-star) | 47 | 90 | — |
+| ['Star' as a word](#star-as-a-word) | 167 | 207 | `tara` |
+| [The Pleiades](#the-pleiades) | 66 | 152 | `krittika` |
+| [The Milky Way](#the-milky-way) | 58 | 117 | `akashaganga` |
+| [The Sun](#the-sun) | 52 | 64 | `surya` |
+| [The Moon](#the-moon) | 50 | 67 | `chandra` |
+| [Venus as morning star](#venus-as-morning-star) | 48 | 92 | — |
 | [Ursa Major (the Big Dipper)](#ursa-major-the-big-dipper) | 46 | 144 | `saptarshi` |
-| [Meteors and shooting stars](#meteors-and-shooting-stars) | 44 | 64 | `tara` |
-| [Comets](#comets) | 42 | 74 | — |
+| [Meteors and shooting stars](#meteors-and-shooting-stars) | 44 | 65 | `tara` |
+| [Comets](#comets) | 42 | 76 | — |
 | [Figures with no secure modern identification](#figures-with-no-secure-modern-identification) | 39 | 149 | `saptarshi` |
-| [Orion](#orion) | 34 | 82 | `mrigashirsha` |
-| [Ursa Minor](#ursa-minor) | 34 | 82 | `dhruva` |
-| [Venus as evening star](#venus-as-evening-star) | 34 | 49 | — |
-| [Orion's Belt](#orions-belt) | 32 | 69 | `ishus-trikanda` |
-| [Venus](#venus) | 29 | 43 | `shukra` |
-| [The Moon](#the-moon) | 29 | 35 | `chandra` |
-| [The rainbow](#the-rainbow) | 27 | 37 | — |
-| [The Sun](#the-sun) | 27 | 30 | `surya` |
+| [Orion](#orion) | 35 | 84 | `mrigashirsha` |
+| [Ursa Minor](#ursa-minor) | 35 | 83 | `dhruva` |
+| [Orion's Belt](#orions-belt) | 35 | 72 | `ishus-trikanda` |
+| [Venus as evening star](#venus-as-evening-star) | 35 | 50 | — |
+| [The rainbow](#the-rainbow) | 35 | 46 | — |
+| [Venus](#venus) | 29 | 44 | `shukra` |
 | [Canopus](#canopus) | 24 | 38 | `agastya` |
-| [Sirius](#sirius) | 20 | 29 | `lubdhaka` |
+| [Sirius](#sirius) | 21 | 31 | `lubdhaka` |
 | [Eclipses](#eclipses) | 20 | 28 | — |
+| [The lunar mansions as a system](#the-lunar-mansions-as-a-system) | 16 | 105 | `nakshatra-generic` |
 | [Aldebaran](#aldebaran) | 16 | 23 | `rohini` |
-| [The lunar mansions as a system](#the-lunar-mansions-as-a-system) | 15 | 97 | `nakshatra-generic` |
-| [Scorpius](#scorpius) | 13 | 17 | `jyeshtha` |
-| [Castor and Pollux](#castor-and-pollux) | 12 | 16 | `punarvasu` |
+| [Scorpius](#scorpius) | 14 | 18 | `jyeshtha` |
+| [Castor and Pollux](#castor-and-pollux) | 13 | 21 | `punarvasu` |
+| [The Hyades](#the-hyades) | 12 | 13 | `rohini` |
 | [Directions taken from the sky](#directions-taken-from-the-sky) | 11 | 39 | `agastya` |
+| [Arcturus](#arcturus) | 11 | 17 | `svati` |
 | [Crux (the Southern Cross)](#crux-the-southern-cross) | 11 | 17 | `trishanku` |
 | [Auriga](#auriga) | 11 | 13 | — |
-| [The Hyades](#the-hyades) | 11 | 12 | `rohini` |
 | [Centaurus](#centaurus) | 10 | 17 | — |
-| [Arcturus](#arcturus) | 10 | 13 | `svati` |
-| [Antares](#antares) | 9 | 10 | `jyeshtha` |
+| [Antares](#antares) | 10 | 12 | `jyeshtha` |
 | [Cassiopeia](#cassiopeia) | 9 | 9 | — |
+| [Leo and Virgo](#leo-and-virgo) | 9 | 9 | `arjuni` |
+| [Haloes round the Sun and Moon](#haloes-round-the-sun-and-moon) | 8 | 17 | — |
 | [Capella](#capella) | 8 | 10 | `brahmahridaya` |
 | [Vega](#vega) | 8 | 10 | `abhijit` |
 | ['Constellation' as a word](#constellation-as-a-word) | 8 | 8 | `tara` |
-| [Leo and Virgo](#leo-and-virgo) | 8 | 8 | `arjuni` |
+| [Pegasus](#pegasus) | 7 | 13 | `purva-bhadrapada` |
 | [Mars](#mars) | 7 | 8 | `mangala` |
-| [Haloes round the Sun and Moon](#haloes-round-the-sun-and-moon) | 6 | 13 | — |
-| [Pegasus](#pegasus) | 6 | 11 | `purva-bhadrapada` |
+| [Jupiter](#jupiter) | 6 | 18 | `brihaspati` |
 | ['Sky' as a word](#sky-as-a-word) | 6 | 6 | `tarapatha` |
 | [Altair](#altair) | 6 | 6 | `shravana` |
-| [Jupiter](#jupiter) | 5 | 17 | `brihaspati` |
-| [Corvus](#corvus) | 5 | 7 | `hasta` |
+| [Corvus](#corvus) | 5 | 8 | `hasta` |
 | [Cygnus](#cygnus) | 5 | 6 | — |
 | [Andromeda](#andromeda) | 5 | 5 | — |
-| [Spica](#spica) | 4 | 7 | `chitra` |
+| [Spica](#spica) | 4 | 9 | `chitra` |
+| [Viśākhā (Alpha Librae region)](#viśākhā-alpha-librae-region) | 4 | 6 | `vishakha` |
 | [Canis Major](#canis-major) | 4 | 5 | — |
 | [Seasonal and agricultural star-markers](#seasonal-and-agricultural-star-markers) | 4 | 5 | `ashvayuj` |
 | ['Planet' as a word](#planet-as-a-word) | 4 | 4 | `taragraha` |
 | [Achernar](#achernar) | 4 | 4 | — |
 | [Aquila](#aquila) | 4 | 4 | — |
 | [Taurus](#taurus) | 3 | 5 | — |
-| [Viśākhā (Alpha Librae region)](#viśākhā-alpha-librae-region) | 3 | 4 | `vishakha` |
 | [Cepheus](#cepheus) | 3 | 3 | — |
 | [Cetus](#cetus) | 3 | 3 | — |
 | [Corona Borealis](#corona-borealis) | 3 | 3 | — |
+| [Hydra](#hydra) | 3 | 3 | `ashlesha` |
 | [Lupus](#lupus) | 3 | 3 | — |
 | [Perseus](#perseus) | 3 | 3 | — |
+| [Pisces](#pisces) | 3 | 3 | `revati` |
 | [Piscis Austrinus](#piscis-austrinus) | 3 | 3 | — |
 | [Regulus](#regulus) | 3 | 3 | `magha` |
 | [Saturn](#saturn) | 3 | 3 | — |
 | [The zodiac](#the-zodiac) | 3 | 3 | — |
+| [Praesepe and Cancer](#praesepe-and-cancer) | 2 | 3 | `pushya` |
 | [Argo Navis (Carina)](#argo-navis-carina) | 2 | 2 | — |
 | [Boötes](#boötes) | 2 | 2 | — |
 | [Columba](#columba) | 2 | 2 | — |
 | [Corona Australis](#corona-australis) | 2 | 2 | — |
+| [Delphinus](#delphinus) | 2 | 2 | `dhanishtha` |
 | [Draco](#draco) | 2 | 2 | — |
 | [Eridanus](#eridanus) | 2 | 2 | — |
 | [Grus](#grus) | 2 | 2 | — |
-| [Hydra](#hydra) | 2 | 2 | `ashlesha` |
 | [Lepus](#lepus) | 2 | 2 | — |
 | [Measuring the sky](#measuring-the-sky) | 2 | 2 | — |
 | [Mercury](#mercury) | 2 | 2 | — |
 | [Monoceros](#monoceros) | 2 | 2 | — |
 | [Ophiuchus](#ophiuchus) | 2 | 2 | — |
-| [Pisces](#pisces) | 2 | 2 | — |
-| [Praesepe and Cancer](#praesepe-and-cancer) | 1 | 2 | `pushya` |
 | [Antlia](#antlia) | 1 | 1 | — |
 | [Ara](#ara) | 1 | 1 | — |
 | [Aśvayuj (Sheratan)](#aśvayuj-sheratan) | 1 | 1 | `ashvayuj` |
@@ -169,7 +224,6 @@ Of 1925 names, **1524 are not borrowed** — 529 vernacular, 402 folk, 593 triba
 | [Circinus](#circinus) | 1 | 1 | — |
 | [Coma Berenices](#coma-berenices) | 1 | 1 | — |
 | [Crater](#crater) | 1 | 1 | — |
-| [Delphinus](#delphinus) | 1 | 1 | — |
 | [Equuleus](#equuleus) | 1 | 1 | — |
 | [Fornax](#fornax) | 1 | 1 | — |
 | [Hercules](#hercules) | 1 | 1 | — |
@@ -203,91 +257,214 @@ Of 1925 names, **1524 are not borrowed** — 529 vernacular, 402 folk, 593 triba
 | [Vela](#vela) | 1 | 1 | — |
 | [Volans](#volans) | 1 | 1 | — |
 | [Vulpecula](#vulpecula) | 1 | 1 | — |
+| [Śatabhiṣaj (Lambda Aquarii region)](#śatabhiṣaj-lambda-aquarii-region) | 1 | 1 | `shatabhishaj` |
 
 ## 'Star' as a word
 
 **Modern:**   
 **Sanskrit database:** `tara` — Tārā (star (generic)) ([entry](../star-names/star-names.json))  
-**Named in 63 languages:** Andamanese, Angami Naga, Ao Naga, Bantawa, Bengali, Birhor, Bodo, Car Nicobarese, Chaura (Chowra), Chepang, Cholanaikkan, Dimasa, Divehi (Mahl), Garo, Gurung, Hayu, Hindi, Ho, Kannada, Karbi (Mikir), Kashmiri, Khamti, Kharia, Khasi, Kinnauri, Kokborok (Tripuri), Konkani, Kui, Kumaoni, Kumi, Kurukh, Lepcha, Lotha Naga, Magar, Maithili, Malayalam, Marma, Meitei (Manipuri), Mising, Mizo (Lushai), Nepali, Newar (Nepal Bhasa), Nicobarese, Nyishi, Odia, Pardhi, Pashto, Rajasthani, Rangkhol, Rengma Naga, Rohingya, Sema (Sumi) Naga, Sherpa, Sindhi, Sinhala, Sora, Tamang, Tamil, Telugu, Thakali, Tibetan, Tulu, Urdu
+**Named in 167 languages:** Ahom, Aimol, Anal, Andamanese, Angami Naga, Ao Naga, Awadhi, Badaga, Bagheli, Bahing, Balti, Bantawa, Bawm (Banjogi), Bengali, Bhadarwahi, Birhor, Bodo, Braj, Bundeli, Burushaski, Car Nicobarese, Chakma, Chambeali, Chamling, Chang Naga, Chaura (Chowra), Chepang, Chintang, Chiru, Chittagonian, Cholanaikkan, Dakhini, Deori, Dhimal, Digaro Mishmi, Dimasa, Divehi (Mahl), Dogri, Dungmali, Gadaba, Gaddi, Garhwali, Garo, Ghisadi, Gojri, Gurung, Hayu, Hindi, Hindko, Ho, Hruso (Aka), Indus Kohistani, Irula, Ishkashimi (Zebaki), Jaunsari, Juang, Kagate, Kaikadi, Kalami (Gawri), Kanashi, Kangri, Kannada, Kannauji, Karbi (Mikir), Kashmiri, Khaling, Khamti, Khandeshi, Kharia, Khasi, Khezha Naga, Kinnauri, Koireng (Kolhreng), Kokborok (Tripuri), Kom, Konkani, Konyak Naga, Kota, Kui, Kulung, Kumaoni, Kumi, Kurukh, Kurumba (Nilgiri, group not stated), Lamkang, Lepcha, Liangmai (Kwoireng) Naga, Lohorung, Lotha Naga, Magar, Maithili, Malayalam, Malto, Malvi, Mandeali, Mao Naga, Maram Naga, Marma, Meitei (Manipuri), Mewati, Miju Mishmi, Mising, Mizo (Lushai), Mru, Munji, Nachiring, Nepali, Newar (Nepal Bhasa), Nicobarese, Nimadi, Nocte Naga, Nyishi, Odia, Ormuri, Padari, Pangkhua, Pangwali, Pardhi, Pashai, eastern, Pashto, Pattani (Manchati), Phom Naga, Pothwari, Prasun (Wasi-wari), Purik, Purum, Rajasthani, Rangkhol, Ranglong (Langrong), Rengma Naga, Rohingya, Rongmei (Kabui) Naga, Sadri (Nagpuria), Sampang, Sema (Sumi) Naga, Sherpa, Shughni, Sikkimese Bhutia (Denjongke), Sindhi, Sinhala, Sirmauri, Sora, Spiti Bhoti, Sunwar, Sylheti, Tamang, Tamil, Tangkhul Naga, Telugu, Thakali, Thami (Thangmi), Thangal (Khoirao) Naga, Tibetan, Tiwa (Lalung), Toda, Torwali, Toto, Tulu, Urdu, Waling, Wambule (Chaurasia), Wancho Naga, War (Khasi group), Yakkha, Yerukula (Korava), Yimkhiung (Yimchungru) Naga, Zeme Naga
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
+| Ahom | — | *dau* | — | vernacular |
+| Awadhi | — | *nak‘at* | — | vernacular |
+| Awadhi | — | *taraī* | — | vernacular |
+| Badaga | — | *mīnu* | — | vernacular |
+| Badaga | — | *mīnu* | — | vernacular |
+| Bagheli | — | *taraiyā* | — | vernacular |
+| Bagheli | — | *taraī* | — | vernacular |
+| Bahing | — | *sorū* | — | vernacular |
+| Balti | — | *skar-ma* | — | vernacular |
 | Bantawa | — | *saNghen* | — | vernacular |
+| Bhadarwahi | — | *tārō* | — | vernacular |
+| Braj | — | *taraiyā* | — | vernacular |
+| Bundeli | — | *taraiyā̃* | — | vernacular |
+| Bundeli | — | *tārē* | — | vernacular |
+| Burushaski | — | *asī* | — | vernacular |
+| Chambeali | — | *tārā* | — | vernacular |
+| Chamling | — | *pit-ap-pa* | — | vernacular |
+| Chamling | — | *pit-ip-ya* | — | vernacular |
 | Chepang | — | *kar* | — | vernacular |
+| Chintang | — | *chok-cho-i* | — | vernacular |
+| Chintang | — | *chok-choṅ-i* | — | vernacular |
+| Chittagonian | — | *tārā* | — | vernacular |
+| Dakhini | — | *tārā* | — | vernacular |
+| Dhimal | — | *p‘ū-rau* | — | vernacular |
 | Divehi (Mahl) | — | *tari* | — | vernacular |
+| Dogri | — | *tārā* | — | vernacular |
+| Dungmali | — | *sāṅ-gen-mā* | — | vernacular |
+| Gaddi | — | *tārā* | — | vernacular |
+| Garhwali | — | *gaiṇā* | — | vernacular |
+| Ghisadi | — | *chaṇṇyō* | — | vernacular |
+| Gojri | — | *tārō* | — | vernacular |
 | Gurung | — | *musaa'ra* | — | vernacular |
 | Hayu | — | *xwaːmen* | — | vernacular |
+| Hindko | — | *tārā* | — | vernacular |
+| Indus Kohistani | — | *tāra* | — | vernacular |
+| Ishkashimi (Zebaki) | — | *sitāra* | — | vernacular |
+| Ishkashimi (Zebaki) | — | *struk* | — | vernacular |
+| Jaunsari | — | *tārā* | — | vernacular |
+| Kagate | — | *kar-ma* | — | vernacular |
+| Kaikadi | — | *chukkyā* | — | vernacular |
+| Kalami (Gawri) | — | *tār* | — | vernacular |
+| Kanashi | — | *kāraga* | — | vernacular |
+| Kangri | — | *tārā* | — | vernacular |
 | Kannada | ಅಱಿಲ್ | *aṟil* | — | vernacular |
 | Kannada | ಚಿಕ್ಕಿ | *cikki* | spot, speck, dot | vernacular |
 | Kannada | ಮೀನ್ | *mīn* | fish | vernacular |
+| Kannauji | — | *nak‘at* | — | vernacular |
 | Kashmiri | ستاره | *sitāra* | — | vernacular |
+| Khaling | — | *soṅ-gar* | — | vernacular |
+| Khandeshi | — | *chāndaṇyā* | — | vernacular |
+| Khandeshi | — | *chāndīn* | — | vernacular |
 | Kinnauri | — | *skar(h), skaro* | — | vernacular |
+| Kulung | — | *sūṅ-ger* | — | vernacular |
 | Lepcha | — | *să-hór* | — | vernacular |
 | Lepcha | — | *să-hór kŭr-dŭ* | — | vernacular |
+| Lohorung | — | *sāṅ-e* | — | vernacular |
+| Lohorung | — | *sāṅ-gem-mā* | — | vernacular |
 | Magar | — | *tugā* | — | vernacular |
 | Maithili | तरेगन | *tarēgan* | host of stars | vernacular |
 | Malayalam | മീന്‍ | *mīn* | 'fish'; also 'that which glitters' (Gundert derives it from മിന്‍ 'to glitter') | vernacular |
+| Malvi | — | *tārā* | — | vernacular |
+| Mandeali | — | *tārā* | — | vernacular |
 | Meitei (Manipuri) | থবানবিচাক | *Thabânbichâk* | star | vernacular |
+| Mewati | — | *tārō* | — | vernacular |
+| Munji | — | *stara* | — | vernacular |
+| Nachiring | — | *sāṅ-gēr-wa* | — | vernacular |
 | Newar (Nepal Bhasa) | नगु | *nagu* | — | vernacular |
+| Nimadi | — | *tārō* | — | vernacular |
 | Odia | ତରା / ତାରା | *tarā / tārā* | 'star' | vernacular |
+| Ormuri | — | *stirrak* | — | vernacular |
+| Padari | — | *tārᵃ* | — | vernacular |
+| Pangwali | — | *tārā* | — | vernacular |
+| Pashai, eastern | — | *tārā* | — | vernacular |
 | Pashto | ستوريَ | *storaey* | — | vernacular |
+| Pattani (Manchati) | — | *kar* | — | vernacular |
+| Pothwari | — | *tārā* | — | vernacular |
+| Prasun (Wasi-wari) | — | *ištīk‘* | — | vernacular |
+| Purik | — | *skar-ma* | — | vernacular |
 | Rohingya | — | *tara* | — | vernacular |
+| Sadri (Nagpuria) | — | *tarigan* | — | vernacular |
+| Sampang | — | *sāṅ-gö̃* | — | vernacular |
 | Sherpa | — | *karmāq* | — | vernacular |
+| Shughni | — | *š́tard͟z* | — | vernacular |
+| Shughni | — | *χetērz* | — | vernacular |
+| Sikkimese Bhutia (Denjongke) | — | *kam* | — | vernacular |
 | Sindhi | ستارو | *sitāro* | — | vernacular |
 | Sinhala | — | *Taurcoi* | — | vernacular |
 | Sinhala | තරුව | *taruva* | also 'tree' and 'pupil of the eye' | vernacular |
+| Sirmauri | — | *tārā* | — | vernacular |
+| Spiti Bhoti | — | *kar-ma* | — | vernacular |
+| Sunwar | — | *sor-ru* | — | vernacular |
+| Sylheti | — | *tārā* | — | vernacular |
 | Tamang | — | *'saːr* | — | vernacular |
 | Tamil | மீன் | *mīṉ* | 'the shining one', from miṉṉu- 'to flash, glitter' | vernacular |
 | Tamil | விண்மீன் | *viṇ-mīṉ* | sky-star | vernacular |
 | Telugu | చుక్క | *cukka* | dot, spot, drop | vernacular |
 | Telugu | మెరుగురిక్క | *merugu-rikka* | the shining star | vernacular |
 | Thakali | — | *sɔr* | — | vernacular |
+| Thami (Thangmi) | — | *ū-ch‘i* | — | vernacular |
 | Tibetan | སྐར་མ་ | *skár-ma* | — | vernacular |
+| Torwali | — | *tā* | — | vernacular |
 | Tulu | ಬೊಳ್ಳಿ | *boḷḷi* | 'silver' — from the Dravidian root *veḷ 'white' | vernacular |
 | Urdu | ستاره | *sitāra* | 'star'; by extension 'fortune, destiny' | vernacular |
+| Waling | — | *saṅ-gen-ma* | — | vernacular |
+| Wambule (Chaurasia) | — | *soru* | — | vernacular |
+| Yakkha | — | *chok-choki* | — | vernacular |
+| Yerukula (Korava) | — | *chukyāṅg* | — | vernacular |
 | Bengali | নখতর | *nakhatara* | star | folk |
 | Bengali | নোক্খোত্তোর | *nokkhottor* | star | folk |
+| Aimol | — | *ār-si* | — | tribal |
+| Anal | — | *būtšā* | — | tribal |
 | Andamanese | — | *châ·to-* | — | tribal |
 | Angami Naga | — | *themü* | — | tribal |
 | Ao Naga | — | *petinu (C); peti (M)* | — | tribal |
+| Bawm (Banjogi) | — | *ar-fi* | — | tribal |
 | Birhor | — | *ipil-ko* | stars (plural) | tribal |
 | Bodo | — | *Háthorkhi* | star | tribal |
 | Bodo | — | *Háthotki* | star | tribal |
 | Car Nicobarese | — | *ta-neūi-sö-mat* | — | tribal |
+| Chakma | — | *tārā* | — | tribal |
+| Chang Naga | — | *káncho lichu* | — | tribal |
 | Chaura (Chowra) | — | *Kolitpicho* | — | tribal |
+| Chiru | — | *ārr-si* | — | tribal |
 | Cholanaikkan | — | *Koram, Udumbam* | — | tribal |
+| Deori | — | *jiti* | — | tribal |
+| Digaro Mishmi | — | *kā-diṅ* | — | tribal |
 | Dimasa | — | *hâtrai* | star | tribal |
+| Gadaba | — | *pōṭī̃g* | — | tribal |
 | Garo | — | *Noringro-Nojingjo* | — | tribal |
 | Ho | — | *ipil (dual ipilking, plural ipilko)* | star | tribal |
+| Hruso (Aka) | — | *litse* | — | tribal |
+| Irula | — | *mīnu* | — | tribal |
+| Irula | — | *vānu* | — | tribal |
+| Irula | — | *vānu minu* | sky-fish or sky-star | tribal |
+| Juang | — | *koñjelā* | — | tribal |
 | Karbi (Mikir) | ছিক্লৌ লংচৌ | *Chikló longsó* | chikló is 'moon'; the second word is not explained | tribal |
 | Khamti | — | *nau* | star | tribal |
 | Kharia | — | *Simkōm* | — | tribal |
 | Khasi | — | *khlúr (abbreviated 'lúr)* | star | tribal |
+| Khezha Naga | — | *(e-)g‘ē* | — | tribal |
+| Koireng (Kolhreng) | — | *ā-si* | — | tribal |
 | Kokborok (Tripuri) | — | *A-tu-krol* | — | tribal |
 | Kokborok (Tripuri) | — | *Áthukuri* | star | tribal |
+| Kom | — | *ār-si* | — | tribal |
+| Konyak Naga | — | *šā-t‘ā* | — | tribal |
+| Kota | — | *mīne* | — | tribal |
+| Kota | — | *mīnē* | — | tribal |
 | Kui | — | *suka (pl. sukanga)* | — | tribal |
 | Kumi | — | *Asi* | — | tribal |
 | Kurukh | — | *binkō* | — | tribal |
 | Kurukh | — | *bīnkō* | star | tribal |
+| Kurumba (Nilgiri, group not stated) | — | *mīnu* | — | tribal |
+| Lamkang | — | *būr-si* | — | tribal |
+| Liangmai (Kwoireng) Naga | — | *chā-g‘ān* | — | tribal |
 | Lotha Naga | — | *shāntīwō* | star | tribal |
+| Malto | — | *bīṇḍkeθ* | — | tribal |
+| Mao Naga | — | *ovū* | — | tribal |
+| Maram Naga | — | *chā-g‘ān-t‘ai* | — | tribal |
 | Marma | — | *Kré* | — | tribal |
 | Meitei (Manipuri) | ꯊꯋꯥꯟꯃꯤꯆꯥꯛ | *thawānmicāk* | — | tribal |
+| Miju Mishmi | — | *maji* | — | tribal |
+| Miju Mishmi | — | *nāchi* | — | tribal |
 | Mising | — | *Takar* | star | tribal |
 | Mizo (Lushai) | — | *arsi* | — | tribal |
 | Mizo (Lushai) | — | *arsi êk* | 'star-dung' | tribal |
+| Mru | — | *ki-rek* | — | tribal |
+| Mru | — | *kē-re* | — | tribal |
 | Nicobarese | — | *shòk-malēcha* | — | tribal |
+| Nocte Naga | — | *merik* | — | tribal |
 | Nyishi | — | *tâkkâr* | star; also a crystal gem | tribal |
+| Pangkhua | — | *ar-si* | — | tribal |
+| Pangkhua | — | *ār-chi* | — | tribal |
 | Pardhi | — | *Sukar* | — | tribal |
+| Phom Naga | — | *li-t‘ā* | — | tribal |
+| Purum | — | *ār-si* | — | tribal |
 | Rangkhol | — | *ârshî* | star | tribal |
+| Ranglong (Langrong) | — | *ār-chi* | — | tribal |
 | Rengma Naga | — | *shenyü (A); awachi (B); awachi (C)* | — | tribal |
+| Rongmei (Kabui) Naga | — | *ganchonna* | — | tribal |
 | Sema (Sumi) Naga | — | *aye; ayesü (small stars); ayepu (big stars and planets)* | — | tribal |
 | Sora | — | *tui-tuj-ən, tuj-tuj-ən, tu-tuj-ən* | — | tribal |
+| Tangkhul Naga | — | *si-rā* | — | tribal |
+| Thangal (Khoirao) Naga | — | *sagant‘ai* | — | tribal |
+| Tiwa (Lalung) | — | *p‘andarā* | — | tribal |
+| Toda | — | *mîn* | the twinkler | tribal |
+| Toda | — | *mīn* | — | tribal |
+| Toto | — | *pui-mā* | — | tribal |
+| Wancho Naga | — | *lī-tzū* | — | tribal |
+| War (Khasi group) | — | *k‘làšmen* | — | tribal |
+| Yimkhiung (Yimchungru) Naga | — | *t͟sing‘i* | — | tribal |
+| Zeme Naga | — | *hē-gi* | — | tribal |
 | Divehi (Mahl) | ތަރި | *thari* | — | borrowed |
 | Hindi | तारा / تارا | *tārā* | 'star'; also 'the pupil of the eye' | borrowed |
 | Kannada | ತಾರಗೆ | *tārage* | — | borrowed |
 | Kannada | ಉಡು | *uḍu* | — | borrowed |
 | Kashmiri | तारुख् | *tārukh* | — | borrowed |
 | Kashmiri | तारा | *tārā* | — | borrowed |
+| Konkani | नखेत्र | *nakhētra* | — | borrowed |
 | Konkani | — | *neketru* | — | borrowed |
 | Kumaoni | — | *tàrà, tārā* | — | borrowed |
 | Nepali | तारो | *tāro* | — | borrowed |
@@ -298,12 +475,149 @@ Of 1925 names, **1524 are not borrowed** — 529 vernacular, 402 folk, 593 triba
 | Tamil | உடு | *uṭu* | — | borrowed |
 | Telugu | తార | *tāra* | — | borrowed |
 
+**dau** — Ahom (upper Assam) · *vernacular* · confidence: certain
+
+The word in the old Ahom language, which was no longer a mother tongue when the list was made.
+
+> 51. Āhom … dau
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 51 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Āhom. He calls it a dead language (introduction, p. 13). The Survey (vol. II, p. 81) reports about a hundred people who could still speak it, as pandits speak Sanskrit, and doubts that so many were left.</sub>
+
+**nak‘at** — Awadhi (Awadh, Uttar Pradesh) · *vernacular* · confidence: certain
+
+One of two words given: nak‘at, taraī.
+
+> 558. Eastern Hindī, Awad‘ī … nak‘at, taraī
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 558 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Awad‘ī, a dialect under Eastern Hindi. The sign ‘ marks breathing (k‘ = kh). The page names no place; the region is added by us.</sub>
+
+**taraī** — Awadhi (Awadh, Uttar Pradesh) · *vernacular* · confidence: certain
+
+One of two words given: nak‘at, taraī.
+
+> 558. Eastern Hindī, Awad‘ī … nak‘at, taraī
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 558 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Awad‘ī, a dialect under Eastern Hindi. The sign ‘ marks breathing (k‘ = kh). The page names no place; the region is added by us.</sub>
+
+**mīnu** — Badaga (Nilgiri Hills, Tamil Nadu) · *vernacular* · confidence: certain
+
+> 298. Baḍaga … mīnu
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 298 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Baḍaga, a dialect under Kanarese. The introduction (p. 29) says the list is from Hodgson’s papers on the peoples of the Nilgiris, corrected from another list. In several Dravidian languages mīn means both fish and star; that remark is ours.</sub>
+
+**mīnu** — Badaga (Nilgiri Hills, Tamil Nadu) · *vernacular* · confidence: certain
+
+> Star … mīnu
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>In these languages one word serves for fish and star; Breeks prints both rows. Breeks says (p. 3) that the Badagas are not an aboriginal or jungle race. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**taraiyā** — Bagheli (Baghelkhand, Madhya Pradesh) · *vernacular* · confidence: certain
+
+One of two words given: taraī, taraiyā.
+
+> 560. Bag‘ēlī … taraī, taraiyā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 560 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Bag‘ēlī, a dialect under Eastern Hindi. The sign ‘ marks breathing (g‘ = gh). The page names no place; the region is added by us.</sub>
+
+**taraī** — Bagheli (Baghelkhand, Madhya Pradesh) · *vernacular* · confidence: certain
+
+One of two words given: taraī, taraiyā.
+
+> 560. Bag‘ēlī … taraī, taraiyā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 560 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Bag‘ēlī, a dialect under Eastern Hindi. The sign ‘ marks breathing (g‘ = gh). The page names no place; the region is added by us.</sub>
+
+**sorū** — Bahing (Okhaldhunga, eastern Nepal) · *vernacular* · confidence: certain
+
+> 90. Bāhing … sorū
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 90 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Bāhing.</sub>
+
+**skar-ma** — Balti (Baltistan) · *vernacular* · confidence: certain
+
+> 59. Baltī … skar-ma
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 59 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Baltī.</sub>
+
 **saNghen** — Bantawa (eastern Nepal) · *vernacular* · confidence: certain
 
 *No quotation: Rai 1985 (Bantawa), as reproduced in the STEDT database (Sino-Tibetan Etymological Dictionary and Thesaurus), gloss 'star' is in copyright and is paraphrased only.*
 > <br>— Rai 1985 (Bantawa), as reproduced in the STEDT database (Sino-Tibetan Etymological Dictionary and Thesaurus), gloss 'star' ([source](https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl))
 
 <sub>Read only in the STEDT database; the original work was not opened. The spelling is STEDT's: the capital N is a keyboard stand-in, probably for ŋ (our reading).</sub>
+
+**tārō** — Bhadarwahi (Bhadarwah, Jammu) · *vernacular* · confidence: certain
+
+> 847. B‘adrawāhī … tārō
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 847 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as B‘adrawāhī, a dialect under Western Pahari. The page names no place; the region is added by us.</sub>
+
+**taraiyā** — Braj (Mathura and Agra, Uttar Pradesh) · *vernacular* · confidence: certain
+
+> 593. Braj B‘āk‘ā … taraiyā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 593 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Braj B‘āk‘ā, a dialect under Western Hindi. The page names no place; the region is added by us.</sub>
+
+**taraiyā̃** — Bundeli (Bundelkhand) · *vernacular* · confidence: certain
+
+One of two words given: tārē, taraiyā̃.
+
+> 611. Bundēlī … tārē, taraiyā̃
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 611 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Bundēlī, a dialect under Western Hindi. The page names no place; the region is added by us.</sub>
+
+**tārē** — Bundeli (Bundelkhand) · *vernacular* · confidence: certain
+
+One of two words given: tārē, taraiyā̃.
+
+> 611. Bundēlī … tārē, taraiyā̃
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 611 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Bundēlī, a dialect under Western Hindi. The page names no place; the region is added by us.</sub>
+
+**asī** — Burushaski (Hunza, Nagar and Yasin, Gilgit-Baltistan) · *vernacular* · confidence: certain
+
+> 850. Burušaskī … asī
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 850 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Burušaskī.</sub>
+
+**tārā** — Chambeali (Chamba, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 842. Chamĕāḷī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 842 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Chamĕāḷī, a dialect under Western Pahari. The page names no place; the region is added by us.</sub>
+
+**pit-ap-pa** — Chamling (Khotang and Udayapur, eastern Nepal) · *vernacular* · confidence: certain
+
+One of two words given: pit-ip-ya, pit-ap-pa.
+
+> 99. Rōdōng or Chāmling … pit-ip-ya, pit-ap-pa
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 99 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Rōdōng or Chāmling.</sub>
+
+**pit-ip-ya** — Chamling (Khotang and Udayapur, eastern Nepal) · *vernacular* · confidence: certain
+
+One of two words given: pit-ip-ya, pit-ap-pa.
+
+> 99. Rōdōng or Chāmling … pit-ip-ya, pit-ap-pa
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 99 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Rōdōng or Chāmling.</sub>
 
 **kar** — Chepang (central Nepal) · *vernacular* · confidence: certain
 
@@ -312,10 +626,91 @@ Ordinary word for a star.
 *No quotation: Ross Caughley, Dictionary of Chepang: a Tibeto-Burman language of Nepal, PL-502 (Canberra: Pacific Linguistics, 2000), s.v. kar, p. 35 is in copyright and is paraphrased only.*
 > <br>— Ross Caughley, Dictionary of Chepang: a Tibeto-Burman language of Nepal, PL-502 (Canberra: Pacific Linguistics, 2000), s.v. kar, p. 35 ([source](https://openresearch-repository.anu.edu.au/items/91c3c38c-91c3-450f-b396-e468d146fae6))
 
+**chok-cho-i** — Chintang (Dhankuta, eastern Nepal) · *vernacular* · confidence: certain
+
+One of two words given: chok-choṅ-i, chok-cho-i.
+
+> 96. Ch‘ingtāng … chok-choṅ-i, chok-cho-i
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 96 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Ch‘ingtāng.</sub>
+
+**chok-choṅ-i** — Chintang (Dhankuta, eastern Nepal) · *vernacular* · confidence: certain
+
+One of two words given: chok-choṅ-i, chok-cho-i.
+
+> 96. Ch‘ingtāng … chok-choṅ-i, chok-cho-i
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 96 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Ch‘ingtāng.</sub>
+
+**tārā** — Chittagonian (Chittagong, Bangladesh) · *vernacular* · confidence: certain
+
+> 550. of Chittagong … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 550 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as “of Chittagong”, a dialect under Bengali. Chittagonian is today’s name for it; that match is ours.</sub>
+
+**tārā** — Dakhini (Deccan) · *vernacular* · confidence: certain
+
+> 587. Dak‘inī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 587 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Dak‘inī, a dialect under Western Hindi. The sign ‘ marks breathing (k‘ = kh). The page names no place; the region is added by us.</sub>
+
+**p‘ū-rau** — Dhimal (eastern Tarai, Nepal and north Bengal) · *vernacular* · confidence: certain
+
+> 83. D‘īmāl … p‘ū-rau
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 83 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is D‘īmāl. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
 **tari** — Divehi (Mahl) (Maldives) · *vernacular* · confidence: certain
 
 > Star - tari.
 > <br>— Lieut. W. Christopher, 'Vocabulary of the Maldivian Language', Journal of the Royal Asiatic Society 6 (1841), pp. 42-76, p. 68 ([source](https://archive.org/details/jstor-25207540))
+
+**tārā** — Dogri (Jammu) · *vernacular* · confidence: certain
+
+> 648. Ḍōgrī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 648 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Ḍōgrī, a dialect under Panjabi. The page names no place; the region is added by us.</sub>
+
+**sāṅ-gen-mā** — Dungmali (Bhojpur, eastern Nepal) · *vernacular* · confidence: certain
+
+> 98. Dūngmāli … sāṅ-gen-mā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 98 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Dūngmāli.</sub>
+
+**tārā** — Gaddi (Bharmaur, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 843. Gādī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 843 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Gādī, a dialect under Western Pahari. The page names no place; the region is added by us.</sub>
+
+**gaiṇā** — Garhwali (Garhwal, Uttarakhand) · *vernacular* · confidence: certain
+
+> 805. Gaṛ‘wālī … gaiṇā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 805 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Gaṛ‘wālī, a dialect under Central Pahari. The page names no place; the region is added by us.</sub>
+
+**chaṇṇyō** — Ghisadi (Belgaum, Karnataka; also Poona, Satara and Berar, Maharashtra) · *vernacular* · confidence: likely
+
+> 676. G‘isāḍī … chaṇṇyō
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 676 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as G‘isāḍī, a dialect under Gujarati. The Survey’s vol. IX, part II (p. 453) says these are wandering blacksmiths who call themselves Tarimuk, and that its list came from Belgaum. No code is given: the book treats the dialect as a form of Gujarati, and we found no sure code for it.</sub>
+
+**tārō** — Gojri (Hazara) · *vernacular* · confidence: certain
+
+> 777. Gujurī of Hazara … tārō
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 777 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Gujurī of Hazara, a dialect under Rajasthani. The place is in the label. Gojri is today’s name; that match is ours.</sub>
 
 **musaa'ra** — Gurung (central Nepal) · *vernacular* · confidence: certain
 
@@ -330,6 +725,80 @@ Ordinary Gurung word for a star, glossed against Nepali tārā.
 > <br>— Michailovsky 1989 (Hayu), as reproduced in the STEDT database (Sino-Tibetan Etymological Dictionary and Thesaurus), gloss 'star' ([source](https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl))
 
 <sub>Read only in STEDT; the original work was not opened. STEDT's transcription.</sub>
+
+**tārā** — Hindko (Tanawal hills, Hazara, Pakistan (Tinauli dialect)) · *vernacular* · confidence: likely
+
+> 435. Tināulī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 435 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Tināulī, a dialect under Lahnda. The Survey’s vol. VIII, part I (p. 570) says it is spoken in the Tanawal hills in the west of Hazara and is akin to the Hindki of Hazara. Hindko is today’s name, and Northern Hindko is the form spoken in Hazara; that match is ours.</sub>
+
+**tāra** — Indus Kohistani (Indus Kohistan) · *vernacular* · confidence: certain
+
+> 411. Maiyā̃ … tāra
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 411 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Maiyā̃, a dialect under Kohistani. The Survey’s vol. VIII, part II places it in the Indus Kohistan. Today’s name and the code are our match.</sub>
+
+**sitāra** — Ishkashimi (Zebaki) (Zebak, Badakhshan, Afghanistan) · *vernacular* · confidence: certain
+
+One of two words given: struk, sitāra.
+
+> 376. Iškāšmī, Zēbakī … struk, sitāra
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 376 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Iškāšmī, Zēbakī. The book writes the language first and the dialect after a comma, as in “Balōchī, Makrānī”, so we read this as the Zebaki dialect of Ishkashimi. No code is given, because Zebaki may belong with Ishkashimi or with Sanglechi. The page names no place; the region is added by us. The same table gives sitāra for Persian too (no. 331).</sub>
+
+**struk** — Ishkashimi (Zebaki) (Zebak, Badakhshan, Afghanistan) · *vernacular* · confidence: certain
+
+One of two words given: struk, sitāra.
+
+> 376. Iškāšmī, Zēbakī … struk, sitāra
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 376 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Iškāšmī, Zēbakī. The book writes the language first and the dialect after a comma, as in “Balōchī, Makrānī”, so we read this as the Zebaki dialect of Ishkashimi. No code is given, because Zebaki may belong with Ishkashimi or with Sanglechi. The page names no place; the region is added by us.</sub>
+
+**tārā** — Jaunsari (Jaunsar-Bawar, Uttarakhand) · *vernacular* · confidence: certain
+
+> 815. Western Pahāṛī, Jaunsārī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 815 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Jaunsārī, a dialect under Western Pahari. The page names no place; the region is added by us.</sub>
+
+**kar-ma** — Kagate (Ramechhap, Nepal) · *vernacular* · confidence: certain
+
+> 70. Kāgate … kar-ma
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 70 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Kāgate.</sub>
+
+**chukkyā** — Kaikadi (Maharashtra) · *vernacular* · confidence: certain
+
+> 291. Kaikāḍī … chukkyā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 291 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Kaikāḍī, a dialect under Tamil. The page names no place; the Survey’s vol. IV puts this wandering people in the Bombay Presidency, Berar and the Central Provinces. Maharashtra is our short form of that.</sub>
+
+**tār** — Kalami (Gawri) (Upper Swat and Dir Kohistan) · *vernacular* · confidence: certain
+
+> 408. Kōhistānī, Gārwī … tār
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 408 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Kōhistānī, Gārwī, that is, the Garwi dialect of Kohistani. That this is today’s Kalami or Gawri is our match. The region follows the Survey’s vol. VIII, part II.</sub>
+
+**kāraga** — Kanashi (Malana, Kullu, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 76. Kanāšī … kāraga
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 76 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Kanāšī.</sub>
+
+**tārā** — Kangri (Kangra, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 650. Kāngrā … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 650 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Kāngrā, a dialect under Panjabi. The page names no place; the region is added by us.</sub>
 
 **ಅಱಿಲ್ · aṟil** — Kannada (Karnataka (Mysore, Canara, Deccan)) · *vernacular* · confidence: certain
 
@@ -358,6 +827,13 @@ The classical Kannada word for a star is the word for a fish. Kittel's own guess
 
 <sub>The most important non-Sanskrit sky-word in Kannada. It is the same mīn that Tamil uses for star, and it has no Sanskrit counterpart at all — the Sanskrit db id given is only the semantic equivalent nakṣatra, which is how Kittel's Kannada nighaṇṭu sources gloss it. Telugu kept mīnu strictly as 'fish': Brown p. 996 gives no astronomical sense for it except in the compound mīnu-rūpu-rikka (Revatī).</sub>
 
+**nak‘at** — Kannauji (Kannauj and Farrukhabad, Uttar Pradesh) · *vernacular* · confidence: certain
+
+> 605. Kanaujī … nak‘at
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 605 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Kanaujī, a dialect under Western Hindi. The sign ‘ marks breathing (k‘ = kh). The page names no place; the region is added by us.</sub>
+
 **ستاره · sitāra** — Kashmiri (Kashmir valley) · *vernacular* · confidence: certain
 
 > sitāra सितार ستاره m. a star (Rām. 399, 439, 577, 1118).
@@ -365,10 +841,42 @@ The classical Kannada word for a star is the word for a fish. Kittel's own guess
 
 <sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. Persian sitāra, cited by Grierson only from the Kashmiri Rāmāyaṇa. Sindhi sitāro in this file is the same loan.</sub>
 
+**soṅ-gar** — Khaling (Solukhumbu, eastern Nepal) · *vernacular* · confidence: certain
+
+> 104. K‘āling … soṅ-gar
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 104 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is K‘āling.</sub>
+
+**chāndaṇyā** — Khandeshi (Khandesh, Maharashtra) · *vernacular* · confidence: certain
+
+One of two words given: chāndīn, chāndaṇyā.
+
+> 708. K‘āndēšī … chāndīn, chāndaṇyā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 708 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as K‘āndēšī. The code is the one for Khandeshi, as the book’s label says; Ahirani, a name often used for the same speech, has a code of its own (ahr). The page names no place; the region is added by us.</sub>
+
+**chāndīn** — Khandeshi (Khandesh, Maharashtra) · *vernacular* · confidence: certain
+
+One of two words given: chāndīn, chāndaṇyā.
+
+> 708. K‘āndēšī … chāndīn, chāndaṇyā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 708 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as K‘āndēšī. The code is the one for Khandeshi, as the book’s label says; Ahirani, a name often used for the same speech, has a code of its own (ahr). The page names no place; the region is added by us.</sub>
+
 **skar(h), skaro** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
 
 > skar(h), skaro, n., star
 > <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 353 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
+
+**sūṅ-ger** — Kulung (Solukhumbu, eastern Nepal) · *vernacular* · confidence: certain
+
+> 101. Kūlung … sūṅ-ger
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 101 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Kūlung.</sub>
 
 **să-hór** — Lepcha (Sikkim, Darjeeling) · *vernacular* · confidence: certain
 
@@ -381,6 +889,24 @@ The classical Kannada word for a star is the word for a fish. Kittel's own guess
 
 > să-hór kŭr-dŭ s. a star, bright star
 > <br>— G. B. Mainwaring and Albert Grünwedel, Dictionary of the Lepcha Language (Berlin, 1898), p. 402 ([source](https://archive.org/details/cu31924023194198))
+
+**sāṅ-e** — Lohorung (Sankhuwasabha, eastern Nepal) · *vernacular* · confidence: certain
+
+One of two words given: sāṅ-gem-mā, sāṅ-e.
+
+> 93. Lōhōrōng … sāṅ-gem-mā, sāṅ-e
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 93 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Lōhōrōng.</sub>
+
+**sāṅ-gem-mā** — Lohorung (Sankhuwasabha, eastern Nepal) · *vernacular* · confidence: certain
+
+One of two words given: sāṅ-gem-mā, sāṅ-e.
+
+> 93. Lōhōrōng … sāṅ-gem-mā, sāṅ-e
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 93 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Lōhōrōng.</sub>
 
 **tugā** — Magar (Nepal) · *vernacular* · confidence: certain
 
@@ -405,6 +931,20 @@ The inherited Dravidian word for a star. It is the productive element in the ver
 
 <sub>Homonymy of 'fish' and 'star' is pan-Dravidian and is the semantic engine behind almost every native Malayalam sky-name below. Gundert's own etymology ties both senses to മിന്‍ 'glitter', so the star sense need not be metaphorical from the fish.</sub>
 
+**tārā** — Malvi (Malwa, Madhya Pradesh) · *vernacular* · confidence: certain
+
+> 761. Mālvī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 761 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Mālvī, a dialect under Rajasthani. The page names no place; the region is added by us.</sub>
+
+**tārā** — Mandeali (Mandi, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 837. Maṇḍĕāḷī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 837 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Maṇḍĕāḷī, a dialect under Western Pahari. The page names no place; the region is added by us.</sub>
+
 **থবানবিচাক · Thabânbichâk** — Meitei (Manipuri) (Manipur valley) · *vernacular* · confidence: certain
 
 Word given for stars.
@@ -413,6 +953,27 @@ Word given for stars.
 > <br>— A. J. Primrose, A Manipuri Grammar, Vocabulary, and Phrase Book, Shillong, 1888, Manipuri Vocabulary, The Universe, p. 11 ([source](https://archive.org/details/amanipurigramma00primgoog))
 
 <sub>The 1837 dictionary in English, Bengali and Manipuri has it as Thawálbichák (p. 50). Modern spelling thawānmicāk.</sub>
+
+**tārō** — Mewati (Mewat, Rajasthan and Haryana) · *vernacular* · confidence: certain
+
+> 755. Mēwātī … tārō
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 755 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Mēwātī, a dialect under Rajasthani. The page names no place; the region is added by us.</sub>
+
+**stara** — Munji (Munjan valley, Badakhshan) · *vernacular* · confidence: certain
+
+> 377. Munjānī or Mungī … stara
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 377 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Munjānī or Mungī. The page names no place; the region is added by us.</sub>
+
+**sāṅ-gēr-wa** — Nachiring (Khotang, eastern Nepal) · *vernacular* · confidence: certain
+
+> 100. Nāch‘erēng … sāṅ-gēr-wa
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 100 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Nāch‘erēng.</sub>
 
 **नगु · nagu** — Newar (Nepal Bhasa) (the Kathmandu valley) · *vernacular* · confidence: certain
 
@@ -423,6 +984,13 @@ Jørgensen glosses it 'a star, nakṣatra' and cites the Chittadharma Vaṃśāv
 
 <sub>In copyright, so the finding is paraphrased and `quote` is null — the convention this database uses for Lalas, the field surveys and Sharma. The ordinary Newar word, and the base of the constellation and meteor compounds below. Manandhar has the same word in the modern language fifty years later.</sub>
 
+**tārō** — Nimadi (Nimar, Madhya Pradesh) · *vernacular* · confidence: certain
+
+> 770. Nīmāḍī … tārō
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 770 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Nīmāḍī, a dialect under Rajasthani. The page names no place; the region is added by us.</sub>
+
 **ତରା / ତାରା · tarā / tārā** — Odia (Odisha) · *vernacular* · confidence: certain
 
 Odia distinguishes the worn-down ତରା tarā, which is what all the folk compounds in this file are built on (khachuā tarā, phukiā tarā, keuñṭi tārā, lañjā tārā), from the tatsama ତାରକା tārakā, whose second sense is 'comet' — ଲଞ୍ଜା ତାରା.
@@ -430,10 +998,66 @@ Odia distinguishes the worn-down ତରା tarā, which is what all the folk com
 > ସଂ. ବି. ସ୍ତ୍ରୀ (ତାରକ+ସ୍ତ୍ରୀ. ଆ)— 1। ନକ୍ଷତ୍ର— 1. Star. 2। ଲଞ୍ଜା ତାରା—2. Comet. 3। ଚକ୍ଷୁର ତାରା; କନୀନିକା— 3. The pupil of the eye.
 > <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ତାରକା Tārakā, p. 3445 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%A4%E0%AC%BE%E0%AC%B0%E0%AC%95%E0%AC%BE&searchhws=yes&matchtype=exact))
 
+**stirrak** — Ormuri (Kaniguram, Waziristan) · *vernacular* · confidence: certain
+
+> 360. Ōrmuṛī … stirrak
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 360 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Ōrmuṛī; the r is broken in this copy. The page names no place; the region is added by us.</sub>
+
+**tārᵃ** — Padari (Padar, Kishtwar) · *vernacular* · confidence: certain
+
+> 849. Pāḍarī … tārᵃ
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 849 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Pāḍarī, a dialect under Western Pahari. The Survey’s vol. IX, part IV puts it in the Bhadrawah group beside Bhadrawahi, and says it is spoken in Padar. It has no code of its own, so none is given. The raised a marks a very short vowel.</sub>
+
+**tārā** — Pangwali (Pangi, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 845. Paṅgwāḷī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 845 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Paṅgwāḷī, a dialect under Western Pahari. The page names no place; the region is added by us.</sub>
+
+**tārā** — Pashai, eastern (Kunar valley, Afghanistan) · *vernacular* · confidence: certain
+
+> 386. Pašai, Eastern … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 386 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Pašai, Eastern. The Survey’s vol. VIII, part II says its eastern version was taken from a man of the Kunar valley, and the Laghman one is the western. No code is given: Pashai now has four codes, and we cannot tell which one fits.</sub>
+
 **ستوريَ · storaey** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
 
 > A star, constellation
 > <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 588 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n322))
+
+**kar** — Pattani (Manchati) (Lahul, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 72. Manchāṭī or Paṭnī … kar
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 72 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Manchāṭī or Paṭnī.</sub>
+
+**tārā** — Pothwari (Rawalpindi and the Pothwar plateau) · *vernacular* · confidence: certain
+
+> 437. Pōṭ‘wārī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 437 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Pōṭ‘wārī, a dialect under Lahnda. The page names no place; the region is added by us.</sub>
+
+**ištīk‘** — Prasun (Wasi-wari) (Parun valley, Nuristan) · *vernacular* · confidence: certain
+
+> 381. Wasī̃-veri or Veron … ištīk‘
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 381 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Wasī̃-veri or Veron; the r of Veron is broken in this copy. The Survey’s vol. VIII, part II says it is the speech of the Presun of Kafiristan, now Nuristan. Parun is today’s name for their valley. The sign ‘ marks breathing (k‘ = kh) and š is sh.</sub>
+
+**skar-ma** — Purik (Kargil, Ladakh) · *vernacular* · confidence: certain
+
+> 60. of Purik … skar-ma
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 60 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is “of Purik”, one of the varieties under his heading B‘ōṭiā.</sub>
 
 **tara** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
 
@@ -444,12 +1068,51 @@ star
 
 <sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
 
+**tarigan** — Sadri (Nagpuria) (Chota Nagpur, Jharkhand) · *vernacular* · confidence: certain
+
+> 526. Nagpuriā … tarigan
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 526 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Nagpuriā, a dialect under Bihari. The Survey’s vol. V, part II gives Sadri as another name for it and places it in Chota Nagpur. The g is damaged in this copy and has a speck by it; the Survey’s own list in that volume has “Tarigan”.</sub>
+
+**sāṅ-gö̃** — Sampang (Khotang, eastern Nepal) · *vernacular* · confidence: certain
+
+> 92. Sāngpāng … sāṅ-gö̃
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 92 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Sāngpāng. The o carries two small marks under the tilde, read here as ö; a broken long mark (ō̃) is possible.</sub>
+
 **karmāq** — Sherpa (Nepal) · *vernacular* · confidence: certain
 
 *No quotation: Hale 1973 (Clause, sentence and discourse patterns), as reproduced in the STEDT database (Sino-Tibetan Etymological Dictionary and Thesaurus), gloss 'star' is in copyright and is paraphrased only.*
 > <br>— Hale 1973 (Clause, sentence and discourse patterns), as reproduced in the STEDT database (Sino-Tibetan Etymological Dictionary and Thesaurus), gloss 'star' ([source](https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl))
 
 <sub>Read only in the STEDT database; the original work was not opened. STEDT writes the word kar◦māq, with ◦ as its own syllable mark.</sub>
+
+**š́tard͟z** — Shughni (Badakhshan, upper Oxus) · *vernacular* · confidence: certain
+
+One of two words given: š́tard͟z, χetērz.
+
+> 371. Šiɣnī … š́tard͟z, χetērz
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 371 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Šiɣnī. The letter š is sh and χ is ch as in “loch”. The line under dz joins the two letters as one sound. The page names no place; the region is added by us.</sub>
+
+**χetērz** — Shughni (Badakhshan, upper Oxus) · *vernacular* · confidence: certain
+
+One of two words given: š́tard͟z, χetērz.
+
+> 371. Šiɣnī … š́tard͟z, χetērz
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 371 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Šiɣnī. The letter š is sh and χ is ch as in “loch”. The line under dz joins the two letters as one sound. The page names no place; the region is added by us.</sub>
+
+**kam** — Sikkimese Bhutia (Denjongke) (Sikkim) · *vernacular* · confidence: certain
+
+> 68. Danjongká … kam
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 68 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Danjongká.</sub>
 
 **ستارو · sitāro** — Sindhi (Sind (Bombay Presidency); Mewaram's dictionary is not dialect-marked) · *vernacular* · confidence: certain
 
@@ -473,6 +1136,34 @@ The productive native element in the Sinhala sky vocabulary: පහන් තර
 > <br>— Carter, A Sinhalese-English Dictionary (Colombo, 1924), s.v. තරුව taruva, p. 253 ([source](https://dsal.uchicago.edu/cgi-bin/app/carter_query.py?qs=star%2C%20%E0%B6%AD%E0%B6%BB%E0%B7%94%E0%B7%80&matchtype=default))
 
 <sub>Sinhala's answer to Malayalam മീന്‍: the inherited word that does the compounding work while the Sanskrit synonym තාරකා tārakā stays learned. Carter's native constellation words are built on it — තරු·වැළ taru·væḷa 'cluster or string of stars, constellation' and තරු·පොකුර taru·pokura 'cluster of stars, asterism' (both p. 253).</sub>
+
+**tārā** — Sirmauri (Sirmaur, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 816. Sirmaurī … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 816 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Sirmaurī, a dialect under Western Pahari. The page names no place; the region is added by us.</sub>
+
+**kar-ma** — Spiti Bhoti (Spiti, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 63. of Spiti … kar-ma
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 63 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is “of Spiti”, one of the varieties under his heading B‘ōṭiā.</sub>
+
+**sor-ru** — Sunwar (Ramechhap, Nepal) · *vernacular* · confidence: certain
+
+> 113. Sunwār … sor-ru
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 113 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Sunwār.</sub>
+
+**tārā** — Sylheti (Cachar, Assam) · *vernacular* · confidence: likely
+
+> 548. of Cachar … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 548 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as “of Cachar”, a dialect under Bengali. That this is Sylheti is our match; the Survey’s vol. V, part I says the dialect of Cachar is practically the same as that of eastern Sylhet.</sub>
 
 **'saːr** — Tamang (Nepal) · *vernacular* · confidence: certain
 
@@ -522,6 +1213,13 @@ The ordinary Telugu word for a star, and the second element of most of the langu
 
 <sub>Read only in STEDT; the original work was not opened. STEDT's transcription. STEDT labels the dialect Thakali (Tukche); other Thakali entries there have sar.</sub>
 
+**ū-ch‘i** — Thami (Thangmi) (Dolakha, Nepal, and Darjeeling) · *vernacular* · confidence: certain
+
+> 84. T‘āmī … ū-ch‘i
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 84 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is T‘āmī. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
 **སྐར་མ་ · skár-ma** — Tibetan (Tibetan of the Buddhist Himalaya (literary; dictionary headword)) · *vernacular* · confidence: certain
 
 Ordinary word for a fixed star; sense 2 is constellation, asterism.
@@ -530,6 +1228,13 @@ Ordinary word for a fixed star; sense 2 is constellation, asterism.
 > <br>— H. A. Jäschke, A Tibetan-English Dictionary (London: Secretary of State for India, 1881), s.v. skár-ma, p. 20 ([source](https://archive.org/details/jaschke-a-tibetan-english-dictionary-1881))
 
 <sub>Jäschke's γ is the silent prefixed letter g.</sub>
+
+**tā** — Torwali (Swat Kohistan) · *vernacular* · confidence: certain
+
+> 409. Tōrwālī … tā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 409 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Tōrwālī, a dialect under Kohistani. The region follows the Survey’s vol. VIII, part II.</sub>
 
 **ಬೊಳ್ಳಿ · boḷḷi** — Tulu (South Canara (Tulu Nadu)) · *vernacular* · confidence: certain
 
@@ -549,6 +1254,34 @@ The Persian counterpart of tārā, cognate with it through Indo-Iranian - Platts
 
 <sub>aḵẖtar at Platts p. 29, najm at p. 1125, kaukab at p. 863; burj, 'a sign of the zodiac; asterism, constellation', at p. 145, and in Punjabi as ਬੁਰਜ burj (Maya Singh 1895, p. 174).</sub>
 
+**saṅ-gen-ma** — Waling (eastern Nepal) · *vernacular* · confidence: certain
+
+> 95. Wāling … saṅ-gen-ma
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 95 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Wāling.</sub>
+
+**soru** — Wambule (Chaurasia) (Okhaldhunga, eastern Nepal) · *vernacular* · confidence: certain
+
+> 103. Chaurāsya … soru
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 103 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Chaurāsya, an older name. The match to Wambule is ours.</sub>
+
+**chok-choki** — Yakkha (eastern Nepal) · *vernacular* · confidence: certain
+
+> 86. Yāk‘ā … chok-choki
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 86 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Yāk‘ā.</sub>
+
+**chukyāṅg** — Yerukula (Korava) (Andhra Pradesh, Karnataka and Tamil Nadu) · *vernacular* · confidence: certain
+
+> 287. Korava … chukyāṅg
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 287 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Korava, a dialect under Tamil. The Survey’s vol. IV heads the same language “Korava or Yerukala” and says this wandering people live all over the old Madras Presidency and in parts of Bombay. The modern states named here are ours.</sub>
+
 **নখতর · nakhatara** — Bengali (Bengal) · *folk* · confidence: certain
 
 Rural corrupted form of nakshatra: star, lunar mansion.
@@ -566,6 +1299,20 @@ Rural pronunciation of nakshatra.
 > <br>— Jnanendramohan Das, Bangala Bhashar Abhidhan, 2nd ed., Calcutta: Indian Publishing House, 1937, s.v. নক্ষত্র, p. 1156 ([source](https://archive.org/details/dli.bengal.10689.20573/page/n1208/mode/1up))
 
 <sub>Listed in the entry নক্ষত্র as a rural corrupted form, not as a headword. The romanisation is ours.</sub>
+
+**ār-si** — Aimol (Manipur) · *tribal* · confidence: certain
+
+> 237. Aimol … ār-si
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 237 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>The page names no place; the region is added by us.</sub>
+
+**būtšā** — Anal (Chandel, Manipur) · *tribal* · confidence: certain
+
+> 247. Anāl … būtšā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 247 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Anāl. The letter š is sh. The page names no place; the region is added by us.</sub>
 
 **châ·to-** — Andamanese (South Andaman (Aka-Bea)) · *tribal* · confidence: certain
 
@@ -591,6 +1338,13 @@ Often regarded as men translated to the heavens after death. No distinction is d
 > <br>— J.P. Mills, The Ao Nagas (London: Macmillan, 1926), p. 302 ([source](https://archive.org/details/in.ernet.dli.2015.143112/page/n323))
 
 <sub>THE FLATTEST NEGATIVE IN THE NORTH-EAST, and it comes from the man who wrote the standard monograph on the tribe and the standard monograph on the Rengmas next door, who have twenty names. It is entered as a finding, not as an absence: the Aos have a word for star, a name for the Milky Way, a name for Venus and a name for one star near the moon, and no constellations at all. Compare the Cholanaikkans, who have no constellations either and whose recorders give the reason. Mills letters the two Ao dialects (C) Chungli and (M) Mongsen.</sub>
+
+**ar-fi** — Bawm (Banjogi) (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: certain
+
+> 227. Banjōgī … ar-fi
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 227 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Banjōgī, an older name for Bawm; the match is ours. The page names no place; the region is added by us.</sub>
 
 **ipil-ko** — Birhor (Chota Nagpur (Ranchi, Hazaribagh)) · *tribal* · confidence: certain
 
@@ -618,12 +1372,33 @@ Generic word for star. The Bodo column has ditto marks (no word) for planet, Sat
 *No quotation: George Whitehead, Dictionary of the Car-Nicobarese Language, Rangoon: American Baptist Mission Press, 1925, p. 283 is in copyright and is paraphrased only.*
 > <br>— George Whitehead, Dictionary of the Car-Nicobarese Language, Rangoon: American Baptist Mission Press, 1925, p. 283 ([source](https://archive.org/details/dictionaryofcarn0000whit))
 
+**tārā** — Chakma (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: certain
+
+> 551. Chākmā … tārā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 551 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Chākmā, a dialect under Bengali. The page names no place; the region is added by us.</sub>
+
+**káncho lichu** — Chang Naga (Tuensang, Nagaland) · *tribal* · confidence: certain
+
+> 179. Chāng … káncho lichu
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 179 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Chāng.</sub>
+
 **Kolitpicho** — Chaura (Chowra) (Chowra (Chaura) island, Nicobars) · *tribal* · confidence: certain
 
 *No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
 > <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
 
 <sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. The Teressa form is Kalit picho, and the pole star there is Kalit Pich — the same word narrowed to one star.</sub>
+
+**ārr-si** — Chiru (Manipur) · *tribal* · confidence: certain
+
+> 238. Chiru … ārr-si
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 238 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>The page names no place; the region is added by us.</sub>
 
 **Koram, Udumbam** — Cholanaikkan (the reserved forests of Nilambur, Malappuram district, Kerala) · *tribal* · confidence: certain
 
@@ -634,12 +1409,33 @@ The two words the Cholanaikkans gave for 'star'. The recorders add that they ide
 
 <sub>In copyright, so the finding is paraphrased and `quote` is null. THE SECOND COMMUNITY IN THIS DATABASE WITH NO CONSTELLATIONS, AND THE ONE THAT EXPLAINS THE FIRST. tribal.json records Radcliffe-Brown's flat statement that individual stars and constellations are not recognised in the North Andaman. Here the same result comes with a reason attached, and the recorders state it in their first sentence: the absence of farming made sky-watching a never compelling affair. The Cholanaikkans are forest foragers of fewer than two hundred people. Every constellation in this database that has a story attached to it belongs to a community that plants something — the cot and the thieves, the plough and the bullocks, the sowing-star and the harvest implement. This is the control case.</sub>
 
+**jiti** — Deori (upper Assam) · *tribal* · confidence: certain
+
+> 152. Deurī-Chutiyā … jiti
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 152 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Deurī-Chutiyā.</sub>
+
+**kā-diṅ** — Digaro Mishmi (Lohit, Arunachal Pradesh) · *tribal* · confidence: certain
+
+> 126. Mišmi, Digārū … kā-diṅ
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 126 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Mišmi, Digārū.</sub>
+
 **hâtrai** — Dimasa (North Cachar Hills) · *tribal* · confidence: certain
 
 Generic word for star.
 
 > Star (s.), hâtrai.
 > <br>— W. C. M. Dundas, An Outline Grammar and Dictionary of the Kachari (Dimasa) Language, Shillong, 1908, s.v. Star, p. 84 ([source](https://archive.org/details/an-outline-grammar-and-dictionary-of-the))
+
+**pōṭī̃g** — Gadaba (Koraput, Odisha, and Bastar, Chhattisgarh) · *tribal* · confidence: certain
+
+> 30. Gadabā … pōṭī̃g
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 30 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Gadabā. He lists it in the Muṇḍā group, so this is the Munda Gadaba (Gutob), not the Dravidian language of the same name; the code, for Bodo Gadaba, is our match. The Survey (vol. IV, pp. 229–230) describes the speech of Bastar and says that the Gadabas were most numerous in the Vizagapatam Agency.</sub>
 
 **Noringro-Nojingjo** — Garo (the Garo Hills, Assam (now Meghalaya)) · *tribal* · confidence: certain
 
@@ -658,6 +1454,41 @@ Burrows uses the word as his paradigm for the animate noun class, alongside 'man
 > <br>— Burrows, Ho Grammar, with Vocabulary (1915), §§ 12-13, pp. 11-12; vocabulary, pp. 143 and 163 ([source](https://archive.org/details/hogrammarwithvoc00burruoft/page/n24))
 
 <sub>Included because it is grammatical evidence for the belief the ethnographers record separately: in Ho, as in Mundari and Santali, stars belong to the animate class along with people and animals, while trees do not. The dual in the Mundari star names (cuṭu ipilkiŋ, jarom ipilkiŋ) is the same category at work.</sub>
+
+**litse** — Hruso (Aka) (West Kameng, Arunachal Pradesh) · *tribal* · confidence: certain
+
+> 122. Aka … litse
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 122 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Aka, among the Himalayan languages. The match to Hruso is ours. It is not the A-ka of the Lolo group (no. 276) in the same list.</sub>
+
+**mīnu** — Irula (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Star … vānu, mīnu
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>In these languages one word serves for fish and star; Breeks prints both rows. In the Irula column vānu is also the word for sky, so “vānu, mīnu” may be a single phrase, “sky fish”, as the Linguistic Survey’s vānu minu suggests. The comma is Breeks’s. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**vānu** — Irula (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: likely
+
+> Star … vānu, mīnu
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>In these languages one word serves for fish and star; Breeks prints both rows. In the Irula column vānu is also the word for sky, so “vānu, mīnu” may be a single phrase, “sky fish”, as the Linguistic Survey’s vānu minu suggests. The comma is Breeks’s. That vānu alone means star is therefore not sure. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**vānu minu** — Irula (Nilgiri slopes, Tamil Nadu) · *tribal* · confidence: certain
+
+> 289. Irula … vānu minu
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 289 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Irula, a dialect under Tamil. The introduction (p. 29) says the word is from Hodgson’s papers on the peoples of the Nilgiris. In several Dravidian languages mīn means both fish and star, and vān is sky. The literal meaning is ours; the table gives only “star”.</sub>
+
+**koñjelā** — Juang (Keonjhar and Dhenkanal, Odisha) · *tribal* · confidence: certain
+
+> 28. Juāng … koñjelā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 28 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Juāng.</sub>
 
 **ছিক্লৌ লংচৌ · Chikló longsó** — Karbi (Mikir) (Mikir Hills, Assam) · *tribal* · confidence: certain
 
@@ -687,6 +1518,20 @@ Generic word for star; the book also prints it in Khamti script.
 > Khlúr, u, n. a star.
 > <br>— Nissor Singh, Khasi-English Dictionary (1906), s.v. Khlúr, p. 33; s.v. 'lúr, p. 120 ([source](https://archive.org/details/khasienglishdict00singrich/page/n46))
 
+**(e-)g‘ē** — Khezha Naga (Nagaland) · *tribal* · confidence: certain
+
+> 165. Kēžāmā … (e-)g‘ē
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 165 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Kēžāmā. The first syllable is in brackets in the book. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**ā-si** — Koireng (Kolhreng) (Manipur) · *tribal* · confidence: certain
+
+> 239. Kolhreng … ā-si
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 239 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Kolhreng. That this is the language now called Koireng is our match. The page names no place; the region is added by us.</sub>
+
 **A-tu-krol** — Kokborok (Tripuri) (Chittagong Hill Tracts) · *tribal* · confidence: certain
 
 Word for "Star" in the comparative vocabulary.
@@ -702,6 +1547,34 @@ Generic word for star in the Hill Tipperá column.
 > <br>— Sidney Endle, Outline Grammar of the Kachári (Bårå) Language, Shillong: Assam Secretariat Press, 1884, p. iii, comparative list ([source](https://archive.org/details/outlinegrammarof00endlrich))
 
 <sub>The same list gives Sál, sun.</sub>
+
+**ār-si** — Kom (Manipur) · *tribal* · confidence: certain
+
+> 240. Kōm … ār-si
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 240 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Kōm. The page names no place; the region is added by us.</sub>
+
+**šā-t‘ā** — Konyak Naga (Mon, Nagaland) · *tribal* · confidence: certain
+
+> 173. Tableng … šā-t‘ā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 173 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Tableng, an older or narrower name. The match to Konyak is ours. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**mīne** — Kota (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Star … mīne
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>In these languages one word serves for fish and star; Breeks prints both rows. His Kota column has mīne for both. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**mīnē** — Kota (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> 304. Kōta … mīnē
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 304 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Kōta. The introduction (p. 29) says the word is from Hodgson’s papers on the peoples of the Nilgiris. In several Dravidian languages mīn means both fish and star; that remark is ours.</sub>
 
 **suka (pl. sukanga)** — Kui (the Kondh hills of Odisha) · *tribal* · confidence: certain
 
@@ -729,12 +1602,54 @@ Word for "Star" in the comparative vocabulary.
 > bīnkō S. star.
 > <br>— Grignard, An Oraon-English Dictionary (1924), s.v. bīnkō, p. 85 ([source](https://archive.org/download/in.ernet.dli.2015.211105/2015.211105.Tome-Ii_djvu.txt))
 
+**mīnu** — Kurumba (Nilgiri, group not stated) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Star … mīnu
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>In these languages one word serves for fish and star; Breeks prints both rows. Breeks heads the column “Kurumba” and does not say which of the Nilgiri Kurumba groups the words come from. They are now counted as several languages (Alu, Betta, Jennu, Mullu), so no code is set. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**būr-si** — Lamkang (Chandel, Manipur) · *tribal* · confidence: certain
+
+> 248. Hirōī-Lamgāng … būr-si
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 248 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Hirōī-Lamgāng. That this is today’s Lamkang is our match. The page names no place; the region is added by us.</sub>
+
+**chā-g‘ān** — Liangmai (Kwoireng) Naga (Tamenglong, Manipur) · *tribal* · confidence: certain
+
+> 197. Kwoireng … chā-g‘ān
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 197 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Kwoireng, an older or narrower name. The match to Liangmai is ours. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
 **shāntīwō** — Lotha Naga (Wokha, Naga Hills) · *tribal* · confidence: certain
 
 Used in the sentence "Look at the sun, moon and stars": Eng nā chōro nā shāntīwō zetā (eng sun, chōro moon).
 
 > Star . . . Shāntīwō.
 > <br>— W. E. Witter, Outline Grammar of the Lhota Naga Language, with a Vocabulary and Illustrative Sentences, Calcutta, 1888, English-Lhota Vocabulary p. 147 and phrase 100 p. 73 ([source](https://archive.org/details/dli.csl.8611))
+
+**bīṇḍkeθ** — Malto (Rajmahal Hills, Jharkhand) · *tribal* · confidence: certain
+
+> 307. Malto or Maler … bīṇḍkeθ
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 307 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Malto or Maler. The last letter is the Greek theta, which the book uses for th as in “think”. The Survey’s vol. IV says the Maler also call themselves Sauria; the code is the one for Sauria Paharia, and that choice is ours. The page names no place; the region is added by us.</sub>
+
+**ovū** — Mao Naga (Senapati, Manipur) · *tribal* · confidence: certain
+
+> 194. Sopvomā … ovū
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 194 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Sopvomā, an older or narrower name. The match to Mao is ours.</sub>
+
+**chā-g‘ān-t‘ai** — Maram Naga (Senapati, Manipur) · *tribal* · confidence: certain
+
+> 195. Marām … chā-g‘ān-t‘ai
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 195 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Marām. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
 
 **Kré** — Marma (Chittagong Hill Tracts) · *tribal* · confidence: certain
 
@@ -751,6 +1666,24 @@ Word for "Star" in the comparative vocabulary.
 > <br>— H. Surmangol Sharma, Learners' Manipuri-English Dictionary (Imphal, 2006), s.v. thawānmicāk, p. 86 ([source](https://dsal.uchicago.edu/cgi-bin/app/sharma_query.py?page=86))
 
 <sub>Sharma's Learners' Manipuri-English Dictionary (2006) is in copyright: the finding is paraphrased and `quote` is null, as with the field surveys in tribal_fieldwork.json. The Meitei Mayek script and the roman are as DSAL prints them. The base of the meteor compound below.</sub>
+
+**maji** — Miju Mishmi (Lohit, Arunachal Pradesh) · *tribal* · confidence: certain
+
+One of two words given: maji, nāchi.
+
+> 126. Mišmi … Mījū … maji, nāchi
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 126 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Mišmi, Mījū.</sub>
+
+**nāchi** — Miju Mishmi (Lohit, Arunachal Pradesh) · *tribal* · confidence: certain
+
+One of two words given: maji, nāchi.
+
+> 126. Mišmi … Mījū … maji, nāchi
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 126 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Mišmi, Mījū.</sub>
 
 **Takar** — Mising (Assam) · *tribal* · confidence: likely
 
@@ -775,10 +1708,35 @@ Lorrain's entry for êk (p. 122) glosses it 'excrement, dung, manure' and cross-
 
 <sub>Lorrain's dictionary is public domain (he died in 1944) and is quoted verbatim from DSAL's page view. THE STAR-DUNG IDEA, IN A TIBETO-BURMAN LANGUAGE AND ON A NEW OBJECT. tribal.json traced meteors-as-star-excrement through Santali ipil ic', Mundari ipilko ic' and Gondi sukum pelkta; tribal_fieldwork.json added Kolam Suka erengten and the Korku. Mizo has the compound but attaches it not to a meteor — which is arsi thlâwk — but to the rosette markings that appear on bamboo as it matures. The Meitei entry in this file has the same compound back on the meteor, with the recorder's own morphological analysis to prove it.</sub>
 
+**ki-rek** — Mru (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: certain
+
+The better spelling, given in brackets beside kē-re. Grierson took it from an essay by Hodgson.
+
+> 264. Mrū … kē-re (ki-rek)
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 264 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Mrū; the r is broken in this copy. The introduction to this volume (p. 28) calls the bracketed words more correctly spelt than the list they stand in.</sub>
+
+**kē-re** — Mru (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: likely
+
+The word for a star in a list that Grierson calls very incorrect. He adds ki-rek in brackets, from a better source.
+
+> 264. Mrū … kē-re (ki-rek)
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 264 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Mrū; the r is broken in this copy. The introduction to this volume (p. 28) says the list came from the Chittagong Hill Tracts, was very incorrect, and is repeated with all its doubtful spellings. The words in brackets, here ki-rek, are from an essay by Hodgson, and Grierson calls them more correctly spelt.</sub>
+
 **shòk-malēcha** — Nicobarese (Central Nicobar (Nancowry group)) · *tribal* · confidence: certain
 
 > Star, shòk-malēcha.
 > <br>— E. H. Man, A Dictionary of the Central Nicobarese Language, London: W. H. Allen, 1889, p. 90 ([source](https://archive.org/details/adictionarycent00mangoog))
+
+**merik** — Nocte Naga (Tirap, Arunachal Pradesh) · *tribal* · confidence: certain
+
+> 178. Namsangiā … merik
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 178 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Namsangiā, an older or narrower name. The match to Nocte is ours.</sub>
 
 **tâkkâr** — Nyishi (Subansiri, Arunachal Pradesh) · *tribal* · confidence: certain
 
@@ -789,6 +1747,24 @@ Generic word for star.
 
 <sub>Nyishi is commonly also written Nishi; the book calls it Dafla.</sub>
 
+**ar-si** — Pangkhua (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: certain
+
+One of two words given: ār-chi, ar-si.
+
+> 228. Pānk‘ū … ār-chi, ar-si
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 228 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Pānk‘ū; the sign ‘ marks breathing (k‘ = kh). That this is today’s Pangkhua is our match. The page names no place; the region is added by us.</sub>
+
+**ār-chi** — Pangkhua (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: certain
+
+One of two words given: ār-chi, ar-si.
+
+> 228. Pānk‘ū … ār-chi, ar-si
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 228 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Pānk‘ū; the sign ‘ marks breathing (k‘ = kh). That this is today’s Pangkhua is our match. The page names no place; the region is added by us.</sub>
+
 **Sukar** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: disputed
 
 Tabled by the paper as its last astronomical term, against the bare description 'a star'.
@@ -798,12 +1774,33 @@ Tabled by the paper as its last astronomical term, against the bare description 
 
 <sub>The same word the same table gives for Venus and for Sirius. Whether the Pardhi generic for a star really is Sukar, or whether the row repeats the Venus entry, cannot be settled from the paper, and it is entered as printed with the difficulty stated. Note that the tables also give channi and tara as star-words inside compounds. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
 
+**li-t‘ā** — Phom Naga (Longleng, Nagaland) · *tribal* · confidence: certain
+
+> 174. Tamlu … li-t‘ā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 174 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Tamlu, an older or narrower name. The match to Phom is ours. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**ār-si** — Purum (Manipur) · *tribal* · confidence: certain
+
+> 246. Pūrūm … ār-si
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 246 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Pūrūm. The page names no place; the region is added by us.</sub>
+
 **ârshî** — Rangkhol (North Cachar Hills) · *tribal* · confidence: certain
 
 Generic word for star.
 
 > Star ârshî.
 > <br>— C. A. Soppitt, A Short Account of the Kuki-Lushai Tribes on the North-East Frontier, with an outline grammar of the Rangkhol-Kuki-Lushai language, Shillong, 1887, vocabulary, s.v. Star, p. 77 ([source](https://archive.org/details/dli.csl.7182))
+
+**ār-chi** — Ranglong (Langrong) (Tripura and Assam) · *tribal* · confidence: certain
+
+> 236. Langrong … ār-chi
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 97, item 64 (Star), no. 236 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n149/mode/1up))
+
+<sub>Printed as Langrong. That this is the language now called Ranglong is our match. The page names no place; the region is added by us.</sub>
 
 **shenyü (A); awachi (B); awachi (C)** — Rengma Naga (the Rengma country, Naga Hills (now Nagaland), and the Mikir Hills) · *tribal* · confidence: certain
 
@@ -813,6 +1810,13 @@ Stars are sometimes thought to be the souls of people who for some unknown reaso
 > <br>— J.P. Mills, The Rengma Nagas (London: Macmillan, 1937), p. 244 ([source](https://archive.org/details/dli.csl.3979))
 
 <sub>Mills letters his three Rengma languages: (A) the southern section of the Western Rengmas, (B) the northern section of the Western Rengmas, (C) the Eastern Rengmas. The letters are reproduced from his own key at p. xv.</sub>
+
+**ganchonna** — Rongmei (Kabui) Naga (Manipur) · *tribal* · confidence: certain
+
+> 187. Kabui … ganchonna
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 187 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Kabui, a name used for more than one Naga group. The match to Rongmei is ours.</sub>
 
 **aye; ayesü (small stars); ayepu (big stars and planets)** — Sema (Sumi) Naga (the Sema country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
 
@@ -831,6 +1835,76 @@ One word, Ramamurti says, for a star, a planet and a falling star alike. In the 
 > <br>— G.V. Ramamurti, Sora-English Dictionary (Delhi: Manager of Publications, 1938), s.v. tui-'tuj-ən, p. 300 ([source](https://archive.org/details/in.ernet.dli.2015.98075))
 
 <sub>SORA IS THE ONE MUNDA LANGUAGE THIS DATABASE HAD NOTHING FOR, and it turns out to have a sixteen-name star list. Ramamurti prints it at the headword tuj-ən: dirj-ui:-tuj-ən, ipsu:-tuj-ən, jonum-tu:r-tuj-ən, joa:r-boi-tuj-ən, jundudii-tuj-ən, kile-tuj-ən, kukkurnu:urre:-tuj-ən, orub-tuj-ən, risu:l-tuj-ən, rukkui-tuj-ən, sa:la:n-tuj-ən, sandi-tuj-ən, si:durj-tuj-ən, sunkra:-tuj-ən, to:gal-da:-tuj-ən, tambesal-tuj-ən. Only those he glosses elsewhere in the dictionary are entered below; the rest are recorded here as a list, because a list of sixteen names for stars in a language with no other astronomical record is itself the finding.</sub>
+
+**si-rā** — Tangkhul Naga (Ukhrul, Manipur) · *tribal* · confidence: certain
+
+> 199. Tāngk‘ul … si-rā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 199 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Tāngk‘ul.</sub>
+
+**sagant‘ai** — Thangal (Khoirao) Naga (Senapati, Manipur) · *tribal* · confidence: certain
+
+> 188. K‘oirāo … sagant‘ai
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 188 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is K‘oirāo, an older or narrower name. The match to Thangal is ours. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**p‘andarā** — Tiwa (Lalung) (central Assam) · *tribal* · confidence: certain
+
+> 130. Lālung … p‘andarā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 130 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Lālung. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**mîn** — Toda (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> mîn
+> <br>— W. E. Marshall, A Phrenologist amongst the Todas, London: Longmans, Green, 1873, with “A Brief Outline of the Grammar of the Tuda Language” by G. U. Pope, p. 265 ([source](https://archive.org/details/phrenologistamon00mars))
+
+<sub>Pope’s gloss “the twinkler” is his etymology. In Toda, as elsewhere in Dravidian, the word also means fish.</sub>
+
+**mīn** — Toda (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Star … mīn
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>In these languages one word serves for fish and star; Breeks prints both rows. His Toda column has mīn for both. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**pui-mā** — Toto (Totopara, Alipurduar district (formerly Jalpaiguri), West Bengal) · *tribal* · confidence: certain
+
+> 121. Ṭōṭō … pui-mā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 121 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Ṭōṭō.</sub>
+
+**lī-tzū** — Wancho Naga (Longding, Arunachal Pradesh) · *tribal* · confidence: certain
+
+> 175. Banparā … lī-tzū
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 175 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Banparā, an older or narrower name. The match to Wancho is ours.</sub>
+
+**k‘làšmen** — War (Khasi group) (between Jowai and Jaintiapur, Jaintia Hills, Meghalaya) · *tribal* · confidence: certain
+
+> 12. Wār … k‘làšmen
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 12 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s name for the language is Wār, which he counts as a dialect of Khasi. The Survey (vol. II, p. 30) places it between Jowai and Jaintiapur. The match to the code for War-Jaintia is ours. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**t͟sing‘i** — Yimkhiung (Yimchungru) Naga (eastern Nagaland) · *tribal* · confidence: certain
+
+> 172. Yachumi … t͟sing‘i
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 172 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Yachumi, an older or narrower name. The match to Yimkhiung is ours. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**hē-gi** — Zeme Naga (North Cachar, Assam, and Nagaland) · *tribal* · confidence: certain
+
+> 183. Ēmpēo … hē-gi
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 96, item 64 (Star), no. 183 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n148/mode/1up))
+
+<sub>Grierson’s label is Ēmpēo, an older or narrower name. The match to Zeme is ours.</sub>
 
 **ތަރި · thari** — Divehi (Mahl) (the Maldives, and Minicoy (Maliku) in Lakshadweep, which speaks the same language and keeps the same calendar) · *borrowed* · confidence: certain
 
@@ -877,6 +1951,13 @@ Tadbhava of tārakā, thoroughly naturalised; forms the compound tārage-vaṭ�
 > <br>— Sir George Abraham Grierson, A Dictionary of the Kashmiri Language, compiled partly from materials left by the late Pandit Isvara Kaula (Calcutta: Asiatic Society of Bengal, 1916-1932), s.v. tārā, p. 1018 ([source](https://dsal.uchicago.edu/cgi-bin/app/grierson_query.py?page=1018))
 
 <sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. The feminine beside the masculine tārukh, and, as everywhere in Indian tradition, also a woman's name out of the Rāmāyaṇa.</sub>
+
+**नखेत्र · nakhētra** — Konkani (Goa) · *borrowed* · confidence: certain
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. नखेत्र, p. 1777 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. नखेत्र, p. 1777
+
+<sub>Entered in the Marathi dictionary as a Goan word (गो.), with a line from a Christian Purana. The gloss is only नक्षत्र; in that line, on the making of moon, sun and stars, it means the stars in general. The dictionary marks the word only गो., speech of the Goa province; calling the language Konkani is our reading.</sub>
 
 **neketru** — Konkani (South Kanara / Mangalore) · *borrowed* · confidence: certain
 
@@ -955,7 +2036,7 @@ The learned word beside native cukka; the derivative tārā-pathamu 'starry path
 
 **Modern:** the Pleiades · M45, η Tauri (Alcyone) · Taurus  
 **Sanskrit database:** `krittika` — Kṛttikā (Alcyone (Pleiades)) ([entry](../star-names/star-names.json))  
-**Named in 62 languages:** Angami Naga, Assamese, Balochi, Bengali, Bhili, Brahui, Central Nicobarese (Camorta), Chaura (Chowra), Divehi (Mahl), Garo, Gondi, Gujarati, Gujarati or Kutchi, Hindi, Jatki (Kachhi), Kalasha, Kannada, Kashmiri, Kati, Kharia, Khowar, Kinnauri, Kolami, Konkani, Korku, Kukna (Kokna), Kurukh, Kutchi, Ladakhi, Lambadi (Banjara), Lepcha, Maithili, Malayalam, Mara (Lakher), Marathi, Maring Naga, Mavchi, Meitei (Manipuri), Mizo (Lushai), Mundari, Nepali, Nicobarese, Odia, Pardhi, Pashto, Punjabi, Rajasthani, Rengma Naga, Sambalpuri, Santali, Sema (Sumi) Naga, Shina, Sindhi, Sinhala, Sora, Tamil, Telugu, Tibetan, Toda, Urdu, Western Punjabi, Yidgha
+**Named in 66 languages:** Angami Naga, Assamese, Balochi, Bengali, Bhili, Brahui, Central Nicobarese (Camorta), Chaura (Chowra), Divehi (Mahl), Garo, Gondi, Gujarati, Gujarati or Kutchi, Hazaragi, Hindi, Jatki (Kachhi), Kalasha, Kannada, Kashmiri, Kati, Kharia, Khasi, Khowar, Kinnauri, Kolami, Konkani, Korku, Kukna (Kokna), Kurukh, Kutchi, Kuvi, Ladakhi, Lambadi (Banjara), Lepcha, Maithili, Malayalam, Mara (Lakher), Marathi, Maring Naga, Mavchi, Meitei (Manipuri), Mizo (Lushai), Mundari, Nepali, Nicobarese, Odia, Pardhi, Pashto, Punjabi, Rajasthani, Rengma Naga, Sambalpuri, Santali, Sema (Sumi) Naga, Shina, Sindhi, Sinhala, Sora, Tajik, Tamil, Telugu, Tibetan, Toda, Urdu, Western Punjabi, Yidgha
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -1002,6 +2083,7 @@ The learned word beside native cukka; the derivative tārā-pathamu 'starry path
 | Balochi | — | *paur* | — | folk |
 | Brahui | — | *paur* | — | folk |
 | Gujarati | — | *Gadli* | — | folk |
+| Hazaragi | — | *mechid* | — | folk |
 | Hindi | — | *(the seven sisters - no name recorded)* | — | folk |
 | Hindi | — | *baććē-wālī murġī* | 'the hen with chickens' | folk |
 | Hindi | गिचपिचिया / گچپچيا | *gić-pićiyā* | 'crowded/squeezed together' (variant of kac-pac) | folk |
@@ -1020,6 +2102,9 @@ The learned word beside native cukka; the derivative tārā-pathamu 'starry path
 | Rajasthani | किरती | *kiratī* | — | folk |
 | Sindhi | — | *katti* | — | folk |
 | Sinhala | නැකැත්·කෙළිය | *nækæt·keḷiya* | 'star-play' (Carter's own gloss) | folk |
+| Tajik | Хафт бародарон | *Haft barodaron* | seven brothers | folk |
+| Tajik | Хафтдодарон | *Haftdodaron* | seven brothers | folk |
+| Tajik | Парвин | *Parvin* | — | folk |
 | Tamil | — | *Aram velli* | six stars | folk |
 | Tamil | ஆறாமீனறவோட்டு | *āṟā-mīṉ-aṟa-v-ōṭṭu* | the running-through of the six stars | folk |
 | Tamil | ஆறாம் வெள்ளி | *āṟām veḷḷi* | sixth star / six-star (āṟu veḷḷi) | folk |
@@ -1047,6 +2132,7 @@ The learned word beside native cukka; the derivative tārā-pathamu 'starry path
 | Gondi | — | *Kayshar / Kaysar; Bahari / Bahri* | the broom | tribal |
 | Gondi | — | *Kutpari, Mogari, Mongari, Thengari, Mundari* | a bat — the wooden bat used to beat grain out of the husk | tribal |
 | Kharia | — | *Koṭlā (also printed Kōṭlā)* | wooden hammer (God's mallet) | tribal |
+| Khasi | — | *(figure recorded, name not)* | the hen-man | tribal |
 | Kolami | — | *Kovela Komdi* | 'the hen of the flock' — the little bright star at the foot of the cluster | tribal |
 | Kolami | — | *Kovela Kor* | 'one large bird and several small ones' | tribal |
 | Kolami | — | *Sappa* | an instrument used in processing the harvest | tribal |
@@ -1090,6 +2176,7 @@ The learned word beside native cukka; the derivative tārā-pathamu 'starry path
 | Kashmiri | क्रछ़् | *kraʦh* | — | borrowed |
 | Konkani | कृत्तिका | *kṛittikâ* | — | borrowed |
 | Kutchi | — | *Kritika* | Krittika | borrowed |
+| Kuvi | — | *Karthi* | — | borrowed |
 | Malayalam | കാര്‍ത്തിക | *kārttika* | — | borrowed |
 | Marathi | काथ्या | *kāthyā* | — | borrowed |
 | Marathi | कात्या | *kātyā* | — | borrowed |
@@ -1457,6 +2544,15 @@ Popular name in Kathiawar for Rohini and Krittika together, watched for rises an
 
 <sub>the 1914 volume shows the informant is Gujarati (Kathiawar). The source gives no meaning; 'little cart' is only our guess. The modern stars are our equation for the two asterisms the source names.</sub>
 
+**mechid** — Hazaragi (Hazarajat, central Afghanistan) · *folk* · confidence: certain
+
+Its monthly meetings with the Moon number the year, the winter above all; wheat sown after it disappears is thought to fail.
+
+*No quotation: Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, pp. 41, 44 is in copyright and is paraphrased only.*
+> <br>— Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, pp. 41, 44 ([source](http://publ.royalacademy.dk/books/242/1470))
+
+<sub>The author also gives a form ending in -t (mechit). The likeness to Mongolian mičid, the same cluster, is our remark, not his.</sub>
+
 **(the seven sisters - no name recorded)** — Hindi (Oudh (Awadh), eastern United Provinces) · *folk* · confidence: certain
 
 An aetiological tale rather than a name: the seventh sister is left out of the sharing of a sesame seed and so sits a little apart in the sky. Recorded from Sitapur. It explains a naked-eye fact - the cluster's outlier - and shows that the 'seven sisters' reading of the Pleiades is independently present in Awadhi village lore alongside the Sanskrit six Kṛttikās.
@@ -1554,7 +2650,9 @@ used to predict the rise and fall of the cotton market
 
 **विंचू · viñcū** — Marathi (Maharashtra) · *folk* · confidence: certain
 
-> विंचू viñcū — पु. १ एक अष्टपाद विषारी प्राणी. हा नांगींने दंश करतो. (अप.) विचुः विचु; इचु. २ कृत्तिकानक्षत्र (विंचवाच्या आकारावरून).
+The word means a scorpion. The dictionary's second sense is the asterism Krittika, which it says is named for its scorpion-like outline.
+
+*No quotation: Y. R. Date et al., Maharashtra Sabdakosa (Poona, 1932-38), s.v. विंचू, p. 2824 is in copyright and is paraphrased only.*
 > <br>— Y. R. Date et al., Maharashtra Sabdakosa (Poona, 1932-38), s.v. विंचू, p. 2824 ([source](https://dsal.uchicago.edu/cgi-bin/app/marathi_query.py?qs=%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%9A%E0%A5%82&searchhws=yes&matchtype=exact))
 
 <sub>Second, independent attestation of the scorpion-figure for the Pleiades, seventy-five years after Molesworth. Retrieved through DSAL's combined Marathi search (marathi_query.py), because the standalone date_query.py endpoint returns empty pages.</sub>
@@ -1610,6 +2708,33 @@ A festival at the full moon of Il (October–November) — the month in which th
 > <br>— Carter, A Sinhalese-English Dictionary (Colombo, 1924), s.v. නැකැත්·කෙළිය nækæt·keḷiya, p. 322; Clough, A Sinhalese-English Dictionary (1892), s.v. Nakat-keliya, p. 273 ([source](https://dsal.uchicago.edu/cgi-bin/app/carter_query.py?qs=star-play&matchtype=default))
 
 <sub>The folk layer: an asterism doing calendrical work in village life rather than in an almanac. Structurally the counterpart of the Malayalam Tiruvātira and of the Kārttika full-moon reckoning; Jayatilaka's කාර්ත්තිකමාසය (p. 2916) makes the same Pleiades-full-moon definition for the month.</sub>
+
+**Хафт бародарон · Haft barodaron** — Tajik (upper Zeravshan valley, Tajikistan) · *folk* · confidence: likely
+
+Marks the dawn prayer in summer.
+
+*No quotation: N. A. Antonova, N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Stars in the life of the population of the Zeravshan river valley' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2023, no. 3, 26–41, doi 10.33876/2311-0546/2023-3/26-41, pp. 35–36 is in copyright and is paraphrased only.*
+> <br>— N. A. Antonova, N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Stars in the life of the population of the Zeravshan river valley' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2023, no. 3, 26–41, doi 10.33876/2311-0546/2023-3/26-41, pp. 35–36 ([source](https://journals.iea.ras.ru/vestantrop/article/download/1127/1354/2567))
+
+<sub>The Cyrillic is as printed in the Russian paper, which does not use the special Tajik letters; the roman form is made from it. The initial h follows Tajik haft; the paper prints Х. 20 of 39 people knew the name. The authors could tie only a few descriptions firmly to the Pleiades and four to Ursa Major; they conclude that in the upper valley it is the Pleiades and that Ursa Major came in from school.</sub>
+
+**Хафтдодарон · Haftdodaron** — Tajik (Khingou valley, Tajikistan) · *folk* · confidence: certain
+
+Used by 11 people; four said it is the same as Parvin.
+
+*No quotation: N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, p. 292 is in copyright and is paraphrased only.*
+> <br>— N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, p. 292 ([source](https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795))
+
+<sub>The Cyrillic is as printed in the Russian paper, which does not use the special Tajik letters; the roman form is made from it. The initial h follows Tajik haft, seven; the paper prints Х. A footnote says it means the same as Haftbarodaron. One informant gave it to Ursa Major, which the authors think a mistake.</sub>
+
+**Парвин · Parvin** — Tajik (Khingou valley, Tajikistan) · *folk* · confidence: certain
+
+The commonest name for the Pleiades in the valley. One person repeated a saying that summer comes when it appears.
+
+*No quotation: N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, p. 292 is in copyright and is paraphrased only.*
+> <br>— N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, p. 292 ([source](https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795))
+
+<sub>The Cyrillic is as printed in the Russian paper, which does not use the special Tajik letters; the roman form is made from it. 41 of 56 people knew the cluster and most used this name. The authors report the same name from Darvaz, Shughnan and Wakhan.</sub>
 
 **Aram velli** — Tamil (Puducherry coast) · *folk* · confidence: likely
 
@@ -1849,6 +2974,13 @@ Seen as the hammer God threw at a dove on her egg.
 
 *No quotation: Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 is in copyright and is paraphrased only.*
 > <br>— Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 ([source](https://archive.org/details/dli.csl.5178/page/n128))
+
+**(figure recorded, name not)** — Khasi (Khasi Hills, Meghalaya) · *tribal* · confidence: certain
+
+*No quotation: J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 114 is in copyright and is paraphrased only.*
+> <br>— J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 114
+
+<sub>Only the English meaning is printed. Hutton seems to have it from J. D. Hooker’s Himalayan Journals: on p. 124 he cites Hooker for the likeness to the Italian name, “the chickens”.</sub>
 
 **Kovela Komdi** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
 
@@ -2205,6 +3337,15 @@ Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarat
 
 <sub>Name as given in the authors' redrawn compass (Figure 5), drawing on B. Arunachalam; the article is CC BY. The derivation from Krittika is ours. The authors call the names 'western-Indian'; the chart itself shows only symbols, and the language tag Kutchi is ours.</sub>
 
+**Karthi** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The word looks like a worn form of the Sanskrit name. The same form is given at Lamthampadu (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
 **കാര്‍ത്തിക · kārttika** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
 
 Weather proverb: കാര്‍ത്തിക കഴിഞ്ഞാല്‍ മഴയില്ല, 'once Kārttika is past there is no more rain' — the Pleiades period marking the end of the north-east monsoon.
@@ -2232,7 +3373,7 @@ Weather proverb: കാര്‍ത്തിക കഴിഞ്ഞാല്‍ �
 
 कात्याचा पाऊस — the rain that falls under the Kṛttikā nakṣatra
 
-> कात्या kātyā — स्त्री. (अव.) (राजा.) कृत्तिका नक्षत्र [कृत्तिका -कृत्तिआ-कात्या] ॰चा पाऊस -पु. कृत्तिका नक्षत्राचा पाऊस.
+*No quotation: Y. R. Date et al., Maharashtra Sabdakosa (Poona, 1932-38), s.v. कात्या, p. 677 is in copyright and is paraphrased only.*
 > <br>— Y. R. Date et al., Maharashtra Sabdakosa (Poona, 1932-38), s.v. कात्या, p. 677 ([source](https://dsal.uchicago.edu/cgi-bin/app/marathi_query.py?qs=%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
 
 <sub>Date marks the word (राजा.) = Rajapur, agreeing with Molesworth's R, and supplies both the etymology and the agricultural derivative कात्याचा पाऊस, 'the Kṛttikā rain'.</sub>
@@ -2326,7 +3467,7 @@ Sanskrit Vahulā (cf. Bahulā, a Sanskrit name of the Pleiades) in Tamil form, r
 
 **Modern:** the Milky Way  
 **Sanskrit database:** `akashaganga` — Ākāśagaṅgā (the Milky Way (lit. 'sky-Ganges')) ([entry](../star-names/star-names.json))  
-**Named in 57 languages:** Adi, Andamanese, Angami Naga, Ao Naga, Ashkun, Assamese, Balochi, Bengali, Bhili, Central Nicobarese (Camorta), Chepang, Chhattisgarhi, Garo, Gawar-Bati, Gondi, Gujarati, Hindi, Kalasha, Kannada, Kashmiri, Kati, Kharia, Kolami, Konkani, Korku, Kurukh, Lambadi (Banjara), Lepcha, Malayalam, Mara (Lakher), Marathi, Maring Naga, Meitei (Manipuri), Mising, Mizo (Lushai), Mundari, Newar (Nepal Bhasa), Nicobarese, Odia, Pardhi, Phalura, Punjabi, Rengma Naga, Santali, Sema (Sumi) Naga, Sindhi, Sinhala, Tamil, Telugu, Teressa, Tibetan, Tulu, Urdu, Waigali, Wakhi, Western Punjabi, Yidgha
+**Named in 58 languages:** Adi, Andamanese, Angami Naga, Ao Naga, Ashkun, Assamese, Balochi, Bengali, Bhili, Central Nicobarese (Camorta), Chepang, Chhattisgarhi, Garo, Gawar-Bati, Gondi, Gujarati, Hindi, Kalasha, Kannada, Kashmiri, Kati, Kharia, Kolami, Konkani, Korku, Kurukh, Lambadi (Banjara), Lepcha, Malayalam, Mara (Lakher), Marathi, Maring Naga, Meitei (Manipuri), Mising, Mizo (Lushai), Mundari, Newar (Nepal Bhasa), Nicobarese, Odia, Pardhi, Phalura, Punjabi, Rengma Naga, Santali, Sema (Sumi) Naga, Sindhi, Sinhala, Sylheti, Tamil, Telugu, Teressa, Tibetan, Tulu, Urdu, Waigali, Wakhi, Western Punjabi, Yidgha
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -2350,6 +3491,7 @@ Sanskrit Vahulā (cf. Bahulā, a Sanskrit name of the Pleiades) in Tamil form, r
 | Lepcha | — | *lóm toṅ* | — | vernacular |
 | Marathi | — | *Dudha Ganga* | the milky Ganges | vernacular |
 | Marathi | — | *Dudha Ganga* | the milky Ganges | vernacular |
+| Marathi | पांधण | *pāndhaṇa* | the narrow cart lane between fields or hedges | vernacular |
 | Phalura | — | *pā̆nd* | path | vernacular |
 | Sindhi | بابُ السّماء | *bāb al-samāʾ* | 'the gate of heaven' | vernacular |
 | Sindhi | ڪَهْڪَشانُ | *kahkashānu* | — | vernacular |
@@ -2381,6 +3523,7 @@ Sanskrit Vahulā (cf. Bahulā, a Sanskrit name of the Pleiades) in Tamil form, r
 | Odia | ହାତିଦଣ୍ଡା | *Hātidaṇḍā* | 'the elephant-road' — the trampled lane elephants drive through jungle | folk |
 | Odia | ହାଁଥିଧରସା (ହାଥି ଧର୍ସା) | *Hāñthi dharasā (Hāti dhar-sā)* | 'elephant-track' | folk |
 | Punjabi | — | *Berā dā Ghās* | 'the boat's track/fodder' - glossed by the contributor as 'The Path of (Noah's) Boat' | folk |
+| Sylheti | — | *Kapilārdara* | the way of the tawny cow | folk |
 | Telugu | పసులపానాది | *pasulapānādi* | cattle cart-track | folk |
 | Telugu | పాలబాట | *pālabāṭa* | milk road | folk |
 | Telugu | సొమ్ములగోర్జె | *sommula gōrje* | cattle lane | folk |
@@ -2410,6 +3553,7 @@ Sanskrit Vahulā (cf. Bahulā, a Sanskrit name of the Pleiades) in Tamil form, r
 | Maring Naga | — | *sorua-lam-thlai* | like a star road | tribal |
 | Meitei (Manipuri) | ꯅꯤꯡꯊꯧ ꯇꯨꯔꯦꯜ | *ningthou turel* | 'the king's river' | tribal |
 | Mising | — | *dagun diyarishon* | winter and summer boundary | tribal |
+| Mizo (Lushai) | — | *Thla Sikkong* | the way of winter | tribal |
 | Mizo (Lushai) | — | *thlasik kawng* | 'the winter road' | tribal |
 | Mundari | — | *Chaur* | the broad village road by which cattle go to pasture | tribal |
 | Mundari | — | *Gaihora* | path of the cows | tribal |
@@ -2608,6 +3752,15 @@ The heavenly Ganges sprung from Vishnu's foot.
 > <br>— R. E. Enthoven, The Folklore of Bombay, Oxford: Clarendon Press, 1924, p. 73 ([source](https://archive.org/details/in.ernet.dli.2015.22214/page/n73))
 
 <sub>Printed without a region or language; the book covers the Bombay Presidency, so the language attribution is not secure.</sub>
+
+**पांधण · pāndhaṇa** — Marathi (Varhad (Berar)) · *vernacular* · confidence: certain
+
+Main headword पांदी, पांधी: a narrow cart track through a village, between fields or hedges. Its Varhad and Nagpur forms are पांध and पांधण, and in Varhad the word is also used of the Milky Way.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पांदी, पांधी, p. 2005 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पांदी, पांधी, p. 2005
+
+<sub>The Milky Way sense is marked figurative and Varhad (ल. व.) and stands directly after the Varhad and Nagpur forms, so पांधण is taken as the form used; the dictionary does not say whether पांदी is said of the sky as well.</sub>
 
 **pā̆nd** — Phalura (Chitral) · *vernacular* · confidence: certain
 
@@ -2872,6 +4025,15 @@ A Muslim-inflected version of the straw image: the Ark is dragged across the sky
 
 <sub>confidence likely because the literal analysis of ghās here is the compiler's; the contributor gives only the free translation. Crooke, The Popular Religion and Folk-lore of Northern India (1896), I. 26, repeats it as Panjabi: 'to the Panjabi it is known as Bera da ghas or the path of Noah's Ark'.</sub>
 
+**Kapilārdara** — Sylheti (Sylhet district (now Bangladesh)) · *folk* · confidence: certain
+
+Surabhi, the cow of heaven, takes this road to her pasture.
+
+*No quotation: Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), "Folkcustom and Folklore of the Sylhet District in India", Man in India, vol. X (Ranchi, 1930), p. 121 is in copyright and is paraphrased only.*
+> <br>— Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), "Folkcustom and Folklore of the Sylhet District in India", Man in India, vol. X (Ranchi, 1930), p. 121 ([source](https://archive.org/details/dli.ministry.16698))
+
+<sub>The article prints the word in roman letters only; no Bengali spelling is given, so none is recorded here. The article does not name the language; Sylheti is our label.</sub>
+
 **పసులపానాది · pasulapānādi** — Telugu (Telangana (survey villages te. 14, 15, 18, 41)) · *folk* · confidence: likely
 
 A line of stars like a white path from north to south. Variants pasalapānādi, pasalabānādi, pasulapāna.
@@ -3112,6 +4274,15 @@ Name for the Milky Way reported by G. C. Bardaloi.
 > <br>— J. P. Mills, The Ao Nagas, London: Macmillan, 1926, editorial footnote by J. H. Hutton, p. 302 n. 2 ([source](https://archive.org/details/in.ernet.dli.2015.127260))
 
 <sub>Second-hand: a note by J. H. Hutton printing what a correspondent told him.</sub>
+
+**Thla Sikkong** — Mizo (Lushai) (Lushai Hills, Mizoram) · *tribal* · confidence: certain
+
+Hutton sets it beside other hill names that tie the Milky Way to the end of the rains and the start of the cold weather.
+
+*No quotation: J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 115 is in copyright and is paraphrased only.*
+> <br>— J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 115
+
+<sub>Hutton’s spelling and word division. Lorrain’s dictionary, already in the catalogue, has thlasik kawng: thlasik, the cold season, and kawng, a road.</sub>
 
 **thlasik kawng** — Mizo (Lushai) (the Lushai Hills, Assam (now Mizoram)) · *tribal* · confidence: certain
 
@@ -3387,10 +4558,1182 @@ The same phrase means a path on the shady side of a mountain or in the valley.
 
 <sub>Spelling from the English index (marked W.). The vocabulary entry on p. 525, read as scan text only, glosses it "the Milky Way" and marks it as Persian.</sub>
 
+## The Sun
+
+**Modern:** Sun  
+**Sanskrit database:** `surya` — None ([entry](../star-names/star-names.json))  
+**Named in 52 languages:** Adi, Andamanese, Awadhi, Badaga, Bhadarwahi, Bhili, Bhojpuri, Central Nicobarese (Camorta), Chakma, Chaura (Chowra), Cholanaikkan, Divehi (Mahl), Dogri, Dungmali, Gaddi, Galo, Garhwali, Garo, Gojri, Gondi, Hill Miri, Hindko, Idu Mishmi, Irula, Jaunsari, Kaikadi, Kharia, Kokborok (Tripuri), Korku, Kota, Kumi, Kurumba (Nilgiri, group not stated), Lambadi (Banjara), Magahi, Malayalam, Malto, Marma, Mising, Padari, Pangwali, Pardhi, Rengma Naga, Rohingya, Santali, Sema (Sumi) Naga, Singpho, Sora, Sylheti, Tagin, Telugu, Toda, Yerukula (Korava)
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Awadhi | — | *sūraj deotā* | the sun god | vernacular |
+| Badaga | — | *hottu* | — | vernacular |
+| Badaga | — | *hottu* | — | vernacular |
+| Bhadarwahi | — | *dihārō* | — | vernacular |
+| Bhadarwahi | — | *suraj* | — | vernacular |
+| Bhojpuri | — | *narāyan* | Narayan, a name of Vishnu | vernacular |
+| Divehi (Mahl) | — | *iru* | — | vernacular |
+| Dogri | — | *sūraj* | — | vernacular |
+| Dungmali | — | *nām-choṅwa* | sky-bird | vernacular |
+| Gaddi | — | *d‘yāṛā* | — | vernacular |
+| Gaddi | — | *sūraj* | — | vernacular |
+| Garhwali | — | *sūraj* | — | vernacular |
+| Gojri | — | *dī̃h* | — | vernacular |
+| Hindko | — | *dī̃h* | — | vernacular |
+| Jaunsari | — | *dus* | — | vernacular |
+| Kaikadi | — | *p‘ōd* | — | vernacular |
+| Magahi | — | *ṭ‘ākur* | lord | vernacular |
+| Malayalam | ഞാററുതല | *ñāṟṟutala* | 'the head/beginning of the ñāṟṟu' — ñāṟṟu being both 'rice seedling' and the sun's station | vernacular |
+| Padari | — | *dīus* | — | vernacular |
+| Pangwali | — | *dēs* | — | vernacular |
+| Rohingya | — | *beil* | — | vernacular |
+| Sylheti | — | *huruj* | — | vernacular |
+| Telugu | ప్రొద్దురిక్క | *proddu-rikka* | the sun star | vernacular |
+| Yerukula (Korava) | — | *pōda* | — | vernacular |
+| Telugu | గంపచుక్క | *gampa cukka* | basket star | folk |
+| Adi | — | *Doini* | sun | tribal |
+| Andamanese | — | *chän·a bō·do-* | Mrs. Sun | tribal |
+| Bhili | — | *dan-bāwᵃsī* | reverend father Sun | tribal |
+| Central Nicobarese (Camorta) | — | *Heng* | — | tribal |
+| Chakma | — | *bēl* | — | tribal |
+| Chakma | — | *surja* | — | tribal |
+| Chaura (Chowra) | — | *Hing* | — | tribal |
+| Cholanaikkan | — | *Nyaram, Dinga* | — | tribal |
+| Galo | — | *Doini* | sun | tribal |
+| Garo | — | *Rengra-Balsa* | — | tribal |
+| Gondi | — | *Lingo, Purbaal, Bera, Vera, Din, Dinad, Suryal* | — | tribal |
+| Hill Miri | — | *Duinye* | sun | tribal |
+| Idu Mishmi | — | *Ringya* | sun | tribal |
+| Irula | — | *poddu* | — | tribal |
+| Irula | — | *pōdu* | — | tribal |
+| Kharia | — | *Bero* | — | tribal |
+| Kharia | — | *Beṛō* | — | tribal |
+| Kokborok (Tripuri) | — | *Tsál* | — | tribal |
+| Korku | — | *Diya Gomez* | 'the god of the day' | tribal |
+| Kota | — | *potte* | — | tribal |
+| Kota | — | *potte* | — | tribal |
+| Kumi | — | *Ka-ní* | — | tribal |
+| Kurumba (Nilgiri, group not stated) | — | *hottu* | — | tribal |
+| Lambadi (Banjara) | — | *Dan / Dado* | — | tribal |
+| Malto | — | *bēruθ* | — | tribal |
+| Marma | — | *Ni* | — | tribal |
+| Mising | — | *Donyi* | sun | tribal |
+| Pardhi | — | *Chand, Dadaji, Wado* | 'grandfather'; 'the big one' | tribal |
+| Rengma Naga | — | *zengokesü (A, Tsetninyu group); ani khowu (B); amuthe kecha (C)* | 'sun circle' (B); 'round circle' (C) | tribal |
+| Santali | — | *Siń boṅga (the sun-god, father of the stars)* | — | tribal |
+| Santali | — | *siń ipil* | sun-star, day-star | tribal |
+| Sema (Sumi) Naga | — | *tsükinhye* | possibly 'eye of heaven's house' | tribal |
+| Singpho | — | *Chan* | sun | tribal |
+| Sora | — | *Ayungang* | — | tribal |
+| Sora | — | *Uyo* | — | tribal |
+| Sora | — | *Uyungan* | — | tribal |
+| Tagin | — | *Daini* | sun | tribal |
+| Toda | — | *bīrzh* | — | tribal |
+| Divehi (Mahl) | އިރު | *iru* | — | borrowed |
+
+**sūraj deotā** — Awadhi (Awadh, Uttar Pradesh) · *vernacular* · confidence: certain
+
+The only word the list gives for the Sun.
+
+> 558. Eastern Hindī, Awad‘ī … sūraj deotā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 558 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Awad‘ī, under Eastern Hindī. The gloss is ours: sūraj is sun, deotā is god.</sub>
+
+**hottu** — Badaga (Nilgiri Hills, Tamil Nadu) · *vernacular* · confidence: certain
+
+> 298. Baḍaga … hottu
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 298 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Baḍaga. He took most of his Badaga words from Hodgson’s papers on the peoples of the Nilgiris, printed long before 1928 (introduction, p. 29).</sub>
+
+**hottu** — Badaga (Nilgiri Hills, Tamil Nadu) · *vernacular* · confidence: certain
+
+> Sun … hottu
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>Breeks says (p. 3) that the Badagas are not an aboriginal or jungle race. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**dihārō** — Bhadarwahi (Bhadarwah, Jammu) · *vernacular* · confidence: certain
+
+One of two words given: suraj, dihārō.
+
+> 847. B‘adrawāhī … suraj, dihārō
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 847 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is B‘adrawāhī.</sub>
+
+**suraj** — Bhadarwahi (Bhadarwah, Jammu) · *vernacular* · confidence: certain
+
+One of two words given: suraj, dihārō.
+
+> 847. B‘adrawāhī … suraj, dihārō
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 847 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is B‘adrawāhī.</sub>
+
+**narāyan** — Bhojpuri (northern Bhojpuri country, Bihar and Uttar Pradesh) · *vernacular* · confidence: certain
+
+The second of two words given for the Sun: sūraj, narāyan.
+
+> 521. B‘ojpurī, Northern … sūraj, narāyan
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 521 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is B‘ojpurī, Northern. The gloss is ours.</sub>
+
+**iru** — Divehi (Mahl) (Maldives) · *vernacular* · confidence: certain
+
+The same word means sun and time.
+
+> Sun, also time - iru.
+> <br>— Lieut. W. Christopher, 'Vocabulary of the Maldivian Language', Journal of the Royal Asiatic Society 6 (1841), pp. 42-76, p. 68 ([source](https://archive.org/details/jstor-25207540))
+
+**sūraj** — Dogri (Jammu) · *vernacular* · confidence: certain
+
+> 648. Ḍōgrī … sūraj
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 648 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Ḍōgrī.</sub>
+
+**nām-choṅwa** — Dungmali (Bhojpur, eastern Nepal) · *vernacular* · confidence: certain
+
+> 98. Dūngmāli … nām-choṅwa (sky-bird)
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 92, item 62 (Sun), no. 98 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n144/mode/1up))
+
+<sub>Grierson’s name for the language is Dūngmāli. The meaning “sky-bird” is printed beside the word.</sub>
+
+**d‘yāṛā** — Gaddi (Bharmaur, Himachal Pradesh) · *vernacular* · confidence: certain
+
+One of two words given: sūraj, d‘yāṛā.
+
+> 843. Gādī … sūraj, d‘yāṛā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 843 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Gādī. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**sūraj** — Gaddi (Bharmaur, Himachal Pradesh) · *vernacular* · confidence: certain
+
+One of two words given: sūraj, d‘yāṛā.
+
+> 843. Gādī … sūraj, d‘yāṛā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 843 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Gādī.</sub>
+
+**sūraj** — Garhwali (Garhwal, Uttarakhand) · *vernacular* · confidence: certain
+
+> 805. Gaṛ‘wālī … sūraj
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 805 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Gaṛ‘wālī.</sub>
+
+**dī̃h** — Gojri (Hazara) · *vernacular* · confidence: certain
+
+> 777. Gujurī of Hazara … dī̃h
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 777 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Gujurī of Hazara.</sub>
+
+**dī̃h** — Hindko (Tanawal Hills, western Hazara, Pakistan) · *vernacular* · confidence: likely
+
+> 435. Tināulī … dī̃h
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 435 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s label is Tināulī. The Survey (vol. VIII part I, p. 570) describes it as a form of Lahnda spoken in the Tanawal Hills of western Hazara, close to the Hindki of Hazara. Hindko is today’s name for the speech of Hazara. That match, and the code for Northern Hindko, are ours.</sub>
+
+**dus** — Jaunsari (Jaunsar-Bawar, Uttarakhand) · *vernacular* · confidence: certain
+
+> 815. Western Pahāṛī, Jaunsārī … dus
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 815 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Jaunsārī.</sub>
+
+**p‘ōd** — Kaikadi (Maharashtra) · *vernacular* · confidence: certain
+
+> 291. Kaikāḍī … p‘ōd
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 291 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Kaikāḍī. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**ṭ‘ākur** — Magahi (south Bihar) · *vernacular* · confidence: certain
+
+The second of two words given for the Sun: šūraj, ṭ‘ākur.
+
+> 516. Magahī … šūraj, ṭ‘ākur
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 516 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Magahī. The gloss is ours. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**ഞാററുതല · ñāṟṟutala** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *vernacular* · confidence: certain
+
+The Kerala farming calendar: the solar year is divided into stretches during which the sun stands in one asterism, each stretch named after that asterism and each carrying its own agricultural prescription. Gundert's worked example is തിരുവാതിരഞാററുതല, the Ārdrā period at the start of Mithunam (mid-June), 'best time for planting' — the onset of the south-west monsoon.
+
+> ഞാററുതല (2) the time of a constellation f. i. തിരു വാതിരഞാ . in the beginning of Mithuna, best time for planting. അത്തംഞാ . feast in Kanni.
+> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. ഞാറു ñāṟu, p. 412; and s.v. തല tala, p. 436 ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?qs=%E0%B4%9E%E0%B4%BE%E0%B4%B1%E0%B5%81&searchhws=yes&matchtype=exact))
+
+<sub>Gundert defines the unit precisely under തല, p. 436: 'a point of time, as the influence of a star, the rule of an asterism (= 13 4/9 days) തിരുവാതിര ഞാററു തല' — 13 4/9 days being 365.25 ÷ 27. He also gives ഞാററുനില and ഞാററുവട്ടം as further names of the same thing, and under ഞായറു (p. 411) the underlying definition തിരുവാതിരഞായററു നില, 'the sun's position in a constellation'. This is the ñāṟṟuveḷa scheme, attested in the standard dictionary of 1872 and still in farming use.</sub>
+
+**dīus** — Padari (Padar, Kishtwar) · *vernacular* · confidence: certain
+
+> 849. Pāḍarī … dīus
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 849 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Pāḍarī. The Survey (vol. IX part IV, p. 881) puts Padari in one group with Bhadarwahi. It has no code of its own, so none is given.</sub>
+
+**dēs** — Pangwali (Pangi, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 845. Paṅgwāḷī … dēs
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 845 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Paṅgwāḷī.</sub>
+
+**beil** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
+
+sun
+
+*No quotation: IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 45 is in copyright and is paraphrased only.*
+> <br>— IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 45
+
+<sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
+
+**huruj** — Sylheti (Cachar, Assam) · *vernacular* · confidence: likely
+
+> 548. of Cachar … huruj
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 548 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s label is “of Cachar”, under Bengali. The Survey (vol. V part I, p. 233) says that the Bengali of Cachar is the same as that of eastern Sylhet. Calling it Sylheti is our step.</sub>
+
+**ప్రొద్దురిక్క · proddu-rikka** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
+
+The month Phālguna is named from it in the same vernacular shape: proddu-rikka-nela.
+
+> ప్రొద్దు or పొద్దు [Tel.] n. The sun, సూర్యుడు. … ప్రొద్దురిక్క proddu-rikka. n. A constellation called ఉత్తరఫల్లునీనక్షత్రము. ప్రొద్దురిక్క నెల proddu-rikka-nela. n. A name of the Telugu month called ఫాల్గుణమాసము.
+> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. ప్రొద్దు proddu, p. 856 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=856))
+
+<sub>A calque on the deity: Uttara-Phalgunī's devatā is Aryaman, an Āditya, i.e. a sun-god. proddu is the ordinary Dravidian word for sun/daytime. The fact that Telugu also names the whole month from it (proddu-rikka-nela = Phālguna) shows the vernacular nomenclature was a working calendar, not a poetic ornament.</sub>
+
+**pōda** — Yerukula (Korava) (Andhra Pradesh, Karnataka and Tamil Nadu) · *vernacular* · confidence: certain
+
+> 287. Korava … pōda
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 287 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s label is Korava. The Survey (vol. IV, p. 318) treats Korava and Yerukala as one language; Yerukula is the modern name.</sub>
+
+**గంపచుక్క · gampa cukka** — Telugu (Andhra Pradesh / Telangana (survey codes: te. 27; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: certain
+
+Name for the sun.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గంపచుక్క, p. 309 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గంపచుక్క, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>A name for the sun, though built on the word for star. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**Doini** — Adi (Riga, Siang Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> Doini, the Sun, and Pollo, the Moon
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 26 ([source](https://archive.org/details/dli.ministry.26447/page/n43))
+
+<sub>From a Minyong story. Elsewhere Elwin says the Adis of the Siang valley revere the Sun and Moon together as Doini-Pollo.</sub>
+
+**chän·a bō·do-** — Andamanese (South Andaman (Aka-Bea)) · *tribal* · confidence: certain
+
+Wife of the moon.
+
+> The sun, chän·a .bo·do-, is the wife of the moon
+> <br>— E. H. Man, On the Aboriginal Inhabitants of the Andaman Islands, London: Anthropological Institute, 1883 (from J. Anthrop. Inst.), p. 92 ([source](https://archive.org/details/in.ernet.dli.2015.103787))
+
+<sub>Man puts a point before the word, his sign for a capital letter; it is left out here. The word for sun is printed bo·do- here and bō·do- further down the page. The gloss 'Mrs. Sun' is A. J. Ellis's, in the report on the language bound with Man's book (p. 66).</sub>
+
+**dan-bāwᵃsī** — Bhili (Bhil country of western India) · *tribal* · confidence: certain
+
+The second of two words given for the Sun: χuraj, dan-bāwᵃsī.
+
+> 678. B‘īlī … χuraj, dan-bāwᵃsī
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 678 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is B‘īlī. The gloss is ours, from dan, day or sun, and bavsi, a respectful word for a father or god. The raised a marks a very short vowel.</sub>
+
+**Heng** — Central Nicobarese (Camorta) (Camorta, Nancowry group, Central Nicobars) · *tribal* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
+
+**bēl** — Chakma (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: certain
+
+One of two words given: surja, bēl.
+
+> 551. Chākmā … surja, bēl
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 551 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Chākmā.</sub>
+
+**surja** — Chakma (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: certain
+
+One of two words given: surja, bēl.
+
+> 551. Chākmā … surja, bēl
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 551 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Chākmā.</sub>
+
+**Hing** — Chaura (Chowra) (Chowra (Chaura) island, Nicobars) · *tribal* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
+
+**Nyaram, Dinga** — Cholanaikkan (the reserved forests of Nilambur, Malappuram district, Kerala) · *tribal* · confidence: certain
+
+Nyaram is close to Malayalam ñāyar, which is Sunday. They are glad when the sun is overhead, feeling protected by it, and bury their dead with the head to the west, the end of life as against its beginning.
+
+*No quotation: M. N. Vahia, V. S. Ramachandran, Jayant Gangopadhyay and Justin Joseph, 'Astronomy of Cholanaikkan tribe of Kerala', arXiv:1702.04149 (2017), §9 'Their astronomy', p. 7 is in copyright and is paraphrased only.*
+> <br>— M. N. Vahia, V. S. Ramachandran, Jayant Gangopadhyay and Justin Joseph, 'Astronomy of Cholanaikkan tribe of Kerala', arXiv:1702.04149 (2017), §9 'Their astronomy', p. 7 ([source](https://arxiv.org/abs/1702.04149))
+
+<sub>In copyright, so the finding is paraphrased and `quote` is null. The one celestial body that carries any weight for them, and it carries it as a protector and as a direction for the dead rather than as a calendar. The recorders note they do not know that the sun rises at different points on the horizon through the year, and so do not connect it with the seasons — which is the same absence again.</sub>
+
+**Doini** — Galo (Don, Subansiri Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> Doini the Sun was born first
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 44 ([source](https://archive.org/details/dli.ministry.26447/page/n61))
+
+<sub>Called Hindu-Doini at the start of the story. Gallong is the older name of the Galo.</sub>
+
+**Rengra-Balsa** — Garo (the Garo Hills, Assam (now Meghalaya)) · *tribal* · confidence: certain
+
+Brother of the moon, and the children of Asima-Dingsima. The moon was once the brighter of the two; the sun in jealousy flung mud in his sister's face, and because she waited to complain instead of washing, their mother condemned the mud to stick there for ever.
+
+> The sun was called [R]engra-Balsa, and the moon Bire-Jitje.
+> <br>— Major A. Playfair, The Garos (London: David Nutt, 1909), p. 85 ([source](https://archive.org/details/in.ernet.dli.2015.500276))
+
+<sub>The sun-and-moon-were-swapped story is, as Mills and Hutton both note, the single most widespread belief in the north-east: Angami, Thado, Sema, Lhota, Garo, Khasi, Rengma, Lakher and Lushei all tell it, and the missile differs — mud here, cow-dung among the Semas, ashes among the eastern Rengmas, a hare in Ceylon and Mexico.</sub>
+
+**Lingo, Purbaal, Bera, Vera, Din, Dinad, Suryal** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
+
+Names for the Sun and the Moon were given in 11 of the 15 villages (Table 6, p. 40) — the sixth most widely held item in the survey. The paper records no Gond knowledge of solar eclipses.
+
+*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 1, p. 39 is in copyright and is paraphrased only.*
+> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 1, p. 39 ([source](https://arxiv.org/pdf/1306.2416))
+
+<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. THE SUN AND THE MOON CARRY THE NAMES OF THE TWO GOND CULTURE HEROES. Lingo is the Gond hero of the Pari Kupar Lingo cycle and Jango the mother-goddess beside him, and at Nimni the informants gave the pair flatly: the Sun is Lingo and the Moon is Jango (p. 34). No other language in this database names the Sun after a person of its own mythology. Din and Dinad ('day') and Suryal (from Sanskrit sūrya) are transparent loans standing in the same printed list; the entry is tagged tribal for the set as a whole rather than split into a division the source does not make. Purbaal was given at Kharmat, Bera at Yelodi, Vera at Zashinagar. Entered on a re-read of the paper prompted by Vahia, Yadav and Menon's NCSM book (see the caveats), whose Table 4.2 condenses this row and made its absence here visible.</sub>
+
+**Duinye** — Hill Miri (Subansiri (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> Duinye the Sun lives in the sky and sees all things.
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 32 ([source](https://archive.org/details/dli.ministry.26447/page/n49))
+
+<sub>The Sun here is a woman, wife of Si, the Earth-god. Elwin speaks of 'the so-called Hill Miri groups of Subansiri'; another story has Si-Duinye.</sub>
+
+**Ringya** — Idu Mishmi (Lohit Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> the sister of Ringya, the Sun
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, pp. 32 and 74 ([source](https://archive.org/details/dli.ministry.26447/page/n91))
+
+<sub>From an Idu Mishmi story told at Harangam (p. 74). On p. 32 Elwin says that in the Mishmi pantheon as a whole the Sun-god has this name, before a Taraon (Digaru) funeral prayer to him.</sub>
+
+**poddu** — Irula (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Sun … poddu
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**pōdu** — Irula (Nilgiri slopes, Tamil Nadu) · *tribal* · confidence: certain
+
+> 289. Irula … pōdu
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 289 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson took his Irula words from Hodgson’s papers on the peoples of the Nilgiris, printed long before 1928 (introduction, p. 29).</sub>
+
+**Bero** — Kharia (Central Indian hills (Chota Nagpur)) · *tribal* · confidence: certain
+
+The name under which the Sun is worshipped.
+
+> The Khariyas adore him under the name of Bero.
+> <br>— W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 9 ([source](https://archive.org/details/popularreligionf01croouoft))
+
+<sub>Crooke has it from Dalton’s Descriptive Ethnology. He says only that these peoples live along the Central Indian hills; “Chota Nagpur” is ours.</sub>
+
+**Beṛō** — Kharia (Chota Nagpur and adjoining hills) · *tribal* · confidence: certain
+
+*No quotation: Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 is in copyright and is paraphrased only.*
+> <br>— Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 ([source](https://archive.org/details/dli.csl.5178/page/n128))
+
+**Tsál** — Kokborok (Tripuri) (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Sun" in the comparative vocabulary.
+
+> Sun. Tsál.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+**Diya Gomez** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. </sub>
+
+**potte** — Kota (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> 304. Kōta … potte
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 304 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Kōta. He took his Kota words from Hodgson’s papers on the peoples of the Nilgiris, printed long before 1928 (introduction, p. 29).</sub>
+
+**potte** — Kota (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Sun … potte
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**Ka-ní** — Kumi (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Sun" in the comparative vocabulary.
+
+> Sun. Ka-ní.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+**hottu** — Kurumba (Nilgiri, group not stated) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Sun … hottu
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>Breeks heads the column “Kurumba” and does not say which of the Nilgiri Kurumba groups the words come from. They are now counted as several languages (Alu, Betta, Jennu, Mullu), so no code is set. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**Dan / Dado** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *tribal* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1, p. 69 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1, p. 69 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. One of thirteen items in the paper's Table 1, which records for each belief how many of the six Banjara villages surveyed reported it. Reported in two of six villages.</sub>
+
+**bēruθ** — Malto (Rajmahal Hills, Jharkhand) · *tribal* · confidence: certain
+
+> 307. Malto or Maler … bēruθ
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 93, item 62 (Sun), no. 307 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n145/mode/1up))
+
+<sub>Grierson’s name for the language is Malto or Maler. Two codes now cover Malto, Sauria Paharia (mjt) and Kumarbhag Paharia (kmj); mjt is our choice, because Maler is a name of the Sauria people. The last letter is printed as Greek theta, for th.</sub>
+
+**Ni** — Marma (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Sun" in the comparative vocabulary.
+
+> Sun. Ni.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+<sub>Source heads the column "Hill Arracanese".</sub>
+
+**Donyi** — Mising (Assam) · *tribal* · confidence: certain
+
+Prayed to, with the Moon, as Donyi-Polo.
+
+*No quotation: Saurabh Kumar Nath, "Cultural Astronomy with Reference to the Mishing Community of Assam", Culture and Cosmos 22(2), Autumn/Winter 2018, 33-40, p. 38 is in copyright and is paraphrased only.*
+> <br>— Saurabh Kumar Nath, "Cultural Astronomy with Reference to the Mishing Community of Assam", Culture and Cosmos 22(2), Autumn/Winter 2018, 33-40, p. 38 ([source](https://www.cultureandcosmos.org/pdfs/22/22-2_nath-mishing.pdf))
+
+<sub>The source spells the community Mishing. The passage follows Elwin (1958), pp. 31-32, who wrote it of the so-called Hill Miri.</sub>
+
+**Chand, Dadaji, Wado** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: disputed
+
+Recorded in all fourteen villages.
+
+*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
+> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
+
+<sub>THE TABLE PRINTS Chand AGAINST BOTH THE SUN AND THE MOON, in consecutive rows, with Chandar added for the moon. Either the Pardhi use one word for both luminaries — which would be worth knowing and which the paper does not remark on — or one of the two rows carries a slip. Both rows are reproduced as printed and graded `disputed`; nothing is silently corrected. Dadaji and Wado are unambiguous and are the reason this entry is worth having: the sun as grandfather and as the big one. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
+
+**zengokesü (A, Tsetninyu group); ani khowu (B); amuthe kecha (C)** — Rengma Naga (the Rengma country, Naga Hills (now Nagaland), and the Mikir Hills) · *tribal* · confidence: certain
+
+It is believed to occur when great men die. In the Tsetninyu group the same word is used for the rainbow.
+
+> The Tsetninyu group also call a halo round the sun zengokesü, but in the other groups it is called ani khowu (" sun circle," B), or amuthe kecha (" round circle," C). It is believed to occur when great men die.
+> <br>— J.P. Mills, The Rengma Nagas (London: Macmillan, 1937), p. 245 ([source](https://archive.org/details/dli.csl.3979))
+
+<sub>The Pardhi read the lunar halo as a weather sign and the Mizo measure the sun's altitude by a pestle's length; the Rengmas read the solar halo as an obituary, as they read the solar eclipse. Mills letters his three Rengma languages: (A) the southern section of the Western Rengmas, (B) the northern section of the Western Rengmas, (C) the Eastern Rengmas. The letters are reproduced from his own key at p. xv.</sub>
+
+**Siń boṅga (the sun-god, father of the stars)** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *tribal* · confidence: certain
+
+Cosmological frame rather than a star name: the sun-god is male, his wife is the moon, and the stars are their children.
+
+> Siń boṅga, n. The sun-god, the day-god. … Siń boṅga, is male, his wife being ńindạ cando, the moon, the stars being their children. (Muṇḍari siṅ boṅga.)
+> <br>— Bodding, A Santal Dictionary, vol. V (1936), s.v. Siń boṅga, p. 283 ([source](https://archive.org/details/in.ernet.dli.2015.31960/page/n291))
+
+<sub>Bodding prints no Santali phrase for 'the sun-god's children', so none is given; the entry is included because this belief is what licenses the shooting-star-as-excrement idiom in both Santali and Mundari. Bodding adds that the old gurus say the Santals have confused the Siń boṅga with God, 'whose name they have forgotten'.</sub>
+
+**siń ipil** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *tribal* · confidence: unidentified
+
+> siń ipil, n. The day-star (v. sub ipil).
+> <br>— Bodding, A Santal Dictionary, vol. V (1936), s.v. siń ipil, p. 284 ([source](https://archive.org/details/in.ernet.dli.2015.31960/page/n292))
+
+<sub>Bodding refers the reader to the article ipil in an earlier volume; only vol. V of the Santal Dictionary was found on the Internet Archive, so the identification could not be checked. 'Day-star' would most naturally be the morning star, but the sun itself is siń cando on the same page, so the sense is not settled here.</sub>
+
+**tsükinhye** — Sema (Sumi) Naga (the Sema country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
+
+The sun and moon are invoked in the most solemn asseverations and cannot be falsely called on with impunity.
+
+> The word for sun is tsükinhye (? = " Eye of heaven's house ").
+> <br>— J.H. Hutton, The Sema Nagas (London: Macmillan, 1921), p. 250 ([source](https://archive.org/details/semanagas00hutt))
+
+<sub>The gloss is Hutton's, printed with his own question mark, and is carried as his.</sub>
+
+**Chan** — Singpho (Wakitna, Tirap Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> a girl called Chan the Sun
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 54 ([source](https://archive.org/details/dli.ministry.26447/page/n71))
+
+<sub>In the story she is a girl, twin of the Moon.</sub>
+
+**Ayungang** — Sora (Ganjam and Vizagapatam agencies (southern Odisha, northern Andhra Pradesh)) · *tribal* · confidence: certain
+
+The Sun as a deity; in the Kolakotta country it is thought to cause all births.
+
+> Ayungang (the sun)
+> <br>— E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. VI, s.v. Savara, p. 333 ([source](https://archive.org/details/castestribesofso06thuruoft))
+
+<sub>Thurston is quoting F. Fawcett, who wrote about 1887. Fawcett thinks this is “the real Saora name”, beside Dharma Boja, which he thinks is Oriya, and Lānkan, “above”. That is his judgement, not an informant’s. He adds that in some parts the Sun is not a deity. The present-day states in brackets are ours.</sub>
+
+**Uyo** — Sora (Kalliti, Parvathipuram, northern Andhra Pradesh) · *tribal* · confidence: certain
+
+The Sun as the highest deity and giver of life.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 2, Village Survey Monograph: Kalliti, Parvathipuram Taluk, Srikakulam District (1964), p. 33 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 2, Village Survey Monograph: Kalliti, Parvathipuram Taluk, Srikakulam District (1964), p. 33 ([source](https://censusindia.gov.in/nada/index.php/catalog/32732))
+
+**Uyungan** — Sora (Kalliti, Parvathipuram, northern Andhra Pradesh) · *tribal* · confidence: certain
+
+The Sun as the highest deity and giver of life.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 2, Village Survey Monograph: Kalliti, Parvathipuram Taluk, Srikakulam District (1964), p. 33 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 2, Village Survey Monograph: Kalliti, Parvathipuram Taluk, Srikakulam District (1964), p. 33 ([source](https://censusindia.gov.in/nada/index.php/catalog/32732))
+
+**Daini** — Tagin (Subansiri Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> Daini the Sun had a sister called Mumsi.
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, pp. 32 and 178 ([source](https://archive.org/details/dli.ministry.26447/page/n193))
+
+<sub>The pair is worshipped as Daini-Pol, the Sun-Moon (p. 32). The quote is from a Tagin story told at Serra.</sub>
+
+**bīrzh** — Toda (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Sun … bīrzh
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**އިރު · iru** — Divehi (Mahl) (the Maldives, and Minicoy (Maliku) in Lakshadweep, which speaks the same language and keeps the same calendar) · *borrowed* · confidence: certain
+
+Maniku glosses it 'sun, daystar' and gives the archaic form އިރަ ira at its own headword.
+
+*No quotation: Hassan Ahmed Maniku, A Concise Etymological Vocabulary of Dhivehi Language, Journal of the Royal Asiatic Society of Sri Lanka, Special Volume XLIV (Colombo, 2000), s.v. iru, p. 126 is in copyright and is paraphrased only.*
+> <br>— Hassan Ahmed Maniku, A Concise Etymological Vocabulary of Dhivehi Language, Journal of the Royal Asiatic Society of Sri Lanka, Special Volume XLIV (Colombo, 2000), s.v. iru, p. 126 ([source](https://dsal.uchicago.edu/cgi-bin/app/maniku_query.py?page=126))
+
+<sub>In copyright, so the finding is paraphrased and `quote` is null. The same word gives iruvai, the north-east monsoon, whose name is thus built on the sun.</sub>
+
+## The Moon
+
+**Modern:** Moon  
+**Sanskrit database:** `chandra` — None ([entry](../star-names/star-names.json))  
+**Named in 50 languages:** Adi, Andamanese, Awadhi, Badaga, Bhadarwahi, Bhili, Bhojpuri, Bundeli, Central Nicobarese (Camorta), Chakma, Chaura (Chowra), Cholanaikkan, Divehi (Mahl), Dogri, Galo, Garhwali, Garo, Gojri, Gondi, Hindko, Irula, Jaunsari, Kaikadi, Kannada, Kannauji, Kharia, Kinnauri, Kokborok (Tripuri), Korku, Kota, Kumi, Kurumba (Nilgiri, group not stated), Lambadi (Banjara), Malto, Marathi, Marma, Mising, Nicobarese, Padari, Pangwali, Pardhi, Rohingya, Sema (Sumi) Naga, Singpho, Sinhala, Sirmauri, Sylheti, Tagin, Telugu, Toda
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Awadhi | — | *chãdarᵃmā* | — | vernacular |
+| Awadhi | — | *jũd‘ēyā* | — | vernacular |
+| Badaga | — | *tiggalu* | — | vernacular |
+| Badaga | — | *tingḷa* | — | vernacular |
+| Badaga | — | *tiṅgalu* | — | vernacular |
+| Bhadarwahi | — | *chānaṇī* | — | vernacular |
+| Bhojpuri | — | *chā̃d gosāī̃* | Lord Moon | vernacular |
+| Bundeli | — | *chandā* | — | vernacular |
+| Bundeli | — | *junaiā* | — | vernacular |
+| Divehi (Mahl) | — | *hadu* | — | vernacular |
+| Dogri | — | *chann* | — | vernacular |
+| Garhwali | — | *chā̃d* | — | vernacular |
+| Garhwali | — | *jūn* | — | vernacular |
+| Gojri | — | *chann* | — | vernacular |
+| Hindko | — | *chann* | — | vernacular |
+| Jaunsari | — | *jūn* | — | vernacular |
+| Jaunsari | — | *j‘ūn* | — | vernacular |
+| Jaunsari | — | *ṭikrāṇī* | — | vernacular |
+| Kaikadi | — | *ñalāv* | — | vernacular |
+| Kannada | ಮೀನ್ಗಳೆಱೆಯ | *mīngaḷeṟeya* | lord of the stars/fishes | vernacular |
+| Kannauji | — | *jũd‘aiā* | — | vernacular |
+| Kinnauri | — | *gŏlsoṅ* | — | vernacular |
+| Marathi | चांदणी | *cāndaṇī* | little moon (from चंद्र) | vernacular |
+| Padari | — | *t͟sainnē* | — | vernacular |
+| Pangwali | — | *jōsan* | — | vernacular |
+| Rohingya | — | *san* | — | vernacular |
+| Rohingya | — | *zun* | — | vernacular |
+| Sinhala | හඳ | *Haṉda* | — | vernacular |
+| Sirmauri | — | *jūn* | — | vernacular |
+| Sylheti | — | *sānd* | — | vernacular |
+| Telugu | చుక్కలరేడు | *cukkala-rēḍu* | king of the stars | vernacular |
+| Adi | — | *Pollo* | moon | tribal |
+| Andamanese | — | *mai·a ō·gar-* | Mr. Moon | tribal |
+| Bhili | — | *bárbij* | — | tribal |
+| Bhili | — | *sā̃dō-bāwᵃsī* | reverend father Moon | tribal |
+| Central Nicobarese (Camorta) | — | *Kahe* | — | tribal |
+| Chakma | — | *chān* | — | tribal |
+| Chaura (Chowra) | — | *Man Iyena* | — | tribal |
+| Cholanaikkan | — | *Thinkam* | — | tribal |
+| Galo | — | *Pol* | moon | tribal |
+| Garo | — | *Bire-Jitje* | — | tribal |
+| Gondi | — | *Jango, Chandal, Nalend / Nalen / Nanleg* | — | tribal |
+| Gondi | — | *Kondor* | — | tribal |
+| Irula | — | *nālavu* | — | tribal |
+| Irula | — | *nālavu* | — | tribal |
+| Kharia | — | *Lerāng* | moon; month | tribal |
+| Kokborok (Tripuri) | — | *Tal* | — | tribal |
+| Korku | — | *Rata Gomez* | 'the god of the night' | tribal |
+| Kota | — | *tiggale* | — | tribal |
+| Kota | — | *tiggulē* | — | tribal |
+| Kumi | — | *H'lá* | — | tribal |
+| Kurumba (Nilgiri, group not stated) | — | *tingḷa* | — | tribal |
+| Lambadi (Banjara) | — | *tala; khala* | 'broken'; 'complete' — the two states of the ring | tribal |
+| Lambadi (Banjara) | — | *yadi* | 'the old lady' — she sits under a banyan tree in the face of the Moon, spinning cotton yarn | tribal |
+| Malto | — | *bilpuθ* | — | tribal |
+| Marma | — | *Lá* | — | tribal |
+| Mising | — | *Polo* | moon | tribal |
+| Nicobarese | — | *kâhē* | — | tribal |
+| Pardhi | — | *Chand, Chandar* | — | tribal |
+| Pardhi | — | *khau, khalu* | — | tribal |
+| Sema (Sumi) Naga | — | *akhi* | — | tribal |
+| Singpho | — | *Sita* | moon | tribal |
+| Tagin | — | *Pol* | moon | tribal |
+| Toda | — | *mûrs* | the hare (figure seen in the moon) | tribal |
+| Toda | — | *tiggal* | — | tribal |
+| Lambadi (Banjara) | — | *Chanda* | — | borrowed |
+| Lambadi (Banjara) | — | *Chandani* | moonlight | borrowed |
+
+**chãdarᵃmā** — Awadhi (Awadh, Uttar Pradesh) · *vernacular* · confidence: certain
+
+One of two words given: chãdarᵃmā, jũd‘ēyā.
+
+> 558. Eastern Hindī, Awad‘ī … chãdarᵃmā, jũd‘ēyā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 558 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Awad‘ī, under Eastern Hindī. The raised a marks a very short vowel.</sub>
+
+**jũd‘ēyā** — Awadhi (Awadh, Uttar Pradesh) · *vernacular* · confidence: certain
+
+One of two words given: chãdarᵃmā, jũd‘ēyā.
+
+> 558. Eastern Hindī, Awad‘ī … chãdarᵃmā, jũd‘ēyā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 558 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Awad‘ī. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**tiggalu** — Badaga (Nilgiri Hills, Tamil Nadu) · *vernacular* · confidence: certain
+
+One of two words given: tiggalu, tiṅgalu.
+
+> 298. Baḍaga … tiggalu, tiṅgalu
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 298 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Baḍaga. He took most of his Badaga words from Hodgson’s papers on the peoples of the Nilgiris, printed long before 1928 (introduction, p. 29).</sub>
+
+**tingḷa** — Badaga (Nilgiri Hills, Tamil Nadu) · *vernacular* · confidence: certain
+
+> Moon … chandra, tingḷa
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>Chandra is printed before it in the same cell. Breeks says (p. 3) that the Badagas are not an aboriginal or jungle race. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**tiṅgalu** — Badaga (Nilgiri Hills, Tamil Nadu) · *vernacular* · confidence: certain
+
+One of two words given: tiggalu, tiṅgalu.
+
+> 298. Baḍaga … tiggalu, tiṅgalu
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 298 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Baḍaga. He took most of his Badaga words from Hodgson’s papers on the peoples of the Nilgiris, printed long before 1928 (introduction, p. 29).</sub>
+
+**chānaṇī** — Bhadarwahi (Bhadarwah, Jammu) · *vernacular* · confidence: certain
+
+> 847. B‘adrawāhī … chānaṇī
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 847 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is B‘adrawāhī.</sub>
+
+**chā̃d gosāī̃** — Bhojpuri (northern Bhojpuri country, Bihar and Uttar Pradesh) · *vernacular* · confidence: certain
+
+The first of two forms given for the Moon: chā̃d gosāī̃, chān gosāī̃.
+
+> 521. B‘ojpurī, Northern … chā̃d gosāī̃, chān gosāī̃
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 521 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is B‘ojpurī, Northern. The gloss is ours: chā̃d is moon, gosāī̃ is lord. The last letter of the second form is damaged in the print and is read from the first form.</sub>
+
+**chandā** — Bundeli (Bundelkhand) · *vernacular* · confidence: certain
+
+One of two words given: chandā, junaiā.
+
+> 611. Bundēlī … chandā, junaiā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 611 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Bundēlī.</sub>
+
+**junaiā** — Bundeli (Bundelkhand) · *vernacular* · confidence: certain
+
+One of two words given: chandā, junaiā.
+
+> 611. Bundēlī … chandā, junaiā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 611 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Bundēlī.</sub>
+
+**hadu** — Divehi (Mahl) (Maldives) · *vernacular* · confidence: certain
+
+> Moon - hadu.
+> <br>— Lieut. W. Christopher, 'Vocabulary of the Maldivian Language', Journal of the Royal Asiatic Society 6 (1841), pp. 42-76, p. 60 ([source](https://archive.org/details/jstor-25207540))
+
+<sub>The d is printed in italic, Christopher's sign for the retroflex d (p. 44).</sub>
+
+**chann** — Dogri (Jammu) · *vernacular* · confidence: certain
+
+> 648. Ḍōgrī … chann
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 648 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Ḍōgrī.</sub>
+
+**chā̃d** — Garhwali (Garhwal, Uttarakhand) · *vernacular* · confidence: certain
+
+One of two words given: chā̃d, jūn.
+
+> 805. Gaṛ‘wālī … chā̃d, jūn
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 805 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Gaṛ‘wālī.</sub>
+
+**jūn** — Garhwali (Garhwal, Uttarakhand) · *vernacular* · confidence: certain
+
+One of two words given: chā̃d, jūn.
+
+> 805. Gaṛ‘wālī … chā̃d, jūn
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 805 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Gaṛ‘wālī.</sub>
+
+**chann** — Gojri (Hazara) · *vernacular* · confidence: certain
+
+> 777. Gujurī of Hazara … chann
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 777 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Gujurī of Hazara.</sub>
+
+**chann** — Hindko (Tanawal Hills, western Hazara, Pakistan) · *vernacular* · confidence: likely
+
+> 435. Tināulī … chann
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 435 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s label is Tināulī. The Survey (vol. VIII part I, p. 570) describes it as a form of Lahnda spoken in the Tanawal Hills of western Hazara, close to the Hindki of Hazara. Hindko is today’s name for the speech of Hazara. That match, and the code for Northern Hindko, are ours.</sub>
+
+**jūn** — Jaunsari (Jaunsar-Bawar, Uttarakhand) · *vernacular* · confidence: certain
+
+One of three words given: ṭikrāṇī, j‘ūn, jūn.
+
+> 815. Western Pahāṛī, Jaunsārī … ṭikrāṇī, j‘ūn, jūn
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 815 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Jaunsārī.</sub>
+
+**j‘ūn** — Jaunsari (Jaunsar-Bawar, Uttarakhand) · *vernacular* · confidence: certain
+
+One of three words given: ṭikrāṇī, j‘ūn, jūn.
+
+> 815. Western Pahāṛī, Jaunsārī … ṭikrāṇī, j‘ūn, jūn
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 815 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Jaunsārī. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**ṭikrāṇī** — Jaunsari (Jaunsar-Bawar, Uttarakhand) · *vernacular* · confidence: certain
+
+One of three words given: ṭikrāṇī, j‘ūn, jūn.
+
+> 815. Western Pahāṛī, Jaunsārī … ṭikrāṇī, j‘ūn, jūn
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 815 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Jaunsārī.</sub>
+
+**ñalāv** — Kaikadi (Maharashtra) · *vernacular* · confidence: certain
+
+> 291. Kaikāḍī … ñalāv
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 291 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Kaikāḍī.</sub>
+
+**ಮೀನ್ಗಳೆಱೆಯ · mīngaḷeṟeya** — Kannada (Karnataka (Mysore, Canara, Deccan)) · *vernacular* · confidence: certain
+
+Also ತಾರಗೆಯಾಳ್ಮ tārageyāḷma, same sense, Kittel p. 752.
+
+> — ಮೀನ್ಗಳೆಱೆಯ. -ಎಱೆಯ. the moon (ಚನ್ದಿರ, etc., ಶಶಿ Kk. 44).
+> <br>— Kittel, F., A Kannaḍa-English Dictionary (orig. Mangalore: Basel Mission, 1894); cited from the revised and enlarged edition, [Madras] University of Madras, 1968-71, as keyed for DSAL, s.v. ಮೀನ್ mīn 2, p. 1328 ([source](https://dsal.uchicago.edu/cgi-bin/app/kittel_query.py?page=1328))
+
+<sub>COGNATE PAIR with Telugu చుక్కలరేడు cukkala-rēḍu 'king of the stars = the moon' (Brown p. 449). The kenning is shared with Sanskrit (nakṣatreśa, uḍupati — Brown glosses both with the Telugu compound), but the Kannada and Telugu words are built entirely from Dravidian material, and the Kannada one puns on mīn 'fish'.</sub>
+
+**jũd‘aiā** — Kannauji (Kannauj and Farrukhabad, Uttar Pradesh) · *vernacular* · confidence: certain
+
+> 605. Kanaujī … jũd‘aiā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 605 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Kanaujī. Printed in Grierson’s transcription, in which ‘ after a consonant marks breathing (k‘ = kh) and š is sh.</sub>
+
+**gŏlsoṅ** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> gŏlsoṅ, n., moon.
+> <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 328 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
+
+**चांदणी · cāndaṇī** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+the word is the ordinary one in weather and night-sky talk; Molesworth records under it a belief in a malign 'blast from the stars'
+
+> चांदणी cāndaṇī f A star. 2 An awning. 3 An ornament (like राखडी, but smaller) for the head of women. 4 A blast from the stars. Supposed to fall on horses if they are uncovered (i. e. without the Jhúl, or some rag or clout) whilst eating their grain. v पड, मार, हाण. 5 An inauspicious mark of the horse,—a white spot on the forehead.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. चांदणी, p. 277 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80&searchhws=yes&matchtype=exact))
+
+<sub>The everyday Marathi word for a star, formed on चंद्र 'moon' and unmarked by Molesworth, i.e. not treated as a Sanskrit loan; तारा and नक्षत्र are both marked S. Sense 4 records a genuine piece of Deccan folk belief — a malign 'blast from the stars' that strikes uncovered horses at their feed. The same entry ends with the proverb चांदण्यांत निजती आणि माडीची हवा पाहती, of one who sleeps under the stars but looks for the breeze of an upper storey.</sub>
+
+**t͟sainnē** — Padari (Padar, Kishtwar) · *vernacular* · confidence: certain
+
+> 849. Pāḍarī … t͟sainnē
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 849 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Pāḍarī. The Survey (vol. IX part IV, p. 881) puts Padari in one group with Bhadarwahi. It has no code of its own, so none is given. The last vowel is blurred on the page; it looks like ē but could be ā.</sub>
+
+**jōsan** — Pangwali (Pangi, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 845. Paṅgwāḷī … jōsan
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 845 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Paṅgwāḷī.</sub>
+
+**san** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
+
+moon
+
+*No quotation: IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 121 is in copyright and is paraphrased only.*
+> <br>— IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 121
+
+<sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
+
+**zun** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
+
+moon; also zunáppór, moonlight
+
+*No quotation: IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 147 is in copyright and is paraphrased only.*
+> <br>— IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 147
+
+<sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
+
+**හඳ · Haṉda** — Sinhala (Sri Lanka) · *vernacular* · confidence: certain
+
+> Haṉda, s. the moon.
+> <br>— Benjamin Clough, A Sinhalese-English Dictionary (new and enlarged edition, Colombo, 1892), p. 723 ([source](https://archive.org/details/sinhaleseenglish00clourich))
+
+<sub>Clough prints the n with a line below, where the Sinhala has ඳ.</sub>
+
+**jūn** — Sirmauri (Sirmaur, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> 816. Sirmaurī … jūn
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 816 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Sirmaurī.</sub>
+
+**sānd** — Sylheti (Cachar, Assam) · *vernacular* · confidence: likely
+
+> 548. of Cachar … sānd
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 548 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s label is “of Cachar”, under Bengali. The Survey (vol. V part I, p. 233) says that the Bengali of Cachar is the same as that of eastern Sylhet. Calling it Sylheti is our step.</sub>
+
+**చుక్కలరేడు · cukkala-rēḍu** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
+
+Given by Brown twice — under cukka and as the vernacular gloss of Sanskrit nakṣatreśuḍu.
+
+> చుక్కలతెరువు the sky ఆకాశము. చుక్కలరేడు the moon.
+> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. చుక్క ṭsukka, p. 449 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=449))
+
+<sub>COGNATE PAIR with Kannada ಮೀನ್ಗಳೆಱೆಯ mīngaḷeṟeya 'the moon' (lit. lord of the stars/fishes, Kittel p. 1328) and ತಾರಗೆಯಾಳ್ಮ tārageyāḷma (Kittel p. 752). The kenning 'lord of stars' is shared with Sanskrit but the words are Dravidian throughout.</sub>
+
+**Pollo** — Adi (Riga, Siang Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> Doini, the Sun, and Pollo, the Moon
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 26 ([source](https://archive.org/details/dli.ministry.26447/page/n43))
+
+<sub>From a Minyong story. Elsewhere Elwin says the Adis of the Siang valley revere the Sun and Moon together as Doini-Pollo.</sub>
+
+**mai·a ō·gar-** — Andamanese (South Andaman (Aka-Bea)) · *tribal* · confidence: certain
+
+Husband of the sun.
+
+> the wife of the moon, mai·a .ō·gar-
+> <br>— E. H. Man, On the Aboriginal Inhabitants of the Andaman Islands, London: Anthropological Institute, 1883 (from J. Anthrop. Inst.), p. 92 ([source](https://archive.org/details/in.ernet.dli.2015.103787))
+
+<sub>Man puts a point before the word, his sign for a capital letter; it is left out here. Man himself glosses the name 'Mr. Moon' (p. 84).</sub>
+
+**bárbij** — Bhili (Panch Mahals) · *tribal* · confidence: certain
+
+Sworn by: 'May bárbij eat me if I lie.' Also bárábij.
+
+> bárbij or bárábij, that is the moon
+> <br>— Gazetteer of the Bombay Presidency, vol. IX part I, Gujarat Population: Hindus (1901), p. 396 ([source](https://archive.org/details/1901GazetteerOfTheBombayPresidencyVol9Part1Hindus358D/page/n441))
+
+<sub>The source says simply 'the moon'. That bij is the second lunar day, the first visible crescent, is only our reading. The language tag is ours; the source names the Bhils of the Panch Mahals.</sub>
+
+**sā̃dō-bāwᵃsī** — Bhili (Bhil country of western India) · *tribal* · confidence: certain
+
+The first of two words given for the Moon: sā̃dō-bāwᵃsī, sãdarmā.
+
+> 678. B‘īlī … sā̃dō-bāwᵃsī, sãdarmā
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 678 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is B‘īlī. The gloss is ours, from sā̃dō, moon, and bavsi, a respectful word for a father or god. The raised a marks a very short vowel. The last vowel of sãdarmā is blurred on the page.</sub>
+
+**Kahe** — Central Nicobarese (Camorta) (Camorta, Nancowry group, Central Nicobars) · *tribal* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
+
+**chān** — Chakma (Chittagong Hill Tracts, Bangladesh) · *tribal* · confidence: certain
+
+> 551. Chākmā … chān
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 551 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Chākmā.</sub>
+
+**Man Iyena** — Chaura (Chowra) (Chowra (Chaura) island, Nicobars) · *tribal* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
+
+**Thinkam** — Cholanaikkan (the reserved forests of Nilambur, Malappuram district, Kerala) · *tribal* · confidence: certain
+
+Close to Malayalam tiṅkaḷ, the moon and Monday.
+
+*No quotation: M. N. Vahia, V. S. Ramachandran, Jayant Gangopadhyay and Justin Joseph, 'Astronomy of Cholanaikkan tribe of Kerala', arXiv:1702.04149 (2017), §9 'Their astronomy', p. 7 is in copyright and is paraphrased only.*
+> <br>— M. N. Vahia, V. S. Ramachandran, Jayant Gangopadhyay and Justin Joseph, 'Astronomy of Cholanaikkan tribe of Kerala', arXiv:1702.04149 (2017), §9 'Their astronomy', p. 7 ([source](https://arxiv.org/abs/1702.04149))
+
+<sub>In copyright, so the finding is paraphrased and `quote` is null. </sub>
+
+**Pol** — Galo (Don, Subansiri Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> Pol the Moon came instead
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 44 ([source](https://archive.org/details/dli.ministry.26447/page/n61))
+
+<sub>Called Hingar-Pol at the start of the story. Gallong is the older name of the Galo.</sub>
+
+**Bire-Jitje** — Garo (the Garo Hills, Assam (now Meghalaya)) · *tribal* · confidence: certain
+
+Sister of the sun; her other name in this book is Susime, and it is her mother's funeral that the whole Garo star-catalogue commemorates.
+
+> The sun was called [R]engra-Balsa, and the moon Bire-Jitje.
+> <br>— Major A. Playfair, The Garos (London: David Nutt, 1909), p. 85 ([source](https://archive.org/details/in.ernet.dli.2015.500276))
+
+<sub>Playfair uses Susime throughout the star list and Bire-Jitje only here, without saying how the two relate. Both are recorded; neither is treated as the other's variant.</sub>
+
+**Jango, Chandal, Nalend / Nalen / Nanleg** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
+
+The month runs from new moon to new moon. New moon to full moon is Avas and full moon to new moon is Punvi (Zashinagar, p. 36). Eleven of fifteen villages.
+
+*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 2, p. 39 is in copyright and is paraphrased only.*
+> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 2, p. 39 ([source](https://arxiv.org/pdf/1306.2416))
+
+<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The pair of Lingo the Sun and Jango the Moon; see the Sun entry above. Chandal is a transparent loan from Sanskrit candra, tagged with the set on the recorders' own reading, as the Gondi Dhruva Tara is. Nalend at Kharmat, Nalen at Zashinagar and Wamanpalli, Nanleg at Yelodi — one word wandering across three villages. Entered on a re-read of the paper prompted by Vahia, Yadav and Menon's NCSM book (see the caveats), whose Table 4.2 condenses this row and made its absence here visible.</sub>
+
+**Kondor** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
+
+A forecast, and read against the intuition: when the ring sits close to the Moon the rain is far off, and when it stands well away from it the rain is near (Mohagaon, p. 37). Four of fifteen villages.
+
+*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 3, p. 39 is in copyright and is paraphrased only.*
+> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 3, p. 39 ([source](https://arxiv.org/pdf/1306.2416))
+
+<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The third named lunar halo in this database, beside Pardhi khau/khalu and the Rengma solar halo zengokesü — and the only one of the three that carries a forecast rule this precise. Entered on a re-read of the paper prompted by Vahia, Yadav and Menon's NCSM book (see the caveats), whose Table 4.2 condenses this row and made its absence here visible.</sub>
+
+**nālavu** — Irula (Nilgiri slopes, Tamil Nadu) · *tribal* · confidence: certain
+
+> 289. Irula … nālavu
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 289 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson took his Irula words from Hodgson’s papers on the peoples of the Nilgiris, printed long before 1928 (introduction, p. 29). There may be a dot under the l in this copy.</sub>
+
+**nālavu** — Irula (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Moon … nālavu
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**Lerāng** — Kharia (Chota Nagpur and adjoining hills) · *tribal* · confidence: certain
+
+*No quotation: Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 is in copyright and is paraphrased only.*
+> <br>— Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 ([source](https://archive.org/details/dli.csl.5178/page/n128))
+
+**Tal** — Kokborok (Tripuri) (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Moon" in the comparative vocabulary.
+
+> Moon. Tal.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+**Rata Gomez** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. </sub>
+
+**tiggale** — Kota (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Moon … tiggale
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**tiggulē** — Kota (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> 304. Kōta … tiggulē
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 304 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Kōta. He took his Kota words from Hodgson’s papers on the peoples of the Nilgiris, printed long before 1928 (introduction, p. 29).</sub>
+
+**H'lá** — Kumi (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Moon" in the comparative vocabulary.
+
+> Moon. H'lá.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+**tingḷa** — Kurumba (Nilgiri, group not stated) (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Moon … chandra, tingḷa
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>Breeks heads the column “Kurumba” and does not say which of the Nilgiri Kurumba groups the words come from. They are now counted as several languages (Alu, Betta, Jennu, Mullu), so no code is set. Chandra is printed before it in the same cell. The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**tala; khala** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *tribal* · confidence: certain
+
+At Kasola the rule is read off the shape of the ring: a broken halo, tala, means better rains; a complete one, khala, means little rain. Four of six villages knew a halo rule of some kind.
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 19, p. 69, and Appendix 1.1.4 (Kasola), p. 79 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 19, p. 69, and Appendix 1.1.4 (Kasola), p. 79 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The only named halo STATES in the database. Gondi Kondor and Pardhi khau name the ring itself; these two words name what it is doing. Note that the Gond rule keys on distance from the Moon and this one on whether the ring is closed. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
+
+**yadi** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *tribal* · confidence: certain
+
+Three of the six villages in Table 1. At Katarwadi the figure is given in full: a banyan tree with an old lady beside it spinning; at Chinchkhed the informants say only that there is a tree on the Moon.
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 3, p. 69, and Appendix 1.1.3 (Katarwadi), p. 78 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 3, p. 69, and Appendix 1.1.3 (Katarwadi), p. 78 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. THE ONLY READING OF THE LUNAR MARIA IN THIS DATABASE. Fifty-seven languages here name the Moon and not one of the others says what the dark patches on it are. The Kolams, surveyed in the same week by the same team, were not recorded as seeing anything there at all. Only the word for the old woman is printed; the tree and the spinning are described in English. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
+
+**bilpuθ** — Malto (Rajmahal Hills, Jharkhand) · *tribal* · confidence: certain
+
+> 307. Malto or Maler … bilpuθ
+> <br>— G. A. Grierson, Linguistic Survey of India, vol. I, part II, Comparative Vocabulary, Calcutta: Government of India Central Publication Branch, 1928, p. 95, item 63 (Moon), no. 307 ([source](https://archive.org/details/in.ernet.dli.2015.101650/page/n147/mode/1up))
+
+<sub>Grierson’s name for the language is Malto or Maler. Two codes now cover Malto, Sauria Paharia (mjt) and Kumarbhag Paharia (kmj); mjt is our choice, because Maler is a name of the Sauria people. The last letter is printed as Greek theta, for th.</sub>
+
+**Lá** — Marma (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Moon" in the comparative vocabulary.
+
+> Moon. Lá.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+<sub>Source heads the column "Hill Arracanese".</sub>
+
+**Polo** — Mising (Assam) · *tribal* · confidence: likely
+
+*No quotation: Saurabh Kumar Nath, "Cultural Astronomy with Reference to the Mishing Community of Assam", Culture and Cosmos 22(2), Autumn/Winter 2018, 33-40, pp. 35-36 and 38 is in copyright and is paraphrased only.*
+> <br>— Saurabh Kumar Nath, "Cultural Astronomy with Reference to the Mishing Community of Assam", Culture and Cosmos 22(2), Autumn/Winter 2018, 33-40, pp. 35-36 and 38 ([source](https://www.cultureandcosmos.org/pdfs/22/22-2_nath-mishing.pdf))
+
+<sub>The source does not gloss the word alone. It follows from 'the Sun/Moon – Donyi-Polo' (p. 38) and from a song (p. 35) and its translation (p. 36).</sub>
+
+**kâhē** — Nicobarese (Central Nicobar (Nancowry group)) · *tribal* · confidence: certain
+
+> Moon, kâhē.
+> <br>— E. H. Man, A Dictionary of the Central Nicobarese Language, London: W. H. Allen, 1889, p. 59 ([source](https://archive.org/details/adictionarycent00mangoog))
+
+**Chand, Chandar** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: certain
+
+Recorded in all fourteen villages; a halo round the moon in five, and used to forecast the weather in two of those.
+
+*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
+> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
+
+<sub>See the note to the sun entry for the shared word. The halo is the only belief in the whole Pardhi survey with a possible farming use, and the authors make an argument of it: everything else in their two tables belongs to a hunting and gathering ecology, so they conclude the vocabulary was fixed in an era when all Pardhi were hunter-gatherers, the Gav Pardhi having taken to farming less than a century ago. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
+
+**khau, khalu** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: certain
+
+Glossed with Marathi khaḷe. Seen in five villages and used for weather forecasting in two.
+
+*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 4, p. 184 is in copyright and is paraphrased only.*
+> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 4, p. 184 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
+
+**akhi** — Sema (Sumi) Naga (the Sema country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
+
+The same word serves for 'month'.
+
+> The moon is akhi, the same word being used for month.
+> <br>— J.H. Hutton, The Sema Nagas (London: Macmillan, 1921), p. 250 ([source](https://archive.org/details/semanagas00hutt))
+
+<sub>Moon-as-month is the ordinary state of affairs across South Asia and is entered here only because Hutton states it explicitly for Sema.</sub>
+
+**Sita** — Singpho (Wakitna, Tirap Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
+
+> a boy called Sita the Moon
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 54 ([source](https://archive.org/details/dli.ministry.26447/page/n71))
+
+<sub>In the story he is a boy, twin of the Sun. The page prints Sita, without marks; not to be confused with the Sītā of the Rāmāyaṇa.</sub>
+
+**Pol** — Tagin (Subansiri Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: likely
+
+> There is a pantheon of gods headed by Daini-Pol, the Sun-Moon
+> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 32 ([source](https://archive.org/details/dli.ministry.26447/page/n49))
+
+<sub>Taken from the compound Daini-Pol, 'the Sun-Moon': the book does not gloss Pol by itself for the Tagin, but it does for the neighbouring Gallong.</sub>
+
+**mûrs** — Toda (Nilgiri Hills) · *tribal* · confidence: certain
+
+Toda word as printed by Rivers.
+
+> The Todas see a figure in the moon which they call mûrs, the hare.
+> <br>— W. H. R. Rivers, The Todas (London: Macmillan, 1906), p. 592 ([source](https://archive.org/details/in.gov.ignca.13892))
+
+**tiggal** — Toda (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
+
+> Moon … tiggal
+> <br>— J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris, London: India Museum, 1873, Appendix vocabulary, p. 114 ([source](https://archive.org/details/in.ernet.dli.2015.117022/page/n120/mode/1up))
+
+<sub>The word list was supplied to Breeks by the missionary F. Metz (p. 29). Read in the Delhi reprint of 1983.</sub>
+
+**Chanda** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *borrowed* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1, p. 69 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1, p. 69 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. One of thirteen items in the paper's Table 1, which records for each belief how many of the six Banjara villages surveyed reported it. The paper itself notes the name is close to the Sanskrit candra, so it is tagged borrowed here on the recorders' own judgement, as the Gondi Dhruva Tara is in tribal.json.</sub>
+
+**Chandani** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *borrowed* · confidence: certain
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Appendix 1.1.2 (Phulumari), p. 78 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Appendix 1.1.2 (Phulumari), p. 78 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The recorders note it as a canonical Sanskrit and Marathi word. The Gonds use the same word for starlight and moonlight together, and one Gond village uses it for the evening star, Jevan Chandani — a single borrowed word for faint light doing three jobs across two families. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
+
 ## Venus as morning star
 
 **Modern:** Venus  
-**Named in 47 languages:** Angami Naga, Ao Naga, Assamese, Balochi, Bengali, Bhili, Bhojpuri, Birhor, Brahui, Car Nicobarese, Garo, Gondi, Gujarati, Hindi, Ho, Khasi, Kinnauri, Kodava, Kolami, Kui, Kurukh, Lambadi (Banjara), Lepcha, Limbu, Magahi, Maithili, Malayalam, Mara (Lakher), Marathi, Mavchi, Meitei (Manipuri), Mizo (Lushai), Mundari, Nicobarese, Odia, Punjabi, Santali, Sindhi, Sinhala, Sora, Tamil, Telugu, Teressa, Thadou, Wakhi, Western Punjabi, Yidgha
+**Named in 48 languages:** Adi, Angami Naga, Ao Naga, Assamese, Balochi, Bengali, Bhili, Bhojpuri, Birhor, Brahui, Car Nicobarese, Garo, Gondi, Gujarati, Hindi, Ho, Khasi, Kinnauri, Kodava, Kolami, Kui, Kurukh, Lambadi (Banjara), Lepcha, Limbu, Magahi, Maithili, Malayalam, Mara (Lakher), Marathi, Mavchi, Meitei (Manipuri), Mizo (Lushai), Mundari, Nicobarese, Odia, Punjabi, Santali, Sindhi, Sinhala, Sora, Tamil, Telugu, Teressa, Thadou, Wakhi, Western Punjabi, Yidgha
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -3414,6 +5757,7 @@ The same phrase means a path on the shady side of a mountain or in the valley.
 | Sinhala | පාන් තාරකාව | *Pán-tárakáwa* | light star | vernacular |
 | Sinhala | දවහත්·තරුව | *davahat·taruva* | 'day-star' (Carter's own gloss) | vernacular |
 | Sinhala | පහන් තරුව / පහන්·තාරකාව | *pahan taruva / pahan·tārakāva* | 'dawn-star' — Carter's adjacent headword is 'පහන් pahan , a. pert. to light or morning' (p. 371) | vernacular |
+| Tamil | — | *Arundati* | Arundhati, the sage Vasishtha’s faithful wife | vernacular |
 | Tamil | வைகுறுமீன் | *vaikuṟu-mīṉ* | daybreak-star (vaikuṟu 'to become dawn') | vernacular |
 | Tamil | வெடி | *veṭi* | — | vernacular |
 | Tamil | விடிவெள்ளி | *viṭi-veḷḷi* | dawn-white, the white one of daybreak | vernacular |
@@ -3452,6 +5796,7 @@ The same phrase means a path on the shady side of a mountain or in the valley.
 | Telugu | తెలగాయచుక్క | *telagāya cukka* | — | folk |
 | Telugu | తెల్లవారుచుక్క | *tellavāru cukka* | dawn star | folk |
 | Telugu | తెల్లాజాముచుక్క | *tellājāmu cukka* | last-watch star | folk |
+| Adi | — | *Ru-pun* | blossom of dawn | tribal |
 | Angami Naga | — | *Tizhepfü* | possibly tise-pfü, 'morning bringer' | tribal |
 | Ao Naga | — | *Atu nü tsuk (C); Atu mi tsük (M)* | 'Atu taro-roasting' | tribal |
 | Ao Naga | — | *Atu nü tsuk (C); Atu mi tsük (M)* | Atu taro-roasting | tribal |
@@ -3634,6 +5979,15 @@ The dictionary's word for the morning star.
 > <br>— Carter, A Sinhalese-English Dictionary (Colombo, 1924), s.v. පහන් තරුව pahan taruva, p. 371 ([source](https://dsal.uchicago.edu/cgi-bin/app/carter_query.py?qs=morning%20star&matchtype=default))
 
 <sub>The doublet පහන් තරුව / පහන් තාරකාව shows the two registers side by side in one headword: native තරුව taruva against Sanskrit තාරකා tārakā. Jayatilaka attests the native form in running text s.v. අස්තඞ්ගමය (p. 947).</sub>
+
+**Arundati** — Tamil (Tamil country) · *vernacular* · confidence: disputed
+
+The priest usually points it out to the couple at the end of the wedding.
+
+> The morning star is supposed to be Arundati, and the purōhit generally points it out to the bridal pair at the close of the ceremonial
+> <br>— E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. I, s.v. Agamudaiyan, p. 15 ([source](https://archive.org/details/castestribesofso01thuriala))
+
+<sub>Arundhati is otherwise Alcor, beside Mizar. Either this caste showed a different star or Thurston’s informant slipped; and Venus is a morning star only for some eight months in every nineteen, so it cannot be shown at every wedding. The language label is ours.</sub>
 
 **வைகுறுமீன் · vaikuṟu-mīṉ** — Tamil (Tamil Nadu) · *vernacular* · confidence: certain
 
@@ -3968,6 +6322,13 @@ The morning star, very bright in the east between 3 and 4; fishermen out at nigh
 > <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. తెల్లాజాముచుక్క, p. 196
 
 <sub>Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**Ru-pun** — Adi (Siang hills, Arunachal Pradesh) · *tribal* · confidence: certain
+
+*No quotation: J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 115 is in copyright and is paraphrased only.*
+> <br>— J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 115
+
+<sub>Hutton had the Abor names from R. C. R. Cumming. He places the Abors only on the north bank of the Brahmaputra; “Siang hills” is our label.</sub>
 
 **Tizhepfü** — Angami Naga (the Angami country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
 
@@ -4777,10 +7138,12 @@ the four bowl-stars are a cot with a man asleep on it; the three handle-stars ar
 
 **खाटलें · khāṭalēṃ** — Marathi (Maharashtra) · *folk* · confidence: certain
 
-> खाटलें khāṭalēm — न. १ लहान बाज; खाट. २ (कुण.) सप्तऋषी (आकाशांतील तारकापुंज, त्यांच्या आकृतीवरून). ३ बैलगाडी. ४ बाडबिछाना. [खाट]
+A small cot or bedstead. The second sense is the group of seven stars, named for the figure they make; the third is a bullock-cart.
+
+*No quotation: Y. R. Date et al., Maharashtra Sabdakosa (Poona, 1932-38), s.v. खाटलें, p. 863 is in copyright and is paraphrased only.*
 > <br>— Y. R. Date et al., Maharashtra Sabdakosa (Poona, 1932-38), s.v. खाटलें, p. 863 ([source](https://dsal.uchicago.edu/cgi-bin/app/marathi_query.py?qs=%E0%A4%96%E0%A4%BE%E0%A4%9F%E0%A4%B2%E0%A5%87%E0%A4%82&searchhws=yes&matchtype=exact))
 
-<sub>Date confirms Molesworth and adds the reason — 'from their shape' — and a third sense, बैलगाडी 'bullock-cart', which is a second vehicle-figure for the same group and the exact counterpart of English Charles's Wain. Date tags both खाटलें and खाटलेंबाजलें '(कुण.)'; I could not verify the expansion of that abbreviation, as DSAL's front matter for the Maharashtra Sabdakosa is an un-OCRed image PDF. It is most plausibly कुणबी, the cultivator dialect, which would make the register agricultural.</sub>
+<sub>Date confirms Molesworth and adds the reason, their shape, and a third sense, a bullock-cart, which is a second vehicle-figure for the same group and the exact counterpart of English Charles's Wain. Date tags both खाटलें and खाटलेंबाजलें '(कुण.)'; I could not verify the expansion of that abbreviation, as DSAL's front matter for the Maharashtra Sabdakosa is an un-OCRed image PDF. It is most plausibly कुणबी, the cultivator dialect, which would make the register agricultural.</sub>
 
 **खाटलें बाजलें · khāṭalēṃ bājalēṃ** — Marathi (Maharashtra) · *folk* · confidence: certain
 
@@ -5651,6 +8014,7 @@ Seven stars of the Saptarṣi group: four arranged like the legs of a cot, and t
 | Malayalam | ഉല്ക | *ulka* | 'firebrand' | borrowed |
 | Marathi | — | *Vāyu-maṇḍal, Varuṇa-maṇḍal, Indra-maṇḍal, Agni-maṇḍal* | 'the circle of Vāyu (wind), of Varuṇa (waters), of Indra, of Agni (fire)' | borrowed |
 | Marathi | तारा | *tārā* | star | borrowed |
+| Marathi | उका | *ukā* | — | borrowed |
 | Newar (Nepal Bhasa) | उलोक | *ulok, ulak* | — | borrowed |
 | Odia | ଅଗ୍ନିପୁଚ୍ଛ | *agnipuchchha* | fire-tail | borrowed |
 | Pashto | شهاب | *s̱ẖihāb* | — | borrowed |
@@ -6136,6 +8500,13 @@ A meteor is auspicious or baneful according to which group it is seen to fall fr
 
 <sub>The Sanskrit word, but Molesworth's idiom तारे तुटणें is Marathi and shows the vernacular conception of a meteor as a star snapping loose.</sub>
 
+**उका · ukā** — Marathi (Maharashtra) · *borrowed* · confidence: certain
+
+The first sense is a falling star, the second a spark. The old verse that the dictionary cites belongs to the second sense, sparks of fire.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. उका, p. 331 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. उका, p. 331 ([source](https://archive.org/details/in.ernet.dli.2015.310468/page/n381/mode/1up))
+
 **उलोक · ulok, ulak** — Newar (Nepal Bhasa) (the Kathmandu valley) · *borrowed* · confidence: certain
 
 Jørgensen derives it from Sanskrit ulkā.
@@ -6179,6 +8550,7 @@ Jørgensen derives it from Sanskrit ulkā.
 | Assamese | নেজাল তৰা | *nejāl tarā* | 'tailed star' — Bronson's Assamese gloss spells it out, নেজ লগা তৰা, 'a star with a tail attached' | vernacular |
 | Assamese | নেজাল তৰা | *nejāla tarā* | 'tailed star' | vernacular |
 | Kannada | ಬಾಲಚಿಕ್ಕಿ | *bāla-cikki* | the tail star | vernacular |
+| Konkani | धुंवरें नखत्र | *dhuṃvarēṃ nakhatra* | the smoky star | vernacular |
 | Kumaoni | — | *lampuchhī tārō* | 'the long-tailed star' | vernacular |
 | Ladakhi | — | *dua-jug-ring* | — | vernacular |
 | Lepcha | — | *kŭr-sóṅ tŭk-ším-bo* | — | vernacular |
@@ -6187,6 +8559,7 @@ Jørgensen derives it from Sanskrit ulkā.
 | Malayalam | വാല്‍മീന്‍ | *vālmīn* | 'tail-star' (വാല്‍ tail + മീന്‍ star) | vernacular |
 | Malayalam | വാല്‍നക്ഷത്രം | *vālnakṣatram* | 'tail-star' (native വാല്‍ 'tail' + Sanskrit नक्षत्र) | vernacular |
 | Marathi | शेंडेनक्षत्र | *śēṇḍēnakṣatra* | the topknot star / crested asterism | vernacular |
+| Marathi | शेंडेनक्षत्र | *śēṇḍēnakṣatra* | the topknot star | vernacular |
 | Nepali | पुछ्रे तारो | *puchre tāro* | 'the tailed star' | vernacular |
 | Newar (Nepal Bhasa) | ताहाव नगतिं | *tāhāva nagatiṃ* | 'the long star' | vernacular |
 | Odia | ଲଞ୍ଜା ତାରା | *Lan̄jā tārā* | 'tail-star'; Praharaj adds the reason — 'because it has a line of light in it like a tail' | vernacular |
@@ -6278,6 +8651,13 @@ Also ಬಾಲಚುಕ್ಕೆ bāla-cukke. The colloquial Kannada word.
 
 <sub>COGNATE PAIR with Telugu తోకచుక్క tōka-cukka. Note the trap in the same line: the Telugu compound Kittel cites as a parallel, vālu-cukke, does NOT mean comet — it is Venus (cf. Brown's చుక్కవాలు, p. 449). Kannada bāla and Telugu vālu are the same word 'tail', but the two languages built different objects out of it.</sub>
 
+**धुंवरें नखत्र · dhuṃvarēṃ nakhatra** — Konkani (Goa) · *vernacular* · confidence: certain
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धुंवरें (धुंवरें नखत्र), p. 1757 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धुंवरें (धुंवरें नखत्र), p. 1757
+
+<sub>Entered in the Marathi dictionary as a Goan word (गो.) and glossed with the usual word for a comet. The literal sense is ours: धुंवरें alone is given as wood that smokes. The dictionary marks the word only गो., speech of the Goa province; calling the language Konkani is our reading.</sub>
+
 **lampuchhī tārō** — Kumaoni (Kumaon, United Provinces (now Uttarakhand)) · *vernacular* · confidence: certain
 
 From the Kumaunī-English vocabulary in Grierson's Pahārī volume.
@@ -6335,6 +8715,15 @@ Gundert marks it V1 (Visscher/older vocabularies), i.e. attested in the earlier 
 > <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. शेंडेनक्षत्र, p. 799 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B6%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%A8%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%B0&searchhws=yes&matchtype=default))
 
 <sub>A Marathi compound on शेंडी, the tuft of hair left at tonsure — the comet as a star wearing the Hindu topknot. The Sanskrit धूमकेतु (Molesworth p. 443, marked S) sits beside it. Molesworth also records at शेंडी sense 3 'the tail of a comet'.</sub>
+
+**शेंडेनक्षत्र · śēṇḍēnakṣatra** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Given with an example that calls it a sign of calamity.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. शेंडा (शेंडेनक्षत्र), p. 2959 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. शेंडा (शेंडेनक्षत्र), p. 2959
+
+<sub>Also printed शेंड्येनक्षत्र. The literal sense is ours: the word stands under शेंडा, top or tip, while शेंडी, topknot, on the same page also means the tail of a comet.</sub>
 
 **पुछ्रे तारो · puchre tāro** — Nepali (Nepal, and the Nepali-speaking Darjeeling and Sikkim hills) · *vernacular* · confidence: certain
 
@@ -8276,7 +10665,7 @@ given in the dictionary's table of asterisms and constellations
 
 **Modern:** Orion · Orion  
 **Sanskrit database:** `mrigashirsha` — Mṛgaśīrṣa (Meissa) ([entry](../star-names/star-names.json))  
-**Named in 34 languages:** Assamese, Balochi, Bengali, Bhili, Chhattisgarhi, Divehi (Mahl), Gondi, Gujarati, Gujarati or Kutchi, Hindi, Kannada, Kolami, Konkani, Korku, Kurukh, Kutchi, Lambadi (Banjara), Malayalam, Mara (Lakher), Marathi, Mizo (Lushai), Mundari, Newar (Nepal Bhasa), Odia, Pardhi, Punjabi, Rajasthani, Rengma Naga, Sinhala, Tamil, Telugu, Toda, Urdu, Western Punjabi
+**Named in 35 languages:** Assamese, Balochi, Bengali, Bhili, Chhattisgarhi, Divehi (Mahl), Gondi, Gujarati, Gujarati or Kutchi, Hindi, Kannada, Kolami, Konkani, Korku, Kurukh, Kutchi, Kuvi, Lambadi (Banjara), Malayalam, Mara (Lakher), Marathi, Mizo (Lushai), Mundari, Newar (Nepal Bhasa), Odia, Pardhi, Punjabi, Rajasthani, Rengma Naga, Sinhala, Tamil, Telugu, Toda, Urdu, Western Punjabi
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -8347,12 +10736,14 @@ given in the dictionary's table of asterisms and constellations
 | Konkani | मृगशीर्ष | *mṛigaśîrsha* | deer head | borrowed |
 | Kutchi | આધર | *ādhar* | form of Ārdrā | borrowed |
 | Kutchi | આધરા | *ādharā* | form of Ārdrā | borrowed |
+| Kuvi | — | *Madigisira* | — | borrowed |
 | Malayalam | — | *Tiruvatira (Ardra star)* | — | borrowed |
 | Malayalam | ഇന്വകകള്‍ | *invakakaḷ* | — | borrowed |
 | Malayalam | മകയിരം | *makayiram* | — | borrowed |
 | Malayalam | ആതിര / തിരുവാതിര | *ātira / tiruvātira* | തിരു- is the honorific 'sacred, holy' | borrowed |
 | Marathi | — | *Mrig* | — | borrowed |
 | Marathi | मृग | *mṛga* | deer, antelope | borrowed |
+| Marathi | आरद्रा | *āradrā* | — | borrowed |
 | Newar (Nepal Bhasa) | आद्र | *ādra* | — | borrowed |
 | Odia | ମୟୂରତୁଣ୍ଡ | *Mayūratuṇḍa* | 'the peacock's beak' | borrowed |
 | Odia | ସୌମ୍ୟ | *Sa̲u̲mya* | 'belonging to Soma' | borrowed |
@@ -8930,6 +11321,15 @@ Marked as Kutchi.
 
 <sub>The dictionary names the asterism Ārdrā; Betelgeuse is ours. Romanisation is ours; the dictionary prints only Gujarati script.</sub>
 
+**Madigisira** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The word looks like a worn form of the Sanskrit name. The Kondhs of Lamthampadu, in the next taluk, say Medisira (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
 **Tiruvatira (Ardra star)** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
 
 Ethnographic confirmation that the asterism, not merely the festival name, is what Kerala reckons by: Thurston lists it among the Nambūtiri Brahman observances of the year, fixed to the month of Dhanu, preceded by seven days of pre-dawn bathing and kept as a night vigil by husband and wife.
@@ -8979,6 +11379,13 @@ Pr. मृगाचे अधीं पेरावें आणि बोंब
 > <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. मृग, p. 663 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A5%83%E0%A4%97&searchhws=yes&matchtype=exact))
 
 <sub>The name is Sanskrit; the USE is thoroughly vernacular. मृग is the single most important star-word in the Marathi agricultural calendar — the official revenue year मृगसाल and the Deccan फसलीसाल both begin with it (Molesworth, s.v. मृगसाल p. 663 and फसलीसाल p. 550), and Molesworth's derivatives मृगबार, मृगशितळाई and मृगाचा किडा all key crop, weather and insect to it.</sub>
+
+**आरद्रा · āradrā** — Marathi (Maharashtra) · *borrowed* · confidence: certain
+
+Glossed as the sixth of the twenty-seven mansions and derived from Sanskrit आर्द्रा.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. आरद्रा, p. 271 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. आरद्रा, p. 271 ([source](https://archive.org/details/in.ernet.dli.2015.310468/page/n320/mode/1up))
 
 **आद्र · ādra** — Newar (Nepal Bhasa) (the Kathmandu valley) · *borrowed* · confidence: certain
 
@@ -9063,11 +11470,12 @@ The only Tamil word the Lexicon's English side returns for a search on 'Orion'. 
 
 **Modern:** circumpolar figure — glossed 'the Big Bear' but described as a lizard-shaped chain ending at Polaris · Ursa Minor / Draco / Ursa Major  
 **Sanskrit database:** `dhruva` — Dhruva (Polaris (the pole star)) ([entry](../star-names/star-names.json))  
-**Named in 34 languages:** Assamese, Balochi, Bengali, Bhili, Brahui, Divehi (Mahl), Gondi, Gujarati, Gujarati or Kutchi, Hindi, Kannada, Kashmiri, Konkani, Korku, Kukna (Kokna), Kutchi, Lambadi (Banjara), Malayalam, Marathi, Mavchi, Meitei (Manipuri), Mizo (Lushai), Nepali, Odia, Pashto, Pauri Bareli (Pawra), Sindhi, Sinhala, Tamil, Telugu, Teressa, Tibetan, Urdu, Western Punjabi
+**Named in 35 languages:** Assamese, Badaga, Balochi, Bengali, Bhili, Brahui, Divehi (Mahl), Gondi, Gujarati, Gujarati or Kutchi, Hindi, Kannada, Kashmiri, Konkani, Korku, Kukna (Kokna), Kutchi, Lambadi (Banjara), Malayalam, Marathi, Mavchi, Meitei (Manipuri), Mizo (Lushai), Nepali, Odia, Pashto, Pauri Bareli (Pawra), Sindhi, Sinhala, Tamil, Telugu, Teressa, Tibetan, Urdu, Western Punjabi
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
 | Assamese | গোধিকা | *godhikā* | 'the iguana / monitor lizard' (Assamese গুঁই guñi) | vernacular |
+| Badaga | — | *Aranjoti* | — | vernacular |
 | Gujarati | ધરૂપાંખડી | *dharūpāṃkhaḍī* | the pole-petal (dharū, pole star; pāṃkhaḍī, petal or wing) | vernacular |
 | Gujarati | ધ્રુ | *dhru* | from Sanskrit Dhruva | vernacular |
 | Gujarati | નાનો ખાટલિયો | *nāno khāṭaliyo* | the little cot-one | vernacular |
@@ -9159,6 +11567,15 @@ A genuine Assamese sky-figure, and an old one: the dictionary supports it with a
 
 <sub>The identification is internally inconsistent and I have graded it accordingly. The Assamese description — a row of stars in the north shaped like a monitor lizard, WITH DHRUVA AT THE TIP OF ITS TAIL — is the Purāṇic Śiśumāra, the circumpolar porpoise/reptile figure whose tail-tip is the pole star (Ursa Minor with Draco), not Ursa Major, whose stars are nowhere near the pole. The dictionary's own English gloss nevertheless says 'the Big Bear constellation'. I record the Assamese as printed and reject the English equation. Linked to shishumara on that reasoning; 'আকৱতিৰ' is DSAL OCR for আকৃতিৰ.</sub>
 
+**Aranjoti** — Badaga (Nilgiri Hills, Tamil Nadu) · *vernacular* · confidence: disputed
+
+After the wedding meal the uncle or priest asks the couple whether they have seen it, and they say yes.
+
+> asks them if they have seen Aranjoti (the pole-star)
+> <br>— E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. I, s.v. Badaga, p. 108 ([source](https://archive.org/details/castestribesofso01thuriala))
+
+<sub>Thurston glosses it as the pole star. The word resembles Arundhati, and the star shown at weddings under that name is usually Alcor. The gloss is Thurston’s habit rather than a single slip: he also writes “the pole star (Arundati)” for the Balija (vol. I, p. 143) and the Kapu (vol. III, p. 238). Among Nambutiri Brahmans (vol. V, p. 209) he keeps the pole star, Druvan, apart from Arundati.</sub>
+
 **ધરૂપાંખડી · dharūpāṃkhaḍī** — Gujarati · *vernacular* · confidence: certain
 
 Another name of the same asterism.
@@ -9233,7 +11650,9 @@ Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarat
 
 **ध्रुवमत्स्य · dhruvamatsya** — Marathi (Maharashtra) · *vernacular* · confidence: likely
 
-> ॰मत्स्य -पु. (ज्यो.) लघुऋक्ष किंवा लघुऋक्षांतील दोन मुख्य तार्‍यांपैकीं एक. दुसरा मुख्य तारा ध्रुव होय.
+An astronomer's word. The dictionary gives it for the Little Bear, or for one of its two chief stars, the other being the pole star.
+
+*No quotation: Y. R. Date et al., Maharashtra Sabdakosa (Poona, 1932-38), s.v. ध्रुव (compound ॰मत्स्य), p. 1770 is in copyright and is paraphrased only.*
 > <br>— Y. R. Date et al., Maharashtra Sabdakosa (Poona, 1932-38), s.v. ध्रुव (compound ॰मत्स्य), p. 1770 ([source](https://dsal.uchicago.edu/cgi-bin/app/marathi_query.py?qs=%E0%A4%A7%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5&searchhws=yes&matchtype=exact))
 
 <sub>A 20th-century Marathi constellation vocabulary rather than village usage: Date's own supporting quotation is from a teacher-training manual listing ध्रुवमत्स्य beside सप्तर्षि, नरतुरंगम ('man-horse' = Sagittarius) and ययाति as figures to teach children. Register 'vernacular' in the sense of Marathi-formed, but the milieu is the modern classroom, not folk tradition. Date is also internally unsure whether the word names Ursa Minor as a whole or one of its two bright stars.</sub>
@@ -9828,10 +12247,701 @@ Sanskrit Dhruva in Tamil phonology. No indigenous Tamil name for the pole star w
 
 <sub>The literal meaning is ours; the source gives none.</sub>
 
+## Orion's Belt
+
+**Modern:** Orion's Belt · Orion  
+**Sanskrit database:** `ishus-trikanda` — Iṣus trikāṇḍā (Orion's Belt - Mintaka, Alnilam, Alnitak - as the 'three-jointed arrow') ([entry](../star-names/star-names.json))  
+**Named in 35 languages:** Adi, Andamanese, Angami Naga, Balochi, Brahui, Chaura (Chowra), Galo, Garo, Gondi, Jatki (Kachhi), Kannada, Kati, Kinnauri, Kolami, Korku, Kurukh, Kutchi, Lepcha, Maithili, Malayalam, Mara (Lakher), Marathi, Mundari, Nepali, Odia, Pardhi, Pauri Bareli (Pawra), Punjabi, Rengma Naga, Santali, Sema (Sumi) Naga, Sindhi, Tajik, Tamil, Telugu
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Brahui | — | *paur* | — | vernacular |
+| Kannada | ಮೂವರು ಅರಸರು | *mūvaru arasaru* | the three kings | vernacular |
+| Kati | — | *Turík* | — | vernacular |
+| Kinnauri | — | *haṅar pöṅ* | — | vernacular |
+| Kutchi | — | *Haran* | deer | vernacular |
+| Lepcha | — | *pă-tʿŭṅ* | the upper and lower cross-sticks of a loom | vernacular |
+| Maithili | तिनडँड़िआ | *tinḍãṛiā* | three on one rod | vernacular |
+| Maithili | डण्टी-तराजू | *ḍaṇṭī-tarājū* | balance beam and scales | vernacular |
+| Marathi | तिकांडें | *tikāṇḍēṃ* | the three-shafted (thing) | vernacular |
+| Marathi | त्रिकांड्या | *trikāṇḍyā* | having three shafts/arrows | vernacular |
+| Nepali | तिन्-तारे | *tin-tāre* | 'the three stars' | vernacular |
+| Punjabi | ਤਰੰਗੜ | *taraṅgaṛ* | — | vernacular |
+| Sindhi | تَرازوُ | *tarāzū* | 'the balance, the pair of scales' | vernacular |
+| Sindhi | ٽيڙۇ | *ṭīṛū* | — | vernacular |
+| Balochi | — | *tírband* | — | folk |
+| Jatki (Kachhi) | — | *trangar* | — | folk |
+| Jatki (Kachhi) | — | *tréru* | — | folk |
+| Malayalam | — | *Mulakka-meen* | — | folk |
+| Malayalam | — | *Muzhakkol* | — | folk |
+| Malayalam | — | *Uli-uli-kol* | measuring rod | folk |
+| Malayalam | ഞേങ്ങോല്‍ | *ñēṅṅōl* | 'plough-shaft' (the beam of a plough) | folk |
+| Odia | ନଙ୍ଗଲ ଜୁଡ଼ା | *Naṅgal juṟḍ̠ā* | 'the yoked plough' — naṅgal is the western-Odia form of laṅgaḻa, a plough | folk |
+| Punjabi | ਸਰਵਣ ਦੀ ਵਹਿੰਗੀ | *sarwaṇ dī vahiṅgī* | Shravan's carrying-pole | folk |
+| Sindhi | — | *téru* | — | folk |
+| Tajik | Тарозу | *Tarozu* | scales | folk |
+| Tamil | — | *Ulakkai Velli* | pestle star | folk |
+| Telugu | బులిబుచ్చిచుక్కలు | *bulibucci cukkalu* | — | folk |
+| Telugu | బేరిచుక్కలు | *bēri cukkalu* | — | folk |
+| Telugu | గొల్లకావడి | *golla kāvaḍi* | cowherd's carrying-yoke | folk |
+| Telugu | గొల్లోడి కావిడి | *gollōḍi kāviḍi* | cowherd's carrying yoke | folk |
+| Telugu | గొరకోళ్ళు | *gorakōḷḷu* | seed-drill legs | folk |
+| Telugu | గొర్రికొయ్యలు | *gorrikoyyalu* | seed-drill pegs | folk |
+| Telugu | గొర్రునాట్లు | *gorrunāṭlu* | — | folk |
+| Telugu | గొర్తిచుక్కలు | *gorti cukkalu* | seed-drill stars | folk |
+| Telugu | గొర్తికోళ్ళు | *gortikōḷḷu* | seed-drill legs | folk |
+| Telugu | గొరుకొయ్యలు | *gorukoyyalu* | seed-drill pegs | folk |
+| Telugu | ఇప్పకొయ్యలు | *ippakoyyalu* | mahua-wood pegs | folk |
+| Telugu | కొమిరెగొయ్యలు | *komiregoyyalu* | — | folk |
+| Telugu | కాపుదారి సుక్కలు | *kāpudāri sukkalu* | — | folk |
+| Telugu | కావడిచుక్కలు | *kāvaḍi cukkalu* | carrying-yoke stars | folk |
+| Telugu | కూరెగొయ్యలు | *kūregoyyalu* | — | folk |
+| Telugu | ఆలలు | *ālalu* | — | folk |
+| Adi | — | *(figure recorded, name not)* | a quiver and arrows | tribal |
+| Andamanese | — | *bē·la-* | — | tribal |
+| Andamanese | — | *bē·la-* | — | tribal |
+| Angami Naga | — | *Thepeko, Rhupeko* | possibly 'the Carriers' | tribal |
+| Chaura (Chowra) | — | *Kenseu* | 'an old man's walking stick' | tribal |
+| Galo | — | *Karig-ipe* | the star roof-tree | tribal |
+| Garo | — | *Wak-ripe* | 'the carrying of the pig' (wak, pig) | tribal |
+| Gondi | — | *Naagarda, Nangar, Nangal, Nangir* | the plough | tribal |
+| Gondi | — | *Tipan* | — | tribal |
+| Kolami | — | *Kavadi Kunde / Kavde Kunde* | 'the tower of three pots' | tribal |
+| Korku | — | *Harnangar* | 'a plough' | tribal |
+| Kurukh | — | *ugtā-pagsī bīnkō* | the plough constellation | tribal |
+| Mara (Lakher) | — | *Vothawlapiapa* | — | tribal |
+| Mundari | — | *Har-Juait* | plough and ploughshare | tribal |
+| Mundari | — | *arâṛâ ipilko* | the yoke stars | tribal |
+| Mundari | — | *sītan ipilko* | the ploughing stars | tribal |
+| Pardhi | — | *Tira harine, Tin haran, Taran Haranya, Tran Haranya* | 'three deer' | tribal |
+| Pardhi | — | *Trirkandu* | — | tribal |
+| Pauri Bareli (Pawra) | — | *Hulgi* | the three Belt stars as the three eggs of a pigeon-like bird called hulgi | tribal |
+| Rengma Naga | — | *Arrhi (C)* | 'enemies' | tribal |
+| Rengma Naga | — | *Terrhisonkeyenyu (A)* | 'the sentries' | tribal |
+| Santali | — | *Arãṛ (ipilko)* | the yoke | tribal |
+| Santali | — | *arar ipilko* | the yoke stars | tribal |
+| Santali | — | *arar lalakko* | the yoke-cutters or dressers | tribal |
+| Santali | — | *arãṛ lalak̈ko* | the yoke that shows itself off | tribal |
+| Sema (Sumi) Naga | — | *Phoghwosülesipfemi* | 'the Rooftree-carriers' | tribal |
+| Marathi | शर | *śar* | arrow | borrowed |
+| Marathi | शर | *śara* | arrow | borrowed |
+| Odia | ଇଲ୍ୱଳା | *Ilwaḻā* | Ilvala, the asura brother of Vātāpi killed by Agastya | borrowed |
+| Odia | ଉଷା, ଅନିରୁଦ୍ଧ, ଚିତ୍ରଲେଖା | *Uṣā, Aniruddha, Citralekhā* | Uṣā daughter of king Bāṇa, her husband Aniruddha, and her companion Citralekhā | borrowed |
+
+**paur** — Brahui (Baluchistan (Sarawan, Jhalawan)) · *vernacular* · confidence: disputed
+
+Marked by Bray as from Balochi.
+
+> paur Orion's belt [Bal.]
+> <br>— Denys Bray, The Brahui Language, Parts II and III (The Brahui Problem; Etymological Vocabulary), Delhi: Government of India Press, 1934, p. 233 ([source](https://archive.org/details/in.ernet.dli.2015.283036/page/n238))
+
+<sub>Conflicts with the 1906-1907 gazetteers, where paur is the Pleiades in Brahui (Kachhi) and Balochi (Makran).</sub>
+
+**ಮೂವರು ಅರಸರು · mūvaru arasaru** — Kannada (Karnataka (Mysore)) · *vernacular* · confidence: certain
+
+The book's Kannada rendering of the Western name, presented as such — the rendering itself entered Kannada astronomy vocabulary.
+
+> ಪುನರ್ವಸು, ಮೃಗಶಿರಾ ಮೊದಲಾದ ನಕ್ಷ ತ್ರಗಳು    ಮಾಡುತ್ತದೆ. ಪಾಶ್ಚಾತ್ಯರಲ್ಲಿ "ಮೂವರು ಅರಸರು' (Three  Kings) ಎಂದು ಖ್ಯಾತಿಗೊಂಡ ಈ ಮೂರು ತಾರೆಗಳು ಸೊಗಸಾದೀ  ನಕ ಶತು
+> <br>— N. Venkatesha Ayyangar (transl.), Jyotirvinodini (Bengaluru: Karnataka Sahitya Parishattu, 1931; Karnataka Vaijnanika Grantha Mala 1), Appendix III (alphabetical sky-index), pp. 301-306 ([source](https://archive.org/details/in.ernet.dli.2015.363462))
+
+<sub> Form verified against the archive.org OCR of the book (2026-08-18); the appendix indexes every name alphabetically. Quote is a verbatim byte-slice of the archive.org OCR (imperfect OCR quoted as scanned; the page images are the authority).</sub>
+
+**Turík** — Kati (Kafiristan (Bashgul valley), Nuristan) · *vernacular* · confidence: certain
+
+> The Káfirs know the Pleiades, which they call Laruk, and Orion's belt, which they name Turík. The Great Bear they call the " Prusht " (bed), and say that the first star of the tail is the husband, the second the wife, and the third her lover.
+> <br>— G. S. Robertson, Kafiristan and its People (official report, undated, after 1893), p. 104 ([source](https://archive.org/details/kafiristanitspeo00robe/page/n103))
+
+<sub>The language is our assignment: Robertson speaks only of "the Káfirs", of the Bashgul valley, taken here as Kati/Kam speech.</sub>
+
+**haṅar pöṅ** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> haṅar pöṅ, n., Orion’s Belt.
+> <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 330 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
+
+**Haran** — Kutchi (Kutch) · *vernacular* · confidence: certain
+
+Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarati chart; its symbol is three stars in a slanting row with dotted limbs.
+
+*No quotation: John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 is in copyright and is paraphrased only.*
+> <br>— John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 ([source](https://doi.org/10.1017/S1356186325101284))
+
+<sub>Name as given in the authors' redrawn compass (Figure 5), drawing on B. Arunachalam; the article is CC BY. The figure prints 'δ ε ν Orionis'; ν is probably a slip for ζ, and 'Orion's Belt' is our reading. Literal meaning is ours. The authors call the names 'western-Indian'; the chart itself shows only symbols, and the language tag Kutchi is ours.</sub>
+
+**pă-tʿŭṅ** — Lepcha (Sikkim, Darjeeling) · *vernacular* · confidence: certain
+
+> pă-tʿŭṅ s. 1. the upper and lower cross-sticks of a loom, on which the warp-threads are stretched; 2. Orions belt i. q. nŭm-jit hik bum see jit.
+> <br>— G. B. Mainwaring and Albert Grünwedel, Dictionary of the Lepcha Language (Berlin, 1898), p. 205 ([source](https://archive.org/details/cu31924023194198))
+
+<sub>The mark after t (ʿ) is aspiration. This entry equates the word with nŭm-jit hik bum, but pp. 97 and 402 give that name to the Pleiades, and p. 97 confirms pă-tʿŭṅ as Orion's Belt.</sub>
+
+**तिनडँड़िआ · tinḍãṛiā** — Maithili (Mithila) · *vernacular* · confidence: certain
+
+Three stars set on one rod; the entry equates it with Mṛgaśiras and calls it a row of three stars in the Orion group.
+
+*No quotation: Govind Jha, Kalyani Kosh: A Maithili-English Dictionary (Darbhanga: Maharajadhiraja Kameshwar Singh Kalyani Foundation, 1999), p. 287, s.v. तिनडँड़िआ is in copyright and is paraphrased only.*
+> <br>— Govind Jha, Kalyani Kosh: A Maithili-English Dictionary (Darbhanga: Maharajadhiraja Kameshwar Singh Kalyani Foundation, 1999), p. 287, s.v. तिनडँड़िआ ([source](https://archive.org/details/dli.language.2334/page/n345))
+
+**डण्टी-तराजू · ḍaṇṭī-tarājū** — Maithili (Mithila) · *vernacular* · confidence: certain
+
+Given inside the entry तिनडँड़िआ.
+
+*No quotation: Govind Jha, Kalyani Kosh: A Maithili-English Dictionary (Darbhanga: Maharajadhiraja Kameshwar Singh Kalyani Foundation, 1999), p. 287, s.v. तिनडँड़िआ is in copyright and is paraphrased only.*
+> <br>— Govind Jha, Kalyani Kosh: A Maithili-English Dictionary (Darbhanga: Maharajadhiraja Kameshwar Singh Kalyani Foundation, 1999), p. 287, s.v. तिनडँड़िआ ([source](https://archive.org/details/dli.language.2334/page/n345))
+
+<sub>The romanisation and the literal meaning are ours.</sub>
+
+**तिकांडें · tikāṇḍēṃ** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+> तिकांडें tikāṇḍēm n तिकांड्या m The three stars composing the belt of Orion, the arrow of Shiva. See लुब्धक.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. तिकांडें, p. 378 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82&searchhws=yes&matchtype=exact))
+
+<sub>A Marathi (Prakritic ति-, not Sanskrit त्रि-) formation on कांड 'shaft, arrow-joint'. It answers the Vedic इषुस् त्रिकाण्डा, 'the three-jointed arrow', but the phonology is vernacular, so it is not simply the Sanskrit word in Marathi dress.</sub>
+
+**त्रिकांड्या · trikāṇḍyā** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+> त्रिकांड्या trikāṇḍyā a (त्रि & कांड Arrow.) The belt of Orion as composed of three stars forming the three कांड or arrows of Shiva. See under लुब्धक.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. त्रिकांड्या, p. 391 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
+
+<sub>Semi-sanskritised variant of तिकांडें, with the Sanskrit numeral त्रि restored. Molesworth's own etymological bracket makes the composition explicit.</sub>
+
+**तिन्-तारे · tin-tāre** — Nepali (Nepal, and the Nepali-speaking Darjeeling and Sikkim hills) · *vernacular* · confidence: certain
+
+Turner defines it as the name of three particular stars that always appear in a straight line.
+
+*No quotation: R. L. Turner, A Comparative and Etymological Dictionary of the Nepali Language (London: Kegan Paul, Trench, Trubner, 1931), s.v. तिन्-तारे, p. 283 is in copyright and is paraphrased only.*
+> <br>— R. L. Turner, A Comparative and Etymological Dictionary of the Nepali Language (London: Kegan Paul, Trench, Trubner, 1931), s.v. तिन्-तारे, p. 283 ([source](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?page=283))
+
+<sub>In copyright, so the finding is paraphrased and `quote` is null — the convention this database uses for Lalas, the field surveys and Sharma. THE ONE NEPALI CONSTELLATION NAME THAT DESCRIBES WHAT IS SEEN. Turner does not say the three stars are Orion's Belt, but three stars in a permanent straight line admit of no other reading at this latitude, and the identification is given here on that ground alone. Compare Sindhi ṭīṛū in northwest.json and Mizo Si-mei-talh in northeast.json — three unrelated languages, three names for the Belt, none of them Sanskrit.</sub>
+
+**ਤਰੰਗੜ · taraṅgaṛ** — Punjabi (Punjab (no dialect given)) · *vernacular* · confidence: likely
+
+Group of three bright stars in one line, known as Shravan's carrying-pole.
+
+*No quotation: Kirpal Kazak, Punjabi Sabhiachar Shabdavali Kosh (Patiala: Publication Bureau, Punjabi University), via Punjabipedia, s.v. ਤਰੰਗੜ is in copyright and is paraphrased only.*
+> <br>— Kirpal Kazak, Punjabi Sabhiachar Shabdavali Kosh (Patiala: Publication Bureau, Punjabi University), via Punjabipedia, s.v. ਤਰੰਗੜ ([source](https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%B0%E0%A9%B0%E0%A8%97%E0%A9%9C))
+
+<sub>The entry does not name Orion; three bright stars in a line with Shravan's yoke is read as the Belt.</sub>
+
+**تَرازوُ · tarāzū** — Sindhi (Sind; Baloch's dictionary is not dialect-marked at these entries) · *vernacular* · confidence: likely
+
+Baloch defines the balance, then gives it as the name of a nakshatra of stars, and glosses that with ٽيڙوُ ṭīṛū.
+
+*No quotation: Nabi Bakhsh Khan Baloch, Jāmiʻ Sindhī lughāt (Hyderabad: Sindhi Adabi Board), s.v. تَرازوُ, p. 449 is in copyright and is paraphrased only.*
+> <br>— Nabi Bakhsh Khan Baloch, Jāmiʻ Sindhī lughāt (Hyderabad: Sindhi Adabi Board), s.v. تَرازوُ, p. 449 ([source](https://dsal.uchicago.edu/cgi-bin/app/baloch_query.py?qs=تَرازوُ&searchhws=no&matchtype=containing))
+
+<sub>A SECOND SENSE FOR THE ONE UNAMBIGUOUS SINDHI STAR-NAME. This file already carries ṭīṛū for Orion's Belt from Mewaram, who gives no derivation for it; Baloch attaches it to tarāzū, the balance — the same figure as Arabic al-mīzān and the Latin jugula, three stars in a line read as the beam of a pair of scales. The grade is `likely` because Baloch's line runs balance → asterism → ṭīṛū without saying which of the two words names which, and no more is claimed. The Jāmiʻ Sindhī lughāt is monolingual — Sindhi headwords defined in Sindhi — and in copyright, so the finding is paraphrased and `quote` is null, on the footing this database uses for Lalas and the field surveys. It was searched in Sindhi rather than in English, which is why Wave 2 could not use it: the earlier pass reached it through English glosses and got nothing. name_native is the headword as DSAL prints it; the romanization is the compiler's, as it is for Mewaram, and the caveat on that stands.</sub>
+
+**ٽيڙۇ · ṭīṛū** — Sindhi (Sind (Bombay Presidency); Mewaram's dictionary is not dialect-marked) · *vernacular* · confidence: certain
+
+> ٽيڙۇ n . Orion's belt.
+> <br>— Parmanand Mewaram, A Sindhi-English Dictionary (Hyderabad, Sind: The Sind Juvenile Co-operative Society, 1910), s.v. ٽيڙۇ, p. 117 ([source](https://dsal.uchicago.edu/cgi-bin/app/mewaram_query.py?page=117))
+
+<sub>THE ONE UNAMBIGUOUS SINDHI STAR-NAME IN THE BOOK, and it owes nothing to either of the two learned traditions that supply the rest of this file: not Sanskrit ishus-trikāṇḍā or mṛgaśiras, not Arabic jauzā or an-niẓām. Mewaram gives no derivation and none is claimed here. Nothing comparable is recorded for Orion in Kashmiri, which has no name for the constellation at all. Mewaram prints no romanization: the dictionary is Sindhi script to English throughout. The roman here is the compiler's reading of the pointed Sindhi as the page image shows it, and the vowel points are Mewaram's own — see the caveats.</sub>
+
+**tírband** — Balochi (Makran, Baluchistan) · *folk* · confidence: likely
+
+Second star watched for rain, 25 days after the Pleiades, in the east a little below them. Printed as 'Cassiopeia'.
+
+> The beginning of the bashshám season is heralded to the cultivator by the rising of the Pleiades, called paur, in the early morning. Rain is to be expected within five days, and if it does not come, he must wait twenty-five days for the appearance of Cassiopeia, called tírband, in the east, a little below the Pleiades. If rain still holds off, the next star he looks for is zál, and if his hopes are once more shattered he must expect and prepare for a year of drought.
+> <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VII, Makran, Bombay: Times Press, 1906, p. 142 ([source](https://archive.org/details/in.ernet.dli.2015.279674/page/n163))
+
+<sub>The gazetteer prints 'Cassiopeia'; the reading as Orion's Belt is ours, not the source's. Grounds: the related Sindhi word tiru (ṭīṛū) is recorded for Orion's Belt, the Makran volume puts tirband in the east a little below the Pleiades, Dames (1881) and Mayer (1909) gloss Balochi tirband as Orion, and at 26 N in 1907 the first dawn sights run Pleiades about 11 June, Orion's Belt 17 July, Sirius 1 August, Canopus 28 August, matching the printed order; Cassiopeia barely sets there.</sub>
+
+**trangar** — Jatki (Kachhi) (Kachhi, Baluchistan) · *folk* · confidence: likely
+
+Second name for treru. Printed as 'Cassiopeia'.
+
+> The stars by which the cultivator is guided are katti, known to the Bráhuis as paur (Pleiades), whose appearance in the early morning in June heralds the period when floods may be expected ; tréru or trangar (Cassiopeia), which appears about the 27th of Sánwanr (July) and bids the cultivator hasten his preparations for sánwanri sowings ; ludho, known to the Bráhuis as ludav, appearing about the 15th of Bhadra (August), a signal to the cultivators that the season of juár sowing is over ; and sohél (Canopus) with its forerunner or witness (sháhid or agawán), which warns the cultivator that the end of summer is near, and that his buffaloes will shortly cease to soil in the water.
+> <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VI, Sarawan, Kachhi and Jhalawan (Kachhi part), Bombay: Times Press, 1907, p. 65 ([source](https://archive.org/details/in.ernet.dli.2015.22668/page/n387))
+
+<sub>The gazetteer prints 'Cassiopeia'; the reading as Orion's Belt is ours, not the source's. Grounds: the related Sindhi word tiru (ṭīṛū) is recorded for Orion's Belt, the Makran volume puts tirband in the east a little below the Pleiades, Dames (1881) and Mayer (1909) gloss Balochi tirband as Orion, and at 26 N in 1907 the first dawn sights run Pleiades about 11 June, Orion's Belt 17 July, Sirius 1 August, Canopus 28 August, matching the printed order; Cassiopeia barely sets there. The volume gives the Brahui names separately. Its Jatki has two forms, "Sindi or Siraiki" (the speech of Sind, not modern Siraiki) and "Punjabi Jatki or Lahnda", and it does not say which of them these names belong to; the -o endings look Sindhi. Trangar also means a net-load (same volume, p. 152-153); O'Brien (1881) records trangar for the Great Bear, but Dames (Panjab Notes and Queries, 1885) and Wilson (Shahpur, 1899) record it for Orion, which supports the reading here. That Great Bear sense conflicts with a dawn riser in July, so the word may name different groups in different places.</sub>
+
+**tréru** — Jatki (Kachhi) (Kachhi, Baluchistan) · *folk* · confidence: likely
+
+Appears about 27 Sawan (July); hasten sowing preparations. Printed as 'Cassiopeia'.
+
+> The stars by which the cultivator is guided are katti, known to the Bráhuis as paur (Pleiades), whose appearance in the early morning in June heralds the period when floods may be expected ; tréru or trangar (Cassiopeia), which appears about the 27th of Sánwanr (July) and bids the cultivator hasten his preparations for sánwanri sowings ; ludho, known to the Bráhuis as ludav, appearing about the 15th of Bhadra (August), a signal to the cultivators that the season of juár sowing is over ; and sohél (Canopus) with its forerunner or witness (sháhid or agawán), which warns the cultivator that the end of summer is near, and that his buffaloes will shortly cease to soil in the water.
+> <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VI, Sarawan, Kachhi and Jhalawan (Kachhi part), Bombay: Times Press, 1907, p. 65 ([source](https://archive.org/details/in.ernet.dli.2015.22668/page/n387))
+
+<sub>The gazetteer prints 'Cassiopeia'; the reading as Orion's Belt is ours, not the source's. Grounds: the related Sindhi word tiru (ṭīṛū) is recorded for Orion's Belt, the Makran volume puts tirband in the east a little below the Pleiades, Dames (1881) and Mayer (1909) gloss Balochi tirband as Orion, and at 26 N in 1907 the first dawn sights run Pleiades about 11 June, Orion's Belt 17 July, Sirius 1 August, Canopus 28 August, matching the printed order; Cassiopeia barely sets there. The volume gives the Brahui names separately. Its Jatki has two forms, "Sindi or Siraiki" (the speech of Sind, not modern Siraiki) and "Punjabi Jatki or Lahnda", and it does not say which of them these names belong to; the -o endings look Sindhi.</sub>
+
+**Mulakka-meen** — Malayalam (southern Kerala) · *folk* · confidence: certain
+
+Its position marks time at night; used to navigate between reefs and shore.
+
+*No quotation: P. Robert (Friends of Marine Life, Valiathura; tr. from Malayalam by Sebastian Mathew), 'Starry, Starry Night', Samudra Report No. 53, ICSF, July 2009, pp. 38-40 is in copyright and is paraphrased only.*
+> <br>— P. Robert (Friends of Marine Life, Valiathura; tr. from Malayalam by Sebastian Mathew), 'Starry, Starry Night', Samudra Report No. 53, ICSF, July 2009, pp. 38-40 ([source](https://www.icsf.net/wp-content/uploads/2021/06/3342_art_art09.pdf))
+
+**Muzhakkol** — Malayalam (Alappuzha coast) · *folk* · confidence: likely
+
+Used with other stars to fix direction, time and distance at sea; rises about 8 p.m.
+
+*No quotation: Pratheesh Padath, 'Beyond the waves: ethnic socio-cultural life and transforming women's roles in the Alappuzha sea fishermen community', Indi@logs 12(1), 2025, pp. 49-73, p. 57 is in copyright and is paraphrased only.*
+> <br>— Pratheesh Padath, 'Beyond the waves: ethnic socio-cultural life and transforming women's roles in the Alappuzha sea fishermen community', Indi@logs 12(1), 2025, pp. 49-73, p. 57 ([source](https://revistes.uab.cat/indialogs/article/download/v12-n1-padath/305-pdf-en))
+
+<sub>The article reports these names from secondary literature and its grouping is loose. It identifies no star: Orion's Belt is our reading, from Uli-uli-kol, measuring rod, in southern Kerala. The meaning measuring rod is ours.</sub>
+
+**Uli-uli-kol** — Malayalam (southern Kerala) · *folk* · confidence: certain
+
+In mid-sky (November to March) used for time and for passage between offshore reefs and shore.
+
+*No quotation: P. Robert (Friends of Marine Life, Valiathura; tr. from Malayalam by Sebastian Mathew), 'Starry, Starry Night', Samudra Report No. 53, ICSF, July 2009, pp. 38-40 is in copyright and is paraphrased only.*
+> <br>— P. Robert (Friends of Marine Life, Valiathura; tr. from Malayalam by Sebastian Mathew), 'Starry, Starry Night', Samudra Report No. 53, ICSF, July 2009, pp. 38-40 ([source](https://www.icsf.net/wp-content/uploads/2021/06/3342_art_art09.pdf))
+
+**ഞേങ്ങോല്‍ · ñēṅṅōl** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *folk* · confidence: disputed
+
+An agricultural time-marker. Gundert: it rises in the month of Dhanu (mid-December to mid-January) about an hour after sunset, and its rising tells the cultivator when to do ചക്രം ചവിട്ടുക — 'to clear a ricefield of water preparatory to sowing' (Gundert s.v. ചക്രം, p. 340).
+
+> ഞേങ്ങോല്‍ ñēṅṅō̄l‍ ńēṇṇōl (T. ഞാഞ്ചില്‍ , M. നേ ഞ്ഞില്‍ , Te. നാഗില്‍ , C. നേഗില്‍ , Tu. നായര്‍ ) 1.Plough-shaft ... 3. a constellation മുഴക്കോല്‍ rising in Dhanu an hour aftor sunset & indicating the time for treading the wheel previous to sowing (see ചക്രം ചവിട്ടുക ).
+> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. ഞേങ്ങോല്‍ ñēṅṅōl, p. 413 (sense 3) ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?qs=%E0%B4%9E%E0%B5%87%E0%B4%99%E0%B5%8D%E0%B4%99%E0%B5%8B%E0%B4%B2%E0%B5%8D%E2%80%8D&searchhws=yes&matchtype=exact))
+
+<sub>The single most valuable item here: a Malayalam constellation named from a farm implement, defined by its use rather than by any Sanskrit asterism, and cross-referenced by Gundert to a second implement-name, മുഴക്കോല്‍ 'measuring-rod' (p. 846). A short straight row of stars is what both names describe. Orion's Belt fits the stated datum well — in mid-December it clears the eastern horizon roughly an hour after sunset — but Gundert names no stars and no other source consulted repeats the identification, so it is left disputed. Note also that Gundert's Tulu cognate for the implement is നായര്‍ nāyar, not a star word.</sub>
+
+**ନଙ୍ଗଲ ଜୁଡ଼ା · Naṅgal juṟḍ̠ā** — Odia (Sambalpur (western Odisha)) · *folk* · confidence: certain
+
+THE agricultural entry in this file. Praharaj's note: the Khaṛiās of Sambalpur do not yoke the plough — that is, do not begin the paddy sowing — until this asterism has risen, which is to say not before the month of Baiśākha; and it is for that reason that the cluster is called Naṅgal-juṛā.
+
+> ନଙ୍ଗଲ ଜୁଡ଼ା— Naṅgal juṟḍ̠ā ପ୍ରାଦେ. (ସମ୍ବଲପୁର) ବି— ତାରାପୁଞ୍ଜବିଶେଷ; ଇଲ୍ୱଳା ନକ୍ଷତ୍ର (କାଳପୁରୁଷର କଟିବନ୍ଧନ)— The belt of Orion (a constellation). [ଦ୍ର—ସମ୍ବଲପୁରର ଖଡ଼ିଆମାନେ ଏ ନକ୍ଷତ୍ରର ଉଦୟ ନ ହେଲେ (ବୈଶାଖ ମାସ ନ ହେଲେ) ଲଙ୍ଗଳ ଯୋଚନ୍ତି ନାହିଁ ଅର୍ଥାତ୍ ଧାନବୁଣାବୁଣି କାମ କରନ୍ତି ନାହିଁ । ଏଣୁ ଏ ନକ୍ଷତ୍ର ପୁଞ୍ଜକୁ 'ନଙ୍ଗଲଜୁଡ଼ା' ବୋଲାଯାଏ ।]
+> <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ନଙ୍ଗଲ ଜୁଡ଼ା Naṅgal juṟḍ̠ā, p. 4106 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%A8%E0%AC%99%E0%AD%8D%E0%AC%97%E0%AC%B2&searchhws=no&matchtype=default))
+
+<sub>Register tagged folk rather than tribal: the WORD is marked ପ୍ରାଦେ. (ସମ୍ବଲପୁର), i.e. provincial western Odia, and it is the OBSERVANCE that Praharaj attributes to the Khaṛiā (ଖଡ଼ିଆ) community. Astronomically the note is loose — Orion's Belt is a winter object and is already setting in the evening by Baiśākha (April-May); the practical marker is presumably the belt's heliacal or seasonal disappearance rather than a rising, or the 'rising' is a morning one. I have not emended Praharaj.</sub>
+
+**ਸਰਵਣ ਦੀ ਵਹਿੰਗੀ · sarwaṇ dī vahiṅgī** — Punjabi (Punjab (no dialect given)) · *folk* · confidence: likely
+
+Given as the name by which the three stars are known.
+
+*No quotation: Kirpal Kazak, Punjabi Sabhiachar Shabdavali Kosh (Patiala: Publication Bureau, Punjabi University), via Punjabipedia, s.v. ਤਰੰਗੜ is in copyright and is paraphrased only.*
+> <br>— Kirpal Kazak, Punjabi Sabhiachar Shabdavali Kosh (Patiala: Publication Bureau, Punjabi University), via Punjabipedia, s.v. ਤਰੰਗੜ ([source](https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%B0%E0%A9%B0%E0%A8%97%E0%A9%9C))
+
+<sub>Second name from the same entry. The entry does not name Orion; three bright stars in one line is read by us as the Belt. The literal meaning is ours.</sub>
+
+**téru** — Sindhi (Las Bela, Baluchistan (Lasi dialect)) · *folk* · confidence: likely
+
+Appears about 27 July; signal to prepare sowings. Printed as 'Cassiopeia'.
+
+> The stars by which the cultivator is guided are katti (Pleiades), whose appearance in the early morning in June heralds the period when floods may be expected, téru (Cassiopeia), which appears about the 27th of July and bids the cultivator hasten his preparations for sowings, ludho, appearing about the 15th of August, is a signal to the cultivators that the season of juári sowing is over, and sohél or aith (Canopus) with its forerunner (sháhid or agawán) which warns the cultivator that the end of the summer is near.
+> <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VIII, Las Bela, Allahabad: Pioneer Press, 1907, p. 77 ([source](https://archive.org/details/in.ernet.dli.2015.279673/page/n92))
+
+<sub>The gazetteer prints 'Cassiopeia'; the reading as Orion's Belt is ours, not the source's. Grounds: the related Sindhi word tiru (ṭīṛū) is recorded for Orion's Belt, the Makran volume puts tirband in the east a little below the Pleiades, Dames (1881) and Mayer (1909) gloss Balochi tirband as Orion, and at 26 N in 1907 the first dawn sights run Pleiades about 11 June, Orion's Belt 17 July, Sirius 1 August, Canopus 28 August, matching the printed order; Cassiopeia barely sets there. The volume calls these the Lasi cultivator's stars; the dominant language of Las Bela is given as Sindhi (called Jadgali by Brahuis).</sub>
+
+**Тарозу · Tarozu** — Tajik (Khingou valley, Tajikistan) · *folk* · confidence: certain
+
+One man of Vakhio Bolo said its setting behind a mountain marked New Year.
+
+*No quotation: N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 288, 293 is in copyright and is paraphrased only.*
+> <br>— N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 288, 293 ([source](https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795))
+
+<sub>The Cyrillic is as printed in the Russian paper, which does not use the special Tajik letters; the roman form is made from it. 31 of 56 people could name it. Some join it with the Pleiades as Parvin Tarozu.</sub>
+
+**Ulakkai Velli** — Tamil (Tamil Nadu coast) · *folk* · confidence: certain
+
+*No quotation: K. R. A. Narasiah, 'Sailing vessels and navigation in the early days' (lecture slides, Tamil Heritage Foundation site), slide 31 is in copyright and is paraphrased only.*
+> <br>— K. R. A. Narasiah, 'Sailing vessels and navigation in the early days' (lecture slides, Tamil Heritage Foundation site), slide 31 ([source](https://www.tamilheritage.org/kidangku/nara_m/vessels.pdf))
+
+<sub>One row of a table of equivalents on slide 31, which cites no source; the spelling is the lecturer's and no Tamil letters are printed. The literal meaning is ours.</sub>
+
+**బులిబుచ్చిచుక్కలు · bulibucci cukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ko. 12; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three stars in a row that rise in the east and reach the west.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. బులిబుచ్చిచుక్కలు, p. 298 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. బులిబుచ్చిచుక్కలు, p. 298
+
+<sub>The source says only that three stars stand in a row. Orion's Belt is our reading and is not proved: the related farmers' volume (Krishnamurti, vol. 1, pp. 311-312) also describes three stars in the tail of the Saptarṣi as a set. Romanisation is ours; the source prints none.</sub>
+
+**బేరిచుక్కలు · bēri cukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 11; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three stars in a row.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. బేరిచుక్కలు, p. 302 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. బేరిచుక్కలు, p. 302
+
+<sub>The source says only that three stars stand in a row. Orion's Belt is our reading and is not proved: the related farmers' volume (Krishnamurti, vol. 1, pp. 311-312) also describes three stars in the tail of the Saptarṣi as a set. Romanisation is ours; the source prints none.</sub>
+
+**గొల్లకావడి · golla kāvaḍi** — Telugu (Coastal Andhra Pradesh (survey villages ko. 33, 36, 37, 39-41, 43-51)) · *folk* · confidence: likely
+
+Three stars in a row, like the pole of a shoulder-yoke. The source calls the group the Ārdrā asterism.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గొల్లకావడి, p. 310 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గొల్లకావడి, p. 310 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source says Ārdrā (Betelgeuse in the usual identification); Orion's Belt is our reading, from its three stars in a row. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**గొల్లోడి కావిడి · gollōḍi kāviḍi** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ko. 23, 45, 49; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three stars in a row that rise in the east at night and go to the west. Also gollāḍi kāviḍi, golla kāviḍi.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొల్లోడి కావిడి, p. 134 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొల్లోడి కావిడి, p. 134
+
+<sub>This source names no modern or Sanskrit star; the Belt is our identification. The farmers' volume (p. 310) gives golla kāvaḍi as three stars in a row like a yoke pole and calls it Ārudrā. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**గొరకోళ్ళు · gorakōḷḷu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 22, 24, 25, 27; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134
+
+<sub>Given as a synonym in the entry gorrikoyyalu. The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**గొర్రికొయ్యలు · gorrikoyyalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 22, 24, 25, 27; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134
+
+<sub>The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Under pillalakōḍi (pp. 257-258) the same book spells the word గొరికొయ్యలు. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**గొర్రునాట్లు · gorrunāṭlu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 6; the form gortināṭlu ra. 7; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రునాట్లు, p. 134 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రునాట్లు, p. 134
+
+<sub>Own entry, with a cross-reference to gorrikoyyalu. The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Romanisation is ours; the source prints none.</sub>
+
+**గొర్తిచుక్కలు · gorti cukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 22, 24, 25, 27; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134
+
+<sub>Given as a synonym in the entry gorrikoyyalu. It also has its own entry on p. 133, read only in the archive's machine text, where the survey codes look like ra. 1, 19. The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**గొర్తికోళ్ళు · gortikōḷḷu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 11, 13; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్తికోళ్ళు, pp. 133-134 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్తికోళ్ళు, pp. 133-134
+
+<sub>Also a synonym in the entry gorrikoyyalu (p. 134). Page 133 was read only in the archive's machine text. The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**గొరుకొయ్యలు · gorukoyyalu** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 10, 11, 13-16, 20, 26-29, 35; te. 1, 3, 4, 7-9, 11, 12, 14, 15, 20, 24-33, 38, 40, 42; ra. 6, 18, 21, 23, 27, 28; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three stars in a row like the pegs (tubes) of a seed drill; also gorukāḷḷu, gorukōḷḷu, gorrukoyyalu. The source calls the group the Ārdrā asterism.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గొరుకొయ్యలు, p. 309 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గొరుకొయ్యలు, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source calls the group the Ārudrā (Ārdrā) nakṣatra, which is Betelgeuse in the classical identification. Taking three stars in a row for Orion's Belt is ours. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**ఇప్పకొయ్యలు · ippakoyyalu** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 34; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three stars in a row like seed-drill pegs. The source calls the group the Ārdrā asterism.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. ఇప్పకొయ్యలు, p. 308 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. ఇప్పకొయ్యలు, p. 308 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source calls the group the Ārudrā (Ārdrā) nakṣatra, which is Betelgeuse in the classical identification. Taking three stars in a row for Orion's Belt is ours. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**కొమిరెగొయ్యలు · komiregoyyalu** — Telugu (Telangana (survey villages te. 16, 17, 19, 20)) · *folk* · confidence: likely
+
+Three stars in a row like the pegs of a seed drill. The source calls the group the Ārdrā asterism. Variant komregoyyalu.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కొమిరెగొయ్యలు, p. 309 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కొమిరెగొయ్యలు, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source says Ārdrā (Betelgeuse in the usual identification); Orion's Belt is our reading, from its three stars in a row. Romanisation ours: the source prints Telugu only.</sub>
+
+**కాపుదారి సుక్కలు · kāpudāri sukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 7; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three stars in a row.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. కాపుదారి సుక్కలు, p. 81 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. కాపుదారి సుక్కలు, p. 81
+
+<sub>The source says only that three stars stand in a row. Orion's Belt is our reading and is not proved: the related farmers' volume (Krishnamurti, vol. 1, pp. 311-312) also describes three stars in the tail of the Saptarṣi as a set. Romanisation is ours; the source prints none.</sub>
+
+**కావడిచుక్కలు · kāvaḍi cukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ko. 14, 16, 35, 43; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three senses by village: stars in a yoke shape, bunched at both ends and thin between (ko. 14); three stars in a row travelling east to west (ko. 16); stars that set a while after the hen-and-chicks (35, 43). Also kāviḍi sukkalu.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. కావడిచుక్కలు, p. 85 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. కావడిచుక్కలు, p. 85
+
+<sub>The source names no modern or Sanskrit star; the Belt is our identification, from the second sense. The first sense may be a different figure. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**కూరెగొయ్యలు · kūregoyyalu** — Telugu (Andhra Pradesh / Telangana (survey codes: te. 18; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three stars in a row like seed-drill pegs. Also kūragoyyalu. The source calls the group the Ārdrā asterism.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కూరెగొయ్యలు, p. 309 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కూరెగొయ్యలు, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source calls the group the Ārudrā (Ārdrā) nakṣatra, which is Betelgeuse in the classical identification. Taking three stars in a row for Orion's Belt is ours. Romanisation is ours; the source prints none.</sub>
+
+**ఆలలు · ālalu** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 51; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Three stars in a row, perhaps the same as gorukoyyalu.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. ఆలలు, p. 308 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. ఆలలు, p. 308 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source names no asterism here and only says that these may be the gorukoyyalu, which it calls Ārudrā elsewhere (p. 309). Orion's Belt is our reading of three stars in a row. Romanisation is ours; the source prints none.</sub>
+
+**(figure recorded, name not)** — Adi (Siang hills, Arunachal Pradesh) · *tribal* · confidence: certain
+
+*No quotation: J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 114 is in copyright and is paraphrased only.*
+> <br>— J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 114
+
+<sub>Only the English meaning is printed. Hutton had the Abor names from R. C. R. Cumming. He speaks of the belt alone; the sword is not mentioned. He places the Abors only on the north bank of the Brahmaputra; “Siang hills” is our label. He prints Minyong as “Minyon”.</sub>
+
+**bē·la-** — Andamanese (South Andaman (Aka-Bea and neighbouring tribes)) · *tribal* · confidence: certain
+
+The only star or constellation in the Andamans that Man found to bear a name at all.
+
+> Of all the stars and constellations Orion's belt alone is found to bear a name (bē·la-), but this is not to be wondered at, as they never venture upon any distant voyages, and do not therefore experience any necessity for studying the bearing of the various planets and constellations at different seasons, or for distinguishing them by name.
+> <br>— Man, On the Aboriginal Inhabitants of the Andaman Islands (1883), § 8, p. 118 ([source](https://archive.org/details/b24764413/page/n171))
+
+<sub>Man's trailing hyphen is his convention for a stem requiring a prefix. His explanation — no long voyages, therefore no need of star bearings — is his own inference and should be read as such; it is at least consistent with Radcliffe-Brown's independent finding forty years later in the North Andaman. The raised point after the long vowel is part of Man's spelling.</sub>
+
+**bē·la-** — Andamanese (South Andaman (Aka-Bea)) · *tribal* · confidence: certain
+
+Man says it is the only star or constellation that bears a name.
+
+> Orion's belt alone is found to bear a name (bē·la-)
+> <br>— E. H. Man, On the Aboriginal Inhabitants of the Andaman Islands, London: Anthropological Institute, 1883 (from J. Anthrop. Inst.), p. 118 ([source](https://archive.org/details/in.ernet.dli.2015.103787))
+
+**Thepeko, Rhupeko** — Angami Naga (the Angami country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
+
+Three men carrying a post for a house, who were attacked by their enemies and killed. The smaller stars hanging below, forming Orion's sword, are the enemies who ambushed them.
+
+> The three stars of the Belt of Orion are known as Thepeko, or Rhupeko (? = the Carriers). They were three men who were carrying a post for a house and were attacked by their enemies and killed.
+> <br>— J.H. Hutton, The Angami Nagas (London: Macmillan, 1921), Appendix VIII, p. 412 ([source](https://archive.org/details/in.ernet.dli.2015.81454))
+
+<sub>Hutton adds in the same paragraph that the Lhotas call the three stars three men looking for a mithan. No Lhota name is given and none is entered — Mills's own Lhota monograph, read for this pass, has no star vocabulary at all.</sub>
+
+**Kenseu** — Chaura (Chowra) (Chowra (Chaura) island, Nicobars) · *tribal* · confidence: certain
+
+Given for Teressa as Konseu.
+
+*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. Not a plough, not a yoke, not a hunter — a walking stick. The mainland reading does not reach the islands.</sub>
+
+**Karig-ipe** — Galo (Siang hills, Arunachal Pradesh) · *tribal* · confidence: certain
+
+The belt is the ridge-pole of a house.
+
+*No quotation: J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 114 is in copyright and is paraphrased only.*
+> <br>— J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 114
+
+<sub>Hutton had the Abor names from R. C. R. Cumming. He places the Abors only on the north bank of the Brahmaputra; “Siang hills” is our label. Galo is the present name of his Galong Abors.</sub>
+
+**Wak-ripe** — Garo (the Garo Hills, Assam (now Meghalaya)) · *tribal* · confidence: certain
+
+The pig brought to the funeral as food for the mourners, slung on a pole between bearers.
+
+> (10) Wak-ripe (Belt of Orion) represents the pig which was brought to the funeral as food for the mourners.
+> <br>— Major A. Playfair, The Garos (London: David Nutt, 1909), p. 86 ([source](https://archive.org/details/in.ernet.dli.2015.500276))
+
+<sub>ORION'S BELT AS A CARRIED LOAD is the north-east's own figure and it is remarkably stable across unrelated languages: Sema Phoghwosülesipfemi the rooftree-carriers, Angami Thepeko the carriers of a house-post, Lakher Vothawlapiapa two men carrying a pig, and here the Garo pig again. On the mainland the same three stars are a plough, a yoke or a bedstead; from the Garo Hills to the Chin Hills they are three men with something heavy on a pole.</sub>
+
+**Naagarda, Nangar, Nangal, Nangir** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
+
+Belt plus sword read as a plough; with Taurus, Orion's eastern shoulder, Lepus and Sirius it makes a whole farming scene.
+
+*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 is in copyright and is paraphrased only.*
+> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 ([source](https://arxiv.org/pdf/1306.2416))
+
+<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The same reading of Orion as a plough as Kurukh ugtā-pagsī bīnkō, and as the Mundari tableau in which the belt is the yoke and Rigel the ploughman.</sub>
+
+**Tipan** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
+
+Its arrival in the early night sky signals the farming season; when Tipan appears at sunset the monsoon is coming.
+
+*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 is in copyright and is paraphrased only.*
+> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 ([source](https://arxiv.org/pdf/1306.2416))
+
+<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported.</sub>
+
+**Kavadi Kunde / Kavde Kunde** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
+
+At Raipur and Landgi Pod the three pots are the Belt of Orion and Tipan is the sword; the paper notes in the same breath that in the other villages Kavde Kunde is Cygnus.
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Appendix 1.2.6 (Landgi Pod), p. 82, and 1.2.9 (Raipur), p. 83 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Appendix 1.2.6 (Landgi Pod), p. 82, and 1.2.9 (Raipur), p. 83 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. THE SAME NAME ON TWO DIFFERENT CONSTELLATIONS, IN VILLAGES A DAY'S DRIVE APART, AND THE PAPER SAYS SO ITSELF. Three stars stacked in a line are three pots stacked on a head, and the Belt and the spine of Cygnus both fit. This entry does not replace the Cygnus one above; both are kept, because the movement is the finding. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
+
+**Harnangar** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: certain
+
+Reported in all twelve villages, with two bullocks and a ploughman around it. The Korku say the plough is not in the sky from April to October, and in two villages tell a story explaining why.
+
+*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. The Greek letters are lost in the digital text of this paper: the ADS scan renders every Greek glyph as a solid black box, in the page image as well as in the extracted text. Where the paper also prints the star's proper name the designation is unambiguous and is restored here; where it prints only the Greek letter and the constellation, nothing is restored and the entry says so. The plough thread again, and here the whole farming scene is laid out star by star: the plough itself, the two bullocks drawing it, and the man behind it.</sub>
+
+**ugtā-pagsī bīnkō** — Kurukh (Chota Nagpur plateau (Oraon country), Jharkhand) · *tribal* · confidence: certain
+
+> Ugtā-pagsī, the plough. — Ugtā-pagsī bīnkō, constellation of Orion.
+> <br>— Grignard, An Oraon-English Dictionary (1924), s.v. ugtā, p. 684; also s.v. bīnkō, p. 85 ([source](https://archive.org/details/in.ernet.dli.2015.211105/page/n698))
+
+<sub>Grignard's long entry s.v. ugtā describes the parts of the Oraon plough in detail, so the metaphor is documented from the implement upwards. The same reading of Orion as Gondi Nangar/Nangal and, at one remove, the Mundari ploughing tableau. Spelling corrected in December 2026 from the page image: the machine text had "pagṛī" for pagsī, the yoke.</sub>
+
+**Vothawlapiapa** — Mara (Lakher) (the Lakher country, southern Lushai Hills (now southern Mizoram) and the Chin Hills) · *tribal* · confidence: certain
+
+Two men going along carrying a pig, caught by the great darkness as they carried it.
+
+> Orion's belt is called Vothawlapiapa. Two men were going along carrying a pig; as they were doing so Khazanghra began, and they were turned into stars.
+> <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 494 ([source](https://archive.org/details/lakhers032949mbp))
+
+<sub>Two men and a pig — the Garos put the same pig in the same three stars, five hundred miles north, as Wak-ripe, 'the carrying of the pig'. Neither Playfair nor Parry knew the other's figure. Khazanghra, also called Thimzing, is the Lakher 'great darkness', the mythical eclipse at which everything then alive was turned to stone or to stars. Nearly every Lakher star-name below is an episode interrupted by it.</sub>
+
+**Har-Juait** — Mundari (Chota Nagpur) · *tribal* · confidence: certain
+
+*No quotation: Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77, p. 70 is in copyright and is paraphrased only.*
+> <br>— Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77, p. 70 ([source](https://archive.org/details/dli.ministry.16710))
+
+<sub>Printed spelling. The source says the Sword and Belt of Orion.</sub>
+
+**arâṛâ ipilko** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: certain
+
+Part of a ploughing tableau: the middle star is the plough itself and the two outer ones the team of bullocks. Hoffmann's informants also used the group to tell the hour — 'ararako hasurtana, Orion is on the western horizon'.
+
+> (1) arâṛâipilko, the yoke stars, the three stars in Orion's belt. The middle one is supposed to represent the plough; and the two others, the team of bullocks
+> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, p. 1920; also vol. XIII, s.v. sītan-ipil, p. 4011 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n44))
+
+<sub>Hoffmann runs the parts of a star name together ('arâṛâipilko'); a space is kept here before ipil. Vol. XIII p. 4011 prints the same name araṛâipilko. Cognate with Santali arãṛ (Campbell, Bodding).</sub>
+
+**sītan ipilko** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: certain
+
+The ploughman (Rigel) with his plough and team (the belt): an elongated isosceles triangle with Rigel at the top.
+
+> (3) sītan ipilko, the ploughing stars, the group formed by these four stars.
+> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, p. 1920; also vol. XIII, s.v. sītan-ipil, p. 4011 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n44))
+
+<sub>Vol. XIII p. 4011: 'the group formed by the ploughman Rigel and his team, the three stars in Orion's belt'.</sub>
+
+**Tira harine, Tin haran, Taran Haranya, Tran Haranya** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: certain
+
+Reported in seven villages. The Spotted Deer is the one animal in the paper's hunting table important enough to reach the sky.
+
+*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
+> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
+
+<sub>THE EXCEPTION THAT PROVES THE DATABASE'S RULE ABOUT ORION. Everywhere else on the Indian mainland Orion is a farming implement and never a hunt: a plough (Mundari, Baiga), a yoke (Mundari araṛ), a bedstead, a beam or a post carried by three men (the whole north-east). The Pardhi are the one community in this database still living by hunting and scavenging, and theirs is the one Orion that is a hunt — three deer in the Belt, two hunting dogs in the Nebula, and a Pardhi man himself at Rigel. The figure follows the economy, not the language: Pardhi is an Indo-Aryan tongue close to Bhili, and the Bhils, who farm, do not see this. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
+
+**Trirkandu** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: likely
+
+Reported in eight villages, more than the deer. The paper gives no gloss; tri- is 'three' and the Pardhi vocabulary table gives taran and tran for the numeral.
+
+*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
+> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
+
+<sub>Entered separately because the paper tables it separately and offers no description at all against it, which is why the confidence is `likely` — the name is certain, its sense is not. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
+
+**Hulgi** — Pauri Bareli (Pawra) (Boradi, Pawra country, north-western Maharashtra) · *tribal* · confidence: certain
+
+In other villages the Belt is a deer with hunters around it; the Koknas of one village make the deer the Belt and Sirius, Canopus and Procyon the three hunters chasing it, Sirius being closest and shooting first, which is why the other two are angry with it.
+
+*No quotation: Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 462 is in copyright and is paraphrased only.*
+> <br>— Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 462 ([source](https://articles.adsabs.harvard.edu/pdf/2023JAHH...26..441S))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The bird-and-eggs figure yet again, and here it moves onto Orion's Belt. The same bird carries the Pleiades and part of Auriga in the entries below — hulgi is the organising creature of this sky. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
+
+**Arrhi (C)** — Rengma Naga (the Rengma country, Naga Hills (now Nagaland), and the Mikir Hills) · *tribal* · confidence: certain
+
+> The Eastern Rengmas call the belt Arrhi (" enemies "), the top star of the dagger Apo kesowa (" first attacker ") and the others Asi kekewa (" followers ").
+> <br>— J.P. Mills, The Rengma Nagas (London: Macmillan, 1937), p. 244 ([source](https://archive.org/details/dli.csl.3979))
+
+<sub>Mills letters his three Rengma languages: (A) the southern section of the Western Rengmas, (B) the northern section of the Western Rengmas, (C) the Eastern Rengmas. The letters are reproduced from his own key at p. xv.</sub>
+
+**Terrhisonkeyenyu (A)** — Rengma Naga (the Rengma country, Naga Hills (now Nagaland), and the Mikir Hills) · *tribal* · confidence: certain
+
+The whole constellation represents the sentries of a village waiting to kill travellers who are going up to it in single file.
+
+> Of the Belt of Orion the belt is called Terrhisonkeyenyu ("the sentries") (A) and the dagger Byenyu ("the strangers") (A)
+> <br>— J.P. Mills, The Rengma Nagas (London: Macmillan, 1937), p. 244–245 ([source](https://archive.org/details/dli.csl.3979))
+
+<sub>THE ONE ORION IN THE NORTH-EAST WHERE THE AMBUSHERS ARE THE BELT. Among the Semas, Angamis and Lakhers the three bright stars are the victims and the sword is the ambush; the Rengmas reverse it — the belt is the war-party lying in wait and the sword is the line of travellers walking into it. Mills letters his three Rengma languages: (A) the southern section of the Western Rengmas, (B) the northern section of the Western Rengmas, (C) the Eastern Rengmas. The letters are reproduced from his own key at p. xv.</sub>
+
+**Arãṛ (ipilko)** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *tribal* · confidence: certain
+
+Its rising is announced as an event: 'the Yoke constellation has risen'. The same word is the ordinary word for a yoke (mit' arãṛ ḍaṅra, 'a yoke of oxen').
+
+> Arãṛ. The Yoke constellation, being the three stars in Orion's belt. Arãṛ ipilko rakap'akana. The Yoke constellation has risen.
+> <br>— Campbell, A Santali-English Dictionary (1899), s.v. Arãṛ, p. 19 ([source](https://archive.org/details/cu31924096339464/page/n30))
+
+<sub>Sanskrit names no asterism for the belt alone — Mṛgaśīrṣa and Invakāḥ are the stars of Orion's head — so there is no Sanskrit counterpart to link. The identical figure is Mundari arâṛâ ipilko (Hoffmann). Campbell prints the checked consonant with a mark over the letter; it is written here p', t'.</sub>
+
+**arar ipilko** — Santali (Santal Parganas) · *tribal* · confidence: certain
+
+> The three stars of Orion’s belt are arar ipilko, the yoke stars
+> <br>— Census of India, 1931, vol. VII Bihar and Orissa, Part I Report (W. G. Lacey), Patna: Government Printing, 1933, Appendix VI "The Santals" (information furnished by Rev. P. O. Bodding), p. 297 ([source](https://archive.org/details/in.ernet.dli.2015.56026))
+
+<sub>Bodding's own notes, printed in the 1931 Census and reprinted verbatim in the Santal Parganas gazetteers of 1938 (p. 149) and 1965 (pp. 899-900); one independent witness, not three.</sub>
+
+**arar lalakko** — Santali (Santal Parganas) · *tribal* · confidence: likely
+
+> three others close by are arar lalakko, the yoke-cutters or dressers
+> <br>— Census of India, 1931, vol. VII Bihar and Orissa, Part I Report (W. G. Lacey), Patna: Government Printing, 1933, Appendix VI "The Santals" (information furnished by Rev. P. O. Bodding), p. 297 ([source](https://archive.org/details/in.ernet.dli.2015.56026))
+
+<sub>Bodding's own notes, printed in the 1931 Census and reprinted verbatim in the Santal Parganas gazetteers of 1938 (p. 149) and 1965 (pp. 899-900); one independent witness, not three. Identification with the sword is editorial; the source says only three others close by.</sub>
+
+**arãṛ lalak̈ko** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *tribal* · confidence: disputed
+
+Named only inside Bodding's entry for the Pleiades, as the thing to which the Pleiades-mallet belongs.
+
+> the arãṛ lalak̈ko (three small stars near the belt of Orion)
+> <br>— Bodding, A Santal Dictionary, vol. V (1936), s.v. so̱re̱n (ipil), p. 352 ([source](https://archive.org/details/in.ernet.dli.2015.31960/page/n360))
+
+<sub>Bodding glosses the group as 'three small stars near the belt', which read strictly points at the sword of Orion; Campbell's arãṛ is unambiguously the belt. Recorded separately rather than merged because the discrepancy is real. Only the plural in -ko is printed. Bodding's checked k, printed with two dots above, is written k̈.</sub>
+
+**Phoghwosülesipfemi** — Sema (Sumi) Naga (the Sema country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
+
+Three men killed by their enemies as they carried a tree to make the roof-beam of a house. The small stars forming the sword or scabbard are sometimes the enemies who ambushed them.
+
+> It is known as Phoghwosülesipfemi, the " Rooftree-carriers," and was once three men who were killed by their enemies as they were carrying a tree to make the roof-beam of a house.
+> <br>— J.H. Hutton, The Sema Nagas (London: Macmillan, 1921), p. 251 ([source](https://archive.org/details/semanagas00hutt))
+
+<sub>Hutton calls the Belt 'the most obvious of all constellations to those who live in these hills'. The figure is the Angami one down to the ambush and the load; the two languages are neighbours and unrelated in their star vocabulary otherwise.</sub>
+
+**शर · śar** — Marathi · *borrowed* · confidence: certain
+
+Dictionary headword.
+
+> The arrow of Shiva, i. e. the three stars composing the belt of Orion.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed., Bombay, 1857, p. 782 ([source](https://archive.org/details/india.history.resource.18455/page/n815))
+
+<sub>Romanisation is ours; the dictionary prints only Devanagari.</sub>
+
+**शर · śara** — Marathi (Maharashtra) · *borrowed* · confidence: certain
+
+> शर śara m S An arrow. 2 The arrow of Shiva, i. e. the three stars composing the belt of Orion. See under लुब्धक. 3 Distance from the Ecliptic, celestial latitude. 4 The versed sine.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. शर, p. 782 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B6%E0%A4%B0&searchhws=yes&matchtype=exact))
+
+<sub>Marked S. Included because it is the hinge of the Śiva-hunter myth that Molesworth spells out under लुब्धक, in which the Belt is the arrow, Orion/Mṛga the buck, and Sirius the hunter.</sub>
+
+**ଇଲ୍ୱଳା · Ilwaḻā** — Odia (Odisha) · *borrowed* · confidence: certain
+
+Praharaj supports it with a line of Rādhānātha Rāya's Yayāti: 'these three forms appear in one line, like Ilwaḻā in the sky'.
+
+> ଇଲ୍ୱଳା— Ilwaḻā ସଂ. ବି— କାଳପୁରୁଷ ନକ୍ଷତ୍ରପୁଞ୍ଜର କଟିଦେଶରେ ଥିବା ତିନିଟି ତାରା The Orion's belt. (ନକ୍ଷତ୍ର ତଳେ ନୋଟ ଦେଖ) ଏ ତିନିମୂର୍ତ୍ତି ଏକ ରେଖାରେ ଦିଶଇ ଇଳ୍ୱଳା ଯଥା ଆକାଶେ। —ରାଧାନାଥ, ଯଯାତି।
+> <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ଇଲ୍ୱଳା Ilwaḻā, p. 876 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%87%E0%AC%B2%E0%AD%8D%E0%AD%B1%E0%AC%B3%E0%AC%BE&searchhws=yes&matchtype=exact))
+
+<sub>Sanskrit Ilvalāḥ is a name of the stars of Orion's HEAD (see sanskrit database id ilvala, from the Taittirīya tradition); Odia has moved the name down the figure to the BELT. That shift is worth recording: the two databases hold the same word against two different asterisms, and the Odia use is consistent across Praharaj (here, at ନଙ୍ଗଲ ଜୁଡ଼ା p. 4106, and at କାଳପୁରୁଷ p. 1552).</sub>
+
+**ଉଷା, ଅନିରୁଦ୍ଧ, ଚିତ୍ରଲେଖା · Uṣā, Aniruddha, Citralekhā** — Odia (Odisha) · *borrowed* · confidence: certain
+
+From Praharaj's long systematic note on the Kālapuruṣa group (item 36 under the headword ନକ୍ଷତ୍ର), which numbers 21 stars of Orion and gives each a name. Stars 6, 7, 8 are Uṣā, Aniruddha and Citralekhā individually and 'ଇଷୁ ତ୍ରିକାଣ୍ଡ ବା ପାଶୁପତ ବାଣ' (the three-jointed arrow, or the Pāśupata shaft) collectively.
+
+> 5 କାର୍ତ୍ତିକେୟ, 6 ଉଷା, 7 ଅନିରୁଦ୍ଧ 8 ଚିତ୍ରଲେଖା; 6। 7। 8 ଇଷୁ ତ୍ରିକାଣ୍ଡ ବା ପାଶୁପତ ବାଣ, 9। 10।11।12।13 ମୟୂରତୁଣ୍ଡ, 14 କାର୍ତ୍ତବୀର୍ଯ୍ୟ 15 ବାଣରାଜ 16 ଠାରୁ 21 କାଳପୁରୁଷର ଧନୁ। … —English Orion; 1, 2, 3, Orion's head, 4 Betelgeux, 5 Bellatrix, 6 Al Nitak, 7 Al Nilam, 8 Mintaka 6.7.8 Orion's belt. 9. 10 11. 12. 13 Orion's dagger, 14 Saiph, 15 Rigel, 16. 17. 18. 19. 20. 21 Orion's bow.
+> <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ନକ୍ଷତ୍ର Nakshatra, note item 36 କାଳପୁରୁଷ ପୁଞ୍ଜ, p. 4095 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%A8%E0%AC%95%E0%AD%8D%E0%AC%B7%E0%AC%A4%E0%AD%8D%E0%AC%B0&searchhws=yes&matchtype=exact))
+
+<sub>The Uṣā-Aniruddha-Citralekhā naming of the three belt stars is not in the Sanskrit database and I have found it in no Sanskrit source; it belongs to the Odia astronomical tradition Praharaj is codifying. Bellatrix as Kārttikeya and Saiph as Kārtavīrya likewise.</sub>
+
 ## Venus as evening star
 
 **Modern:** Venus  
-**Named in 34 languages:** Angami Naga, Bengali, Bhili, Birhor, Car Nicobarese, Chepang, Chhattisgarhi, Garo, Kannada, Khasi, Kinnauri, Kolami, Kui, Kumaoni, Kurukh, Lambadi (Banjara), Lepcha, Limbu, Malayalam, Mara (Lakher), Mizo (Lushai), Nicobarese, Odia, Pashto, Santali, Sindhi, Sinhala, Sora, Tamil, Telugu, Teressa, Tulu, Vedda, Western Punjabi
+**Named in 35 languages:** Adi, Angami Naga, Bengali, Bhili, Birhor, Car Nicobarese, Chepang, Chhattisgarhi, Garo, Kannada, Khasi, Kinnauri, Kolami, Kui, Kumaoni, Kurukh, Lambadi (Banjara), Lepcha, Limbu, Malayalam, Mara (Lakher), Mizo (Lushai), Nicobarese, Odia, Pashto, Santali, Sindhi, Sinhala, Sora, Tamil, Telugu, Teressa, Tulu, Vedda, Western Punjabi
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -9861,6 +12971,7 @@ Sanskrit Dhruva in Tamil phonology. No indigenous Tamil name for the pole star w
 | Telugu | పసులచుక్క | *pasula cukka* | cattle star | folk |
 | Telugu | సంధ్యచుక్క | *sandhya cukka* | twilight star | folk |
 | Telugu | ఆలబొద్దుచుక్క | *ālaboddu cukka* | cow-hour star | folk |
+| Adi | — | *(figure recorded, name not)* | fish eye | tribal |
 | Angami Naga | — | *Kerügu-Vaphi* | 'the Thief Watcher' | tribal |
 | Bhili | चानची बायको | *Chan chi bayko* | the moon's wife | tribal |
 | Bhili | गोंडमार | *Gondmaar* | — | tribal |
@@ -10093,6 +13204,15 @@ Perhaps Venus: seen in the evening when the cows are driven home.
 
 <sub>The source itself says only that it may be Venus (శుక్రనక్షత్రం కావచ్చు). Romanisation and literal meaning are ours; the source prints neither.</sub>
 
+**(figure recorded, name not)** — Adi (Siang hills, Arunachal Pradesh) · *tribal* · confidence: certain
+
+Fish are said not to feed until it has set.
+
+*No quotation: J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 115 is in copyright and is paraphrased only.*
+> <br>— J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 115
+
+<sub>Only the English meaning is printed; other English names given are “fish-blink” and “the moon’s nurse”. Hutton had the Abor names from R. C. R. Cumming. He places the Abors only on the north bank of the Brahmaputra; “Siang hills” is our label.</sub>
+
 **Kerügu-Vaphi** — Angami Naga (the Angami country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
 
 It appears in the south-west just after sunset.
@@ -10274,668 +13394,419 @@ Appears soon after sunset before the other stars.
 
 <sub>Bodding's parenthesis 'only in books', given at all three headwords, is the point of the entry: the Sanskrit/Hindi planet name is attested in Santali print but not in Santal speech. Bodding's open o, printed with a short line below, is written o̱.</sub>
 
-## Orion's Belt
+## The rainbow
 
-**Modern:** Orion's Belt · Orion  
-**Sanskrit database:** `ishus-trikanda` — Iṣus trikāṇḍā (Orion's Belt - Mintaka, Alnilam, Alnitak - as the 'three-jointed arrow') ([entry](../star-names/star-names.json))  
-**Named in 32 languages:** Andamanese, Angami Naga, Balochi, Brahui, Chaura (Chowra), Garo, Gondi, Jatki (Kachhi), Kannada, Kati, Kinnauri, Kolami, Korku, Kurukh, Kutchi, Lepcha, Maithili, Malayalam, Mara (Lakher), Marathi, Mundari, Nepali, Odia, Pardhi, Pauri Bareli (Pawra), Punjabi, Rengma Naga, Santali, Sema (Sumi) Naga, Sindhi, Tamil, Telugu
+**Modern:** the rainbow  
+**Named in 35 languages:** Balochi, Bengali, Bhili, Brahui, Chepang, Churahi, Dimasa, Divehi (Mahl), Gondi, Gujarati, Gurung, Hindi, Hindustani, Khamti, Kinnauri, Kolami, Konkani, Kukna (Kokna), Kului, Lambadi (Banjara), Lepcha, Mara (Lakher), Meitei (Manipuri), Nyishi, Odia, Pahari (not further named), Pashto, Punjabi, Rohingya, Sema (Sumi) Naga, Shina, Sylheti, Telugu, Tibetan, Toda
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
-| Brahui | — | *paur* | — | vernacular |
-| Kannada | ಮೂವರು ಅರಸರು | *mūvaru arasaru* | the three kings | vernacular |
-| Kati | — | *Turík* | — | vernacular |
-| Kinnauri | — | *haṅar pöṅ* | — | vernacular |
-| Kutchi | — | *Haran* | deer | vernacular |
-| Lepcha | — | *pă-tʿŭṅ* | the upper and lower cross-sticks of a loom | vernacular |
-| Maithili | तिनडँड़िआ | *tinḍãṛiā* | three on one rod | vernacular |
-| Maithili | डण्टी-तराजू | *ḍaṇṭī-tarājū* | balance beam and scales | vernacular |
-| Marathi | तिकांडें | *tikāṇḍēṃ* | the three-shafted (thing) | vernacular |
-| Marathi | त्रिकांड्या | *trikāṇḍyā* | having three shafts/arrows | vernacular |
-| Nepali | तिन्-तारे | *tin-tāre* | 'the three stars' | vernacular |
-| Punjabi | ਤਰੰਗੜ | *taraṅgaṛ* | — | vernacular |
-| Sindhi | تَرازوُ | *tarāzū* | 'the balance, the pair of scales' | vernacular |
-| Sindhi | ٽيڙۇ | *ṭīṛū* | — | vernacular |
-| Balochi | — | *tírband* | — | folk |
-| Jatki (Kachhi) | — | *trangar* | — | folk |
-| Jatki (Kachhi) | — | *tréru* | — | folk |
-| Malayalam | — | *Mulakka-meen* | — | folk |
-| Malayalam | — | *Muzhakkol* | — | folk |
-| Malayalam | — | *Uli-uli-kol* | measuring rod | folk |
-| Malayalam | ഞേങ്ങോല്‍ | *ñēṅṅōl* | 'plough-shaft' (the beam of a plough) | folk |
-| Odia | ନଙ୍ଗଲ ଜୁଡ଼ା | *Naṅgal juṟḍ̠ā* | 'the yoked plough' — naṅgal is the western-Odia form of laṅgaḻa, a plough | folk |
-| Punjabi | ਸਰਵਣ ਦੀ ਵਹਿੰਗੀ | *sarwaṇ dī vahiṅgī* | Shravan's carrying-pole | folk |
-| Sindhi | — | *téru* | — | folk |
-| Tamil | — | *Ulakkai Velli* | pestle star | folk |
-| Telugu | బులిబుచ్చిచుక్కలు | *bulibucci cukkalu* | — | folk |
-| Telugu | బేరిచుక్కలు | *bēri cukkalu* | — | folk |
-| Telugu | గొల్లకావడి | *golla kāvaḍi* | cowherd's carrying-yoke | folk |
-| Telugu | గొల్లోడి కావిడి | *gollōḍi kāviḍi* | cowherd's carrying yoke | folk |
-| Telugu | గొరకోళ్ళు | *gorakōḷḷu* | seed-drill legs | folk |
-| Telugu | గొర్రికొయ్యలు | *gorrikoyyalu* | seed-drill pegs | folk |
-| Telugu | గొర్రునాట్లు | *gorrunāṭlu* | — | folk |
-| Telugu | గొర్తిచుక్కలు | *gorti cukkalu* | seed-drill stars | folk |
-| Telugu | గొర్తికోళ్ళు | *gortikōḷḷu* | seed-drill legs | folk |
-| Telugu | గొరుకొయ్యలు | *gorukoyyalu* | seed-drill pegs | folk |
-| Telugu | ఇప్పకొయ్యలు | *ippakoyyalu* | mahua-wood pegs | folk |
-| Telugu | కొమిరెగొయ్యలు | *komiregoyyalu* | — | folk |
-| Telugu | కాపుదారి సుక్కలు | *kāpudāri sukkalu* | — | folk |
-| Telugu | కావడిచుక్కలు | *kāvaḍi cukkalu* | carrying-yoke stars | folk |
-| Telugu | కూరెగొయ్యలు | *kūregoyyalu* | — | folk |
-| Telugu | ఆలలు | *ālalu* | — | folk |
-| Andamanese | — | *bē·la-* | — | tribal |
-| Andamanese | — | *bē·la-* | — | tribal |
-| Angami Naga | — | *Thepeko, Rhupeko* | possibly 'the Carriers' | tribal |
-| Chaura (Chowra) | — | *Kenseu* | 'an old man's walking stick' | tribal |
-| Garo | — | *Wak-ripe* | 'the carrying of the pig' (wak, pig) | tribal |
-| Gondi | — | *Naagarda, Nangar, Nangal, Nangir* | the plough | tribal |
-| Gondi | — | *Tipan* | — | tribal |
-| Kolami | — | *Kavadi Kunde / Kavde Kunde* | 'the tower of three pots' | tribal |
-| Korku | — | *Harnangar* | 'a plough' | tribal |
-| Kurukh | — | *ugtā-pagsī bīnkō* | the plough constellation | tribal |
-| Mara (Lakher) | — | *Vothawlapiapa* | — | tribal |
-| Mundari | — | *Har-Juait* | plough and ploughshare | tribal |
-| Mundari | — | *arâṛâ ipilko* | the yoke stars | tribal |
-| Mundari | — | *sītan ipilko* | the ploughing stars | tribal |
-| Pardhi | — | *Tira harine, Tin haran, Taran Haranya, Tran Haranya* | 'three deer' | tribal |
-| Pardhi | — | *Trirkandu* | — | tribal |
-| Pauri Bareli (Pawra) | — | *Hulgi* | the three Belt stars as the three eggs of a pigeon-like bird called hulgi | tribal |
-| Rengma Naga | — | *Arrhi (C)* | 'enemies' | tribal |
-| Rengma Naga | — | *Terrhisonkeyenyu (A)* | 'the sentries' | tribal |
-| Santali | — | *Arãṛ (ipilko)* | the yoke | tribal |
-| Santali | — | *arar ipilko* | the yoke stars | tribal |
-| Santali | — | *arar lalakko* | the yoke-cutters or dressers | tribal |
-| Santali | — | *arãṛ lalak̈ko* | the yoke that shows itself off | tribal |
-| Sema (Sumi) Naga | — | *Phoghwosülesipfemi* | 'the Rooftree-carriers' | tribal |
-| Marathi | शर | *śar* | arrow | borrowed |
-| Marathi | शर | *śara* | arrow | borrowed |
-| Odia | ଇଲ୍ୱଳା | *Ilwaḻā* | Ilvala, the asura brother of Vātāpi killed by Agastya | borrowed |
-| Odia | ଉଷା, ଅନିରୁଦ୍ଧ, ଚିତ୍ରଲେଖା | *Uṣā, Aniruddha, Citralekhā* | Uṣā daughter of king Bāṇa, her husband Aniruddha, and her companion Citralekhā | borrowed |
+| Balochi | درین | *drín* | — | vernacular |
+| Brahui | — | *bil-sum* | bow-arrow | vernacular |
+| Chepang | — | *yo* | — | vernacular |
+| Divehi (Mahl) | — | *igirisá, or wáredúni* | — | vernacular |
+| Gurung | — | *xyaagõ* | — | vernacular |
+| Hindi | — | *Dhanus* | bow | vernacular |
+| Hindustani | — | *(figure recorded, name not)* | the bow of Father Adam (Baba Adam) | vernacular |
+| Kinnauri | — | *brāmĕts* | — | vernacular |
+| Konkani | — | *ḍoṁḍû bâla* | — | vernacular |
+| Lepcha | — | *tŭṅ-kuṅ* | — | vernacular |
+| Meitei (Manipuri) | চুমথাঙখানবা | *Chumthângkhânba* | — | vernacular |
+| Odia | ରାମଧନୁ | *rāmadhanu* | Rama's bow | vernacular |
+| Odia | ଆର୍ଦ୍ରାବଳି | *ārdrābaḷi* | Ardra row | vernacular |
+| Pahari (not further named) | — | *Panihârin* | the female water-bearer | vernacular |
+| Pashto | دَ بوډئِي ټال | *da būḏḏa’ī ṯṯāl* | the old woman's swing | vernacular |
+| Pashto | شنه زرغونه | *s̱ẖna’h zarg̠ẖūna’h* | green and verdant | vernacular |
+| Pashto | شنه کاسه سره کاسه | *s̱ẖ’na’h kāsa’h sara’h kāsa’h* | a green and red cup | vernacular |
+| Punjabi | — | *(figure recorded, name not)* | the swing of Bibi Bai, wife of the saint Sakhi Sarwar | vernacular |
+| Rohingya | — | *dónú* | — | vernacular |
+| Shina | — | *biẓon* | bow in the clear sky (CDIAL etymology) | vernacular |
+| Telugu | హరివిల్లు | *harivillu* | Hari's bow | vernacular |
+| Bengali | কাঁড় | *kā̃ṛ* | — | folk |
+| Bengali | আরা | *ārā* | — | folk |
+| Bengali | আরাখেচা | *ārākhecā* | rainbow + to draw out | folk |
+| Churahi | — | *Rukhal* | — | folk |
+| Gujarati | — | *kachbi* | — | folk |
+| Hindi | — | *Dhaman-gota* | a ball of variegated colours | folk |
+| Kului | — | *buḍhī nāgan* | old she-snake | folk |
+| Odia | ଆର୍ଦାବଳି | *ārdābaḷi* | — | folk |
+| Sylheti | — | *Rāmdhanu* | the bow of Ram | folk |
+| Telugu | అరగాలం | *aragālaṁ* | — | folk |
+| Telugu | కొరడు | *koraḍu* | — | folk |
+| Telugu | సింగిడి | *siṅgiḍi* | — | folk |
+| Tibetan | གཟའ་ | *γza* | — | folk |
+| Bhili | बाण पडला | *Baan Padla* | arrow dropped | tribal |
+| Dimasa | — | *Jengolongmânder* | — | tribal |
+| Gondi | — | *Kamarpatta; Gulel* | — | tribal |
+| Khamti | — | *hung kin nam* | — | tribal |
+| Kolami | — | *Ayak / Aikawa / Ayyakawa* | 'the grandparents' — Ayyak the grandfather at the violet end and awa the grandmother at the red | tribal |
+| Kukna (Kokna) | देवधनी | *Dev Dhani* | God's bow | tribal |
+| Mara (Lakher) | — | *Meisakupa* | — | tribal |
+| Nyishi | — | *argogo* | — | tribal |
+| Sema (Sumi) Naga | — | *Kungumi ’phuku* | the sky spirit’s leg, or bridge | tribal |
+| Toda | — | *kvarvarvirsh* | — | tribal |
+| Lambadi (Banjara) | — | *Indra-dhanush* | 'Indra's bow' | borrowed |
+| Telugu | ఇంద్రజిత్తు | *indrajittu* | (the name of Indrajit) | borrowed |
 
-**paur** — Brahui (Baluchistan (Sarawan, Jhalawan)) · *vernacular* · confidence: disputed
+**درین · drín** — Balochi (Sulaiman hills and Derajat (northern Balochi)) · *vernacular* · confidence: certain
 
-Marked by Bray as from Balochi.
+> drín, rainbow.
+> <br>— M. Longworth Dames, A Sketch of the Northern Balochi Language, Journal of the Asiatic Society of Bengal, Extra Number, 1880 (issued 1881), Vocabulary, p. 73 ([source](https://archive.org/details/dli.csl.7738/page/n73))
 
-> paur Orion's belt [Bal.]
-> <br>— Denys Bray, The Brahui Language, Parts II and III (The Brahui Problem; Etymological Vocabulary), Delhi: Government of India Press, 1934, p. 233 ([source](https://archive.org/details/in.ernet.dli.2015.283036/page/n238))
+**bil-sum** — Brahui (Baluchistan (Sarawan, Jhalawan)) · *vernacular* · confidence: certain
 
-<sub>Conflicts with the 1906-1907 gazetteers, where paur is the Pleiades in Brahui (Kachhi) and Balochi (Makran).</sub>
+Also bil-a-sum, bow and arrows.
 
-**ಮೂವರು ಅರಸರು · mūvaru arasaru** — Kannada (Karnataka (Mysore)) · *vernacular* · confidence: certain
+> Rainbow: jammak dassēr, bil-sum karē, the clouds poured with rain, and then there was a rainbow. [‘ bow-arrow ’]
+> <br>— Denys Bray, The Brahui Language, Parts II and III (The Brahui Problem; Etymological Vocabulary), Delhi: Government of India Press, 1934, p. 73 ([source](https://archive.org/details/in.ernet.dli.2015.283036/page/n78))
 
-The book's Kannada rendering of the Western name, presented as such — the rendering itself entered Kannada astronomy vocabulary.
+**yo** — Chepang (central Nepal) · *vernacular* · confidence: certain
 
-> ಪುನರ್ವಸು, ಮೃಗಶಿರಾ ಮೊದಲಾದ ನಕ್ಷ ತ್ರಗಳು    ಮಾಡುತ್ತದೆ. ಪಾಶ್ಚಾತ್ಯರಲ್ಲಿ "ಮೂವರು ಅರಸರು' (Three  Kings) ಎಂದು ಖ್ಯಾತಿಗೊಂಡ ಈ ಮೂರು ತಾರೆಗಳು ಸೊಗಸಾದೀ  ನಕ ಶತು
-> <br>— N. Venkatesha Ayyangar (transl.), Jyotirvinodini (Bengaluru: Karnataka Sahitya Parishattu, 1931; Karnataka Vaijnanika Grantha Mala 1), Appendix III (alphabetical sky-index), pp. 301-306 ([source](https://archive.org/details/in.ernet.dli.2015.363462))
+Rainbow; also the colours seen in spray.
 
-<sub> Form verified against the archive.org OCR of the book (2026-08-18); the appendix indexes every name alphabetically. Quote is a verbatim byte-slice of the archive.org OCR (imperfect OCR quoted as scanned; the page images are the authority).</sub>
+*No quotation: Ross Caughley, Dictionary of Chepang: a Tibeto-Burman language of Nepal, PL-502 (Canberra: Pacific Linguistics, 2000), s.v. yo, p. 220 is in copyright and is paraphrased only.*
+> <br>— Ross Caughley, Dictionary of Chepang: a Tibeto-Burman language of Nepal, PL-502 (Canberra: Pacific Linguistics, 2000), s.v. yo, p. 220 ([source](https://openresearch-repository.anu.edu.au/items/91c3c38c-91c3-450f-b396-e468d146fae6))
 
-**Turík** — Kati (Kafiristan (Bashgul valley), Nuristan) · *vernacular* · confidence: certain
+**igirisá, or wáredúni** — Divehi (Mahl) (Maldives) · *vernacular* · confidence: certain
 
-> The Káfirs know the Pleiades, which they call Laruk, and Orion's belt, which they name Turík. The Great Bear they call the " Prusht " (bed), and say that the first star of the tail is the husband, the second the wife, and the third her lover.
-> <br>— G. S. Robertson, Kafiristan and its People (official report, undated, after 1893), p. 104 ([source](https://archive.org/details/kafiristanitspeo00robe/page/n103))
+> Rainbow - igirisá, or wáredúni.
+> <br>— Lieut. W. Christopher, 'Vocabulary of the Maldivian Language', Journal of the Royal Asiatic Society 6 (1841), pp. 42-76, p. 64 ([source](https://archive.org/details/jstor-25207540))
 
-<sub>The language is our assignment: Robertson speaks only of "the Káfirs", of the Bashgul valley, taken here as Kati/Kam speech.</sub>
+<sub>Two words for the rainbow; the accents are Christopher's.</sub>
 
-**haṅar pöṅ** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
+**xyaagõ** — Gurung (central Nepal) · *vernacular* · confidence: certain
 
-> haṅar pöṅ, n., Orion’s Belt.
-> <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 330 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
+Word for the rainbow, glossed against Nepali indrenī.
 
-**Haran** — Kutchi (Kutch) · *vernacular* · confidence: certain
+*No quotation: Warren W. Glover, Jessie R. Glover and Deu Bahadur Gurung, Gurung-Nepali-English Dictionary, Pacific Linguistics C-51 (Canberra: Australian National University, 1977), s.v. xyaagõ, p. 119 (English index, p. 191) is in copyright and is paraphrased only.*
+> <br>— Warren W. Glover, Jessie R. Glover and Deu Bahadur Gurung, Gurung-Nepali-English Dictionary, Pacific Linguistics C-51 (Canberra: Australian National University, 1977), s.v. xyaagõ, p. 119 (English index, p. 191) ([source](http://sealang.net/archives/pl/pdf/PL-C51.pdf))
 
-Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarati chart; its symbol is three stars in a slanting row with dotted limbs.
+<sub>The English index (p. 191) prints it without the nasal mark, as xyaago.</sub>
 
-*No quotation: John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 is in copyright and is paraphrased only.*
-> <br>— John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 ([source](https://doi.org/10.1017/S1356186325101284))
+**Dhanus** — Hindi (northern India) · *vernacular* · confidence: certain
 
-<sub>Name as given in the authors' redrawn compass (Figure 5), drawing on B. Arunachalam; the article is CC BY. The figure prints 'δ ε ν Orionis'; ν is probably a slip for ζ, and 'Orion's Belt' is our reading. Literal meaning is ours. The authors call the names 'western-Indian'; the chart itself shows only symbols, and the language tag Kutchi is ours.</sub>
+> By most Hindus it is called the Dhanus or bow of Râma Chandra
+> <br>— W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25 ([source](https://archive.org/details/popularreligionf01croouoft))
 
-**pă-tʿŭṅ** — Lepcha (Sikkim, Darjeeling) · *vernacular* · confidence: certain
+<sub>Crooke explains the name as the bow of Rama Chandra. The word itself means only “bow”; it is Sanskrit, long at home in Hindi. The language label is ours.</sub>
 
-> pă-tʿŭṅ s. 1. the upper and lower cross-sticks of a loom, on which the warp-threads are stretched; 2. Orions belt i. q. nŭm-jit hik bum see jit.
-> <br>— G. B. Mainwaring and Albert Grünwedel, Dictionary of the Lepcha Language (Berlin, 1898), p. 205 ([source](https://archive.org/details/cu31924023194198))
+**(figure recorded, name not)** — Hindustani (northern India) · *vernacular* · confidence: certain
 
-<sub>The mark after t (ʿ) is aspiration. This entry equates the word with nŭm-jit hik bum, but pp. 97 and 402 give that name to the Pleiades, and p. 97 confirms pă-tʿŭṅ as Orion's Belt.</sub>
+> by Muhammadans the bow of Bâbâ Âdam or father Adam
+> <br>— W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25 ([source](https://archive.org/details/popularreligionf01croouoft))
 
-**तिनडँड़िआ · tinḍãṛiā** — Maithili (Mithila) · *vernacular* · confidence: certain
+<sub>Only the English meaning is printed. The language label is ours.</sub>
 
-Three stars set on one rod; the entry equates it with Mṛgaśiras and calls it a row of three stars in the Orion group.
+**brāmĕts** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
 
-*No quotation: Govind Jha, Kalyani Kosh: A Maithili-English Dictionary (Darbhanga: Maharajadhiraja Kameshwar Singh Kalyani Foundation, 1999), p. 287, s.v. तिनडँड़िआ is in copyright and is paraphrased only.*
-> <br>— Govind Jha, Kalyani Kosh: A Maithili-English Dictionary (Darbhanga: Maharajadhiraja Kameshwar Singh Kalyani Foundation, 1999), p. 287, s.v. तिनडँड़िआ ([source](https://archive.org/details/dli.language.2334/page/n345))
+> brāmĕts, n., rainbow.
+> <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 321 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
 
-**डण्टी-तराजू · ḍaṇṭī-tarājū** — Maithili (Mithila) · *vernacular* · confidence: certain
+**ḍoṁḍû bâla** — Konkani · *vernacular* · confidence: certain
 
-Given inside the entry तिनडँड़िआ.
+Given under the headword डोंडू, a bow; the phrase is glossed as the rainbow.
 
-*No quotation: Govind Jha, Kalyani Kosh: A Maithili-English Dictionary (Darbhanga: Maharajadhiraja Kameshwar Singh Kalyani Foundation, 1999), p. 287, s.v. तिनडँड़िआ is in copyright and is paraphrased only.*
-> <br>— Govind Jha, Kalyani Kosh: A Maithili-English Dictionary (Darbhanga: Maharajadhiraja Kameshwar Singh Kalyani Foundation, 1999), p. 287, s.v. तिनडँड़िआ ([source](https://archive.org/details/dli.language.2334/page/n345))
+> Arco.—Ḍ. bâla, arco iris.—Cor. de धनु ?
+> <br>— S. R. Dalgado, Diccionario Komkani-Portuguez, Bombay: Indu-Prakash, 1893, p. 195 ([source](https://archive.org/details/diccionario_komkani-portuguez_konkani-portuguese_dictionary001/page/n239))
 
-<sub>The romanisation and the literal meaning are ours.</sub>
+<sub>Native spelling left empty because the second word is printed only in roman. The dictionary asks whether the headword is a corruption of धनु, bow.</sub>
 
-**तिकांडें · tikāṇḍēṃ** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+**tŭṅ-kuṅ** — Lepcha (Sikkim, Darjeeling) · *vernacular* · confidence: certain
 
-> तिकांडें tikāṇḍēm n तिकांड्या m The three stars composing the belt of Orion, the arrow of Shiva. See लुब्धक.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. तिकांडें, p. 378 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82&searchhws=yes&matchtype=exact))
+Also tŭṅ-kuṅ tŭṅ-la. A rainbow is said to "stand" (diṅ) when it appears.
 
-<sub>A Marathi (Prakritic ति-, not Sanskrit त्रि-) formation on कांड 'shaft, arrow-joint'. It answers the Vedic इषुस् त्रिकाण्डा, 'the three-jointed arrow', but the phonology is vernacular, so it is not simply the Sanskrit word in Marathi dress.</sub>
+> tŭṅ-kuṅ or tŭṅ-kuṅ tŭṅ-la s. a rainbow;
+> <br>— G. B. Mainwaring and Albert Grünwedel, Dictionary of the Lepcha Language (Berlin, 1898), p. 132 ([source](https://archive.org/details/cu31924023194198))
 
-**त्रिकांड्या · trikāṇḍyā** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+**চুমথাঙখানবা · Chumthângkhânba** — Meitei (Manipuri) (Manipur valley) · *vernacular* · confidence: certain
 
-> त्रिकांड्या trikāṇḍyā a (त्रि & कांड Arrow.) The belt of Orion as composed of three stars forming the three कांड or arrows of Shiva. See under लुब्धक.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. त्रिकांड्या, p. 391 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
+Word for rainbow.
 
-<sub>Semi-sanskritised variant of तिकांडें, with the Sanskrit numeral त्रि restored. Molesworth's own etymological bracket makes the composition explicit.</sub>
+> Rainbow চুমথাঙখানবা Chumthângkhânba.
+> <br>— A. J. Primrose, A Manipuri Grammar, Vocabulary, and Phrase Book, Shillong, 1888, Manipuri Vocabulary, The Universe, p. 11 ([source](https://archive.org/details/amanipurigramma00primgoog))
 
-**तिन्-तारे · tin-tāre** — Nepali (Nepal, and the Nepali-speaking Darjeeling and Sikkim hills) · *vernacular* · confidence: certain
+**ରାମଧନୁ · rāmadhanu** — Odia (Odisha) · *vernacular* · confidence: certain
 
-Turner defines it as the name of three particular stars that always appear in a straight line.
+> ଇନ୍ଦ୍ରଧନୁ
+> <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ରାମଧନୁ, p. 7095 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.6-Consonants-Ja.to.Sha/page/n352/mode/1up))
 
-*No quotation: R. L. Turner, A Comparative and Etymological Dictionary of the Nepali Language (London: Kegan Paul, Trench, Trubner, 1931), s.v. तिन्-तारे, p. 283 is in copyright and is paraphrased only.*
-> <br>— R. L. Turner, A Comparative and Etymological Dictionary of the Nepali Language (London: Kegan Paul, Trench, Trubner, 1931), s.v. तिन्-तारे, p. 283 ([source](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?page=283))
+**ଆର୍ଦ୍ରାବଳି · ārdrābaḷi** — Odia (Odisha) · *vernacular* · confidence: certain
 
-<sub>In copyright, so the finding is paraphrased and `quote` is null — the convention this database uses for Lalas, the field surveys and Sharma. THE ONE NEPALI CONSTELLATION NAME THAT DESCRIBES WHAT IS SEEN. Turner does not say the three stars are Orion's Belt, but three stars in a permanent straight line admit of no other reading at this latitude, and the identification is given here on that ground alone. Compare Sindhi ṭīṛū in northwest.json and Mizo Si-mei-talh in northeast.json — three unrelated languages, three names for the Belt, none of them Sanskrit.</sub>
+rainbow (sense 1); the entry also gives a lotus-shaped arrow, a strange light sometimes spread over the sky, compared with an aurora, and the constellation Orion (Kalapurusha)
 
-**ਤਰੰਗੜ · taraṅgaṛ** — Punjabi (Punjab (no dialect given)) · *vernacular* · confidence: likely
+> ୧ । ଇନ୍ଦ୍ରଧନୁ
+> <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ଆର୍ଦ୍ରାବଳି, p. 814 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.1-The.Vowels/page/n813/mode/1up))
 
-Group of three bright stars in one line, known as Shravan's carrying-pole.
+**Panihârin** — Pahari (not further named) (“the hills” of northern India) · *vernacular* · confidence: certain
 
-*No quotation: Kirpal Kazak, Punjabi Sabhiachar Shabdavali Kosh (Patiala: Publication Bureau, Punjabi University), via Punjabipedia, s.v. ਤਰੰਗੜ is in copyright and is paraphrased only.*
-> <br>— Kirpal Kazak, Punjabi Sabhiachar Shabdavali Kosh (Patiala: Publication Bureau, Punjabi University), via Punjabipedia, s.v. ਤਰੰਗੜ ([source](https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%B0%E0%A9%B0%E0%A8%97%E0%A9%9C))
+> In the hills it is called Panihârin or the female water-bearer.
+> <br>— W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25 ([source](https://archive.org/details/popularreligionf01croouoft))
 
-<sub>The entry does not name Orion; three bright stars in a line with Shravan's yoke is read as the Belt.</sub>
+<sub>Crooke says only “in the hills”; he does not name the district or the language.</sub>
 
-**تَرازوُ · tarāzū** — Sindhi (Sind; Baloch's dictionary is not dialect-marked at these entries) · *vernacular* · confidence: likely
+**دَ بوډئِي ټال · da būḏḏa’ī ṯṯāl** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
 
-Baloch defines the balance, then gives it as the name of a nakshatra of stars, and glosses that with ٽيڙوُ ṭīṛū.
+ṯṯāl is a swing; būḏḏa’ī "old woman" (same dictionary p. 1100).
 
-*No quotation: Nabi Bakhsh Khan Baloch, Jāmiʻ Sindhī lughāt (Hyderabad: Sindhi Adabi Board), s.v. تَرازوُ, p. 449 is in copyright and is paraphrased only.*
-> <br>— Nabi Bakhsh Khan Baloch, Jāmiʻ Sindhī lughāt (Hyderabad: Sindhi Adabi Board), s.v. تَرازوُ, p. 449 ([source](https://dsal.uchicago.edu/cgi-bin/app/baloch_query.py?qs=تَرازوُ&searchhws=no&matchtype=containing))
+> A rainbow.
+> <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 283 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n172))
 
-<sub>A SECOND SENSE FOR THE ONE UNAMBIGUOUS SINDHI STAR-NAME. This file already carries ṭīṛū for Orion's Belt from Mewaram, who gives no derivation for it; Baloch attaches it to tarāzū, the balance — the same figure as Arabic al-mīzān and the Latin jugula, three stars in a line read as the beam of a pair of scales. The grade is `likely` because Baloch's line runs balance → asterism → ṭīṛū without saying which of the two words names which, and no more is claimed. The Jāmiʻ Sindhī lughāt is monolingual — Sindhi headwords defined in Sindhi — and in copyright, so the finding is paraphrased and `quote` is null, on the footing this database uses for Lalas and the field surveys. It was searched in Sindhi rather than in English, which is why Wave 2 could not use it: the earlier pass reached it through English glosses and got nothing. name_native is the headword as DSAL prints it; the romanization is the compiler's, as it is for Mewaram, and the caveat on that stands.</sub>
+<sub>The literal meaning is put together by us from the two words in the same dictionary.</sub>
 
-**ٽيڙۇ · ṭīṛū** — Sindhi (Sind (Bombay Presidency); Mewaram's dictionary is not dialect-marked) · *vernacular* · confidence: certain
+**شنه زرغونه · s̱ẖna’h zarg̠ẖūna’h** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
 
-> ٽيڙۇ n . Orion's belt.
-> <br>— Parmanand Mewaram, A Sindhi-English Dictionary (Hyderabad, Sind: The Sind Juvenile Co-operative Society, 1910), s.v. ٽيڙۇ, p. 117 ([source](https://dsal.uchicago.edu/cgi-bin/app/mewaram_query.py?page=117))
+> A rainbow.
+> <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 660 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n358))
 
-<sub>THE ONE UNAMBIGUOUS SINDHI STAR-NAME IN THE BOOK, and it owes nothing to either of the two learned traditions that supply the rest of this file: not Sanskrit ishus-trikāṇḍā or mṛgaśiras, not Arabic jauzā or an-niẓām. Mewaram gives no derivation and none is claimed here. Nothing comparable is recorded for Orion in Kashmiri, which has no name for the constellation at all. Mewaram prints no romanization: the dictionary is Sindhi script to English throughout. The roman here is the compiler's reading of the pointed Sindhi as the page image shows it, and the vowel points are Mewaram's own — see the caveats.</sub>
+<sub>The literal meaning is ours; the entry does not give one.</sub>
 
-**tírband** — Balochi (Makran, Baluchistan) · *folk* · confidence: likely
+**شنه کاسه سره کاسه · s̱ẖ’na’h kāsa’h sara’h kāsa’h** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
 
-Second star watched for rain, 25 days after the Pleiades, in the east a little below them. Printed as 'Cassiopeia'.
+> A rainbow.
+> <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 773 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n415))
 
-> The beginning of the bashshám season is heralded to the cultivator by the rising of the Pleiades, called paur, in the early morning. Rain is to be expected within five days, and if it does not come, he must wait twenty-five days for the appearance of Cassiopeia, called tírband, in the east, a little below the Pleiades. If rain still holds off, the next star he looks for is zál, and if his hopes are once more shattered he must expect and prepare for a year of drought.
-> <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VII, Makran, Bombay: Times Press, 1906, p. 142 ([source](https://archive.org/details/in.ernet.dli.2015.279674/page/n163))
+<sub>The literal meaning is Raverty's, from the entry s̱ẖna’h zarg̠ẖūna’h in the same dictionary.</sub>
 
-<sub>The gazetteer prints 'Cassiopeia'; the reading as Orion's Belt is ours, not the source's. Grounds: the related Sindhi word tiru (ṭīṛū) is recorded for Orion's Belt, the Makran volume puts tirband in the east a little below the Pleiades, Dames (1881) and Mayer (1909) gloss Balochi tirband as Orion, and at 26 N in 1907 the first dawn sights run Pleiades about 11 June, Orion's Belt 17 July, Sirius 1 August, Canopus 28 August, matching the printed order; Cassiopeia barely sets there.</sub>
+**(figure recorded, name not)** — Punjabi (Panjab) · *vernacular* · confidence: certain
 
-**trangar** — Jatki (Kachhi) (Kachhi, Baluchistan) · *folk* · confidence: likely
+> In the Panjâb it is often known as the swing of Bîbî Bâî, the wife of the Saint Sakhi Sarwar.
+> <br>— W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25 ([source](https://archive.org/details/popularreligionf01croouoft))
 
-Second name for treru. Printed as 'Cassiopeia'.
+<sub>Only the English meaning is printed. The language label is ours.</sub>
 
-> The stars by which the cultivator is guided are katti, known to the Bráhuis as paur (Pleiades), whose appearance in the early morning in June heralds the period when floods may be expected ; tréru or trangar (Cassiopeia), which appears about the 27th of Sánwanr (July) and bids the cultivator hasten his preparations for sánwanri sowings ; ludho, known to the Bráhuis as ludav, appearing about the 15th of Bhadra (August), a signal to the cultivators that the season of juár sowing is over ; and sohél (Canopus) with its forerunner or witness (sháhid or agawán), which warns the cultivator that the end of summer is near, and that his buffaloes will shortly cease to soil in the water.
-> <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VI, Sarawan, Kachhi and Jhalawan (Kachhi part), Bombay: Times Press, 1907, p. 65 ([source](https://archive.org/details/in.ernet.dli.2015.22668/page/n387))
+**dónú** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
 
-<sub>The gazetteer prints 'Cassiopeia'; the reading as Orion's Belt is ours, not the source's. Grounds: the related Sindhi word tiru (ṭīṛū) is recorded for Orion's Belt, the Makran volume puts tirband in the east a little below the Pleiades, Dames (1881) and Mayer (1909) gloss Balochi tirband as Orion, and at 26 N in 1907 the first dawn sights run Pleiades about 11 June, Orion's Belt 17 July, Sirius 1 August, Canopus 28 August, matching the printed order; Cassiopeia barely sets there. The volume gives the Brahui names separately. Its Jatki has two forms, "Sindi or Siraiki" (the speech of Sind, not modern Siraiki) and "Punjabi Jatki or Lahnda", and it does not say which of them these names belong to; the -o endings look Sindhi. Trangar also means a net-load (same volume, p. 152-153); O'Brien (1881) records trangar for the Great Bear, but Dames (Panjab Notes and Queries, 1885) and Wilson (Shahpur, 1899) record it for Orion, which supports the reading here. That Great Bear sense conflicts with a dawn riser in July, so the word may name different groups in different places.</sub>
+rainbow
 
-**tréru** — Jatki (Kachhi) (Kachhi, Baluchistan) · *folk* · confidence: likely
+*No quotation: IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 59 is in copyright and is paraphrased only.*
+> <br>— IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 59
 
-Appears about 27 Sawan (July); hasten sowing preparations. Printed as 'Cassiopeia'.
+<sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
 
-> The stars by which the cultivator is guided are katti, known to the Bráhuis as paur (Pleiades), whose appearance in the early morning in June heralds the period when floods may be expected ; tréru or trangar (Cassiopeia), which appears about the 27th of Sánwanr (July) and bids the cultivator hasten his preparations for sánwanri sowings ; ludho, known to the Bráhuis as ludav, appearing about the 15th of Bhadra (August), a signal to the cultivators that the season of juár sowing is over ; and sohél (Canopus) with its forerunner or witness (sháhid or agawán), which warns the cultivator that the end of summer is near, and that his buffaloes will shortly cease to soil in the water.
-> <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VI, Sarawan, Kachhi and Jhalawan (Kachhi part), Bombay: Times Press, 1907, p. 65 ([source](https://archive.org/details/in.ernet.dli.2015.22668/page/n387))
+**biẓon** — Shina (Shina-speaking area (place not given by Turner)) · *vernacular* · confidence: certain
 
-<sub>The gazetteer prints 'Cassiopeia'; the reading as Orion's Belt is ours, not the source's. Grounds: the related Sindhi word tiru (ṭīṛū) is recorded for Orion's Belt, the Makran volume puts tirband in the east a little below the Pleiades, Dames (1881) and Mayer (1909) gloss Balochi tirband as Orion, and at 26 N in 1907 the first dawn sights run Pleiades about 11 June, Orion's Belt 17 July, Sirius 1 August, Canopus 28 August, matching the printed order; Cassiopeia barely sets there. The volume gives the Brahui names separately. Its Jatki has two forms, "Sindi or Siraiki" (the speech of Sind, not modern Siraiki) and "Punjabi Jatki or Lahnda", and it does not say which of them these names belong to; the -o endings look Sindhi.</sub>
+Feminine noun.
 
-**Mulakka-meen** — Malayalam (southern Kerala) · *folk* · confidence: certain
+*No quotation: R. L. Turner, A Comparative Dictionary of the Indo-Aryan Languages, London: Oxford University Press, 1962-1966, p. 697 (scan: archive.org) is in copyright and is paraphrased only.*
+> <br>— R. L. Turner, A Comparative Dictionary of the Indo-Aryan Languages, London: Oxford University Press, 1962-1966, p. 697 (scan: archive.org)
 
-Its position marks time at night; used to navigate between reefs and shore.
+<sub>CDIAL cites its own field sources (Morgenstierne, Lorimer); copied as printed there. Cited from the printed book, which is in copyright; no link given.</sub>
 
-*No quotation: P. Robert (Friends of Marine Life, Valiathura; tr. from Malayalam by Sebastian Mathew), 'Starry, Starry Night', Samudra Report No. 53, ICSF, July 2009, pp. 38-40 is in copyright and is paraphrased only.*
-> <br>— P. Robert (Friends of Marine Life, Valiathura; tr. from Malayalam by Sebastian Mathew), 'Starry, Starry Night', Samudra Report No. 53, ICSF, July 2009, pp. 38-40 ([source](https://www.icsf.net/wp-content/uploads/2021/06/3342_art_art09.pdf))
+**హరివిల్లు · harivillu** — Telugu (Coastal Andhra Pradesh (survey villages ko. 5, 39-41, 43-45)) · *vernacular* · confidence: certain
 
-**Muzhakkol** — Malayalam (Alappuzha coast) · *folk* · confidence: likely
+Rainbow; variant arillu.
 
-Used with other stars to fix direction, time and distance at sea; rises about 8 p.m.
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. హరివిల్లు, p. 319 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. హరివిల్లు, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-*No quotation: Pratheesh Padath, 'Beyond the waves: ethnic socio-cultural life and transforming women's roles in the Alappuzha sea fishermen community', Indi@logs 12(1), 2025, pp. 49-73, p. 57 is in copyright and is paraphrased only.*
-> <br>— Pratheesh Padath, 'Beyond the waves: ethnic socio-cultural life and transforming women's roles in the Alappuzha sea fishermen community', Indi@logs 12(1), 2025, pp. 49-73, p. 57 ([source](https://revistes.uab.cat/indialogs/article/download/v12-n1-padath/305-pdf-en))
+<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
 
-<sub>The article reports these names from secondary literature and its grouping is loose. It identifies no star: Orion's Belt is our reading, from Uli-uli-kol, measuring rod, in southern Kerala. The meaning measuring rod is ours.</sub>
+**কাঁড় · kā̃ṛ** — Bengali (Bengal) · *folk* · confidence: likely
 
-**Uli-uli-kol** — Malayalam (southern Kerala) · *folk* · confidence: certain
+Word for the rainbow in a Khana saying: a kā̃ṛ in the east means flooding rain.
 
-In mid-sky (November to March) used for time and for passage between offshore reefs and shore.
+*No quotation: Khana, Brihat Khanar Bachan, comp. Suresh Chaudhuri, Kolkata: Akshay Library (year not given), p. 18 is in copyright and is paraphrased only.*
+> <br>— Khana, Brihat Khanar Bachan, comp. Suresh Chaudhuri, Kolkata: Akshay Library (year not given), p. 18
 
-*No quotation: P. Robert (Friends of Marine Life, Valiathura; tr. from Malayalam by Sebastian Mathew), 'Starry, Starry Night', Samudra Report No. 53, ICSF, July 2009, pp. 38-40 is in copyright and is paraphrased only.*
-> <br>— P. Robert (Friends of Marine Life, Valiathura; tr. from Malayalam by Sebastian Mathew), 'Starry, Starry Night', Samudra Report No. 53, ICSF, July 2009, pp. 38-40 ([source](https://www.icsf.net/wp-content/uploads/2021/06/3342_art_art09.pdf))
+<sub>The saying has কাঁড়; the book's own prose gloss under it says রামধনু (rainbow) in its place.</sub>
 
-**ഞേങ്ങോല്‍ · ñēṅṅōl** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *folk* · confidence: disputed
+**আরা · ārā** — Bengali (Bangladesh (district not certain)) · *folk* · confidence: certain
 
-An agricultural time-marker. Gundert: it rises in the month of Dhanu (mid-December to mid-January) about an hour after sunset, and its rising tells the cultivator when to do ചക്രം ചവിട്ടുക — 'to clear a ricefield of water preparatory to sowing' (Gundert s.v. ചക്രം, p. 340).
+Regional word for the rainbow.
 
-> ഞേങ്ങോല്‍ ñēṅṅō̄l‍ ńēṇṇōl (T. ഞാഞ്ചില്‍ , M. നേ ഞ്ഞില്‍ , Te. നാഗില്‍ , C. നേഗില്‍ , Tu. നായര്‍ ) 1.Plough-shaft ... 3. a constellation മുഴക്കോല്‍ rising in Dhanu an hour aftor sunset & indicating the time for treading the wheel previous to sowing (see ചക്രം ചവിട്ടുക ).
-> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. ഞേങ്ങോല്‍ ñēṅṅōl, p. 413 (sense 3) ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?qs=%E0%B4%9E%E0%B5%87%E0%B4%99%E0%B5%8D%E0%B4%99%E0%B5%8B%E0%B4%B2%E0%B5%8D%E2%80%8D&searchhws=yes&matchtype=exact))
+*No quotation: Muhammad Shahidullah (ed.), Bangladesher Ancholik Bhashar Abhidhan, Dhaka: Bangla Academy, 1965 (2nd print 1973), s.v. আরা, sense 4, p. 99 is in copyright and is paraphrased only.*
+> <br>— Muhammad Shahidullah (ed.), Bangladesher Ancholik Bhashar Abhidhan, Dhaka: Bangla Academy, 1965 (2nd print 1973), s.v. আরা, sense 4, p. 99
 
-<sub>The single most valuable item here: a Malayalam constellation named from a farm implement, defined by its use rather than by any Sanskrit asterism, and cross-referenced by Gundert to a second implement-name, മുഴക്കോല്‍ 'measuring-rod' (p. 846). A short straight row of stars is what both names describe. Orion's Belt fits the stated datum well — in mid-December it clears the eastern horizon roughly an hour after sunset — but Gundert names no stars and no other source consulted repeats the identification, so it is left disputed. Note also that Gundert's Tulu cognate for the implement is നായര്‍ nāyar, not a star word.</sub>
+<sub>The entry's district mark is printed ক, which is not in the book's list of abbreviations; it may stand for কু (Kushtia) or for ফ (Faridpur).</sub>
 
-**ନଙ୍ଗଲ ଜୁଡ଼ା · Naṅgal juṟḍ̠ā** — Odia (Sambalpur (western Odisha)) · *folk* · confidence: certain
+**আরাখেচা · ārākhecā** — Bengali (Mymensingh) · *folk* · confidence: certain
 
-THE agricultural entry in this file. Praharaj's note: the Khaṛiās of Sambalpur do not yoke the plough — that is, do not begin the paddy sowing — until this asterism has risen, which is to say not before the month of Baiśākha; and it is for that reason that the cluster is called Naṅgal-juṛā.
+Verb: for a rainbow to appear.
 
-> ନଙ୍ଗଲ ଜୁଡ଼ା— Naṅgal juṟḍ̠ā ପ୍ରାଦେ. (ସମ୍ବଲପୁର) ବି— ତାରାପୁଞ୍ଜବିଶେଷ; ଇଲ୍ୱଳା ନକ୍ଷତ୍ର (କାଳପୁରୁଷର କଟିବନ୍ଧନ)— The belt of Orion (a constellation). [ଦ୍ର—ସମ୍ବଲପୁରର ଖଡ଼ିଆମାନେ ଏ ନକ୍ଷତ୍ରର ଉଦୟ ନ ହେଲେ (ବୈଶାଖ ମାସ ନ ହେଲେ) ଲଙ୍ଗଳ ଯୋଚନ୍ତି ନାହିଁ ଅର୍ଥାତ୍ ଧାନବୁଣାବୁଣି କାମ କରନ୍ତି ନାହିଁ । ଏଣୁ ଏ ନକ୍ଷତ୍ର ପୁଞ୍ଜକୁ 'ନଙ୍ଗଲଜୁଡ଼ା' ବୋଲାଯାଏ ।]
-> <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ନଙ୍ଗଲ ଜୁଡ଼ା Naṅgal juṟḍ̠ā, p. 4106 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%A8%E0%AC%99%E0%AD%8D%E0%AC%97%E0%AC%B2&searchhws=no&matchtype=default))
+*No quotation: Muhammad Shahidullah (ed.), Bangladesher Ancholik Bhashar Abhidhan, Dhaka: Bangla Academy, 1965 (2nd print 1973), s.v. আরাখেচা, p. 100 is in copyright and is paraphrased only.*
+> <br>— Muhammad Shahidullah (ed.), Bangladesher Ancholik Bhashar Abhidhan, Dhaka: Bangla Academy, 1965 (2nd print 1973), s.v. আরাখেচা, p. 100
 
-<sub>Register tagged folk rather than tribal: the WORD is marked ପ୍ରାଦେ. (ସମ୍ବଲପୁର), i.e. provincial western Odia, and it is the OBSERVANCE that Praharaj attributes to the Khaṛiā (ଖଡ଼ିଆ) community. Astronomically the note is loose — Orion's Belt is a winter object and is already setting in the evening by Baiśākha (April-May); the practical marker is presumably the belt's heliacal or seasonal disappearance rather than a rising, or the 'rising' is a morning one. I have not emended Praharaj.</sub>
+<sub>A verb, not the name of the thing. The headword is printed with an apostrophe after the চ, the book's mark for a dialect sound. The parts are explained in the entry: ārā, rainbow, and khecā, from a Hindi verb for drawing out.</sub>
 
-**ਸਰਵਣ ਦੀ ਵਹਿੰਗੀ · sarwaṇ dī vahiṅgī** — Punjabi (Punjab (no dialect given)) · *folk* · confidence: likely
+**Rukhal** — Churahi (Devi Kothi, Chaurah, Chamba district, Himachal Pradesh) · *folk* · confidence: certain
 
-Given as the name by which the three stars are known.
+Its appearance is taken to promise more rain.
 
-*No quotation: Kirpal Kazak, Punjabi Sabhiachar Shabdavali Kosh (Patiala: Publication Bureau, Punjabi University), via Punjabipedia, s.v. ਤਰੰਗੜ is in copyright and is paraphrased only.*
-> <br>— Kirpal Kazak, Punjabi Sabhiachar Shabdavali Kosh (Patiala: Publication Bureau, Punjabi University), via Punjabipedia, s.v. ਤਰੰਗੜ ([source](https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%B0%E0%A9%B0%E0%A8%97%E0%A9%9C))
+*No quotation: Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, no. 4, Village Survey Monograph: Devi Kothi, Chaurah Tehsil, Chamba District (1964), p. 57 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, no. 4, Village Survey Monograph: Devi Kothi, Chaurah Tehsil, Chamba District (1964), p. 57 ([source](https://censusindia.gov.in/nada/index.php/catalog/28588))
 
-<sub>Second name from the same entry. The entry does not name Orion; three bright stars in one line is read by us as the Belt. The literal meaning is ours.</sub>
+<sub>The survey calls the language of the people Chaurahi, a form of the speech of Chamba, and prints a list of its words (Appendix VII, p. 77). Rukhal itself stands on p. 57 without a language label; Churahi is our spelling and our label for it.</sub>
 
-**téru** — Sindhi (Las Bela, Baluchistan (Lasi dialect)) · *folk* · confidence: likely
+**kachbi** — Gujarati (Kathiawar) · *folk* · confidence: certain
 
-Appears about 27 July; signal to prepare sowings. Printed as 'Cassiopeia'.
+A popular saying: if the kachbi is seen in the west at sunrise, great floods come before nightfall.
 
-> The stars by which the cultivator is guided are katti (Pleiades), whose appearance in the early morning in June heralds the period when floods may be expected, téru (Cassiopeia), which appears about the 27th of July and bids the cultivator hasten his preparations for sowings, ludho, appearing about the 15th of August, is a signal to the cultivators that the season of juári sowing is over, and sohél or aith (Canopus) with its forerunner (sháhid or agawán) which warns the cultivator that the end of the summer is near.
-> <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VIII, Las Bela, Allahabad: Pioneer Press, 1907, p. 77 ([source](https://archive.org/details/in.ernet.dli.2015.279673/page/n92))
+> were the kachbi, i. e., the rainbow, to be seen at sunrise in the west, it foretells great floods before nightfall.
+> <br>— R. E. Enthoven (ed.), Folklore Notes, Vol. I: Gujarat, compiled from materials collected by the late A. M. T. Jackson, Bombay: British India Press, 1914, p. 27 ([source](https://archive.org/details/folklorenotes01jack))
 
-<sub>The gazetteer prints 'Cassiopeia'; the reading as Orion's Belt is ours, not the source's. Grounds: the related Sindhi word tiru (ṭīṛū) is recorded for Orion's Belt, the Makran volume puts tirband in the east a little below the Pleiades, Dames (1881) and Mayer (1909) gloss Balochi tirband as Orion, and at 26 N in 1907 the first dawn sights run Pleiades about 11 June, Orion's Belt 17 July, Sirius 1 August, Canopus 28 August, matching the printed order; Cassiopeia barely sets there. The volume calls these the Lasi cultivator's stars; the dominant language of Las Bela is given as Sindhi (called Jadgali by Brahuis).</sub>
+<sub>Saying reported by N. M. Dave, Sanka.</sub>
 
-**Ulakkai Velli** — Tamil (Tamil Nadu coast) · *folk* · confidence: certain
+**Dhaman-gota** — Hindi (Betul district, Madhya Pradesh) · *folk* · confidence: certain
 
-*No quotation: K. R. A. Narasiah, 'Sailing vessels and navigation in the early days' (lecture slides, Tamil Heritage Foundation site), slide 31 is in copyright and is paraphrased only.*
-> <br>— K. R. A. Narasiah, 'Sailing vessels and navigation in the early days' (lecture slides, Tamil Heritage Foundation site), slide 31 ([source](https://www.tamilheritage.org/kidangku/nara_m/vessels.pdf))
+> the rainbow is known by the name of Dhaman-gota or a ball of variegated colours
+> <br>— Hiralal, "The Rainbow" (Ethnographic Notes and Queries), Man in India, vol. III (Ranchi, 1923), pp. 97–98 ([source](https://archive.org/details/in.ernet.dli.2015.56125))
 
-<sub>One row of a table of equivalents on slide 31, which cites no source; the spelling is the lecturer's and no Tamil letters are printed. The literal meaning is ours.</sub>
+<sub>Hiralal gives the word as the name used in the district and does not say which language it belongs to; Hindi is our label, and Gondi or Korku use is possible. His gloss may be a description more than a translation.</sub>
 
-**బులిబుచ్చిచుక్కలు · bulibucci cukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ko. 12; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**buḍhī nāgan** — Kului (Kullu, Himachal Pradesh) · *folk* · confidence: certain
 
-Three stars in a row that rise in the east and reach the west.
+> BUḌHÍ NÁGAN... Rainbow. (Literally, ‘old she-snake.’)
+> <br>— A. H. Diack, The Kulu Dialect of Hindi (Lahore, 1896), p. 54 ([source](https://archive.org/details/kuludialectofhin00diac/page/n67))
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. బులిబుచ్చిచుక్కలు, p. 298 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. బులిబుచ్చిచుక్కలు, p. 298
+**ଆର୍ଦାବଳି · ārdābaḷi** — Odia (Odisha) · *folk* · confidence: certain
 
-<sub>The source says only that three stars stand in a row. Orion's Belt is our reading and is not proved: the related farmers' volume (Krishnamurti, vol. 1, pp. 311-312) also describes three stars in the tail of the Saptarṣi as a set. Romanisation is ours; the source prints none.</sub>
+> ଇନ୍ଦ୍ରଧନୁ
+> <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ଆର୍ଦାବଳି, p. 813 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.1-The.Vowels/page/n812/mode/1up))
 
-**బేరిచుక్కలు · bēri cukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 11; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**Rāmdhanu** — Sylheti (Sylhet district (now Bangladesh)) · *folk* · confidence: certain
 
-Three stars in a row.
+The story behind the name is that Ramchandra broke this bow at his wedding.
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. బేరిచుక్కలు, p. 302 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. బేరిచుక్కలు, p. 302
+*No quotation: Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), "Folkcustom and Folklore of the Sylhet District in India", Man in India, vol. X (Ranchi, 1930), p. 120 is in copyright and is paraphrased only.*
+> <br>— Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), "Folkcustom and Folklore of the Sylhet District in India", Man in India, vol. X (Ranchi, 1930), p. 120 ([source](https://archive.org/details/dli.ministry.16698))
 
-<sub>The source says only that three stars stand in a row. Orion's Belt is our reading and is not proved: the related farmers' volume (Krishnamurti, vol. 1, pp. 311-312) also describes three stars in the tail of the Saptarṣi as a set. Romanisation is ours; the source prints none.</sub>
+<sub>The article does not name the language; Sylheti is our label. It does not say whether the name is used by Hindus only.</sub>
 
-**గొల్లకావడి · golla kāvaḍi** — Telugu (Coastal Andhra Pradesh (survey villages ko. 33, 36, 37, 39-41, 43-51)) · *folk* · confidence: likely
+**అరగాలం · aragālaṁ** — Telugu (Telangana (survey village te. 35)) · *folk* · confidence: certain
 
-Three stars in a row, like the pole of a shoulder-yoke. The source calls the group the Ārdrā asterism.
+A rainbow that is cut off.
 
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గొల్లకావడి, p. 310 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గొల్లకావడి, p. 310 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. అరగాలం, p. 315 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. అరగాలం, p. 315 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-<sub>The source says Ārdrā (Betelgeuse in the usual identification); Orion's Belt is our reading, from its three stars in a row. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+<sub>Romanisation ours: the source prints Telugu only.</sub>
 
-**గొల్లోడి కావిడి · gollōḍi kāviḍi** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ko. 23, 45, 49; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**కొరడు · koraḍu** — Telugu (Coastal Andhra Pradesh, Telangana and Rayalaseema (survey villages ko. 12, 22, 25, 39, 43; te. 36, 37, 39; ra. 18)) · *folk* · confidence: certain
 
-Three stars in a row that rise in the east at night and go to the west. Also gollāḍi kāviḍi, golla kāviḍi.
+Rainbow; other form korru, variant kopaḍu.
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొల్లోడి కావిడి, p. 134 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొల్లోడి కావిడి, p. 134
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. కొరడు, p. 316 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. కొరడు, p. 316 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-<sub>This source names no modern or Sanskrit star; the Belt is our identification. The farmers' volume (p. 310) gives golla kāvaḍi as three stars in a row like a yoke pole and calls it Ārudrā. Romanisation and literal meaning are ours; the source prints neither.</sub>
+<sub>The form korru is from the coast (ko. 10, 11, 13, 17, 24). The variant kopaḍu is damaged in print. Romanisation ours: the source prints Telugu only.</sub>
 
-**గొరకోళ్ళు · gorakōḷḷu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 22, 24, 25, 27; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**సింగిడి · siṅgiḍi** — Telugu (Telangana (survey villages te. 1, 4, 19, 22, 28, 31, 32, 34-37, 39, 42)) · *folk* · confidence: certain
 
-Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+Rainbow; variant siṅgiṇi.
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సింగిడి, p. 319 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సింగిడి, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-<sub>Given as a synonym in the entry gorrikoyyalu. The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Romanisation and literal meaning are ours; the source prints neither.</sub>
+<sub>The form siṅgiṇi is from te. 7, 34, 42. Romanisation ours: the source prints Telugu only.</sub>
 
-**గొర్రికొయ్యలు · gorrikoyyalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 22, 24, 25, 27; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**གཟའ་ · γza** — Tibetan (Tibetan of the Buddhist Himalaya (literary; dictionary headword)) · *folk* · confidence: certain
 
-Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+Common-speech sense ('vulgo') of the word for planet.
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134
+> 4. vulgo: rainbow.
+> <br>— H. A. Jäschke, A Tibetan-English Dictionary (London: Secretary of State for India, 1881), s.v. γza, sense 4, p. 492 ([source](https://archive.org/details/jaschke-a-tibetan-english-dictionary-1881))
 
-<sub>The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Under pillalakōḍi (pp. 257-258) the same book spells the word గొరికొయ్యలు. Romanisation and literal meaning are ours; the source prints neither.</sub>
+<sub>Jäschke's γ is the silent prefixed letter g.</sub>
 
-**గొర్రునాట్లు · gorrunāṭlu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 6; the form gortināṭlu ra. 7; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**बाण पडला · Baan Padla** — Bhili (north-west Maharashtra) · *tribal* · confidence: certain
 
-Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+Recorded in village interviews with Bhil (Madkani).
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రునాట్లు, p. 134 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రునాట్లు, p. 134
+*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 457, Table 12 is in copyright and is paraphrased only.*
+> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 457, Table 12 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
 
-<sub>Own entry, with a cross-reference to gorrikoyyalu. The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Romanisation is ours; the source prints none.</sub>
+<sub>Devanagari as the authors print it.</sub>
 
-**గొర్తిచుక్కలు · gorti cukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 22, 24, 25, 27; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**Jengolongmânder** — Dimasa (North Cachar Hills) · *tribal* · confidence: certain
 
-Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+Word for rainbow.
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్రికొయ్యలు, p. 134
+> Jengolongmânder, (s.) a rainbow.
+> <br>— W. C. M. Dundas, An Outline Grammar and Dictionary of the Kachari (Dimasa) Language, Shillong, 1908, s.v. Jengolongmânder, p. 130 ([source](https://archive.org/details/an-outline-grammar-and-dictionary-of-the))
 
-<sub>Given as a synonym in the entry gorrikoyyalu. It also has its own entry on p. 133, read only in the archive's machine text, where the survey codes look like ra. 1, 19. The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Romanisation and literal meaning are ours; the source prints neither.</sub>
+**Kamarpatta; Gulel** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
 
-**గొర్తికోళ్ళు · gortikōḷḷu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 11, 13; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+At Matharjun a rainbow appeared while the survey was in the village and the informants named it Kamarpatta on the spot (p. 35). At Chalisbodi it is Gulel, and the paper adds that it is also called the bow of a bow and arrow (p. 37).
 
-Three big stars seen in one place, rising in the south-east quarter before dawn, with another big star a little way off. In the cold season they rise at sunset, are overhead at midnight and set at dawn.
+*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 8, p. 39 is in copyright and is paraphrased only.*
+> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 8, p. 39 ([source](https://arxiv.org/pdf/1306.2416))
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్తికోళ్ళు, pp. 133-134 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. గొర్తికోళ్ళు, pp. 133-134
+<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. COUNT DISCREPANCY IN THE SOURCE, LEFT AS IT STANDS: Table 6 (p. 40) marks the rainbow in one village only, but the village accounts record it at two, Matharjun and Chalisbodi. Both words are current in Marathi and Hindi — kamarpaṭṭā a waist-belt, gulel a catapult — which is the compiler's observation and not the paper's, but it agrees with the paper's own remark that the figure is a bow. Compare the Kolam rainbow, which is the bow of the god Bhimayak, and the Banjara one, which is Indra's bow outright. Entered on a re-read of the paper prompted by Vahia, Yadav and Menon's NCSM book (see the caveats), whose Table 4.2 condenses this row and made its absence here visible.</sub>
 
-<sub>Also a synonym in the entry gorrikoyyalu (p. 134). Page 133 was read only in the archive's machine text. The source names no modern or Sanskrit star; Orion's Belt is our identification, from three stars in one place that in the cold season rise at sunset, stand overhead at midnight and set at dawn. Romanisation and literal meaning are ours; the source prints neither.</sub>
+**hung kin nam** — Khamti (Lohit, Arunachal Pradesh and Upper Assam) · *tribal* · confidence: certain
 
-**గొరుకొయ్యలు · gorukoyyalu** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 10, 11, 13-16, 20, 26-29, 35; te. 1, 3, 4, 7-9, 11, 12, 14, 15, 20, 24-33, 38, 40, 42; ra. 6, 18, 21, 23, 27, 28; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+Word for rainbow.
 
-Three stars in a row like the pegs (tubes) of a seed drill; also gorukāḷḷu, gorukōḷḷu, gorrukoyyalu. The source calls the group the Ārdrā asterism.
+> Rainbow, n. .... (hung kin nam).
+> <br>— J. F. Needham, Outline Grammar of the Khamti Language, with illustrative sentences and vocabulary, Rangoon, 1894, s.v. Rainbow, p. 177 ([source](https://archive.org/details/dli.csl.4767))
 
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గొరుకొయ్యలు, p. 309 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గొరుకొయ్యలు, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+<sub>Khamti script form not transcribed.</sub>
 
-<sub>The source calls the group the Ārudrā (Ārdrā) nakṣatra, which is Betelgeuse in the classical identification. Taking three stars in a row for Orion's Belt is ours. Romanisation and literal meaning are ours; the source prints neither.</sub>
+**Ayak / Aikawa / Ayyakawa** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
 
-**ఇప్పకొయ్యలు · ippakoyyalu** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 34; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+Four of the ten villages. Read as the sign that the current rains have ended. At Landgi Pod it is instead the bow of Bhimayak, one of the five Kolam gods.
 
-Three stars in a row like seed-drill pegs. The source calls the group the Ārdrā asterism.
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 24, p. 71, and Appendix 1.2.10 (Kakban), p. 84 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 24, p. 71, and Appendix 1.2.10 (Kakban), p. 84 ([source](https://arxiv.org/abs/1406.3044))
 
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. ఇప్పకొయ్యలు, p. 308 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. ఇప్పకొయ్యలు, p. 308 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. THE ONLY NAME IN THIS DATABASE THAT DIVIDES A SKY OBJECT BY COLOUR AND PUTS A PERSON AT EACH END. The two ends of the arc are the two grandparents, and which end is which is stated: the grandfather at the violet, the grandmother at the red. Ayak is also the Kolam word for their gods — the paper lists five primary gods, the Ayak, headed by Bhimayak — so the rainbow is named for the old people and for the gods at once, and the Landgi Pod reading of it as Bhimayak's bow falls out of the same word. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
 
-<sub>The source calls the group the Ārudrā (Ārdrā) nakṣatra, which is Betelgeuse in the classical identification. Taking three stars in a row for Orion's Belt is ours. Romanisation and literal meaning are ours; the source prints neither.</sub>
+**देवधनी · Dev Dhani** — Kukna (Kokna) (north-west Maharashtra) · *tribal* · confidence: certain
 
-**కొమిరెగొయ్యలు · komiregoyyalu** — Telugu (Telangana (survey villages te. 16, 17, 19, 20)) · *folk* · confidence: likely
+Recorded in village interviews with Kokna.
 
-Three stars in a row like the pegs of a seed drill. The source calls the group the Ārdrā asterism. Variant komregoyyalu.
+*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 457, Table 12 is in copyright and is paraphrased only.*
+> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 457, Table 12 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
 
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కొమిరెగొయ్యలు, p. 309 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కొమిరెగొయ్యలు, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+<sub>Devanagari as the authors print it.</sub>
 
-<sub>The source says Ārdrā (Betelgeuse in the usual identification); Orion's Belt is our reading, from its three stars in a row. Romanisation ours: the source prints Telugu only.</sub>
+**Meisakupa** — Mara (Lakher) (the Lakher country, southern Lushai Hills (now southern Mizoram) and the Chin Hills) · *tribal* · confidence: certain
 
-**కాపుదారి సుక్కలు · kāpudāri sukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ra. 7; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+The tail of a celestial creature; the account continues past the page quoted here.
 
-Three stars in a row.
+> A rainbow is called Meisakupa, and is the tail of a celestial
+> <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 499 ([source](https://archive.org/details/lakhers032949mbp))
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. కాపుదారి సుక్కలు, p. 81 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. కాపుదారి సుక్కలు, p. 81
+<sub>The quote breaks where the page does. The rainbow is not a star but is entered on the same footing as the Rengma solar halo and the Pardhi lunar halo — sky phenomena that these sources record in the same breath as the stars, and that the database would otherwise silently drop.</sub>
 
-<sub>The source says only that three stars stand in a row. Orion's Belt is our reading and is not proved: the related farmers' volume (Krishnamurti, vol. 1, pp. 311-312) also describes three stars in the tail of the Saptarṣi as a set. Romanisation is ours; the source prints none.</sub>
+**argogo** — Nyishi (Subansiri, Arunachal Pradesh) · *tribal* · confidence: certain
 
-**కావడిచుక్కలు · kāvaḍi cukkalu** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes ko. 14, 16, 35, 43; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+Word for rainbow.
 
-Three senses by village: stars in a yoke shape, bunched at both ends and thin between (ko. 14); three stars in a row travelling east to west (ko. 16); stars that set a while after the hen-and-chicks (35, 43). Also kāviḍi sukkalu.
+> Rainbow, n. argogo.
+> <br>— R. C. Hamilton, An Outline Grammar of the Dafla Language, Shillong: Assam Secretariat Printing Office, 1900, s.v. Rainbow, p. 113 ([source](https://archive.org/details/dli.ministry.04958))
 
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. కావడిచుక్కలు, p. 85 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. కావడిచుక్కలు, p. 85
+**Kungumi ’phuku** — Sema (Sumi) Naga (Naga Hills (Nagaland)) · *tribal* · confidence: certain
 
-<sub>The source names no modern or Sanskrit star; the Belt is our identification, from the second sense. The first sense may be a different figure. Romanisation and literal meaning are ours; the source prints neither.</sub>
+*No quotation: J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 120 is in copyright and is paraphrased only.*
+> <br>— J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 120
 
-**కూరెగొయ్యలు · kūregoyyalu** — Telugu (Andhra Pradesh / Telangana (survey codes: te. 18; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+<sub>It was translated to Hutton as the sky spirit’s leg. He points out that the word can as well mean the spirit’s bridge, and is sure that this is the true sense.</sub>
 
-Three stars in a row like seed-drill pegs. Also kūragoyyalu. The source calls the group the Ārdrā asterism.
+**kvarvarvirsh** — Toda (Nilgiri Hills, Tamil Nadu) · *tribal* · confidence: certain
 
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కూరెగొయ్యలు, p. 309 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కూరెగొయ్యలు, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+> kvarvarvirsh
+> <br>— W. E. Marshall, A Phrenologist amongst the Todas, London: Longmans, Green, 1873, with “A Brief Outline of the Grammar of the Tuda Language” by G. U. Pope, p. 265 ([source](https://archive.org/details/phrenologistamon00mars))
 
-<sub>The source calls the group the Ārudrā (Ārdrā) nakṣatra, which is Betelgeuse in the classical identification. Taking three stars in a row for Orion's Belt is ours. Romanisation is ours; the source prints none.</sub>
+<sub>The list prints no gloss of the whole word. It sends the reader to two other entries: no. 53, bow (virzh), and no. 159, storm with rain (kvar). The word therefore seems to mean the bow of the rain-storm, but that joined meaning is ours, and the middle syllable is not explained.</sub>
 
-**ఆలలు · ālalu** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 51; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**Indra-dhanush** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *borrowed* · confidence: certain
 
-Three stars in a row, perhaps the same as gorukoyyalu.
+One of six villages. Read as the sign that the current spell of rain has ended.
 
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. ఆలలు, p. 308 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. ఆలలు, p. 308 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 26, p. 69, and Appendix 1.1.4 (Kasola), p. 79 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 26, p. 69, and Appendix 1.1.4 (Kasola), p. 79 ([source](https://arxiv.org/abs/1406.3044))
 
-<sub>The source names no asterism here and only says that these may be the gorukoyyalu, which it calls Ārudrā elsewhere (p. 309). Orion's Belt is our reading of three stars in a row. Romanisation is ours; the source prints none.</sub>
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The recorders mark it as taken from the modern languages, and it is entered as borrowed on their judgement. THE RAINBOW IS A BOW IN ALL THREE COMMUNITIES SURVEYED and the only question is whose: Indra's here, the god Bhimayak's among the Kolams, and among the Gonds a gulel, a catapult, with no owner named. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
 
-**bē·la-** — Andamanese (South Andaman (Aka-Bea and neighbouring tribes)) · *tribal* · confidence: certain
+**ఇంద్రజిత్తు · indrajittu** — Telugu (Coastal Andhra Pradesh (survey villages ko. 17, 19-22)) · *borrowed* · confidence: certain
 
-The only star or constellation in the Andamans that Man found to bear a name at all.
+Rainbow. Variant indarjittu.
 
-> Of all the stars and constellations Orion's belt alone is found to bear a name (bē·la-), but this is not to be wondered at, as they never venture upon any distant voyages, and do not therefore experience any necessity for studying the bearing of the various planets and constellations at different seasons, or for distinguishing them by name.
-> <br>— Man, On the Aboriginal Inhabitants of the Andaman Islands (1883), § 8, p. 118 ([source](https://archive.org/details/b24764413/page/n171))
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. ఇంద్రజిత్తు, p. 315 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. ఇంద్రజిత్తు, p. 315 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-<sub>Man's trailing hyphen is his convention for a stem requiring a prefix. His explanation — no long voyages, therefore no need of star bearings — is his own inference and should be read as such; it is at least consistent with Radcliffe-Brown's independent finding forty years later in the North Andaman. The raised point after the long vowel is part of Man's spelling.</sub>
-
-**bē·la-** — Andamanese (South Andaman (Aka-Bea)) · *tribal* · confidence: certain
-
-Man says it is the only star or constellation that bears a name.
-
-> Orion's belt alone is found to bear a name (bē·la-)
-> <br>— E. H. Man, On the Aboriginal Inhabitants of the Andaman Islands, London: Anthropological Institute, 1883 (from J. Anthrop. Inst.), p. 118 ([source](https://archive.org/details/in.ernet.dli.2015.103787))
-
-**Thepeko, Rhupeko** — Angami Naga (the Angami country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
-
-Three men carrying a post for a house, who were attacked by their enemies and killed. The smaller stars hanging below, forming Orion's sword, are the enemies who ambushed them.
-
-> The three stars of the Belt of Orion are known as Thepeko, or Rhupeko (? = the Carriers). They were three men who were carrying a post for a house and were attacked by their enemies and killed.
-> <br>— J.H. Hutton, The Angami Nagas (London: Macmillan, 1921), Appendix VIII, p. 412 ([source](https://archive.org/details/in.ernet.dli.2015.81454))
-
-<sub>Hutton adds in the same paragraph that the Lhotas call the three stars three men looking for a mithan. No Lhota name is given and none is entered — Mills's own Lhota monograph, read for this pass, has no star vocabulary at all.</sub>
-
-**Kenseu** — Chaura (Chowra) (Chowra (Chaura) island, Nicobars) · *tribal* · confidence: certain
-
-Given for Teressa as Konseu.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. Not a plough, not a yoke, not a hunter — a walking stick. The mainland reading does not reach the islands.</sub>
-
-**Wak-ripe** — Garo (the Garo Hills, Assam (now Meghalaya)) · *tribal* · confidence: certain
-
-The pig brought to the funeral as food for the mourners, slung on a pole between bearers.
-
-> (10) Wak-ripe (Belt of Orion) represents the pig which was brought to the funeral as food for the mourners.
-> <br>— Major A. Playfair, The Garos (London: David Nutt, 1909), p. 86 ([source](https://archive.org/details/in.ernet.dli.2015.500276))
-
-<sub>ORION'S BELT AS A CARRIED LOAD is the north-east's own figure and it is remarkably stable across unrelated languages: Sema Phoghwosülesipfemi the rooftree-carriers, Angami Thepeko the carriers of a house-post, Lakher Vothawlapiapa two men carrying a pig, and here the Garo pig again. On the mainland the same three stars are a plough, a yoke or a bedstead; from the Garo Hills to the Chin Hills they are three men with something heavy on a pole.</sub>
-
-**Naagarda, Nangar, Nangal, Nangir** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
-
-Belt plus sword read as a plough; with Taurus, Orion's eastern shoulder, Lepus and Sirius it makes a whole farming scene.
-
-*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 is in copyright and is paraphrased only.*
-> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 ([source](https://arxiv.org/pdf/1306.2416))
-
-<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The same reading of Orion as a plough as Kurukh ugtā-pagsī bīnkō, and as the Mundari tableau in which the belt is the yoke and Rigel the ploughman.</sub>
-
-**Tipan** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
-
-Its arrival in the early night sky signals the farming season; when Tipan appears at sunset the monsoon is coming.
-
-*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 is in copyright and is paraphrased only.*
-> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 ([source](https://arxiv.org/pdf/1306.2416))
-
-<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported.</sub>
-
-**Kavadi Kunde / Kavde Kunde** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
-
-At Raipur and Landgi Pod the three pots are the Belt of Orion and Tipan is the sword; the paper notes in the same breath that in the other villages Kavde Kunde is Cygnus.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Appendix 1.2.6 (Landgi Pod), p. 82, and 1.2.9 (Raipur), p. 83 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Appendix 1.2.6 (Landgi Pod), p. 82, and 1.2.9 (Raipur), p. 83 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. THE SAME NAME ON TWO DIFFERENT CONSTELLATIONS, IN VILLAGES A DAY'S DRIVE APART, AND THE PAPER SAYS SO ITSELF. Three stars stacked in a line are three pots stacked on a head, and the Belt and the spine of Cygnus both fit. This entry does not replace the Cygnus one above; both are kept, because the movement is the finding. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
-
-**Harnangar** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: certain
-
-Reported in all twelve villages, with two bullocks and a ploughman around it. The Korku say the plough is not in the sky from April to October, and in two villages tell a story explaining why.
-
-*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. The Greek letters are lost in the digital text of this paper: the ADS scan renders every Greek glyph as a solid black box, in the page image as well as in the extracted text. Where the paper also prints the star's proper name the designation is unambiguous and is restored here; where it prints only the Greek letter and the constellation, nothing is restored and the entry says so. The plough thread again, and here the whole farming scene is laid out star by star: the plough itself, the two bullocks drawing it, and the man behind it.</sub>
-
-**ugtā-pagsī bīnkō** — Kurukh (Chota Nagpur plateau (Oraon country), Jharkhand) · *tribal* · confidence: certain
-
-> Ugtā-pagsī, the plough. — Ugtā-pagsī bīnkō, constellation of Orion.
-> <br>— Grignard, An Oraon-English Dictionary (1924), s.v. ugtā, p. 684; also s.v. bīnkō, p. 85 ([source](https://archive.org/details/in.ernet.dli.2015.211105/page/n698))
-
-<sub>Grignard's long entry s.v. ugtā describes the parts of the Oraon plough in detail, so the metaphor is documented from the implement upwards. The same reading of Orion as Gondi Nangar/Nangal and, at one remove, the Mundari ploughing tableau. Spelling corrected in December 2026 from the page image: the machine text had "pagṛī" for pagsī, the yoke.</sub>
-
-**Vothawlapiapa** — Mara (Lakher) (the Lakher country, southern Lushai Hills (now southern Mizoram) and the Chin Hills) · *tribal* · confidence: certain
-
-Two men going along carrying a pig, caught by the great darkness as they carried it.
-
-> Orion's belt is called Vothawlapiapa. Two men were going along carrying a pig; as they were doing so Khazanghra began, and they were turned into stars.
-> <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 494 ([source](https://archive.org/details/lakhers032949mbp))
-
-<sub>Two men and a pig — the Garos put the same pig in the same three stars, five hundred miles north, as Wak-ripe, 'the carrying of the pig'. Neither Playfair nor Parry knew the other's figure. Khazanghra, also called Thimzing, is the Lakher 'great darkness', the mythical eclipse at which everything then alive was turned to stone or to stars. Nearly every Lakher star-name below is an episode interrupted by it.</sub>
-
-**Har-Juait** — Mundari (Chota Nagpur) · *tribal* · confidence: certain
-
-*No quotation: Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77, p. 70 is in copyright and is paraphrased only.*
-> <br>— Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77, p. 70 ([source](https://archive.org/details/dli.ministry.16710))
-
-<sub>Printed spelling. The source says the Sword and Belt of Orion.</sub>
-
-**arâṛâ ipilko** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: certain
-
-Part of a ploughing tableau: the middle star is the plough itself and the two outer ones the team of bullocks. Hoffmann's informants also used the group to tell the hour — 'ararako hasurtana, Orion is on the western horizon'.
-
-> (1) arâṛâipilko, the yoke stars, the three stars in Orion's belt. The middle one is supposed to represent the plough; and the two others, the team of bullocks
-> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, p. 1920; also vol. XIII, s.v. sītan-ipil, p. 4011 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n44))
-
-<sub>Hoffmann runs the parts of a star name together ('arâṛâipilko'); a space is kept here before ipil. Vol. XIII p. 4011 prints the same name araṛâipilko. Cognate with Santali arãṛ (Campbell, Bodding).</sub>
-
-**sītan ipilko** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: certain
-
-The ploughman (Rigel) with his plough and team (the belt): an elongated isosceles triangle with Rigel at the top.
-
-> (3) sītan ipilko, the ploughing stars, the group formed by these four stars.
-> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, p. 1920; also vol. XIII, s.v. sītan-ipil, p. 4011 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n44))
-
-<sub>Vol. XIII p. 4011: 'the group formed by the ploughman Rigel and his team, the three stars in Orion's belt'.</sub>
-
-**Tira harine, Tin haran, Taran Haranya, Tran Haranya** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: certain
-
-Reported in seven villages. The Spotted Deer is the one animal in the paper's hunting table important enough to reach the sky.
-
-*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
-> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
-
-<sub>THE EXCEPTION THAT PROVES THE DATABASE'S RULE ABOUT ORION. Everywhere else on the Indian mainland Orion is a farming implement and never a hunt: a plough (Mundari, Baiga), a yoke (Mundari araṛ), a bedstead, a beam or a post carried by three men (the whole north-east). The Pardhi are the one community in this database still living by hunting and scavenging, and theirs is the one Orion that is a hunt — three deer in the Belt, two hunting dogs in the Nebula, and a Pardhi man himself at Rigel. The figure follows the economy, not the language: Pardhi is an Indo-Aryan tongue close to Bhili, and the Bhils, who farm, do not see this. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
-
-**Trirkandu** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: likely
-
-Reported in eight villages, more than the deer. The paper gives no gloss; tri- is 'three' and the Pardhi vocabulary table gives taran and tran for the numeral.
-
-*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
-> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
-
-<sub>Entered separately because the paper tables it separately and offers no description at all against it, which is why the confidence is `likely` — the name is certain, its sense is not. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
-
-**Hulgi** — Pauri Bareli (Pawra) (Boradi, Pawra country, north-western Maharashtra) · *tribal* · confidence: certain
-
-In other villages the Belt is a deer with hunters around it; the Koknas of one village make the deer the Belt and Sirius, Canopus and Procyon the three hunters chasing it, Sirius being closest and shooting first, which is why the other two are angry with it.
-
-*No quotation: Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 462 is in copyright and is paraphrased only.*
-> <br>— Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 462 ([source](https://articles.adsabs.harvard.edu/pdf/2023JAHH...26..441S))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The bird-and-eggs figure yet again, and here it moves onto Orion's Belt. The same bird carries the Pleiades and part of Auriga in the entries below — hulgi is the organising creature of this sky. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
-
-**Arrhi (C)** — Rengma Naga (the Rengma country, Naga Hills (now Nagaland), and the Mikir Hills) · *tribal* · confidence: certain
-
-> The Eastern Rengmas call the belt Arrhi (" enemies "), the top star of the dagger Apo kesowa (" first attacker ") and the others Asi kekewa (" followers ").
-> <br>— J.P. Mills, The Rengma Nagas (London: Macmillan, 1937), p. 244 ([source](https://archive.org/details/dli.csl.3979))
-
-<sub>Mills letters his three Rengma languages: (A) the southern section of the Western Rengmas, (B) the northern section of the Western Rengmas, (C) the Eastern Rengmas. The letters are reproduced from his own key at p. xv.</sub>
-
-**Terrhisonkeyenyu (A)** — Rengma Naga (the Rengma country, Naga Hills (now Nagaland), and the Mikir Hills) · *tribal* · confidence: certain
-
-The whole constellation represents the sentries of a village waiting to kill travellers who are going up to it in single file.
-
-> Of the Belt of Orion the belt is called Terrhisonkeyenyu ("the sentries") (A) and the dagger Byenyu ("the strangers") (A)
-> <br>— J.P. Mills, The Rengma Nagas (London: Macmillan, 1937), p. 244–245 ([source](https://archive.org/details/dli.csl.3979))
-
-<sub>THE ONE ORION IN THE NORTH-EAST WHERE THE AMBUSHERS ARE THE BELT. Among the Semas, Angamis and Lakhers the three bright stars are the victims and the sword is the ambush; the Rengmas reverse it — the belt is the war-party lying in wait and the sword is the line of travellers walking into it. Mills letters his three Rengma languages: (A) the southern section of the Western Rengmas, (B) the northern section of the Western Rengmas, (C) the Eastern Rengmas. The letters are reproduced from his own key at p. xv.</sub>
-
-**Arãṛ (ipilko)** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *tribal* · confidence: certain
-
-Its rising is announced as an event: 'the Yoke constellation has risen'. The same word is the ordinary word for a yoke (mit' arãṛ ḍaṅra, 'a yoke of oxen').
-
-> Arãṛ. The Yoke constellation, being the three stars in Orion's belt. Arãṛ ipilko rakap'akana. The Yoke constellation has risen.
-> <br>— Campbell, A Santali-English Dictionary (1899), s.v. Arãṛ, p. 19 ([source](https://archive.org/details/cu31924096339464/page/n30))
-
-<sub>Sanskrit names no asterism for the belt alone — Mṛgaśīrṣa and Invakāḥ are the stars of Orion's head — so there is no Sanskrit counterpart to link. The identical figure is Mundari arâṛâ ipilko (Hoffmann). Campbell prints the checked consonant with a mark over the letter; it is written here p', t'.</sub>
-
-**arar ipilko** — Santali (Santal Parganas) · *tribal* · confidence: certain
-
-> The three stars of Orion’s belt are arar ipilko, the yoke stars
-> <br>— Census of India, 1931, vol. VII Bihar and Orissa, Part I Report (W. G. Lacey), Patna: Government Printing, 1933, Appendix VI "The Santals" (information furnished by Rev. P. O. Bodding), p. 297 ([source](https://archive.org/details/in.ernet.dli.2015.56026))
-
-<sub>Bodding's own notes, printed in the 1931 Census and reprinted verbatim in the Santal Parganas gazetteers of 1938 (p. 149) and 1965 (pp. 899-900); one independent witness, not three.</sub>
-
-**arar lalakko** — Santali (Santal Parganas) · *tribal* · confidence: likely
-
-> three others close by are arar lalakko, the yoke-cutters or dressers
-> <br>— Census of India, 1931, vol. VII Bihar and Orissa, Part I Report (W. G. Lacey), Patna: Government Printing, 1933, Appendix VI "The Santals" (information furnished by Rev. P. O. Bodding), p. 297 ([source](https://archive.org/details/in.ernet.dli.2015.56026))
-
-<sub>Bodding's own notes, printed in the 1931 Census and reprinted verbatim in the Santal Parganas gazetteers of 1938 (p. 149) and 1965 (pp. 899-900); one independent witness, not three. Identification with the sword is editorial; the source says only three others close by.</sub>
-
-**arãṛ lalak̈ko** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *tribal* · confidence: disputed
-
-Named only inside Bodding's entry for the Pleiades, as the thing to which the Pleiades-mallet belongs.
-
-> the arãṛ lalak̈ko (three small stars near the belt of Orion)
-> <br>— Bodding, A Santal Dictionary, vol. V (1936), s.v. so̱re̱n (ipil), p. 352 ([source](https://archive.org/details/in.ernet.dli.2015.31960/page/n360))
-
-<sub>Bodding glosses the group as 'three small stars near the belt', which read strictly points at the sword of Orion; Campbell's arãṛ is unambiguously the belt. Recorded separately rather than merged because the discrepancy is real. Only the plural in -ko is printed. Bodding's checked k, printed with two dots above, is written k̈.</sub>
-
-**Phoghwosülesipfemi** — Sema (Sumi) Naga (the Sema country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
-
-Three men killed by their enemies as they carried a tree to make the roof-beam of a house. The small stars forming the sword or scabbard are sometimes the enemies who ambushed them.
-
-> It is known as Phoghwosülesipfemi, the " Rooftree-carriers," and was once three men who were killed by their enemies as they were carrying a tree to make the roof-beam of a house.
-> <br>— J.H. Hutton, The Sema Nagas (London: Macmillan, 1921), p. 251 ([source](https://archive.org/details/semanagas00hutt))
-
-<sub>Hutton calls the Belt 'the most obvious of all constellations to those who live in these hills'. The figure is the Angami one down to the ambush and the load; the two languages are neighbours and unrelated in their star vocabulary otherwise.</sub>
-
-**शर · śar** — Marathi · *borrowed* · confidence: certain
-
-Dictionary headword.
-
-> The arrow of Shiva, i. e. the three stars composing the belt of Orion.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed., Bombay, 1857, p. 782 ([source](https://archive.org/details/india.history.resource.18455/page/n815))
-
-<sub>Romanisation is ours; the dictionary prints only Devanagari.</sub>
-
-**शर · śara** — Marathi (Maharashtra) · *borrowed* · confidence: certain
-
-> शर śara m S An arrow. 2 The arrow of Shiva, i. e. the three stars composing the belt of Orion. See under लुब्धक. 3 Distance from the Ecliptic, celestial latitude. 4 The versed sine.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. शर, p. 782 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B6%E0%A4%B0&searchhws=yes&matchtype=exact))
-
-<sub>Marked S. Included because it is the hinge of the Śiva-hunter myth that Molesworth spells out under लुब्धक, in which the Belt is the arrow, Orion/Mṛga the buck, and Sirius the hunter.</sub>
-
-**ଇଲ୍ୱଳା · Ilwaḻā** — Odia (Odisha) · *borrowed* · confidence: certain
-
-Praharaj supports it with a line of Rādhānātha Rāya's Yayāti: 'these three forms appear in one line, like Ilwaḻā in the sky'.
-
-> ଇଲ୍ୱଳା— Ilwaḻā ସଂ. ବି— କାଳପୁରୁଷ ନକ୍ଷତ୍ରପୁଞ୍ଜର କଟିଦେଶରେ ଥିବା ତିନିଟି ତାରା The Orion's belt. (ନକ୍ଷତ୍ର ତଳେ ନୋଟ ଦେଖ) ଏ ତିନିମୂର୍ତ୍ତି ଏକ ରେଖାରେ ଦିଶଇ ଇଳ୍ୱଳା ଯଥା ଆକାଶେ। —ରାଧାନାଥ, ଯଯାତି।
-> <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ଇଲ୍ୱଳା Ilwaḻā, p. 876 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%87%E0%AC%B2%E0%AD%8D%E0%AD%B1%E0%AC%B3%E0%AC%BE&searchhws=yes&matchtype=exact))
-
-<sub>Sanskrit Ilvalāḥ is a name of the stars of Orion's HEAD (see sanskrit database id ilvala, from the Taittirīya tradition); Odia has moved the name down the figure to the BELT. That shift is worth recording: the two databases hold the same word against two different asterisms, and the Odia use is consistent across Praharaj (here, at ନଙ୍ଗଲ ଜୁଡ଼ା p. 4106, and at କାଳପୁରୁଷ p. 1552).</sub>
-
-**ଉଷା, ଅନିରୁଦ୍ଧ, ଚିତ୍ରଲେଖା · Uṣā, Aniruddha, Citralekhā** — Odia (Odisha) · *borrowed* · confidence: certain
-
-From Praharaj's long systematic note on the Kālapuruṣa group (item 36 under the headword ନକ୍ଷତ୍ର), which numbers 21 stars of Orion and gives each a name. Stars 6, 7, 8 are Uṣā, Aniruddha and Citralekhā individually and 'ଇଷୁ ତ୍ରିକାଣ୍ଡ ବା ପାଶୁପତ ବାଣ' (the three-jointed arrow, or the Pāśupata shaft) collectively.
-
-> 5 କାର୍ତ୍ତିକେୟ, 6 ଉଷା, 7 ଅନିରୁଦ୍ଧ 8 ଚିତ୍ରଲେଖା; 6। 7। 8 ଇଷୁ ତ୍ରିକାଣ୍ଡ ବା ପାଶୁପତ ବାଣ, 9। 10।11।12।13 ମୟୂରତୁଣ୍ଡ, 14 କାର୍ତ୍ତବୀର୍ଯ୍ୟ 15 ବାଣରାଜ 16 ଠାରୁ 21 କାଳପୁରୁଷର ଧନୁ। … —English Orion; 1, 2, 3, Orion's head, 4 Betelgeux, 5 Bellatrix, 6 Al Nitak, 7 Al Nilam, 8 Mintaka 6.7.8 Orion's belt. 9. 10 11. 12. 13 Orion's dagger, 14 Saiph, 15 Rigel, 16. 17. 18. 19. 20. 21 Orion's bow.
-> <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ନକ୍ଷତ୍ର Nakshatra, note item 36 କାଳପୁରୁଷ ପୁଞ୍ଜ, p. 4095 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%A8%E0%AC%95%E0%AD%8D%E0%AC%B7%E0%AC%A4%E0%AD%8D%E0%AC%B0&searchhws=yes&matchtype=exact))
-
-<sub>The Uṣā-Aniruddha-Citralekhā naming of the three belt stars is not in the Sanskrit database and I have found it in no Sanskrit source; it belongs to the Odia astronomical tradition Praharaj is codifying. Bellatrix as Kārttikeya and Saiph as Kārtavīrya likewise.</sub>
+<sub>The word is the same as the name Indrajit; the source does not explain it. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
 
 ## Venus
 
@@ -10986,6 +13857,7 @@ From Praharaj's long systematic note on the Kālapuruṣa group (item 36 under t
 | Kurukh | — | *sukrsukrain-binko* | — | borrowed |
 | Lepcha | — | *pa-saṅ* | — | borrowed |
 | Marathi | सूक | *sūk* | form of Shukra | borrowed |
+| Marathi | सूक | *sūka* | — | borrowed |
 | Mundari | — | *Sukŭra and Sukŭraĭn; lagan ipilkiŋ, logon ipilkiŋ* | the two stars determining the date of marriage | borrowed |
 | Sindhi | شُڪْرُ | *shukru* | — | borrowed |
 
@@ -11320,6 +14192,13 @@ Dictionary headword.
 
 <sub>Romanisation is ours; the dictionary prints only Devanagari.</sub>
 
+**सूक · sūka** — Marathi (Maharashtra) · *borrowed* · confidence: certain
+
+Glossed as the bright star of Shukra.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. सूक, p. 3138 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. सूक, p. 3138
+
 **Sukŭra and Sukŭraĭn; lagan ipilkiŋ, logon ipilkiŋ** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *borrowed* · confidence: likely
 
 In the Hasada country and the Karra police subdivision their close conjunction is read by animists as a very favourable omen for marriages contracted in that month or year — the stars are said to be loving and kissing each other. Elsewhere in Nagpur they are unknown, as is the logon-tol ceremony itself.
@@ -11335,938 +14214,6 @@ In the Hasada country and the Karra police subdivision their close conjunction i
 > <br>— Parmanand Mewaram, A Sindhi-English Dictionary (Hyderabad, Sind: The Sind Juvenile Co-operative Society, 1910), s.v. شُڪْرُ, p. 361 ([source](https://dsal.uchicago.edu/cgi-bin/app/mewaram_query.py?page=361))
 
 <sub>Sanskrit Śukra. The planet and the weekday stand at one headword, as they do in almost every language in this database. Mewaram prints no romanization: the dictionary is Sindhi script to English throughout. The roman here is the compiler's reading of the pointed Sindhi as the page image shows it, and the vowel points are Mewaram's own — see the caveats.</sub>
-
-## The Moon
-
-**Modern:** Moon  
-**Sanskrit database:** `chandra` — None ([entry](../star-names/star-names.json))  
-**Named in 29 languages:** Adi, Andamanese, Bhili, Central Nicobarese (Camorta), Chaura (Chowra), Cholanaikkan, Divehi (Mahl), Galo, Garo, Gondi, Kannada, Kharia, Kinnauri, Kokborok (Tripuri), Korku, Kumi, Lambadi (Banjara), Marathi, Marma, Mising, Nicobarese, Pardhi, Rohingya, Sema (Sumi) Naga, Singpho, Sinhala, Tagin, Telugu, Toda
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Divehi (Mahl) | — | *hadu* | — | vernacular |
-| Kannada | ಮೀನ್ಗಳೆಱೆಯ | *mīngaḷeṟeya* | lord of the stars/fishes | vernacular |
-| Kinnauri | — | *gŏlsoṅ* | — | vernacular |
-| Marathi | चांदणी | *cāndaṇī* | little moon (from चंद्र) | vernacular |
-| Rohingya | — | *san* | — | vernacular |
-| Rohingya | — | *zun* | — | vernacular |
-| Sinhala | හඳ | *Haṉda* | — | vernacular |
-| Telugu | చుక్కలరేడు | *cukkala-rēḍu* | king of the stars | vernacular |
-| Adi | — | *Pollo* | moon | tribal |
-| Andamanese | — | *mai·a ō·gar-* | Mr. Moon | tribal |
-| Bhili | — | *bárbij* | — | tribal |
-| Central Nicobarese (Camorta) | — | *Kahe* | — | tribal |
-| Chaura (Chowra) | — | *Man Iyena* | — | tribal |
-| Cholanaikkan | — | *Thinkam* | — | tribal |
-| Galo | — | *Pol* | moon | tribal |
-| Garo | — | *Bire-Jitje* | — | tribal |
-| Gondi | — | *Jango, Chandal, Nalend / Nalen / Nanleg* | — | tribal |
-| Gondi | — | *Kondor* | — | tribal |
-| Kharia | — | *Lerāng* | moon; month | tribal |
-| Kokborok (Tripuri) | — | *Tal* | — | tribal |
-| Korku | — | *Rata Gomez* | 'the god of the night' | tribal |
-| Kumi | — | *H'lá* | — | tribal |
-| Lambadi (Banjara) | — | *tala; khala* | 'broken'; 'complete' — the two states of the ring | tribal |
-| Lambadi (Banjara) | — | *yadi* | 'the old lady' — she sits under a banyan tree in the face of the Moon, spinning cotton yarn | tribal |
-| Marma | — | *Lá* | — | tribal |
-| Mising | — | *Polo* | moon | tribal |
-| Nicobarese | — | *kâhē* | — | tribal |
-| Pardhi | — | *Chand, Chandar* | — | tribal |
-| Pardhi | — | *khau, khalu* | — | tribal |
-| Sema (Sumi) Naga | — | *akhi* | — | tribal |
-| Singpho | — | *Sita* | moon | tribal |
-| Tagin | — | *Pol* | moon | tribal |
-| Toda | — | *mûrs* | the hare (figure seen in the moon) | tribal |
-| Lambadi (Banjara) | — | *Chanda* | — | borrowed |
-| Lambadi (Banjara) | — | *Chandani* | moonlight | borrowed |
-
-**hadu** — Divehi (Mahl) (Maldives) · *vernacular* · confidence: certain
-
-> Moon - hadu.
-> <br>— Lieut. W. Christopher, 'Vocabulary of the Maldivian Language', Journal of the Royal Asiatic Society 6 (1841), pp. 42-76, p. 60 ([source](https://archive.org/details/jstor-25207540))
-
-<sub>The d is printed in italic, Christopher's sign for the retroflex d (p. 44).</sub>
-
-**ಮೀನ್ಗಳೆಱೆಯ · mīngaḷeṟeya** — Kannada (Karnataka (Mysore, Canara, Deccan)) · *vernacular* · confidence: certain
-
-Also ತಾರಗೆಯಾಳ್ಮ tārageyāḷma, same sense, Kittel p. 752.
-
-> — ಮೀನ್ಗಳೆಱೆಯ. -ಎಱೆಯ. the moon (ಚನ್ದಿರ, etc., ಶಶಿ Kk. 44).
-> <br>— Kittel, F., A Kannaḍa-English Dictionary (orig. Mangalore: Basel Mission, 1894); cited from the revised and enlarged edition, [Madras] University of Madras, 1968-71, as keyed for DSAL, s.v. ಮೀನ್ mīn 2, p. 1328 ([source](https://dsal.uchicago.edu/cgi-bin/app/kittel_query.py?page=1328))
-
-<sub>COGNATE PAIR with Telugu చుక్కలరేడు cukkala-rēḍu 'king of the stars = the moon' (Brown p. 449). The kenning is shared with Sanskrit (nakṣatreśa, uḍupati — Brown glosses both with the Telugu compound), but the Kannada and Telugu words are built entirely from Dravidian material, and the Kannada one puns on mīn 'fish'.</sub>
-
-**gŏlsoṅ** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
-
-> gŏlsoṅ, n., moon.
-> <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 328 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
-
-**चांदणी · cāndaṇī** — Marathi (Maharashtra) · *vernacular* · confidence: certain
-
-the word is the ordinary one in weather and night-sky talk; Molesworth records under it a belief in a malign 'blast from the stars'
-
-> चांदणी cāndaṇī f A star. 2 An awning. 3 An ornament (like राखडी, but smaller) for the head of women. 4 A blast from the stars. Supposed to fall on horses if they are uncovered (i. e. without the Jhúl, or some rag or clout) whilst eating their grain. v पड, मार, हाण. 5 An inauspicious mark of the horse,—a white spot on the forehead.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. चांदणी, p. 277 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80&searchhws=yes&matchtype=exact))
-
-<sub>The everyday Marathi word for a star, formed on चंद्र 'moon' and unmarked by Molesworth, i.e. not treated as a Sanskrit loan; तारा and नक्षत्र are both marked S. Sense 4 records a genuine piece of Deccan folk belief — a malign 'blast from the stars' that strikes uncovered horses at their feed. The same entry ends with the proverb चांदण्यांत निजती आणि माडीची हवा पाहती, of one who sleeps under the stars but looks for the breeze of an upper storey.</sub>
-
-**san** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
-
-moon
-
-*No quotation: IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 121 is in copyright and is paraphrased only.*
-> <br>— IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 121
-
-<sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
-
-**zun** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
-
-moon; also zunáppór, moonlight
-
-*No quotation: IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 147 is in copyright and is paraphrased only.*
-> <br>— IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 147
-
-<sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
-
-**හඳ · Haṉda** — Sinhala (Sri Lanka) · *vernacular* · confidence: certain
-
-> Haṉda, s. the moon.
-> <br>— Benjamin Clough, A Sinhalese-English Dictionary (new and enlarged edition, Colombo, 1892), p. 723 ([source](https://archive.org/details/sinhaleseenglish00clourich))
-
-<sub>Clough prints the n with a line below, where the Sinhala has ඳ.</sub>
-
-**చుక్కలరేడు · cukkala-rēḍu** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
-
-Given by Brown twice — under cukka and as the vernacular gloss of Sanskrit nakṣatreśuḍu.
-
-> చుక్కలతెరువు the sky ఆకాశము. చుక్కలరేడు the moon.
-> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. చుక్క ṭsukka, p. 449 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=449))
-
-<sub>COGNATE PAIR with Kannada ಮೀನ್ಗಳೆಱೆಯ mīngaḷeṟeya 'the moon' (lit. lord of the stars/fishes, Kittel p. 1328) and ತಾರಗೆಯಾಳ್ಮ tārageyāḷma (Kittel p. 752). The kenning 'lord of stars' is shared with Sanskrit but the words are Dravidian throughout.</sub>
-
-**Pollo** — Adi (Riga, Siang Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> Doini, the Sun, and Pollo, the Moon
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 26 ([source](https://archive.org/details/dli.ministry.26447/page/n43))
-
-<sub>From a Minyong story. Elsewhere Elwin says the Adis of the Siang valley revere the Sun and Moon together as Doini-Pollo.</sub>
-
-**mai·a ō·gar-** — Andamanese (South Andaman (Aka-Bea)) · *tribal* · confidence: certain
-
-Husband of the sun.
-
-> the wife of the moon, mai·a .ō·gar-
-> <br>— E. H. Man, On the Aboriginal Inhabitants of the Andaman Islands, London: Anthropological Institute, 1883 (from J. Anthrop. Inst.), p. 92 ([source](https://archive.org/details/in.ernet.dli.2015.103787))
-
-<sub>Man puts a point before the word, his sign for a capital letter; it is left out here. Man himself glosses the name 'Mr. Moon' (p. 84).</sub>
-
-**bárbij** — Bhili (Panch Mahals) · *tribal* · confidence: certain
-
-Sworn by: 'May bárbij eat me if I lie.' Also bárábij.
-
-> bárbij or bárábij, that is the moon
-> <br>— Gazetteer of the Bombay Presidency, vol. IX part I, Gujarat Population: Hindus (1901), p. 396 ([source](https://archive.org/details/1901GazetteerOfTheBombayPresidencyVol9Part1Hindus358D/page/n441))
-
-<sub>The source says simply 'the moon'. That bij is the second lunar day, the first visible crescent, is only our reading. The language tag is ours; the source names the Bhils of the Panch Mahals.</sub>
-
-**Kahe** — Central Nicobarese (Camorta) (Camorta, Nancowry group, Central Nicobars) · *tribal* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
-
-**Man Iyena** — Chaura (Chowra) (Chowra (Chaura) island, Nicobars) · *tribal* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
-
-**Thinkam** — Cholanaikkan (the reserved forests of Nilambur, Malappuram district, Kerala) · *tribal* · confidence: certain
-
-Close to Malayalam tiṅkaḷ, the moon and Monday.
-
-*No quotation: M. N. Vahia, V. S. Ramachandran, Jayant Gangopadhyay and Justin Joseph, 'Astronomy of Cholanaikkan tribe of Kerala', arXiv:1702.04149 (2017), §9 'Their astronomy', p. 7 is in copyright and is paraphrased only.*
-> <br>— M. N. Vahia, V. S. Ramachandran, Jayant Gangopadhyay and Justin Joseph, 'Astronomy of Cholanaikkan tribe of Kerala', arXiv:1702.04149 (2017), §9 'Their astronomy', p. 7 ([source](https://arxiv.org/abs/1702.04149))
-
-<sub>In copyright, so the finding is paraphrased and `quote` is null. </sub>
-
-**Pol** — Galo (Don, Subansiri Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> Pol the Moon came instead
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 44 ([source](https://archive.org/details/dli.ministry.26447/page/n61))
-
-<sub>Called Hingar-Pol at the start of the story. Gallong is the older name of the Galo.</sub>
-
-**Bire-Jitje** — Garo (the Garo Hills, Assam (now Meghalaya)) · *tribal* · confidence: certain
-
-Sister of the sun; her other name in this book is Susime, and it is her mother's funeral that the whole Garo star-catalogue commemorates.
-
-> The sun was called [R]engra-Balsa, and the moon Bire-Jitje.
-> <br>— Major A. Playfair, The Garos (London: David Nutt, 1909), p. 85 ([source](https://archive.org/details/in.ernet.dli.2015.500276))
-
-<sub>Playfair uses Susime throughout the star list and Bire-Jitje only here, without saying how the two relate. Both are recorded; neither is treated as the other's variant.</sub>
-
-**Jango, Chandal, Nalend / Nalen / Nanleg** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
-
-The month runs from new moon to new moon. New moon to full moon is Avas and full moon to new moon is Punvi (Zashinagar, p. 36). Eleven of fifteen villages.
-
-*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 2, p. 39 is in copyright and is paraphrased only.*
-> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 2, p. 39 ([source](https://arxiv.org/pdf/1306.2416))
-
-<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The pair of Lingo the Sun and Jango the Moon; see the Sun entry above. Chandal is a transparent loan from Sanskrit candra, tagged with the set on the recorders' own reading, as the Gondi Dhruva Tara is. Nalend at Kharmat, Nalen at Zashinagar and Wamanpalli, Nanleg at Yelodi — one word wandering across three villages. Entered on a re-read of the paper prompted by Vahia, Yadav and Menon's NCSM book (see the caveats), whose Table 4.2 condenses this row and made its absence here visible.</sub>
-
-**Kondor** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
-
-A forecast, and read against the intuition: when the ring sits close to the Moon the rain is far off, and when it stands well away from it the rain is near (Mohagaon, p. 37). Four of fifteen villages.
-
-*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 3, p. 39 is in copyright and is paraphrased only.*
-> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 3, p. 39 ([source](https://arxiv.org/pdf/1306.2416))
-
-<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The third named lunar halo in this database, beside Pardhi khau/khalu and the Rengma solar halo zengokesü — and the only one of the three that carries a forecast rule this precise. Entered on a re-read of the paper prompted by Vahia, Yadav and Menon's NCSM book (see the caveats), whose Table 4.2 condenses this row and made its absence here visible.</sub>
-
-**Lerāng** — Kharia (Chota Nagpur and adjoining hills) · *tribal* · confidence: certain
-
-*No quotation: Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 is in copyright and is paraphrased only.*
-> <br>— Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 ([source](https://archive.org/details/dli.csl.5178/page/n128))
-
-**Tal** — Kokborok (Tripuri) (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Moon" in the comparative vocabulary.
-
-> Moon. Tal.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-**Rata Gomez** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. </sub>
-
-**H'lá** — Kumi (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Moon" in the comparative vocabulary.
-
-> Moon. H'lá.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-**tala; khala** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *tribal* · confidence: certain
-
-At Kasola the rule is read off the shape of the ring: a broken halo, tala, means better rains; a complete one, khala, means little rain. Four of six villages knew a halo rule of some kind.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 19, p. 69, and Appendix 1.1.4 (Kasola), p. 79 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 19, p. 69, and Appendix 1.1.4 (Kasola), p. 79 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The only named halo STATES in the database. Gondi Kondor and Pardhi khau name the ring itself; these two words name what it is doing. Note that the Gond rule keys on distance from the Moon and this one on whether the ring is closed. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
-
-**yadi** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *tribal* · confidence: certain
-
-Three of the six villages in Table 1. At Katarwadi the figure is given in full: a banyan tree with an old lady beside it spinning; at Chinchkhed the informants say only that there is a tree on the Moon.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 3, p. 69, and Appendix 1.1.3 (Katarwadi), p. 78 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 3, p. 69, and Appendix 1.1.3 (Katarwadi), p. 78 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. THE ONLY READING OF THE LUNAR MARIA IN THIS DATABASE. Fifty-seven languages here name the Moon and not one of the others says what the dark patches on it are. The Kolams, surveyed in the same week by the same team, were not recorded as seeing anything there at all. Only the word for the old woman is printed; the tree and the spinning are described in English. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
-
-**Lá** — Marma (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Moon" in the comparative vocabulary.
-
-> Moon. Lá.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-<sub>Source heads the column "Hill Arracanese".</sub>
-
-**Polo** — Mising (Assam) · *tribal* · confidence: likely
-
-*No quotation: Saurabh Kumar Nath, "Cultural Astronomy with Reference to the Mishing Community of Assam", Culture and Cosmos 22(2), Autumn/Winter 2018, 33-40, pp. 35-36 and 38 is in copyright and is paraphrased only.*
-> <br>— Saurabh Kumar Nath, "Cultural Astronomy with Reference to the Mishing Community of Assam", Culture and Cosmos 22(2), Autumn/Winter 2018, 33-40, pp. 35-36 and 38 ([source](https://www.cultureandcosmos.org/pdfs/22/22-2_nath-mishing.pdf))
-
-<sub>The source does not gloss the word alone. It follows from 'the Sun/Moon – Donyi-Polo' (p. 38) and from a song (p. 35) and its translation (p. 36).</sub>
-
-**kâhē** — Nicobarese (Central Nicobar (Nancowry group)) · *tribal* · confidence: certain
-
-> Moon, kâhē.
-> <br>— E. H. Man, A Dictionary of the Central Nicobarese Language, London: W. H. Allen, 1889, p. 59 ([source](https://archive.org/details/adictionarycent00mangoog))
-
-**Chand, Chandar** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: certain
-
-Recorded in all fourteen villages; a halo round the moon in five, and used to forecast the weather in two of those.
-
-*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
-> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
-
-<sub>See the note to the sun entry for the shared word. The halo is the only belief in the whole Pardhi survey with a possible farming use, and the authors make an argument of it: everything else in their two tables belongs to a hunting and gathering ecology, so they conclude the vocabulary was fixed in an era when all Pardhi were hunter-gatherers, the Gav Pardhi having taken to farming less than a century ago. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
-
-**khau, khalu** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: certain
-
-Glossed with Marathi khaḷe. Seen in five villages and used for weather forecasting in two.
-
-*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 4, p. 184 is in copyright and is paraphrased only.*
-> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 4, p. 184 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
-
-**akhi** — Sema (Sumi) Naga (the Sema country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
-
-The same word serves for 'month'.
-
-> The moon is akhi, the same word being used for month.
-> <br>— J.H. Hutton, The Sema Nagas (London: Macmillan, 1921), p. 250 ([source](https://archive.org/details/semanagas00hutt))
-
-<sub>Moon-as-month is the ordinary state of affairs across South Asia and is entered here only because Hutton states it explicitly for Sema.</sub>
-
-**Sita** — Singpho (Wakitna, Tirap Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> a boy called Sita the Moon
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 54 ([source](https://archive.org/details/dli.ministry.26447/page/n71))
-
-<sub>In the story he is a boy, twin of the Sun. The page prints Sita, without marks; not to be confused with the Sītā of the Rāmāyaṇa.</sub>
-
-**Pol** — Tagin (Subansiri Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: likely
-
-> There is a pantheon of gods headed by Daini-Pol, the Sun-Moon
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 32 ([source](https://archive.org/details/dli.ministry.26447/page/n49))
-
-<sub>Taken from the compound Daini-Pol, 'the Sun-Moon': the book does not gloss Pol by itself for the Tagin, but it does for the neighbouring Gallong.</sub>
-
-**mûrs** — Toda (Nilgiri Hills) · *tribal* · confidence: certain
-
-Toda word as printed by Rivers.
-
-> The Todas see a figure in the moon which they call mûrs, the hare.
-> <br>— W. H. R. Rivers, The Todas (London: Macmillan, 1906), p. 592 ([source](https://archive.org/details/in.gov.ignca.13892))
-
-**Chanda** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *borrowed* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1, p. 69 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1, p. 69 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. One of thirteen items in the paper's Table 1, which records for each belief how many of the six Banjara villages surveyed reported it. The paper itself notes the name is close to the Sanskrit candra, so it is tagged borrowed here on the recorders' own judgement, as the Gondi Dhruva Tara is in tribal.json.</sub>
-
-**Chandani** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *borrowed* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Appendix 1.1.2 (Phulumari), p. 78 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Appendix 1.1.2 (Phulumari), p. 78 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The recorders note it as a canonical Sanskrit and Marathi word. The Gonds use the same word for starlight and moonlight together, and one Gond village uses it for the evening star, Jevan Chandani — a single borrowed word for faint light doing three jobs across two families. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
-
-## The rainbow
-
-**Modern:** the rainbow  
-**Named in 27 languages:** Balochi, Bengali, Bhili, Brahui, Chepang, Dimasa, Divehi (Mahl), Gondi, Gujarati, Gurung, Khamti, Kinnauri, Kolami, Konkani, Kukna (Kokna), Kului, Lambadi (Banjara), Lepcha, Mara (Lakher), Meitei (Manipuri), Nyishi, Odia, Pashto, Rohingya, Shina, Telugu, Tibetan
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Balochi | درین | *drín* | — | vernacular |
-| Brahui | — | *bil-sum* | bow-arrow | vernacular |
-| Chepang | — | *yo* | — | vernacular |
-| Divehi (Mahl) | — | *igirisá, or wáredúni* | — | vernacular |
-| Gurung | — | *xyaagõ* | — | vernacular |
-| Kinnauri | — | *brāmĕts* | — | vernacular |
-| Konkani | — | *ḍoṁḍû bâla* | — | vernacular |
-| Lepcha | — | *tŭṅ-kuṅ* | — | vernacular |
-| Meitei (Manipuri) | চুমথাঙখানবা | *Chumthângkhânba* | — | vernacular |
-| Odia | ରାମଧନୁ | *rāmadhanu* | Rama's bow | vernacular |
-| Odia | ଆର୍ଦ୍ରାବଳି | *ārdrābaḷi* | Ardra row | vernacular |
-| Pashto | دَ بوډئِي ټال | *da būḏḏa’ī ṯṯāl* | the old woman's swing | vernacular |
-| Pashto | شنه زرغونه | *s̱ẖna’h zarg̠ẖūna’h* | green and verdant | vernacular |
-| Pashto | شنه کاسه سره کاسه | *s̱ẖ’na’h kāsa’h sara’h kāsa’h* | a green and red cup | vernacular |
-| Rohingya | — | *dónú* | — | vernacular |
-| Shina | — | *biẓon* | bow in the clear sky (CDIAL etymology) | vernacular |
-| Telugu | హరివిల్లు | *harivillu* | Hari's bow | vernacular |
-| Bengali | কাঁড় | *kā̃ṛ* | — | folk |
-| Bengali | আরা | *ārā* | — | folk |
-| Bengali | আরাখেচা | *ārākhecā* | rainbow + to draw out | folk |
-| Gujarati | — | *kachbi* | — | folk |
-| Kului | — | *buḍhī nāgan* | old she-snake | folk |
-| Odia | ଆର୍ଦାବଳି | *ārdābaḷi* | — | folk |
-| Telugu | అరగాలం | *aragālaṁ* | — | folk |
-| Telugu | కొరడు | *koraḍu* | — | folk |
-| Telugu | సింగిడి | *siṅgiḍi* | — | folk |
-| Tibetan | གཟའ་ | *γza* | — | folk |
-| Bhili | बाण पडला | *Baan Padla* | arrow dropped | tribal |
-| Dimasa | — | *Jengolongmânder* | — | tribal |
-| Gondi | — | *Kamarpatta; Gulel* | — | tribal |
-| Khamti | — | *hung kin nam* | — | tribal |
-| Kolami | — | *Ayak / Aikawa / Ayyakawa* | 'the grandparents' — Ayyak the grandfather at the violet end and awa the grandmother at the red | tribal |
-| Kukna (Kokna) | देवधनी | *Dev Dhani* | God's bow | tribal |
-| Mara (Lakher) | — | *Meisakupa* | — | tribal |
-| Nyishi | — | *argogo* | — | tribal |
-| Lambadi (Banjara) | — | *Indra-dhanush* | 'Indra's bow' | borrowed |
-| Telugu | ఇంద్రజిత్తు | *indrajittu* | (the name of Indrajit) | borrowed |
-
-**درین · drín** — Balochi (Sulaiman hills and Derajat (northern Balochi)) · *vernacular* · confidence: certain
-
-> drín, rainbow.
-> <br>— M. Longworth Dames, A Sketch of the Northern Balochi Language, Journal of the Asiatic Society of Bengal, Extra Number, 1880 (issued 1881), Vocabulary, p. 73 ([source](https://archive.org/details/dli.csl.7738/page/n73))
-
-**bil-sum** — Brahui (Baluchistan (Sarawan, Jhalawan)) · *vernacular* · confidence: certain
-
-Also bil-a-sum, bow and arrows.
-
-> Rainbow: jammak dassēr, bil-sum karē, the clouds poured with rain, and then there was a rainbow. [‘ bow-arrow ’]
-> <br>— Denys Bray, The Brahui Language, Parts II and III (The Brahui Problem; Etymological Vocabulary), Delhi: Government of India Press, 1934, p. 73 ([source](https://archive.org/details/in.ernet.dli.2015.283036/page/n78))
-
-**yo** — Chepang (central Nepal) · *vernacular* · confidence: certain
-
-Rainbow; also the colours seen in spray.
-
-*No quotation: Ross Caughley, Dictionary of Chepang: a Tibeto-Burman language of Nepal, PL-502 (Canberra: Pacific Linguistics, 2000), s.v. yo, p. 220 is in copyright and is paraphrased only.*
-> <br>— Ross Caughley, Dictionary of Chepang: a Tibeto-Burman language of Nepal, PL-502 (Canberra: Pacific Linguistics, 2000), s.v. yo, p. 220 ([source](https://openresearch-repository.anu.edu.au/items/91c3c38c-91c3-450f-b396-e468d146fae6))
-
-**igirisá, or wáredúni** — Divehi (Mahl) (Maldives) · *vernacular* · confidence: certain
-
-> Rainbow - igirisá, or wáredúni.
-> <br>— Lieut. W. Christopher, 'Vocabulary of the Maldivian Language', Journal of the Royal Asiatic Society 6 (1841), pp. 42-76, p. 64 ([source](https://archive.org/details/jstor-25207540))
-
-<sub>Two words for the rainbow; the accents are Christopher's.</sub>
-
-**xyaagõ** — Gurung (central Nepal) · *vernacular* · confidence: certain
-
-Word for the rainbow, glossed against Nepali indrenī.
-
-*No quotation: Warren W. Glover, Jessie R. Glover and Deu Bahadur Gurung, Gurung-Nepali-English Dictionary, Pacific Linguistics C-51 (Canberra: Australian National University, 1977), s.v. xyaagõ, p. 119 (English index, p. 191) is in copyright and is paraphrased only.*
-> <br>— Warren W. Glover, Jessie R. Glover and Deu Bahadur Gurung, Gurung-Nepali-English Dictionary, Pacific Linguistics C-51 (Canberra: Australian National University, 1977), s.v. xyaagõ, p. 119 (English index, p. 191) ([source](http://sealang.net/archives/pl/pdf/PL-C51.pdf))
-
-<sub>The English index (p. 191) prints it without the nasal mark, as xyaago.</sub>
-
-**brāmĕts** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
-
-> brāmĕts, n., rainbow.
-> <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 321 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
-
-**ḍoṁḍû bâla** — Konkani · *vernacular* · confidence: certain
-
-Given under the headword डोंडू, a bow; the phrase is glossed as the rainbow.
-
-> Arco.—Ḍ. bâla, arco iris.—Cor. de धनु ?
-> <br>— S. R. Dalgado, Diccionario Komkani-Portuguez, Bombay: Indu-Prakash, 1893, p. 195 ([source](https://archive.org/details/diccionario_komkani-portuguez_konkani-portuguese_dictionary001/page/n239))
-
-<sub>Native spelling left empty because the second word is printed only in roman. The dictionary asks whether the headword is a corruption of धनु, bow.</sub>
-
-**tŭṅ-kuṅ** — Lepcha (Sikkim, Darjeeling) · *vernacular* · confidence: certain
-
-Also tŭṅ-kuṅ tŭṅ-la. A rainbow is said to "stand" (diṅ) when it appears.
-
-> tŭṅ-kuṅ or tŭṅ-kuṅ tŭṅ-la s. a rainbow;
-> <br>— G. B. Mainwaring and Albert Grünwedel, Dictionary of the Lepcha Language (Berlin, 1898), p. 132 ([source](https://archive.org/details/cu31924023194198))
-
-**চুমথাঙখানবা · Chumthângkhânba** — Meitei (Manipuri) (Manipur valley) · *vernacular* · confidence: certain
-
-Word for rainbow.
-
-> Rainbow চুমথাঙখানবা Chumthângkhânba.
-> <br>— A. J. Primrose, A Manipuri Grammar, Vocabulary, and Phrase Book, Shillong, 1888, Manipuri Vocabulary, The Universe, p. 11 ([source](https://archive.org/details/amanipurigramma00primgoog))
-
-**ରାମଧନୁ · rāmadhanu** — Odia (Odisha) · *vernacular* · confidence: certain
-
-> ଇନ୍ଦ୍ରଧନୁ
-> <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ରାମଧନୁ, p. 7095 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.6-Consonants-Ja.to.Sha/page/n352/mode/1up))
-
-**ଆର୍ଦ୍ରାବଳି · ārdrābaḷi** — Odia (Odisha) · *vernacular* · confidence: certain
-
-rainbow (sense 1); the entry also gives a lotus-shaped arrow, a strange light sometimes spread over the sky, compared with an aurora, and the constellation Orion (Kalapurusha)
-
-> ୧ । ଇନ୍ଦ୍ରଧନୁ
-> <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ଆର୍ଦ୍ରାବଳି, p. 814 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.1-The.Vowels/page/n813/mode/1up))
-
-**دَ بوډئِي ټال · da būḏḏa’ī ṯṯāl** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
-
-ṯṯāl is a swing; būḏḏa’ī "old woman" (same dictionary p. 1100).
-
-> A rainbow.
-> <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 283 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n172))
-
-<sub>The literal meaning is put together by us from the two words in the same dictionary.</sub>
-
-**شنه زرغونه · s̱ẖna’h zarg̠ẖūna’h** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
-
-> A rainbow.
-> <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 660 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n358))
-
-<sub>The literal meaning is ours; the entry does not give one.</sub>
-
-**شنه کاسه سره کاسه · s̱ẖ’na’h kāsa’h sara’h kāsa’h** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
-
-> A rainbow.
-> <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 773 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n415))
-
-<sub>The literal meaning is Raverty's, from the entry s̱ẖna’h zarg̠ẖūna’h in the same dictionary.</sub>
-
-**dónú** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
-
-rainbow
-
-*No quotation: IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 59 is in copyright and is paraphrased only.*
-> <br>— IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 59
-
-<sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
-
-**biẓon** — Shina (Shina-speaking area (place not given by Turner)) · *vernacular* · confidence: certain
-
-Feminine noun.
-
-*No quotation: R. L. Turner, A Comparative Dictionary of the Indo-Aryan Languages, London: Oxford University Press, 1962-1966, p. 697 (scan: archive.org) is in copyright and is paraphrased only.*
-> <br>— R. L. Turner, A Comparative Dictionary of the Indo-Aryan Languages, London: Oxford University Press, 1962-1966, p. 697 (scan: archive.org)
-
-<sub>CDIAL cites its own field sources (Morgenstierne, Lorimer); copied as printed there. Cited from the printed book, which is in copyright; no link given.</sub>
-
-**హరివిల్లు · harivillu** — Telugu (Coastal Andhra Pradesh (survey villages ko. 5, 39-41, 43-45)) · *vernacular* · confidence: certain
-
-Rainbow; variant arillu.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. హరివిల్లు, p. 319 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. హరివిల్లు, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**কাঁড় · kā̃ṛ** — Bengali (Bengal) · *folk* · confidence: likely
-
-Word for the rainbow in a Khana saying: a kā̃ṛ in the east means flooding rain.
-
-*No quotation: Khana, Brihat Khanar Bachan, comp. Suresh Chaudhuri, Kolkata: Akshay Library (year not given), p. 18 is in copyright and is paraphrased only.*
-> <br>— Khana, Brihat Khanar Bachan, comp. Suresh Chaudhuri, Kolkata: Akshay Library (year not given), p. 18
-
-<sub>The saying has কাঁড়; the book's own prose gloss under it says রামধনু (rainbow) in its place.</sub>
-
-**আরা · ārā** — Bengali (Bangladesh (district not certain)) · *folk* · confidence: certain
-
-Regional word for the rainbow.
-
-*No quotation: Muhammad Shahidullah (ed.), Bangladesher Ancholik Bhashar Abhidhan, Dhaka: Bangla Academy, 1965 (2nd print 1973), s.v. আরা, sense 4, p. 99 is in copyright and is paraphrased only.*
-> <br>— Muhammad Shahidullah (ed.), Bangladesher Ancholik Bhashar Abhidhan, Dhaka: Bangla Academy, 1965 (2nd print 1973), s.v. আরা, sense 4, p. 99
-
-<sub>The entry's district mark is printed ক, which is not in the book's list of abbreviations; it may stand for কু (Kushtia) or for ফ (Faridpur).</sub>
-
-**আরাখেচা · ārākhecā** — Bengali (Mymensingh) · *folk* · confidence: certain
-
-Verb: for a rainbow to appear.
-
-*No quotation: Muhammad Shahidullah (ed.), Bangladesher Ancholik Bhashar Abhidhan, Dhaka: Bangla Academy, 1965 (2nd print 1973), s.v. আরাখেচা, p. 100 is in copyright and is paraphrased only.*
-> <br>— Muhammad Shahidullah (ed.), Bangladesher Ancholik Bhashar Abhidhan, Dhaka: Bangla Academy, 1965 (2nd print 1973), s.v. আরাখেচা, p. 100
-
-<sub>A verb, not the name of the thing. The headword is printed with an apostrophe after the চ, the book's mark for a dialect sound. The parts are explained in the entry: ārā, rainbow, and khecā, from a Hindi verb for drawing out.</sub>
-
-**kachbi** — Gujarati (Kathiawar) · *folk* · confidence: certain
-
-A popular saying: if the kachbi is seen in the west at sunrise, great floods come before nightfall.
-
-> were the kachbi, i. e., the rainbow, to be seen at sunrise in the west, it foretells great floods before nightfall.
-> <br>— R. E. Enthoven (ed.), Folklore Notes, Vol. I: Gujarat, compiled from materials collected by the late A. M. T. Jackson, Bombay: British India Press, 1914, p. 27 ([source](https://archive.org/details/folklorenotes01jack))
-
-<sub>Saying reported by N. M. Dave, Sanka.</sub>
-
-**buḍhī nāgan** — Kului (Kullu, Himachal Pradesh) · *folk* · confidence: certain
-
-> BUḌHÍ NÁGAN... Rainbow. (Literally, ‘old she-snake.’)
-> <br>— A. H. Diack, The Kulu Dialect of Hindi (Lahore, 1896), p. 54 ([source](https://archive.org/details/kuludialectofhin00diac/page/n67))
-
-**ଆର୍ଦାବଳି · ārdābaḷi** — Odia (Odisha) · *folk* · confidence: certain
-
-> ଇନ୍ଦ୍ରଧନୁ
-> <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ଆର୍ଦାବଳି, p. 813 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.1-The.Vowels/page/n812/mode/1up))
-
-**అరగాలం · aragālaṁ** — Telugu (Telangana (survey village te. 35)) · *folk* · confidence: certain
-
-A rainbow that is cut off.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. అరగాలం, p. 315 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. అరగాలం, p. 315 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>Romanisation ours: the source prints Telugu only.</sub>
-
-**కొరడు · koraḍu** — Telugu (Coastal Andhra Pradesh, Telangana and Rayalaseema (survey villages ko. 12, 22, 25, 39, 43; te. 36, 37, 39; ra. 18)) · *folk* · confidence: certain
-
-Rainbow; other form korru, variant kopaḍu.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. కొరడు, p. 316 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. కొరడు, p. 316 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The form korru is from the coast (ko. 10, 11, 13, 17, 24). The variant kopaḍu is damaged in print. Romanisation ours: the source prints Telugu only.</sub>
-
-**సింగిడి · siṅgiḍi** — Telugu (Telangana (survey villages te. 1, 4, 19, 22, 28, 31, 32, 34-37, 39, 42)) · *folk* · confidence: certain
-
-Rainbow; variant siṅgiṇi.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సింగిడి, p. 319 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సింగిడి, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The form siṅgiṇi is from te. 7, 34, 42. Romanisation ours: the source prints Telugu only.</sub>
-
-**གཟའ་ · γza** — Tibetan (Tibetan of the Buddhist Himalaya (literary; dictionary headword)) · *folk* · confidence: certain
-
-Common-speech sense ('vulgo') of the word for planet.
-
-> 4. vulgo: rainbow.
-> <br>— H. A. Jäschke, A Tibetan-English Dictionary (London: Secretary of State for India, 1881), s.v. γza, sense 4, p. 492 ([source](https://archive.org/details/jaschke-a-tibetan-english-dictionary-1881))
-
-<sub>Jäschke's γ is the silent prefixed letter g.</sub>
-
-**बाण पडला · Baan Padla** — Bhili (north-west Maharashtra) · *tribal* · confidence: certain
-
-Recorded in village interviews with Bhil (Madkani).
-
-*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 457, Table 12 is in copyright and is paraphrased only.*
-> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 457, Table 12 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
-
-<sub>Devanagari as the authors print it.</sub>
-
-**Jengolongmânder** — Dimasa (North Cachar Hills) · *tribal* · confidence: certain
-
-Word for rainbow.
-
-> Jengolongmânder, (s.) a rainbow.
-> <br>— W. C. M. Dundas, An Outline Grammar and Dictionary of the Kachari (Dimasa) Language, Shillong, 1908, s.v. Jengolongmânder, p. 130 ([source](https://archive.org/details/an-outline-grammar-and-dictionary-of-the))
-
-**Kamarpatta; Gulel** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
-
-At Matharjun a rainbow appeared while the survey was in the village and the informants named it Kamarpatta on the spot (p. 35). At Chalisbodi it is Gulel, and the paper adds that it is also called the bow of a bow and arrow (p. 37).
-
-*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 8, p. 39 is in copyright and is paraphrased only.*
-> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 8, p. 39 ([source](https://arxiv.org/pdf/1306.2416))
-
-<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. COUNT DISCREPANCY IN THE SOURCE, LEFT AS IT STANDS: Table 6 (p. 40) marks the rainbow in one village only, but the village accounts record it at two, Matharjun and Chalisbodi. Both words are current in Marathi and Hindi — kamarpaṭṭā a waist-belt, gulel a catapult — which is the compiler's observation and not the paper's, but it agrees with the paper's own remark that the figure is a bow. Compare the Kolam rainbow, which is the bow of the god Bhimayak, and the Banjara one, which is Indra's bow outright. Entered on a re-read of the paper prompted by Vahia, Yadav and Menon's NCSM book (see the caveats), whose Table 4.2 condenses this row and made its absence here visible.</sub>
-
-**hung kin nam** — Khamti (Lohit, Arunachal Pradesh and Upper Assam) · *tribal* · confidence: certain
-
-Word for rainbow.
-
-> Rainbow, n. .... (hung kin nam).
-> <br>— J. F. Needham, Outline Grammar of the Khamti Language, with illustrative sentences and vocabulary, Rangoon, 1894, s.v. Rainbow, p. 177 ([source](https://archive.org/details/dli.csl.4767))
-
-<sub>Khamti script form not transcribed.</sub>
-
-**Ayak / Aikawa / Ayyakawa** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
-
-Four of the ten villages. Read as the sign that the current rains have ended. At Landgi Pod it is instead the bow of Bhimayak, one of the five Kolam gods.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 24, p. 71, and Appendix 1.2.10 (Kakban), p. 84 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 24, p. 71, and Appendix 1.2.10 (Kakban), p. 84 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. THE ONLY NAME IN THIS DATABASE THAT DIVIDES A SKY OBJECT BY COLOUR AND PUTS A PERSON AT EACH END. The two ends of the arc are the two grandparents, and which end is which is stated: the grandfather at the violet, the grandmother at the red. Ayak is also the Kolam word for their gods — the paper lists five primary gods, the Ayak, headed by Bhimayak — so the rainbow is named for the old people and for the gods at once, and the Landgi Pod reading of it as Bhimayak's bow falls out of the same word. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
-
-**देवधनी · Dev Dhani** — Kukna (Kokna) (north-west Maharashtra) · *tribal* · confidence: certain
-
-Recorded in village interviews with Kokna.
-
-*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 457, Table 12 is in copyright and is paraphrased only.*
-> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 457, Table 12 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
-
-<sub>Devanagari as the authors print it.</sub>
-
-**Meisakupa** — Mara (Lakher) (the Lakher country, southern Lushai Hills (now southern Mizoram) and the Chin Hills) · *tribal* · confidence: certain
-
-The tail of a celestial creature; the account continues past the page quoted here.
-
-> A rainbow is called Meisakupa, and is the tail of a celestial
-> <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 499 ([source](https://archive.org/details/lakhers032949mbp))
-
-<sub>The quote breaks where the page does. The rainbow is not a star but is entered on the same footing as the Rengma solar halo and the Pardhi lunar halo — sky phenomena that these sources record in the same breath as the stars, and that the database would otherwise silently drop.</sub>
-
-**argogo** — Nyishi (Subansiri, Arunachal Pradesh) · *tribal* · confidence: certain
-
-Word for rainbow.
-
-> Rainbow, n. argogo.
-> <br>— R. C. Hamilton, An Outline Grammar of the Dafla Language, Shillong: Assam Secretariat Printing Office, 1900, s.v. Rainbow, p. 113 ([source](https://archive.org/details/dli.ministry.04958))
-
-**Indra-dhanush** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *borrowed* · confidence: certain
-
-One of six villages. Read as the sign that the current spell of rain has ended.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 26, p. 69, and Appendix 1.1.4 (Kasola), p. 79 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1 row 26, p. 69, and Appendix 1.1.4 (Kasola), p. 79 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The recorders mark it as taken from the modern languages, and it is entered as borrowed on their judgement. THE RAINBOW IS A BOW IN ALL THREE COMMUNITIES SURVEYED and the only question is whose: Indra's here, the god Bhimayak's among the Kolams, and among the Gonds a gulel, a catapult, with no owner named. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
-
-**ఇంద్రజిత్తు · indrajittu** — Telugu (Coastal Andhra Pradesh (survey villages ko. 17, 19-22)) · *borrowed* · confidence: certain
-
-Rainbow. Variant indarjittu.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. ఇంద్రజిత్తు, p. 315 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. ఇంద్రజిత్తు, p. 315 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The word is the same as the name Indrajit; the source does not explain it. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-## The Sun
-
-**Modern:** Sun  
-**Sanskrit database:** `surya` — None ([entry](../star-names/star-names.json))  
-**Named in 27 languages:** Adi, Andamanese, Central Nicobarese (Camorta), Chaura (Chowra), Cholanaikkan, Divehi (Mahl), Galo, Garo, Gondi, Hill Miri, Idu Mishmi, Kharia, Kokborok (Tripuri), Korku, Kumi, Lambadi (Banjara), Malayalam, Marma, Mising, Pardhi, Rengma Naga, Rohingya, Santali, Sema (Sumi) Naga, Singpho, Tagin, Telugu
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Divehi (Mahl) | — | *iru* | — | vernacular |
-| Malayalam | ഞാററുതല | *ñāṟṟutala* | 'the head/beginning of the ñāṟṟu' — ñāṟṟu being both 'rice seedling' and the sun's station | vernacular |
-| Rohingya | — | *beil* | — | vernacular |
-| Telugu | ప్రొద్దురిక్క | *proddu-rikka* | the sun star | vernacular |
-| Telugu | గంపచుక్క | *gampa cukka* | basket star | folk |
-| Adi | — | *Doini* | sun | tribal |
-| Andamanese | — | *chän·a bō·do-* | Mrs. Sun | tribal |
-| Central Nicobarese (Camorta) | — | *Heng* | — | tribal |
-| Chaura (Chowra) | — | *Hing* | — | tribal |
-| Cholanaikkan | — | *Nyaram, Dinga* | — | tribal |
-| Galo | — | *Doini* | sun | tribal |
-| Garo | — | *Rengra-Balsa* | — | tribal |
-| Gondi | — | *Lingo, Purbaal, Bera, Vera, Din, Dinad, Suryal* | — | tribal |
-| Hill Miri | — | *Duinye* | sun | tribal |
-| Idu Mishmi | — | *Ringya* | sun | tribal |
-| Kharia | — | *Beṛō* | — | tribal |
-| Kokborok (Tripuri) | — | *Tsál* | — | tribal |
-| Korku | — | *Diya Gomez* | 'the god of the day' | tribal |
-| Kumi | — | *Ka-ní* | — | tribal |
-| Lambadi (Banjara) | — | *Dan / Dado* | — | tribal |
-| Marma | — | *Ni* | — | tribal |
-| Mising | — | *Donyi* | sun | tribal |
-| Pardhi | — | *Chand, Dadaji, Wado* | 'grandfather'; 'the big one' | tribal |
-| Rengma Naga | — | *zengokesü (A, Tsetninyu group); ani khowu (B); amuthe kecha (C)* | 'sun circle' (B); 'round circle' (C) | tribal |
-| Santali | — | *Siń boṅga (the sun-god, father of the stars)* | — | tribal |
-| Santali | — | *siń ipil* | sun-star, day-star | tribal |
-| Sema (Sumi) Naga | — | *tsükinhye* | possibly 'eye of heaven's house' | tribal |
-| Singpho | — | *Chan* | sun | tribal |
-| Tagin | — | *Daini* | sun | tribal |
-| Divehi (Mahl) | އިރު | *iru* | — | borrowed |
-
-**iru** — Divehi (Mahl) (Maldives) · *vernacular* · confidence: certain
-
-The same word means sun and time.
-
-> Sun, also time - iru.
-> <br>— Lieut. W. Christopher, 'Vocabulary of the Maldivian Language', Journal of the Royal Asiatic Society 6 (1841), pp. 42-76, p. 68 ([source](https://archive.org/details/jstor-25207540))
-
-**ഞാററുതല · ñāṟṟutala** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *vernacular* · confidence: certain
-
-The Kerala farming calendar: the solar year is divided into stretches during which the sun stands in one asterism, each stretch named after that asterism and each carrying its own agricultural prescription. Gundert's worked example is തിരുവാതിരഞാററുതല, the Ārdrā period at the start of Mithunam (mid-June), 'best time for planting' — the onset of the south-west monsoon.
-
-> ഞാററുതല (2) the time of a constellation f. i. തിരു വാതിരഞാ . in the beginning of Mithuna, best time for planting. അത്തംഞാ . feast in Kanni.
-> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. ഞാറു ñāṟu, p. 412; and s.v. തല tala, p. 436 ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?qs=%E0%B4%9E%E0%B4%BE%E0%B4%B1%E0%B5%81&searchhws=yes&matchtype=exact))
-
-<sub>Gundert defines the unit precisely under തല, p. 436: 'a point of time, as the influence of a star, the rule of an asterism (= 13 4/9 days) തിരുവാതിര ഞാററു തല' — 13 4/9 days being 365.25 ÷ 27. He also gives ഞാററുനില and ഞാററുവട്ടം as further names of the same thing, and under ഞായറു (p. 411) the underlying definition തിരുവാതിരഞായററു നില, 'the sun's position in a constellation'. This is the ñāṟṟuveḷa scheme, attested in the standard dictionary of 1872 and still in farming use.</sub>
-
-**beil** — Rohingya (Rakhine / Cox's Bazar camps) · *vernacular* · confidence: certain
-
-sun
-
-*No quotation: IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 45 is in copyright and is paraphrased only.*
-> <br>— IOM International Organization for Migration, Rohingya Dictionary: Rohingya - English & Burmese, Dhaka: Bengal Creative Media, 2022, p. 45
-
-<sub>The dictionary also prints a Hanifi-script form, not transcribed here.</sub>
-
-**ప్రొద్దురిక్క · proddu-rikka** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
-
-The month Phālguna is named from it in the same vernacular shape: proddu-rikka-nela.
-
-> ప్రొద్దు or పొద్దు [Tel.] n. The sun, సూర్యుడు. … ప్రొద్దురిక్క proddu-rikka. n. A constellation called ఉత్తరఫల్లునీనక్షత్రము. ప్రొద్దురిక్క నెల proddu-rikka-nela. n. A name of the Telugu month called ఫాల్గుణమాసము.
-> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. ప్రొద్దు proddu, p. 856 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=856))
-
-<sub>A calque on the deity: Uttara-Phalgunī's devatā is Aryaman, an Āditya, i.e. a sun-god. proddu is the ordinary Dravidian word for sun/daytime. The fact that Telugu also names the whole month from it (proddu-rikka-nela = Phālguna) shows the vernacular nomenclature was a working calendar, not a poetic ornament.</sub>
-
-**గంపచుక్క · gampa cukka** — Telugu (Andhra Pradesh / Telangana (survey codes: te. 27; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: certain
-
-Name for the sun.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గంపచుక్క, p. 309 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. గంపచుక్క, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>A name for the sun, though built on the word for star. Romanisation and literal meaning are ours; the source prints neither.</sub>
-
-**Doini** — Adi (Riga, Siang Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> Doini, the Sun, and Pollo, the Moon
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 26 ([source](https://archive.org/details/dli.ministry.26447/page/n43))
-
-<sub>From a Minyong story. Elsewhere Elwin says the Adis of the Siang valley revere the Sun and Moon together as Doini-Pollo.</sub>
-
-**chän·a bō·do-** — Andamanese (South Andaman (Aka-Bea)) · *tribal* · confidence: certain
-
-Wife of the moon.
-
-> The sun, chän·a .bo·do-, is the wife of the moon
-> <br>— E. H. Man, On the Aboriginal Inhabitants of the Andaman Islands, London: Anthropological Institute, 1883 (from J. Anthrop. Inst.), p. 92 ([source](https://archive.org/details/in.ernet.dli.2015.103787))
-
-<sub>Man puts a point before the word, his sign for a capital letter; it is left out here. The word for sun is printed bo·do- here and bō·do- further down the page. The gloss 'Mrs. Sun' is A. J. Ellis's, in the report on the language bound with Man's book (p. 66).</sub>
-
-**Heng** — Central Nicobarese (Camorta) (Camorta, Nancowry group, Central Nicobars) · *tribal* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
-
-**Hing** — Chaura (Chowra) (Chowra (Chaura) island, Nicobars) · *tribal* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
-
-**Nyaram, Dinga** — Cholanaikkan (the reserved forests of Nilambur, Malappuram district, Kerala) · *tribal* · confidence: certain
-
-Nyaram is close to Malayalam ñāyar, which is Sunday. They are glad when the sun is overhead, feeling protected by it, and bury their dead with the head to the west, the end of life as against its beginning.
-
-*No quotation: M. N. Vahia, V. S. Ramachandran, Jayant Gangopadhyay and Justin Joseph, 'Astronomy of Cholanaikkan tribe of Kerala', arXiv:1702.04149 (2017), §9 'Their astronomy', p. 7 is in copyright and is paraphrased only.*
-> <br>— M. N. Vahia, V. S. Ramachandran, Jayant Gangopadhyay and Justin Joseph, 'Astronomy of Cholanaikkan tribe of Kerala', arXiv:1702.04149 (2017), §9 'Their astronomy', p. 7 ([source](https://arxiv.org/abs/1702.04149))
-
-<sub>In copyright, so the finding is paraphrased and `quote` is null. The one celestial body that carries any weight for them, and it carries it as a protector and as a direction for the dead rather than as a calendar. The recorders note they do not know that the sun rises at different points on the horizon through the year, and so do not connect it with the seasons — which is the same absence again.</sub>
-
-**Doini** — Galo (Don, Subansiri Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> Doini the Sun was born first
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 44 ([source](https://archive.org/details/dli.ministry.26447/page/n61))
-
-<sub>Called Hindu-Doini at the start of the story. Gallong is the older name of the Galo.</sub>
-
-**Rengra-Balsa** — Garo (the Garo Hills, Assam (now Meghalaya)) · *tribal* · confidence: certain
-
-Brother of the moon, and the children of Asima-Dingsima. The moon was once the brighter of the two; the sun in jealousy flung mud in his sister's face, and because she waited to complain instead of washing, their mother condemned the mud to stick there for ever.
-
-> The sun was called [R]engra-Balsa, and the moon Bire-Jitje.
-> <br>— Major A. Playfair, The Garos (London: David Nutt, 1909), p. 85 ([source](https://archive.org/details/in.ernet.dli.2015.500276))
-
-<sub>The sun-and-moon-were-swapped story is, as Mills and Hutton both note, the single most widespread belief in the north-east: Angami, Thado, Sema, Lhota, Garo, Khasi, Rengma, Lakher and Lushei all tell it, and the missile differs — mud here, cow-dung among the Semas, ashes among the eastern Rengmas, a hare in Ceylon and Mexico.</sub>
-
-**Lingo, Purbaal, Bera, Vera, Din, Dinad, Suryal** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: certain
-
-Names for the Sun and the Moon were given in 11 of the 15 villages (Table 6, p. 40) — the sixth most widely held item in the survey. The paper records no Gond knowledge of solar eclipses.
-
-*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 1, p. 39 is in copyright and is paraphrased only.*
-> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416, Table 5 row 1, p. 39 ([source](https://arxiv.org/pdf/1306.2416))
-
-<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. THE SUN AND THE MOON CARRY THE NAMES OF THE TWO GOND CULTURE HEROES. Lingo is the Gond hero of the Pari Kupar Lingo cycle and Jango the mother-goddess beside him, and at Nimni the informants gave the pair flatly: the Sun is Lingo and the Moon is Jango (p. 34). No other language in this database names the Sun after a person of its own mythology. Din and Dinad ('day') and Suryal (from Sanskrit sūrya) are transparent loans standing in the same printed list; the entry is tagged tribal for the set as a whole rather than split into a division the source does not make. Purbaal was given at Kharmat, Bera at Yelodi, Vera at Zashinagar. Entered on a re-read of the paper prompted by Vahia, Yadav and Menon's NCSM book (see the caveats), whose Table 4.2 condenses this row and made its absence here visible.</sub>
-
-**Duinye** — Hill Miri (Subansiri (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> Duinye the Sun lives in the sky and sees all things.
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 32 ([source](https://archive.org/details/dli.ministry.26447/page/n49))
-
-<sub>The Sun here is a woman, wife of Si, the Earth-god. Elwin speaks of 'the so-called Hill Miri groups of Subansiri'; another story has Si-Duinye.</sub>
-
-**Ringya** — Idu Mishmi (Lohit Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> the sister of Ringya, the Sun
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, pp. 32 and 74 ([source](https://archive.org/details/dli.ministry.26447/page/n91))
-
-<sub>From an Idu Mishmi story told at Harangam (p. 74). On p. 32 Elwin says that in the Mishmi pantheon as a whole the Sun-god has this name, before a Taraon (Digaru) funeral prayer to him.</sub>
-
-**Beṛō** — Kharia (Chota Nagpur and adjoining hills) · *tribal* · confidence: certain
-
-*No quotation: Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 is in copyright and is paraphrased only.*
-> <br>— Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 ([source](https://archive.org/details/dli.csl.5178/page/n128))
-
-**Tsál** — Kokborok (Tripuri) (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Sun" in the comparative vocabulary.
-
-> Sun. Tsál.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-**Diya Gomez** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. </sub>
-
-**Ka-ní** — Kumi (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Sun" in the comparative vocabulary.
-
-> Sun. Ka-ní.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-**Dan / Dado** — Lambadi (Banjara) (Banjara tandas of Vidarbha, Maharashtra (villages in the Nagpur–Amravati–Yavatmal region)) · *tribal* · confidence: certain
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1, p. 69 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 1, p. 69 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. One of thirteen items in the paper's Table 1, which records for each belief how many of the six Banjara villages surveyed reported it. Reported in two of six villages.</sub>
-
-**Ni** — Marma (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Sun" in the comparative vocabulary.
-
-> Sun. Ni.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-<sub>Source heads the column "Hill Arracanese".</sub>
-
-**Donyi** — Mising (Assam) · *tribal* · confidence: certain
-
-Prayed to, with the Moon, as Donyi-Polo.
-
-*No quotation: Saurabh Kumar Nath, "Cultural Astronomy with Reference to the Mishing Community of Assam", Culture and Cosmos 22(2), Autumn/Winter 2018, 33-40, p. 38 is in copyright and is paraphrased only.*
-> <br>— Saurabh Kumar Nath, "Cultural Astronomy with Reference to the Mishing Community of Assam", Culture and Cosmos 22(2), Autumn/Winter 2018, 33-40, p. 38 ([source](https://www.cultureandcosmos.org/pdfs/22/22-2_nath-mishing.pdf))
-
-<sub>The source spells the community Mishing. The passage follows Elwin (1958), pp. 31-32, who wrote it of the so-called Hill Miri.</sub>
-
-**Chand, Dadaji, Wado** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: disputed
-
-Recorded in all fourteen villages.
-
-*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
-> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
-
-<sub>THE TABLE PRINTS Chand AGAINST BOTH THE SUN AND THE MOON, in consecutive rows, with Chandar added for the moon. Either the Pardhi use one word for both luminaries — which would be worth knowing and which the paper does not remark on — or one of the two rows carries a slip. Both rows are reproduced as printed and graded `disputed`; nothing is silently corrected. Dadaji and Wado are unambiguous and are the reason this entry is worth having: the sun as grandfather and as the big one. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
-
-**zengokesü (A, Tsetninyu group); ani khowu (B); amuthe kecha (C)** — Rengma Naga (the Rengma country, Naga Hills (now Nagaland), and the Mikir Hills) · *tribal* · confidence: certain
-
-It is believed to occur when great men die. In the Tsetninyu group the same word is used for the rainbow.
-
-> The Tsetninyu group also call a halo round the sun zengokesü, but in the other groups it is called ani khowu (" sun circle," B), or amuthe kecha (" round circle," C). It is believed to occur when great men die.
-> <br>— J.P. Mills, The Rengma Nagas (London: Macmillan, 1937), p. 245 ([source](https://archive.org/details/dli.csl.3979))
-
-<sub>The Pardhi read the lunar halo as a weather sign and the Mizo measure the sun's altitude by a pestle's length; the Rengmas read the solar halo as an obituary, as they read the solar eclipse. Mills letters his three Rengma languages: (A) the southern section of the Western Rengmas, (B) the northern section of the Western Rengmas, (C) the Eastern Rengmas. The letters are reproduced from his own key at p. xv.</sub>
-
-**Siń boṅga (the sun-god, father of the stars)** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *tribal* · confidence: certain
-
-Cosmological frame rather than a star name: the sun-god is male, his wife is the moon, and the stars are their children.
-
-> Siń boṅga, n. The sun-god, the day-god. … Siń boṅga, is male, his wife being ńindạ cando, the moon, the stars being their children. (Muṇḍari siṅ boṅga.)
-> <br>— Bodding, A Santal Dictionary, vol. V (1936), s.v. Siń boṅga, p. 283 ([source](https://archive.org/details/in.ernet.dli.2015.31960/page/n291))
-
-<sub>Bodding prints no Santali phrase for 'the sun-god's children', so none is given; the entry is included because this belief is what licenses the shooting-star-as-excrement idiom in both Santali and Mundari. Bodding adds that the old gurus say the Santals have confused the Siń boṅga with God, 'whose name they have forgotten'.</sub>
-
-**siń ipil** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *tribal* · confidence: unidentified
-
-> siń ipil, n. The day-star (v. sub ipil).
-> <br>— Bodding, A Santal Dictionary, vol. V (1936), s.v. siń ipil, p. 284 ([source](https://archive.org/details/in.ernet.dli.2015.31960/page/n292))
-
-<sub>Bodding refers the reader to the article ipil in an earlier volume; only vol. V of the Santal Dictionary was found on the Internet Archive, so the identification could not be checked. 'Day-star' would most naturally be the morning star, but the sun itself is siń cando on the same page, so the sense is not settled here.</sub>
-
-**tsükinhye** — Sema (Sumi) Naga (the Sema country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
-
-The sun and moon are invoked in the most solemn asseverations and cannot be falsely called on with impunity.
-
-> The word for sun is tsükinhye (? = " Eye of heaven's house ").
-> <br>— J.H. Hutton, The Sema Nagas (London: Macmillan, 1921), p. 250 ([source](https://archive.org/details/semanagas00hutt))
-
-<sub>The gloss is Hutton's, printed with his own question mark, and is carried as his.</sub>
-
-**Chan** — Singpho (Wakitna, Tirap Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> a girl called Chan the Sun
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, p. 54 ([source](https://archive.org/details/dli.ministry.26447/page/n71))
-
-<sub>In the story she is a girl, twin of the Moon.</sub>
-
-**Daini** — Tagin (Subansiri Frontier Division (Arunachal Pradesh)) · *tribal* · confidence: certain
-
-> Daini the Sun had a sister called Mumsi.
-> <br>— Verrier Elwin, Myths of the North-East Frontier of India, Shillong: North-East Frontier Agency, 1958, pp. 32 and 178 ([source](https://archive.org/details/dli.ministry.26447/page/n193))
-
-<sub>The pair is worshipped as Daini-Pol, the Sun-Moon (p. 32). The quote is from a Tagin story told at Serra.</sub>
-
-**އިރު · iru** — Divehi (Mahl) (the Maldives, and Minicoy (Maliku) in Lakshadweep, which speaks the same language and keeps the same calendar) · *borrowed* · confidence: certain
-
-Maniku glosses it 'sun, daystar' and gives the archaic form އިރަ ira at its own headword.
-
-*No quotation: Hassan Ahmed Maniku, A Concise Etymological Vocabulary of Dhivehi Language, Journal of the Royal Asiatic Society of Sri Lanka, Special Volume XLIV (Colombo, 2000), s.v. iru, p. 126 is in copyright and is paraphrased only.*
-> <br>— Hassan Ahmed Maniku, A Concise Etymological Vocabulary of Dhivehi Language, Journal of the Royal Asiatic Society of Sri Lanka, Special Volume XLIV (Colombo, 2000), s.v. iru, p. 126 ([source](https://dsal.uchicago.edu/cgi-bin/app/maniku_query.py?page=126))
-
-<sub>In copyright, so the finding is paraphrased and `quote` is null. The same word gives iruvai, the north-east monsoon, whose name is thus built on the sun.</sub>
 
 ## Canopus
 
@@ -12639,7 +14586,7 @@ The heliacal rising (agastyōdayamu) is an almanac event in the Telugu country.
 
 **Modern:** Sirius · α CMa · Canis Major  
 **Sanskrit database:** `lubdhaka` — Lubdhaka (Sirius) ([entry](../star-names/star-names.json))  
-**Named in 20 languages:** Bengali, Brahui, Divehi (Mahl), Garo, Gondi, Gujarati, Gujarati or Kutchi, Jatki (Kachhi), Kannada, Kolami, Korku, Kurukh, Kutchi, Malayalam, Marathi, Odia, Pardhi, Sindhi, Sinhala, Toda
+**Named in 21 languages:** Bengali, Brahui, Divehi (Mahl), Garo, Gondi, Gujarati, Gujarati or Kutchi, Jatki (Kachhi), Kannada, Kolami, Korku, Kurukh, Kutchi, Malayalam, Marathi, Odia, Pardhi, Sindhi, Sinhala, Tajik, Toda
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -12652,6 +14599,8 @@ The heliacal rising (agastyōdayamu) is an almanac event in the Telugu country.
 | Jatki (Kachhi) | — | *ludho* | — | folk |
 | Malayalam | — | *Erana-velli* | — | folk |
 | Sindhi | — | *ludho* | — | folk |
+| Tajik | Ситораи хунук | *Sitorai khunuk* | cold star | folk |
+| Tajik | Ситораи сармо | *Sitorai sarmo* | frost star | folk |
 | Garo | — | *Walsaldo* | — | tribal |
 | Gondi | — | *Purad (Hola); Mes* | a bird; its eggs | tribal |
 | Gondi | — | *Tiva* | the stool a farmer stands on to winnow | tribal |
@@ -12749,6 +14698,24 @@ Appears about 15 August; juari sowing season over.
 > <br>— [R. Hughes-Buller and others], Baluchistan District Gazetteer Series, vol. VIII, Las Bela, Allahabad: Pioneer Press, 1907, p. 77 ([source](https://archive.org/details/in.ernet.dli.2015.279673/page/n92))
 
 <sub>Identified here, not by the source, as Sirius: it is the star due at dawn between Orion's Belt and Canopus (about 1 August at 26 N in 1907), and Sindhi labhdhak is recorded for Sirius. The printed date (about 15 August) is some two weeks later. The volume calls these the Lasi cultivator's stars; the dominant language of Las Bela is given as Sindhi (called Jadgali by Brahuis).</sub>
+
+**Ситораи хунук · Sitorai khunuk** — Tajik (Khingou valley, Tajikistan) · *folk* · confidence: certain
+
+Its first dawn appearance calls the harvest.
+
+*No quotation: N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 291–292 is in copyright and is paraphrased only.*
+> <br>— N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 291–292 ([source](https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795))
+
+<sub>The Cyrillic is as printed in the Russian paper, which does not use the special Tajik letters; the roman form is made from it. 49 of 56 people knew the star. The same name is reported from the lower Zeravshan, Karategin and Yaghnob (Antonova and others 2023, p. 34).</sub>
+
+**Ситораи сармо · Sitorai sarmo** — Tajik (upper Zeravshan valley, Tajikistan) · *folk* · confidence: certain
+
+Its first dawn appearance ends the growing year.
+
+*No quotation: N. A. Antonova, N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Stars in the life of the population of the Zeravshan river valley' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2023, no. 3, 26–41, doi 10.33876/2311-0546/2023-3/26-41, p. 34 is in copyright and is paraphrased only.*
+> <br>— N. A. Antonova, N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Stars in the life of the population of the Zeravshan river valley' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2023, no. 3, 26–41, doi 10.33876/2311-0546/2023-3/26-41, p. 34 ([source](https://journals.iea.ras.ru/vestantrop/article/download/1127/1354/2567))
+
+<sub>The Cyrillic is as printed in the Russian paper, which does not use the special Tajik letters; the roman form is made from it. Used in the upper valley, as far down as Kudishar and Pastigav; lower down the star is Sitorai khunuk, the cold star.</sub>
 
 **Walsaldo** — Garo (the Garo Hills, Assam (now Meghalaya)) · *tribal* · confidence: certain
 
@@ -13164,242 +15131,21 @@ Maniku glosses it 'eclipse, occultation' and derives it from Sinhala ketu, the d
 > *ra-čăn T. sgra-gčan s. Râhu, eclipse M.
 > <br>— G. B. Mainwaring and Albert Grünwedel, Dictionary of the Lepcha Language (Berlin, 1898), p. 330 ([source](https://archive.org/details/cu31924023194198))
 
-## Aldebaran
-
-**Modern:** Aldebaran · α Tauri · Taurus  
-**Sanskrit database:** `rohini` — Rohiṇī (Aldebaran) ([entry](../star-names/star-names.json))  
-**Named in 16 languages:** Divehi (Mahl), Gujarati, Kannada, Kharia, Kolami, Korku, Kuvi, Malayalam, Mara (Lakher), Marathi, Mizo (Lushai), Mundari, Rajasthani, Sora, Telugu, Teressa
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Telugu | బండిరిక్క | *baṇḍi-rikka* | the cart star | vernacular |
-| Rajasthani | रोहण | *rohaṇ* | — | folk |
-| Telugu | కుమ్మరసారె | *kummara sāre* | potter's wheel | folk |
-| Telugu | మడిమెచుక్క | *maḍime cukka* | — | folk |
-| Telugu | పిల్లలకోడి మడిమె | *pillalakōḍi maḍime* | heel of the hen-and-chicks | folk |
-| Kharia | — | *Kurkur* | dove | tribal |
-| Kolami | — | *Bhori* | 'a bird' | tribal |
-| Korku | — | *Pati* | 'the husband' | tribal |
-| Mara (Lakher) | — | *Lodo pazo adongpa* | — | tribal |
-| Mizo (Lushai) | — | *Khiangte Zâwng-zîm* | — | tribal |
-| Mundari | — | *Panrki* | a dove | tribal |
-| Mundari | — | *jarom ipilkiŋ* | the two egg stars | tribal |
-| Mundari | — | *putam ipil* | the dove star | tribal |
-| Sora | — | *kukkur-ən-a-arreʼ-tuj-ən* | — | tribal |
-| Teressa | — | *Takaru Kalitpicho* | — | tribal |
-| Divehi (Mahl) | — | *Roanu* | — | borrowed |
-| Gujarati | રોયણ | *royaṇ* | form of Rohiṇī | borrowed |
-| Gujarati | રોયણું | *royaṇũ* | form of Rohiṇī | borrowed |
-| Kannada | ರೋಹಿಣಿ | *Rōhiṇi* | — | borrowed |
-| Kuvi | — | *Rahuni* | — | borrowed |
-| Malayalam | രോഹിണി | *rōhiṇi* | 'the red one' | borrowed |
-| Marathi | — | *Rohini* | — | borrowed |
-| Mundari | — | *Rohin* | — | borrowed |
-
-**బండిరిక్క · baṇḍi-rikka** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
-
-Named from the V of the Hyades, seen as a bullock cart.
-
-> బండి [Tel.] n. A cart, gig, carriage, coach, waggon, శకటము. … బండిమొగ్గరము banḍi-moggaramu. n. A certain military evolution called శకటవ్యూహము, which is shaped like a cart. బండిరిక్క banḍi-rikka. n. The star called రోహిణి.
-> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. బండి banḍi, p. 864 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=864))
-
-<sub>The single best Telugu-Sanskrit correspondence in this file. The Sanskrit database has the same figure under 'rohini-shakata' (Rohiṇī-śakaṭa / Prājāpatya śakaṭa, 'the Wain of Rohiṇī' = the Hyades V with Aldebaran). Brown's Telugu word for it is baṇḍi, the ordinary Dravidian word for a bullock cart, not a rendering of śakaṭa; his own gloss for the military formation śakaṭa-vyūha on the same line shows he knew the two words were equivalents. Telugu preserved the cart independently.</sub>
-
-**रोहण · rohaṇ** — Rajasthani (Rajasthan) · *folk* · confidence: certain
-
-In proverbs that read the year's harvest from heat and wind during the Rohini nakshatra.
-
-*No quotation: B. Kanoria and G. Agrawal (eds), Rajasthani Kahawat Kosh (Jaipur: Panchsheel Prakashan, n.d.), p. 389 is in copyright and is paraphrased only.*
-> <br>— B. Kanoria and G. Agrawal (eds), Rajasthani Kahawat Kosh (Jaipur: Panchsheel Prakashan, n.d.), p. 389 ([source](https://archive.org/details/in.ernet.dli.2015.403123/page/n391))
-
-<sub>Name as it stands in the proverb; identification follows the Hindi gloss. Proverbs 2857 to 2859. Here the name marks the time of year ruled by the nakshatra; Aldebaran is our step. Romanisation is ours.</sub>
-
-**కుమ్మరసారె · kummara sāre** — Telugu (Telangana and Rayalaseema (survey villages te. 35; ra. 5, 28)) · *folk* · confidence: likely
-
-Rohiṇī: a cluster of five (or six) stars coming to a point, like a potter's wheel.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కుమ్మరసారె, p. 309 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కుమ్మరసారె, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The source names Rohiṇī; the Hyades with Aldebaran is our reading. After "five" stars the source prints "(? six)". Brown (1903, p. 296) gives kummara-sāre-cukka for Viśākhā instead. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**మడిమెచుక్క · maḍime cukka** — Telugu (Coastal Andhra Pradesh and Telangana (survey villages ko. 23; te. 1, 6, 12, 40)) · *folk* · confidence: disputed
-
-The star that goes by the name of Mercury; some call it Rohiṇī. Variants maḍeṁ cukka, meḍemu cukka.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. మడిమెచుక్క, pp. 312-313 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. మడిమెచుక్క, pp. 312-313 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The entry gives both readings, Mercury and, for some, Rohiṇī. It starts on p. 312 and ends on p. 313. Romanisation ours: the source prints Telugu only.</sub>
-
-**పిల్లలకోడి మడిమె · pillalakōḍi maḍime** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes te. 29; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
-
-A big star a little way behind the Pillalakōḍi.
-
-*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. పిల్లలకోడి మడిమె, p. 258 is in copyright and is paraphrased only.*
-> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. పిల్లలకోడి మడిమె, p. 258
-
-<sub>This source names no star; Aldebaran is our identification, as the bright star that follows the Pleiades. The farmers' volume (p. 311) has a like name, -maḍama, for the star that rises after Kṛttikā. Romanisation and literal meaning are ours; the source prints neither.</sub>
-
-**Kurkur** — Kharia (Chota Nagpur and adjoining hills) · *tribal* · confidence: certain
-
-*No quotation: Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 is in copyright and is paraphrased only.*
-> <br>— Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 ([source](https://archive.org/details/dli.csl.5178/page/n128))
-
-**Bhori** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
-
-Seen with two eggs beside it. Five of ten villages.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2, p. 71 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2, p. 71 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. One of the items in the paper's Table 2, which records for each belief how many of the ten Kolam villages surveyed reported it. The Kolams were foragers until about fifty years before the survey. The bird-and-eggs figure attached to Aldebaran, exactly as Mundari putam ipil is Aldebaran the dove with her two eggs jarom ipilkiŋ in tribal.json. Mundari is Munda and Kolami is Dravidian. Note also that Bhori appears in the Kolam Milky Way name Bhori Sanko above, which the paper does not explain.</sub>
-
-**Pati** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: unidentified
-
-Head of the family group the Korku see around Aldebaran.
-
-*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. The Greek letters are lost in the digital text of this paper: the ADS scan renders every Greek glyph as a solid black box, in the page image as well as in the extracted text. Where the paper also prints the star's proper name the designation is unambiguous and is restored here; where it prints only the Greek letter and the constellation, nothing is restored and the entry says so. The magnitude column for this row reads '420, 4.25' in the source, evidently a typesetting failure, so even the magnitude is not usable. No identification is claimed.</sub>
-
-**Lodo pazo adongpa** — Mara (Lakher) (the Lakher country, southern Lushai Hills (now southern Mizoram) and the Chin Hills) · *tribal* · confidence: likely
-
-About ten stars representing men catching rats in a lodo — the small fenced rubbish dump beside every Lakher jhum house.
-
-> Lodo pazo adongpa is a constellation of about ten stars representing men catching rats in a rubbish dump near a jhum house. ... This constellation is known to the Lusheis as Khiangte zong zim, or the Khiangtes catching monkeys, and is identified by Savidge and Lorrain as a group of stars in Taurus near Aldebaron.
-> <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 496–497 ([source](https://archive.org/details/lakhers032949mbp))
-
-<sub>MEN CATCHING SMALL ANIMALS, in three languages and two constellations. Hutton's footnote on this passage points out that the Angami Zuthekroko, 'the rat-diggers', is the same figure and is usually the Pleiades — which is the next cluster over. The Lakhers catch rats, the Lusheis monkeys, the Angamis rats again. The identification is Savidge's and Lorrain's, and it is theirs that makes this `likely` rather than `unidentified`. Khazanghra, also called Thimzing, is the Lakher 'great darkness', the mythical eclipse at which everything then alive was turned to stone or to stars. Nearly every Lakher star-name below is an episode interrupted by it.</sub>
-
-**Khiangte Zâwng-zîm** — Mizo (Lushai) (the Lushai Hills, Assam (now Mizoram)) · *tribal* · confidence: certain
-
-Khiangte is the name of a Lushai clan, given at the immediately preceding headword.
-
-> Khiangte Zâwng-zîm, n . the name of a constellation: a group of stars in Taurus, near Aldebaran.
-> <br>— J. Herbert Lorrain, Dictionary of the Lushai Language, Bibliotheca Indica Work No. 261 (Calcutta: The Asiatic Society, 1940), s.v. Khiangte Zâwng-zîm, p. 263 ([source](https://dsal.uchicago.edu/cgi-bin/app/lorrain_query.py?page=263))
-
-<sub>Lorrain's dictionary is public domain (he died in 1944) and is quoted verbatim from DSAL's page view. A constellation named for a clan. Nothing else in this database attaches a lineage name to a group of stars.</sub>
-
-**Panrki** — Mundari (Chota Nagpur, Jharkhand) · *tribal* · confidence: certain
-
-*No quotation: Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77 (p. 70) is in copyright and is paraphrased only.*
-> <br>— Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77 (p. 70) ([source](https://archive.org/details/in.gov.ignca.31366))
-
-<sub>The Hyades are the Panrki's eggs.</sub>
-
-**jarom ipilkiŋ** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: likely
-
-The two eggs left in the dove's nest. Hoffmann remarks that there are never more than two eggs in a dove's nest, which is why the dual is right.
-
-> (8) Jaromipilkiŋ, the two eggs in the dove's nest, two small stars of the fourth magnitude close together, North of Aldebaran, E. S. E. of the Pleiads.
-> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, p. 1920 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n44))
-
-<sub>Hoffmann runs the parts of a star name together ('Jaromipilkiŋ'); a space is kept here before ipil. No Bayer letters are given by Hoffmann; none are supplied here.</sub>
-
-**putam ipil** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: certain
-
-The dove flushed off her nest by the ploughman's mallet, which alighted a little way off to wait until the enemy had gone.
-
-> (7) putamipil, the dove started from her nest, Aldebaran, one of the Hyades, the star counted ninth in brightness.
-> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, pp. 1920, 1925 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n44))
-
-<sub>Hoffmann runs the parts of a star name together ('putamipil'); a space is kept here before ipil. Santali potam is the wild wood-pigeon (Campbell). On p. 1925 Hoffmann corrects a paper that had taken the informant's word for Hindi Rohiṇī, i.e. Aldebaran: rohin or ruhin (Nag.), ruin (Has.) is a beetle (printed 'Lyta acteon') that appears for two or three days at the end of May.</sub>
-
-**kukkur-ən-a-arreʼ-tuj-ən** — Sora (the Sora country of the Ganjam and Koraput hills, Odisha and northern Andhra) · *tribal* · confidence: likely
-
-> kuk'kur-ən-a-'arreʼ-tuj-ən, the fourth of the lunar mansions.
-> <br>— G.V. Ramamurti, Sora-English Dictionary (Delhi: Manager of Publications, 1938), s.v. kuk'kur-ən-a-'arreʼ-'tuj-ən, p. 146 ([source](https://archive.org/details/in.ernet.dli.2015.98075))
-
-<sub>Built on the same kukkur as the Pleiades name, and counted fourth where the Pleiades are counted third — which is the Indian nakshatra order, Kṛttikā third and Rohiṇī fourth. That a Munda hill language of Ganjam counts its stars in the order of the Sanskrit lunar mansions is worth more than the name itself, and it is the reason the sanskrit_db_id is filled in on a `likely` grade rather than left null.</sub>
-
-**Takaru Kalitpicho** — Teressa (Teressa island, Nicobars) · *tribal* · confidence: certain
-
-The second element is the general word for 'star'.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
-
-**Roanu** — Divehi (Mahl) (Maldives) · *borrowed* · confidence: likely
-
-A nakaiy, one of the 27 fixed periods of 13 or 14 days in the Maldivian year: 20 May to 2 June, the fourth of Hulhangu, the south-west monsoon. Each nakaiy has its expected weather, and they set the seasons for fishing, planting and harvest.
-
-*No quotation: Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Roanu' is in copyright and is paraphrased only.*
-> <br>— Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Roanu' ([source](https://shaheeilyas.com/nakaiynevi/list/))
-
-<sub>The name marks a date. The source says the periods rest on the positions of star groups, sets this name beside the Hindu, Arab and Sinhala names of the mansion and lists its stars, but does not say that Maldivians watched them. The Sun stands at about this mansion on these dates (our reckoning), so the name does not point to a star prominent in the night sky then. That the word goes back to the Sanskrit name is our reading.</sub>
-
-**રોયણ · royaṇ** — Gujarati · *borrowed* · confidence: certain
-
-Glossed only as the lunar asterism Rohiṇī.
-
-> રોહિણી નક્ષત્ર.
-> <br>— Bhagvatsinhji (ed.), Bhagavadgomandal, Gondal, 1944-1955, s.v. રોયણ, p. 7693 ([source](https://archive.org/details/bhagavadgomandal-complete/page/n7692))
-
-<sub>Aldebaran and the derivation from Rohiṇī are ours. Romanisation is ours; the dictionary prints only Gujarati script.</sub>
-
-**રોયણું · royaṇũ** — Gujarati · *borrowed* · confidence: certain
-
-Second form of the word, glossed only as the lunar asterism Rohiṇī.
-
-> રોહિણી નક્ષત્ર.
-> <br>— Bhagvatsinhji (ed.), Bhagavadgomandal, Gondal, 1944-1955, s.v. રોયણું, p. 7693 ([source](https://archive.org/details/bhagavadgomandal-complete/page/n7692))
-
-<sub>Aldebaran and the derivation from Rohiṇī are ours. Romanisation is ours; the dictionary prints only Gujarati script.</sub>
-
-**ರೋಹಿಣಿ · Rōhiṇi** — Kannada (Karnataka (epigraphic: Mysuru, Maṇḍya, Tumakūru, Chāmarājanagara districts)) · *borrowed* · confidence: certain
-
-Attested in dated Kannada stone inscriptions across six and a half centuries — the earliest of 1032 CE (Moon with Aldebaran, Nanjangūḍu), the last of 1679 CE — recording the Moon, Saturn or an occultation at the star as the timing detail of a grant. Epigraphy, not lexicography: the star's name as village record-keepers actually wrote it, with a date astronomy can verify.
-
-> ಕಾರ್ತಿಕಬ ೨ ರೋಹಿಣಿ
-> <br>— Epigraphia Carnatica III (Mysore), Nanjangūḍu nos. 164 & 165 (23 Oct 1032 CE), and six further records to 1679 CE, as compiled and verified in B. S. Shylaja & Geetha Kydala Ganesha, 'Conjunction of planets – historical records of India', Current Science 120(8) (2021), 1399–1400, Table 1 ([source](https://www.currentscience.ac.in/Volumes/120/08/1399.pdf))
-
-<sub>First epigraphic attestation in this database. The name is the Sanskrit nakṣatra name in Kannada script and phonology — Shylaja & Ganesha's compilations find no separate Kannada lexical tradition in the inscriptions, which is itself a finding this record should carry. The quoted phrase is EC-III Nanjangūḍu 164's dating formula as printed in their Table 1 ('Kārtika ba 2, Rohiṇi').</sub>
-
-**Rahuni** — Kuvi (Kond hills, southern Odisha and northern Andhra Pradesh) · *borrowed* · confidence: likely
-
-*No quotation: F. V. P. Schulze, The Religion of the Kuvi-Konds: their customs and folklore (1912), p. 13 is in copyright and is paraphrased only.*
-> <br>— F. V. P. Schulze, The Religion of the Kuvi-Konds: their customs and folklore (1912), p. 13 ([source](https://archive.org/details/religionofkuviko00schu))
-
-<sub>In a priests' prayer, in a list glossed "(names of stars)". The second letter is a damaged a. The identification with Rohini, and so with Aldebaran, is ours, from the name.</sub>
-
-**രോഹിണി · rōhiṇi** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
-
-Aṣṭamirōhiṇi, the eighth lunar day falling in Rohiṇi in the month Ciṅṅam, is Kṛṣṇa's birthday and a fast day in Kerala.
-
-> the 4th Nakšatra, with Aldebaran ചിങ്ങമാം മാസ വും അഷ്ടമിരോ. നാള്‍ Bhg. CG. K/?/šṇa's birthday.
-> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. രോഹം rōham, p. 889 (sub-entry രോഹിണി) ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?page=889))
-
-**Rohini** — Marathi (Bombay Presidency (Deccan and Konkan)) · *borrowed* · confidence: certain
-
-thunder in Rohiṇī portends a Boterun — seventy-two days without rain; lightning from a clear sky in the same asterism causes Rohini-tap, 'the burning heat of Rohiṇī'
-
-> Thunder during the Rohini nakshatra is a bad omen : it foreshadows either a famine, or a Boterun, i. e. complete cessation of rains for seventy-two days, after the thunder-claps are heard.
-> <br>— R. E. Enthoven, The Folklore of Bombay (Oxford: Clarendon Press, 1924), p. 78 ([source](https://archive.org/details/folkloreofbombay00reen/page/n80))
-
-<sub>Boterun and Rohini-tap are both vernacular formations built on the asterism name; Rohini-tap is Rohiṇī + ताप 'burning heat'. The archive.org OCR mangles both words (it prints 'seventy-t wo' and 'Rohini-t^azf' where the italic type sits); the readings given here follow the printed page. On the same page Enthoven adds the counterpart for Hasta: 'Thunder or lightning in the Hasta nakshatra foretells good harvests and a prosperous year.'</sub>
-
-**Rohin** — Mundari (Chota Nagpur, Jharkhand) · *borrowed* · confidence: disputed
-
-*No quotation: Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77 (p. 71) is in copyright and is paraphrased only.*
-> <br>— Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77 (p. 71) ([source](https://archive.org/details/in.gov.ignca.31366))
-
-<sub>Disputed. Bhaduri (p. 71) says that when Mundas say the Rohin has come they mean Aldebaran, and that the name was borrowed from the Hindus. Hoffmann, Encyclopaedia Mundarica vol. VII, s.v. ipil (p. 1925), rejects this: rohin or ruhin is a blister beetle (Meloidae) that appears in large numbers for two or three days at the end of May, just when Aldebaran can no longer be seen.</sub>
-
 ## The lunar mansions as a system
 
 **Modern:** an asterism of variable length, inserted to keep the calendar in step with the solar year  
 **Sanskrit database:** `nakshatra-generic` — Nakṣatra (star / asterism (generic)) ([entry](../star-names/star-names.json))  
-**Named in 15 languages:** Divehi (Mahl), Gujarati, Hindi, Kannada, Kashmiri, Malayalam, Marathi, Nepali, Punjabi, Sindhi, Sinhala, Sora, Tamil, Telugu, Tulu
+**Named in 16 languages:** Divehi (Mahl), Gujarati, Hindi, Kannada, Kashmiri, Konkani, Malayalam, Marathi, Nepali, Punjabi, Sindhi, Sinhala, Sora, Tamil, Telugu, Tulu
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
 | Divehi (Mahl) | އަވިހި | *avihi* | — | vernacular |
 | Divehi (Mahl) | ނަކަތް | *nakaiy* | — | vernacular |
+| Konkani | धुवो | *dhuvō* | — | vernacular |
 | Malayalam | നാള്‍ | *nāḷ* | 'day' | vernacular |
+| Marathi | धाकटा कुंवर | *dhākaṭā kuṃvara* | the younger boy | vernacular |
+| Marathi | घोंगत्याकुंवर | *ghōṅgatyākuṃvara* | the young man of the blanket hood | vernacular |
+| Marathi | उंदऱ्या | *undaṟyā* | the rat ones | vernacular |
 | Tamil | ஐம்மீன் | *ai-m-mīṉ* | five-star, the five stars | vernacular |
 | Tamil | கடைமீன் | *kaṭai-mīṉ* | last star, the star at the end | vernacular |
 | Tamil | காற்றுமுந்துநாள் | *kāṟṟu-muntu-nāḷ* | the star that the wind-star precedes | vernacular |
@@ -13479,9 +15225,13 @@ thunder in Rohiṇī portends a Boterun — seventy-two days without rain; light
 | Kannada | ಧನಿಷ್ಠೆ | *dhaniṣṭhe* | the very rich one | borrowed |
 | Kannada | ನಕ್ಷತ್ರ | *nakṣatra* | — | borrowed |
 | Kashmiri | न्य॑शि॑तुर् | *nĕshitur* | — | borrowed |
+| Konkani | पुत्त | *putta* | — | borrowed |
+| Konkani | पुवो | *puvō* | — | borrowed |
+| Konkani | आसळसा | *āsaḷasā* | — | borrowed |
 | Malayalam | അശ്വതി, ഭരണി, കാര്‍ത്തിക, രോഹിണി, മകയിരം, തിരുവാതിര, പുണര്‍തം, പൂയം, ആയില്യം, മകം, പൂരം, ഉത്രം, അത്തം, ചിത്ര, ചോതി, വിശാഖം, അനുഴം, തൃക്കേട്ട, മൂലം, പൂരാടം, ഉത്രാടം, തിരുവോണം, അവിട്ടം, ചതയം, പൂരുരുട്ടാതി, ഉത്രട്ടാതി, ഇരവതി | *aśvati, bharaṇi, kārttika, rōhiṇi, makayiram, tiruvātira, puṇartam, pūyam, āyilyam, makam, pūram, utram, attam, citra, cōti, viśākham, anuḻam, tṛkkēṭṭa, mūlam, pūrāṭam, utrāṭam, tiruvōṇam, aviṭṭam, catayam, pūruruṭṭāti, utraṭṭāti, iravati* | — | borrowed |
 | Malayalam | നക്ഷത്രം | *nakṣatram* | — | borrowed |
 | Marathi | नक्षत्र | *nakṣatra* | — | borrowed |
+| Marathi | पूस | *pūsa* | — | borrowed |
 | Nepali | भद्रा | *bhadrā* | — | borrowed |
 | Nepali | मुल् | *mul* | — | borrowed |
 | Punjabi | ਮੱਘਾ | *magghá* | — | borrowed |
@@ -13513,6 +15263,13 @@ Maniku gives every one of the twenty-seven asterisms its own headword, and each 
 
 <sub>In copyright, so the finding is paraphrased and `quote` is null. THE FINDING OF THIS WAVE, AND IT IS STRUCTURAL RATHER THAN LEXICAL. Every other language in this database that has the twenty-seven asterisms has them as the moon's stations, counted once round in order. Divehi keeps the same twenty-seven names but re-indexes them against the SUN and the two monsoons — so the year has two halves and the asterisms are numbered within each. That is a sailor's and a fisherman's calendar: it answers when the wind turns, not where the moon is. The individual names are Sanskritic through Sinhala and a table of them would be the 'large and nearly uninformative' thing FORMAT.md warns against, so only the system and the five structurally interesting members are entered here. Minicoy in Lakshadweep, Indian territory, speaks this language and uses this calendar.</sub>
 
+**धुवो · dhuvō** — Konkani (Goa) · *vernacular* · confidence: certain
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धुवो, p. 1757 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धुवो, p. 1757
+
+<sub>Entered in the Marathi dictionary as a Goan word (गो.) and glossed only "Magha (nakshatra)"; the form does not come from the word Magha, and the dictionary offers no origin. The dictionary marks the word only गो., speech of the Goa province; calling the language Konkani is our reading.</sub>
+
 **നാള്‍ · nāḷ** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *vernacular* · confidence: certain
 
 The everyday Malayalam word for a person's birth-star, and the one that does the social work: Gundert's illustrative phrase is നാളും പൊരുത്തവും നോക്കി നിശ്ചയിക്ക, 'to settle [a marriage] after examining the nāḷ and the compatibility'. He also records the classification of the asterisms as ആണ്‍നാള്‍ 'male nāḷ' and പെണ്‍നാള്‍ 'female nāḷ' (cf. s.v. പെണ്‍, p. 699), and മുന്നാള്‍ 'the 3rd asterism from that of the nativity' (s.v. മുന്‍, p. 837).
@@ -13521,6 +15278,29 @@ The everyday Malayalam word for a person's birth-star, and the one that does the
 > <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. നാള്‍ nāḷ, p. 547 (sense 2) ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?page=547))
 
 <sub>The register point of the whole Malayalam set: the twenty-seven asterisms are Sanskrit, but the word Malayalam actually uses for them in daily speech is the inherited Dravidian nāḷ 'day' — the same word as Tamil nāḷ. Sanskrit നക്ഷത്രം is the learned register; നാള്‍ is the lived one. Gundert marks it 'T. M.' with Kannada and Telugu cognates.</sub>
+
+**धाकटा कुंवर · dhākaṭā kuṃvara** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Farmers' name.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धाकटा, p. 1732 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धाकटा, p. 1732
+
+**घोंगत्याकुंवर · ghōṅgatyākuṃvara** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+A name of Pushya. It rains hard then, and people keep under a घोंगता, a blanket worn as a hood.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. घोंगत्याकुंवर, p. 1104 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. घोंगत्याकुंवर, p. 1104
+
+<sub>The dictionary does not say who uses the name. That it goes with the Sun's fortnight in Pushya, in July and early August, is our reading.</sub>
+
+**उंदऱ्या · undaṟyā** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+The mansion and its rain. Rain at this time is believed to breed rats, snakes, and poisonous creatures and plants.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. उंदऱ्या, p. 374 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. उंदऱ्या, p. 374 ([source](https://archive.org/details/in.ernet.dli.2015.310468/page/n424/mode/1up))
 
 **ஐம்மீன் · ai-m-mīṉ** — Tamil (Tamil Nadu) · *vernacular* · confidence: certain
 
@@ -14203,6 +15983,27 @@ The almanac and horoscope word; Kittel glosses it with the two Dravidian words, 
 
 <sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. Sanskrit nakṣatra, and like Sindhi nakhataru it names both the asterism and the stretch of time the sun spends in it — the nakshatra as a season rather than as a group of stars.</sub>
 
+**पुत्त · putta** — Konkani (Goa) · *borrowed* · confidence: likely
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पुत्त, p. 2068 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पुत्त, p. 2068
+
+<sub>Second sense of a Goan word (गो.) whose first sense is "son". The gloss is smudged in this scan; it reads as Pushya, and no other mansion fits the letters. The only origin printed is Sanskrit पुत्र, son; none is given for the star. The dictionary marks the word only गो., speech of the Goa province; calling the language Konkani is our reading.</sub>
+
+**पुवो · puvō** — Konkani (Goa) · *borrowed* · confidence: likely
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पुवो, p. 2076 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पुवो, p. 2076
+
+<sub>Entered in the Marathi dictionary as a Goan word (गो.) and glossed "Purva nakshatra". It does not say which of the three Purva mansions; in farming use it is most often Purva Phalguni, which is our reading and not stated. No origin is printed; taking the word from Sanskrit पूर्वा is ours. The dictionary marks the word only गो., speech of the Goa province; calling the language Konkani is our reading.</sub>
+
+**आसळसा · āsaḷasā** — Konkani (Goa) · *borrowed* · confidence: certain
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. आसळसा, p. 295 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. आसळसा, p. 295 ([source](https://archive.org/details/in.ernet.dli.2015.310468/page/n344/mode/1up))
+
+<sub>Entered in the Marathi dictionary as a Goan word (गो.). The dictionary marks the word only गो., speech of the Goa province; calling the language Konkani is our reading.</sub>
+
 **അശ്വതി, ഭരണി, കാര്‍ത്തിക, രോഹിണി, മകയിരം, തിരുവാതിര, പുണര്‍തം, പൂയം, ആയില്യം, മകം, പൂരം, ഉത്രം, അത്തം, ചിത്ര, ചോതി, വിശാഖം, അനുഴം, തൃക്കേട്ട, മൂലം, പൂരാടം, ഉത്രാടം, തിരുവോണം, അവിട്ടം, ചതയം, പൂരുരുട്ടാതി, ഉത്രട്ടാതി, ഇരവതി · aśvati, bharaṇi, kārttika, rōhiṇi, makayiram, tiruvātira, puṇartam, pūyam, āyilyam, makam, pūram, utram, attam, citra, cōti, viśākham, anuḻam, tṛkkēṭṭa, mūlam, pūrāṭam, utrāṭam, tiruvōṇam, aviṭṭam, catayam, pūruruṭṭāti, utraṭṭāti, iravati** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
 
 Malayalam uses the full 27-nakshatra series and it still governs birth-star reckoning, name-giving, marriage-matching and festival dates. Gundert's ജന്മനക്ഷത്രം is 'the asterism, under which one is born' (p. 403), and അനുജന്മനക്ഷത്രം 'the 10th and 19th asterisms after the ജന്മനക്ഷത്രം' (p. 28) shows the derived reckoning already lexicalised in 1872.
@@ -14229,6 +16030,13 @@ Also the everyday word for a person's birth-star: ജന്മനക്ഷത്
 > <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. नक्षत्र, p. 454 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A8%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%B0&searchhws=yes&matchtype=exact))
 
 <sub>This is the entry that settles the framing question for Marathi: the standard twenty-seven are taken over wholesale from Sanskrit, with only light Marathi phonology (आश्लेषा 'or असाळका', पूर्वा/उत्तरा for the Phalgunīs, मृग for मृगशीर्ष). The interesting Marathi material is not here but in the cultivators' renamings recorded above.</sub>
+
+**पूस · pūsa** — Marathi (Maharashtra) · *borrowed* · confidence: certain
+
+Second sense; the first, marked as women’s speech, is the month of Paush.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पूस, p. 2086 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पूस, p. 2086
 
 **भद्रा · bhadrā** — Nepali (Nepal, and the Nepali-speaking Darjeeling and Sikkim hills) · *borrowed* · confidence: certain
 
@@ -14334,11 +16142,236 @@ Poetic register only.
 
 <sub>Tulu takes the whole learned apparatus straight from Sanskrit as tatsamas, without the Eḷu-style phonological reshaping Sinhala applies or the tadbhava reduction Malayalam applies: ತಾರ tāra (p. 278), ಉಡು uḍu (p. 67), ಜ್ಯೋತಿ jyoti (p. 255), ಕೃತಿಕೆ kṛtikè 'the Pleiades' (p. 157), ಮೃಗಶಿರ mṛgaśira 'head of Orion' (p. 560), ಸ್ವಾತಿ svāti 'Arcturus' (p. 668), ಶುಕ್ರ śukra 'Venus' (p. 618), ಧ್ರುವನಕ್ಷತ್ರ dhruvanakṣatra 'pole star' (English→Tulu p. 406), and the individual nakṣatra names. Männer's 'Star' entry in the English→Tulu volume (p. 537) heads the list with native ಬೊಳ್ಳಿ boḷḷi and then gives ನಕ್ಷತ್ರ, ತಾರ, ಉಡು. Only the entry nakshatra was read on the page image; the other words and page numbers in this note are from the machine text.</sub>
 
+## Aldebaran
+
+**Modern:** Aldebaran · α Tauri · Taurus  
+**Sanskrit database:** `rohini` — Rohiṇī (Aldebaran) ([entry](../star-names/star-names.json))  
+**Named in 16 languages:** Divehi (Mahl), Gujarati, Kannada, Kharia, Kolami, Korku, Kuvi, Malayalam, Mara (Lakher), Marathi, Mizo (Lushai), Mundari, Rajasthani, Sora, Telugu, Teressa
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Telugu | బండిరిక్క | *baṇḍi-rikka* | the cart star | vernacular |
+| Rajasthani | रोहण | *rohaṇ* | — | folk |
+| Telugu | కుమ్మరసారె | *kummara sāre* | potter's wheel | folk |
+| Telugu | మడిమెచుక్క | *maḍime cukka* | — | folk |
+| Telugu | పిల్లలకోడి మడిమె | *pillalakōḍi maḍime* | heel of the hen-and-chicks | folk |
+| Kharia | — | *Kurkur* | dove | tribal |
+| Kolami | — | *Bhori* | 'a bird' | tribal |
+| Korku | — | *Pati* | 'the husband' | tribal |
+| Mara (Lakher) | — | *Lodo pazo adongpa* | — | tribal |
+| Mizo (Lushai) | — | *Khiangte Zâwng-zîm* | — | tribal |
+| Mundari | — | *Panrki* | a dove | tribal |
+| Mundari | — | *jarom ipilkiŋ* | the two egg stars | tribal |
+| Mundari | — | *putam ipil* | the dove star | tribal |
+| Sora | — | *kukkur-ən-a-arreʼ-tuj-ən* | — | tribal |
+| Teressa | — | *Takaru Kalitpicho* | — | tribal |
+| Divehi (Mahl) | — | *Roanu* | — | borrowed |
+| Gujarati | રોયણ | *royaṇ* | form of Rohiṇī | borrowed |
+| Gujarati | રોયણું | *royaṇũ* | form of Rohiṇī | borrowed |
+| Kannada | ರೋಹಿಣಿ | *Rōhiṇi* | — | borrowed |
+| Kuvi | — | *Rahuni* | — | borrowed |
+| Malayalam | രോഹിണി | *rōhiṇi* | 'the red one' | borrowed |
+| Marathi | — | *Rohini* | — | borrowed |
+| Mundari | — | *Rohin* | — | borrowed |
+
+**బండిరిక్క · baṇḍi-rikka** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
+
+Named from the V of the Hyades, seen as a bullock cart.
+
+> బండి [Tel.] n. A cart, gig, carriage, coach, waggon, శకటము. … బండిమొగ్గరము banḍi-moggaramu. n. A certain military evolution called శకటవ్యూహము, which is shaped like a cart. బండిరిక్క banḍi-rikka. n. The star called రోహిణి.
+> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. బండి banḍi, p. 864 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=864))
+
+<sub>The single best Telugu-Sanskrit correspondence in this file. The Sanskrit database has the same figure under 'rohini-shakata' (Rohiṇī-śakaṭa / Prājāpatya śakaṭa, 'the Wain of Rohiṇī' = the Hyades V with Aldebaran). Brown's Telugu word for it is baṇḍi, the ordinary Dravidian word for a bullock cart, not a rendering of śakaṭa; his own gloss for the military formation śakaṭa-vyūha on the same line shows he knew the two words were equivalents. Telugu preserved the cart independently.</sub>
+
+**रोहण · rohaṇ** — Rajasthani (Rajasthan) · *folk* · confidence: certain
+
+In proverbs that read the year's harvest from heat and wind during the Rohini nakshatra.
+
+*No quotation: B. Kanoria and G. Agrawal (eds), Rajasthani Kahawat Kosh (Jaipur: Panchsheel Prakashan, n.d.), p. 389 is in copyright and is paraphrased only.*
+> <br>— B. Kanoria and G. Agrawal (eds), Rajasthani Kahawat Kosh (Jaipur: Panchsheel Prakashan, n.d.), p. 389 ([source](https://archive.org/details/in.ernet.dli.2015.403123/page/n391))
+
+<sub>Name as it stands in the proverb; identification follows the Hindi gloss. Proverbs 2857 to 2859. Here the name marks the time of year ruled by the nakshatra; Aldebaran is our step. Romanisation is ours.</sub>
+
+**కుమ్మరసారె · kummara sāre** — Telugu (Telangana and Rayalaseema (survey villages te. 35; ra. 5, 28)) · *folk* · confidence: likely
+
+Rohiṇī: a cluster of five (or six) stars coming to a point, like a potter's wheel.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కుమ్మరసారె, p. 309 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. కుమ్మరసారె, p. 309 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source names Rohiṇī; the Hyades with Aldebaran is our reading. After "five" stars the source prints "(? six)". Brown (1903, p. 296) gives kummara-sāre-cukka for Viśākhā instead. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**మడిమెచుక్క · maḍime cukka** — Telugu (Coastal Andhra Pradesh and Telangana (survey villages ko. 23; te. 1, 6, 12, 40)) · *folk* · confidence: disputed
+
+The star that goes by the name of Mercury; some call it Rohiṇī. Variants maḍeṁ cukka, meḍemu cukka.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. మడిమెచుక్క, pp. 312-313 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. మడిమెచుక్క, pp. 312-313 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The entry gives both readings, Mercury and, for some, Rohiṇī. It starts on p. 312 and ends on p. 313. Romanisation ours: the source prints Telugu only.</sub>
+
+**పిల్లలకోడి మడిమె · pillalakōḍi maḍime** — Telugu (Andhra Pradesh and Telangana fishing villages (survey codes te. 29; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+A big star a little way behind the Pillalakōḍi.
+
+*No quotation: Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. పిల్లలకోడి మడిమె, p. 258 is in copyright and is paraphrased only.*
+> <br>— Thumati Donappa (ed.), మత్స్య పరిశ్రమ వృత్తి పదకోశం [Fisheries volume of the Telugu dialect dictionaries of occupational vocabularies], Hyderabad: Telugu University, 1991, s.v. పిల్లలకోడి మడిమె, p. 258
+
+<sub>This source names no star; Aldebaran is our identification, as the bright star that follows the Pleiades. The farmers' volume (p. 311) has a like name, -maḍama, for the star that rises after Kṛttikā. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**Kurkur** — Kharia (Chota Nagpur and adjoining hills) · *tribal* · confidence: certain
+
+*No quotation: Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 is in copyright and is paraphrased only.*
+> <br>— Sarat Chandra Roy and Ramesh Chandra Roy, The Kharias, vol. II, Ranchi, 1937, p. 431 ([source](https://archive.org/details/dli.csl.5178/page/n128))
+
+**Bhori** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
+
+Seen with two eggs beside it. Five of ten villages.
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2, p. 71 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2, p. 71 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. One of the items in the paper's Table 2, which records for each belief how many of the ten Kolam villages surveyed reported it. The Kolams were foragers until about fifty years before the survey. The bird-and-eggs figure attached to Aldebaran, exactly as Mundari putam ipil is Aldebaran the dove with her two eggs jarom ipilkiŋ in tribal.json. Mundari is Munda and Kolami is Dravidian. Note also that Bhori appears in the Kolam Milky Way name Bhori Sanko above, which the paper does not explain.</sub>
+
+**Pati** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: unidentified
+
+Head of the family group the Korku see around Aldebaran.
+
+*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. The Greek letters are lost in the digital text of this paper: the ADS scan renders every Greek glyph as a solid black box, in the page image as well as in the extracted text. Where the paper also prints the star's proper name the designation is unambiguous and is restored here; where it prints only the Greek letter and the constellation, nothing is restored and the entry says so. The magnitude column for this row reads '420, 4.25' in the source, evidently a typesetting failure, so even the magnitude is not usable. No identification is claimed.</sub>
+
+**Lodo pazo adongpa** — Mara (Lakher) (the Lakher country, southern Lushai Hills (now southern Mizoram) and the Chin Hills) · *tribal* · confidence: likely
+
+About ten stars representing men catching rats in a lodo — the small fenced rubbish dump beside every Lakher jhum house.
+
+> Lodo pazo adongpa is a constellation of about ten stars representing men catching rats in a rubbish dump near a jhum house. ... This constellation is known to the Lusheis as Khiangte zong zim, or the Khiangtes catching monkeys, and is identified by Savidge and Lorrain as a group of stars in Taurus near Aldebaron.
+> <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 496–497 ([source](https://archive.org/details/lakhers032949mbp))
+
+<sub>MEN CATCHING SMALL ANIMALS, in three languages and two constellations. Hutton's footnote on this passage points out that the Angami Zuthekroko, 'the rat-diggers', is the same figure and is usually the Pleiades — which is the next cluster over. The Lakhers catch rats, the Lusheis monkeys, the Angamis rats again. The identification is Savidge's and Lorrain's, and it is theirs that makes this `likely` rather than `unidentified`. Khazanghra, also called Thimzing, is the Lakher 'great darkness', the mythical eclipse at which everything then alive was turned to stone or to stars. Nearly every Lakher star-name below is an episode interrupted by it.</sub>
+
+**Khiangte Zâwng-zîm** — Mizo (Lushai) (the Lushai Hills, Assam (now Mizoram)) · *tribal* · confidence: certain
+
+Khiangte is the name of a Lushai clan, given at the immediately preceding headword.
+
+> Khiangte Zâwng-zîm, n . the name of a constellation: a group of stars in Taurus, near Aldebaran.
+> <br>— J. Herbert Lorrain, Dictionary of the Lushai Language, Bibliotheca Indica Work No. 261 (Calcutta: The Asiatic Society, 1940), s.v. Khiangte Zâwng-zîm, p. 263 ([source](https://dsal.uchicago.edu/cgi-bin/app/lorrain_query.py?page=263))
+
+<sub>Lorrain's dictionary is public domain (he died in 1944) and is quoted verbatim from DSAL's page view. A constellation named for a clan. Nothing else in this database attaches a lineage name to a group of stars.</sub>
+
+**Panrki** — Mundari (Chota Nagpur, Jharkhand) · *tribal* · confidence: certain
+
+*No quotation: Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77 (p. 70) is in copyright and is paraphrased only.*
+> <br>— Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77 (p. 70) ([source](https://archive.org/details/in.gov.ignca.31366))
+
+<sub>The Hyades are the Panrki's eggs.</sub>
+
+**jarom ipilkiŋ** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: likely
+
+The two eggs left in the dove's nest. Hoffmann remarks that there are never more than two eggs in a dove's nest, which is why the dual is right.
+
+> (8) Jaromipilkiŋ, the two eggs in the dove's nest, two small stars of the fourth magnitude close together, North of Aldebaran, E. S. E. of the Pleiads.
+> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, p. 1920 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n44))
+
+<sub>Hoffmann runs the parts of a star name together ('Jaromipilkiŋ'); a space is kept here before ipil. No Bayer letters are given by Hoffmann; none are supplied here.</sub>
+
+**putam ipil** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: certain
+
+The dove flushed off her nest by the ploughman's mallet, which alighted a little way off to wait until the enemy had gone.
+
+> (7) putamipil, the dove started from her nest, Aldebaran, one of the Hyades, the star counted ninth in brightness.
+> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, pp. 1920, 1925 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n44))
+
+<sub>Hoffmann runs the parts of a star name together ('putamipil'); a space is kept here before ipil. Santali potam is the wild wood-pigeon (Campbell). On p. 1925 Hoffmann corrects a paper that had taken the informant's word for Hindi Rohiṇī, i.e. Aldebaran: rohin or ruhin (Nag.), ruin (Has.) is a beetle (printed 'Lyta acteon') that appears for two or three days at the end of May.</sub>
+
+**kukkur-ən-a-arreʼ-tuj-ən** — Sora (the Sora country of the Ganjam and Koraput hills, Odisha and northern Andhra) · *tribal* · confidence: likely
+
+> kuk'kur-ən-a-'arreʼ-tuj-ən, the fourth of the lunar mansions.
+> <br>— G.V. Ramamurti, Sora-English Dictionary (Delhi: Manager of Publications, 1938), s.v. kuk'kur-ən-a-'arreʼ-'tuj-ən, p. 146 ([source](https://archive.org/details/in.ernet.dli.2015.98075))
+
+<sub>Built on the same kukkur as the Pleiades name, and counted fourth where the Pleiades are counted third — which is the Indian nakshatra order, Kṛttikā third and Rohiṇī fourth. That a Munda hill language of Ganjam counts its stars in the order of the Sanskrit lunar mansions is worth more than the name itself, and it is the reason the sanskrit_db_id is filled in on a `likely` grade rather than left null.</sub>
+
+**Takaru Kalitpicho** — Teressa (Teressa island, Nicobars) · *tribal* · confidence: certain
+
+The second element is the general word for 'star'.
+
+*No quotation: M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, S.A. Awaradi and Kishore Menon, 'In situ studies of astronomy of the Nicobarese tribe of Nicobar Islands', Heritage: Journal of Multidisciplinary Studies in Archaeology, 6, 1014-1039 (2018), Table 3, pp. 1026-1027 ([source](https://www.heritageuniversityofkerala.com/JournalPDF/Volume6/53.pdf))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 3, which sets the terms of three Nicobar localities side by side. tribal.json already has four Nicobarese words from Whitehead's Car-Nicobarese dictionary; these are a century later, from different islands, and none of them overlaps. </sub>
+
+**Roanu** — Divehi (Mahl) (Maldives) · *borrowed* · confidence: likely
+
+A nakaiy, one of the 27 fixed periods of 13 or 14 days in the Maldivian year: 20 May to 2 June, the fourth of Hulhangu, the south-west monsoon. Each nakaiy has its expected weather, and they set the seasons for fishing, planting and harvest.
+
+*No quotation: Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Roanu' is in copyright and is paraphrased only.*
+> <br>— Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Roanu' ([source](https://shaheeilyas.com/nakaiynevi/list/))
+
+<sub>The name marks a date. The source says the periods rest on the positions of star groups, sets this name beside the Hindu, Arab and Sinhala names of the mansion and lists its stars, but does not say that Maldivians watched them. The Sun stands at about this mansion on these dates (our reckoning), so the name does not point to a star prominent in the night sky then. That the word goes back to the Sanskrit name is our reading.</sub>
+
+**રોયણ · royaṇ** — Gujarati · *borrowed* · confidence: certain
+
+Glossed only as the lunar asterism Rohiṇī.
+
+> રોહિણી નક્ષત્ર.
+> <br>— Bhagvatsinhji (ed.), Bhagavadgomandal, Gondal, 1944-1955, s.v. રોયણ, p. 7693 ([source](https://archive.org/details/bhagavadgomandal-complete/page/n7692))
+
+<sub>Aldebaran and the derivation from Rohiṇī are ours. Romanisation is ours; the dictionary prints only Gujarati script.</sub>
+
+**રોયણું · royaṇũ** — Gujarati · *borrowed* · confidence: certain
+
+Second form of the word, glossed only as the lunar asterism Rohiṇī.
+
+> રોહિણી નક્ષત્ર.
+> <br>— Bhagvatsinhji (ed.), Bhagavadgomandal, Gondal, 1944-1955, s.v. રોયણું, p. 7693 ([source](https://archive.org/details/bhagavadgomandal-complete/page/n7692))
+
+<sub>Aldebaran and the derivation from Rohiṇī are ours. Romanisation is ours; the dictionary prints only Gujarati script.</sub>
+
+**ರೋಹಿಣಿ · Rōhiṇi** — Kannada (Karnataka (epigraphic: Mysuru, Maṇḍya, Tumakūru, Chāmarājanagara districts)) · *borrowed* · confidence: certain
+
+Attested in dated Kannada stone inscriptions across six and a half centuries — the earliest of 1032 CE (Moon with Aldebaran, Nanjangūḍu), the last of 1679 CE — recording the Moon, Saturn or an occultation at the star as the timing detail of a grant. Epigraphy, not lexicography: the star's name as village record-keepers actually wrote it, with a date astronomy can verify.
+
+> ಕಾರ್ತಿಕಬ ೨ ರೋಹಿಣಿ
+> <br>— Epigraphia Carnatica III (Mysore), Nanjangūḍu nos. 164 & 165 (23 Oct 1032 CE), and six further records to 1679 CE, as compiled and verified in B. S. Shylaja & Geetha Kydala Ganesha, 'Conjunction of planets – historical records of India', Current Science 120(8) (2021), 1399–1400, Table 1 ([source](https://www.currentscience.ac.in/Volumes/120/08/1399.pdf))
+
+<sub>First epigraphic attestation in this database. The name is the Sanskrit nakṣatra name in Kannada script and phonology — Shylaja & Ganesha's compilations find no separate Kannada lexical tradition in the inscriptions, which is itself a finding this record should carry. The quoted phrase is EC-III Nanjangūḍu 164's dating formula as printed in their Table 1 ('Kārtika ba 2, Rohiṇi').</sub>
+
+**Rahuni** — Kuvi (Kond hills, southern Odisha and northern Andhra Pradesh) · *borrowed* · confidence: likely
+
+*No quotation: F. V. P. Schulze, The Religion of the Kuvi-Konds: their customs and folklore (1912), p. 13 is in copyright and is paraphrased only.*
+> <br>— F. V. P. Schulze, The Religion of the Kuvi-Konds: their customs and folklore (1912), p. 13 ([source](https://archive.org/details/religionofkuviko00schu))
+
+<sub>In a priests' prayer, in a list glossed "(names of stars)". The second letter is a damaged a. The identification with Rohini, and so with Aldebaran, is ours, from the name.</sub>
+
+**രോഹിണി · rōhiṇi** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
+
+Aṣṭamirōhiṇi, the eighth lunar day falling in Rohiṇi in the month Ciṅṅam, is Kṛṣṇa's birthday and a fast day in Kerala.
+
+> the 4th Nakšatra, with Aldebaran ചിങ്ങമാം മാസ വും അഷ്ടമിരോ. നാള്‍ Bhg. CG. K/?/šṇa's birthday.
+> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. രോഹം rōham, p. 889 (sub-entry രോഹിണി) ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?page=889))
+
+**Rohini** — Marathi (Bombay Presidency (Deccan and Konkan)) · *borrowed* · confidence: certain
+
+thunder in Rohiṇī portends a Boterun — seventy-two days without rain; lightning from a clear sky in the same asterism causes Rohini-tap, 'the burning heat of Rohiṇī'
+
+> Thunder during the Rohini nakshatra is a bad omen : it foreshadows either a famine, or a Boterun, i. e. complete cessation of rains for seventy-two days, after the thunder-claps are heard.
+> <br>— R. E. Enthoven, The Folklore of Bombay (Oxford: Clarendon Press, 1924), p. 78 ([source](https://archive.org/details/folkloreofbombay00reen/page/n80))
+
+<sub>Boterun and Rohini-tap are both vernacular formations built on the asterism name; Rohini-tap is Rohiṇī + ताप 'burning heat'. The archive.org OCR mangles both words (it prints 'seventy-t wo' and 'Rohini-t^azf' where the italic type sits); the readings given here follow the printed page. On the same page Enthoven adds the counterpart for Hasta: 'Thunder or lightning in the Hasta nakshatra foretells good harvests and a prosperous year.'</sub>
+
+**Rohin** — Mundari (Chota Nagpur, Jharkhand) · *borrowed* · confidence: disputed
+
+*No quotation: Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77 (p. 71) is in copyright and is paraphrased only.*
+> <br>— Manindra Bhusan Bhaduri, "Astronomy of the Mundas and their Star Myths", Man in India 2 (1922), 69-77 (p. 71) ([source](https://archive.org/details/in.gov.ignca.31366))
+
+<sub>Disputed. Bhaduri (p. 71) says that when Mundas say the Rohin has come they mean Aldebaran, and that the name was borrowed from the Hindus. Hoffmann, Encyclopaedia Mundarica vol. VII, s.v. ipil (p. 1925), rejects this: rohin or ruhin is a blister beetle (Meloidae) that appears in large numbers for two or three days at the end of May, just when Aldebaran can no longer be seen.</sub>
+
 ## Scorpius
 
 **Modern:** Shaula and the Scorpion's sting · λ Scorpii and the ε–υ chain · Scorpius  
 **Sanskrit database:** `jyeshtha` — Jyeṣṭhā (Antares) ([entry](../star-names/star-names.json))  
-**Named in 13 languages:** Chhattisgarhi, Divehi (Mahl), Gondi, Gujarati or Kutchi, Kolami, Korku, Kutchi, Marathi, Mavchi, Odia, Pardhi, Telugu, Teressa
+**Named in 14 languages:** Chhattisgarhi, Divehi (Mahl), Gondi, Gujarati or Kutchi, Kolami, Korku, Kutchi, Kuvi, Marathi, Mavchi, Odia, Pardhi, Telugu, Teressa
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
@@ -14351,6 +16384,7 @@ Poetic register only.
 | Kolami | — | *Danedare Pila* | — | tribal |
 | Kolami | — | *Tuntor / Tootera* | 'a scorpion' | tribal |
 | Korku | — | *Kiding / Clemp* | — | tribal |
+| Kuvi | — | *Lodda* | — | tribal |
 | Mavchi | अळी | *ali* | 'a worm' | tribal |
 | Pardhi | — | *Sapani fani, Fano nikalyo, Naganu fanu, Naganu fan, Nagani fani* | 'the cobra's hood'; 'the hood has come out' | tribal |
 | Teressa | — | *Miroleach* | — | tribal |
@@ -14441,6 +16475,15 @@ Four of twelve villages recognise the lower part of Scorpius, two the whole figu
 
 <sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. No gloss is printed for either word.</sub>
 
+**Lodda** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *tribal* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The same form is given at Lamthampadu (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
 **अळी · ali** — Mavchi (Mavchi Bhil villages, north-western Maharashtra) · *tribal* · confidence: certain
 
 The Pawras noted that Orion and Scorpius are 180° apart, so that when one rises the other sets.
@@ -14513,12 +16556,16 @@ Point of the western-Indian sailors' star compass, shown in grey in the authors'
 
 ## Castor and Pollux
 
-**Modern:** Pollux · β Geminorum · Gemini  
+**Modern:** Pollux · β Gem · Gemini  
 **Sanskrit database:** `punarvasu` — Punarvasu (Pollux) ([entry](../star-names/star-names.json))  
-**Named in 12 languages:** Angami Naga, Divehi (Mahl), Garo, Gujarati, Kannada, Korku, Marathi, Mizo (Lushai), Rengma Naga, Tamil, Telugu, Western Punjabi
+**Named in 13 languages:** Angami Naga, Divehi (Mahl), Garo, Gujarati, Kannada, Korku, Kuvi, Marathi, Mizo (Lushai), Rengma Naga, Tamil, Telugu, Western Punjabi
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
+| Marathi | म्हातारा | *mhātārā* | the old man | vernacular |
+| Marathi | म्हातारा कुंवर | *mhātārā kuṃvara* | the old boy, or old prince | vernacular |
+| Marathi | राजकुंवर | *rājakuṃvara* | the king’s son, the prince | vernacular |
+| Marathi | थोरला कुंवर | *thōralā kuṃvara* | the elder boy | vernacular |
 | Western Punjabi | — | *māhõ māhīã* | — | vernacular |
 | Marathi | म्हातारा | *mhātārā* | the old fellow | folk |
 | Marathi | थोरला कुंवर | *thōralā kuṃvara* | the elder son / the big boy | folk |
@@ -14530,11 +16577,42 @@ Point of the western-Indian sailors' star compass, shown in grey in the authors'
 | Garo | — | *Chapchoré-Nonje* | — | tribal |
 | Korku | — | *Chaike* | 'water bearer' | tribal |
 | Korku | — | *Reike* | 'water bearer' | tribal |
+| Kuvi | — | *Bedithi* | — | tribal |
 | Mizo (Lushai) | — | *Vân-pui Sai-hrua* | sai-hrua, an elephant-rope | tribal |
 | Rengma Naga | — | *Letung (A); Wachi ala puzya (B); Aochi (C)* | — | tribal |
 | Divehi (Mahl) | — | *Funoas* | — | borrowed |
 | Gujarati | પનરવખ | *panarvakh* | form of Punarvasu | borrowed |
 | Kannada | ಪುನರ್ವಸು | *Punarvasu* | — | borrowed |
+
+**म्हातारा · mhātārā** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Farmers' name. The dictionary adds that they call the next mansion, Pushya, तरणा, the young one.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 6, Pune: Maharashtra Kosh Mandal, 1938, s.v. म्हातारा, p. 2554 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 6, Pune: Maharashtra Kosh Mandal, 1938, s.v. म्हातारा, p. 2554
+
+**म्हातारा कुंवर · mhātārā kuṃvara** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Farmers' name, given beside धाकटा कुंवर, the younger one, for the next mansion, Pushya.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धाकटा (धाकटा कुंवर), p. 1732 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धाकटा (धाकटा कुंवर), p. 1732
+
+<sub>म्हातारा alone is already held from Molesworth; this is the fuller form. The literal sense is ours.</sub>
+
+**राजकुंवर · rājakuṃvara** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Second sense of the word; राजकुमार is given with it.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 6, Pune: Maharashtra Kosh Mandal, 1938, s.v. राजकुमार, राजकुंवर, p. 2606 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 6, Pune: Maharashtra Kosh Mandal, 1938, s.v. राजकुमार, राजकुंवर, p. 2606
+
+**थोरला कुंवर · thōralā kuṃvara** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Farmers' name.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. थोर (थोरला कुंवर), p. 1601 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. थोर (थोरला कुंवर), p. 1601
 
 **māhõ māhīã** — Western Punjabi (Shahpur district (now Sargodha, Pakistan), Shahpuri Western Panjabi) · *vernacular* · confidence: certain
 
@@ -14629,6 +16707,15 @@ One of the two women at the well of Auriga. Magnitude 1.90.
 
 <sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. The Greek letters are lost in the digital text of this paper: the ADS scan renders every Greek glyph as a solid black box, in the page image as well as in the extracted text. Where the paper also prints the star's proper name the designation is unambiguous and is restored here; where it prints only the Greek letter and the constellation, nothing is restored and the entry says so.</sub>
 
+**Bedithi** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *tribal* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The Kondhs of Lamthampadu, in the next taluk, say Brathai (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
 **Vân-pui Sai-hrua** — Mizo (Lushai) (the Lushai Hills, Assam (now Mizoram)) · *tribal* · confidence: certain
 
 Lorrain names the stars: Castor and Pollux in Gemini, Procyon in Canis Minor, Sirius, and a few others. The first element vân-pui is the great vault overhead.
@@ -14671,6 +16758,141 @@ Lunar asterism; quoted with a folk rain saying: if winds do not blow in Mṛgaś
 > <br>— N. Venkatesha Ayyangar (transl.), Jyotirvinodini (Bengaluru: Karnataka Sahitya Parishattu, 1931; Karnataka Vaijnanika Grantha Mala 1), Appendix III (alphabetical sky-index), pp. 301-306 ([source](https://archive.org/details/in.ernet.dli.2015.363462))
 
 <sub> Form verified against the archive.org OCR of the book (2026-08-18); the appendix indexes every name alphabetically. Quote is a verbatim byte-slice of the archive.org OCR (imperfect OCR quoted as scanned; the page images are the authority).</sub>
+
+## The Hyades
+
+**Modern:** Hyades · Taurus  
+**Sanskrit database:** `rohini` — Rohiṇī (Aldebaran) ([entry](../star-names/star-names.json))  
+**Named in 12 languages:** Angami Naga, Divehi (Mahl), Gondi, Korku, Marathi, Odia, Pardhi, Punjabi, Santali, Tajik, Tamil, Toda
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Odia | ରୋହିଣୀ ଶକଟ | *rohiṇī shakaṭa* | Rohini's cart | vernacular |
+| Tajik | Мург | *Murgh* | hen | folk |
+| Angami Naga | — | *Themü-tikru* | 'the Rain-shield stars' | tribal |
+| Gondi | — | *Medi; Kotela* | Kotela: the bat used to beat grain out of the husk | tribal |
+| Korku | — | *Khiryan* | the circular ground on which grain is trodden out | tribal |
+| Pardhi | — | *Mangari* | 'the triangular net used for trapping small birds' | tribal |
+| Toda | — | *Tûdrvalmokh and Tidiishti* | the tûdrval bird's child (Tûdrvalmokh) | tribal |
+| Divehi (Mahl) | ރޯނު | *roanu* | — | borrowed |
+| Marathi | शकट | *śakaṭa* | a cart | borrowed |
+| Odia | ରୋହିଣୀ ଶକଟ | *Rohiṇī ṡakaṭa* | 'Rohiṇī's cart' | borrowed |
+| Punjabi | ਰੋਹਣੀ | *rohṉí* | 'the red one' (Sanskrit rohiṇī) | borrowed |
+| Santali | — | *ruhni* | — | borrowed |
+| Tamil | சகடம் | *cakaṭam* | cart, wagon | borrowed |
+
+**ରୋହିଣୀ ଶକଟ · rohiṇī shakaṭa** — Odia (Odisha) · *vernacular* · confidence: certain
+
+given in the dictionary's table of asterisms and constellations
+
+> ରୋହିଣୀ ଶକଟ
+> <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ନକ୍ଷତ୍ର (note), p. 4083 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.4-Consonants-Da.to.Pa/page/n459/mode/1up))
+
+**Мург · Murgh** — Tajik (Khingou valley, Tajikistan) · *folk* · confidence: likely
+
+Known to six of 56 people. It follows the Pleiades, with a crowd of faint chicks beside it.
+
+*No quotation: N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 293–295 is in copyright and is paraphrased only.*
+> <br>— N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 293–295 ([source](https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795))
+
+<sub>The Cyrillic is as printed in the Russian paper, which does not use the special Tajik letters; the roman form is made from it. The paper prints Мург; gh in the roman form follows Tajik and Persian murgh and is ours. The identification is the authors', from the star's colour, its faint companions, its place behind the Pleiades and two measured positions.</sub>
+
+**Themü-tikru** — Angami Naga (the Angami country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
+
+A woman's rain-shield, which she suddenly missed from her shoulders and turned to find had been snatched away and set in the sky.
+
+> The Hyades are known as Themü-tikru, "the Rain-shield stars," and were a woman's rain-shield.
+> <br>— J.H. Hutton, The Angami Nagas (London: Macmillan, 1921), Appendix VIII, p. 412–413 ([source](https://archive.org/details/in.ernet.dli.2015.81454))
+
+<sub>A NAMED HYADES, which almost nothing else in this database has as a figure in its own right: Pardhi make the same triangle a bird-trapping net, the Mizo a party of Khiangtes catching monkeys, and everyone else lets Aldebaran swallow the cluster. The Angami rain-shield and the Pardhi net are both flat triangular things carried on the back.</sub>
+
+**Medi; Kotela** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: disputed
+
+Medi is described as a bright star at the centre of a ring of fainter ones, likened to the set-up for crushing grain with a bullock (khala). It rises between 9 and 10 pm in the season from Kartik to Maho.
+
+*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 is in copyright and is paraphrased only.*
+> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 ([source](https://arxiv.org/pdf/1306.2416))
+
+<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The authors themselves say the constellation association of Medi is unclear, and that Kotela is 'most probably the Pleiades (but it could be Taurus)'. Recorded as disputed rather than forced.</sub>
+
+**Khiryan** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: certain
+
+The paper gives Aldebaran, Ain, Hyadum II and Hyadum I as the ring, with magnitudes 0.85, 3.50, 3.75 and 3.65; the word Khiryan is used both of the threshing floor and of the cow that treads it.
+
+*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. The Greek letters are lost in the digital text of this paper: the ADS scan renders every Greek glyph as a solid black box, in the page image as well as in the extracted text. Where the paper also prints the star's proper name the designation is unambiguous and is restored here; where it prints only the Greek letter and the constellation, nothing is restored and the entry says so. The Hyades as a threshing floor, with Michan the rope and Miryan the central post: a complete implement drawn across Taurus and western Orion.</sub>
+
+**Mangari** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: certain
+
+Reported in seven villages. Mangari is a real object, photographed in the paper: a triangular net used to catch Ring Doves and Jungle Babblers, shown both folded for transport and laid out. It sits in the sky immediately beside the flock of babblers it is used to catch.
+
+*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
+> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
+
+<sub>THE ONE CASE THE AUTHORS CALL UNIQUE IN ALL THEIR FIELDWORK: a bird-trap whose design was inspired by a star pattern. The Angami read the same triangle as a woman's rain-shield and the Mizo as a party catching monkeys; the Pardhi read it as a net, and then set the net next to the birds. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
+
+**Tûdrvalmokh and Tidiishti** — Toda (Nilgiri hills, Tamil Nadu) · *tribal* · confidence: likely
+
+While a bird was away getting food a snake came to eat her young; the nestlings called to Kudursami, who took them up into the sky, and the tûdrval still sings to him. In another version the bird had offended Swami, who took its young as a punishment, and they became the two stars.
+
+> A pair of stars to which the Todas give the names of Tûdrvalmokh and Tidiishti are near Aldebaran, forming part of the Hyades (probably γ and ε Tauri). … The name of the bird was tûdrval, and so one star is called tûdrvalmokh.
+> <br>— Rivers, The Todas (1906), p. 595 ([source](https://archive.org/details/todas00rivegoog/page/n623))
+
+<sub>The literal meaning is ours: Rivers names the bird, and prints mokh as 'son' on p. 326; Tidiishti he does not explain. The Bayer letters are his own conjecture. He calls the story a well-known Indian folk-tale and certainly a recent acquisition of the Todas; the same bird-and-nestlings figure turns up in Santali, Mundari and Gondi at other stars.</sub>
+
+**ރޯނު · roanu** — Divehi (Mahl) (the Maldives, and Minicoy (Maliku) in Lakshadweep, which speaks the same language and keeps the same calendar) · *borrowed* · confidence: certain
+
+The fourth nakaiy of the south-west monsoon; Maniku names α, θ, γ, δ and ε Tauri.
+
+*No quotation: Hassan Ahmed Maniku, A Concise Etymological Vocabulary of Dhivehi Language, Journal of the Royal Asiatic Society of Sri Lanka, Special Volume XLIV (Colombo, 2000), s.v. roanu, p. 210 is in copyright and is paraphrased only.*
+> <br>— Hassan Ahmed Maniku, A Concise Etymological Vocabulary of Dhivehi Language, Journal of the Royal Asiatic Society of Sri Lanka, Special Volume XLIV (Colombo, 2000), s.v. roanu, p. 210 ([source](https://dsal.uchicago.edu/cgi-bin/app/maniku_query.py?page=210))
+
+<sub>In copyright, so the finding is paraphrased and `quote` is null. Rohiṇī through Sinhala rehena, which Maniku glosses as 'figured by a wheeled carriage' — the śakaṭa cart that Marathi, Tamil and Odia also keep for this group in this database.</sub>
+
+**शकट · śakaṭa** — Marathi (Maharashtra) · *borrowed* · confidence: certain
+
+> शकट śakaṭa m (S) A cart. 2 The figure of a cart formed by the five stars composing the fourth lunar asterism. 3 fig. A clog, a person or business that hangs on and impedes.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. शकट, p. 779 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B6%E0%A4%95%E0%A4%9F&searchhws=yes&matchtype=exact))
+
+<sub>Marked S, so this is the Sanskrit रोहिणीशकट carried over, not a Marathi invention; but Molesworth's 'five stars' makes it a genuine star-figure statement and it is the only Marathi name I found for the Hyades. Molesworth also carries शकटभेद (p. 779), 'Division of the cart-form asterism called रोहिणी by the moon or a planet passing through it' — the classic Rohiṇī-śakaṭa-bheda omen.</sub>
+
+**ରୋହିଣୀ ଶକଟ · Rohiṇī ṡakaṭa** — Odia (Odisha) · *borrowed* · confidence: certain
+
+Given as the Odia or native name of the 4th asterism. The omen attached to it is recorded in the same note: when the moon is seen to pierce the Rohiṇī-cart, calamity is feared.
+
+> 5 ଗୋଟି ତାରା, ଏ 5 ତାରାକୁ ଯୋଗକଲେ ଗୋଟିଏ ସମଦ୍ୱିବାହୁ ତ୍ରିଭୁଜ ବା ଶଗଡ଼ଦଣ୍ଡାର ଆକାର ହେବ। ଓଡ଼ିଆ ବା ଦେଶୀୟ ନାମ—ରୋହିଣୀ ଶକଟ। ପାଶ୍ଚାତ୍ୟ ନାମ—Hyades. … ଚନ୍ଦ୍ର ଯେବେ ରୋହିଣୀ— ଶକଟକୁ ଭେଦ କରିବାର ଦେଖାଯାଏ ତେବେ ଅନିଷ୍ଟ ଆଶଙ୍କା କରାଯାଏ।
+> <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ନକ୍ଷତ୍ର Nakshatra, note on the 4th asterism ରୋହିଣୀ, p. 4095 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%A8%E0%AC%95%E0%AD%8D%E0%AC%B7%E0%AC%A4%E0%AD%8D%E0%AC%B0&searchhws=yes&matchtype=exact))
+
+<sub>The shape word ଶଗଡ଼ଦଣ୍ଡା śagaṛa-daṇḍā (the pole/shaft of a bullock cart) is Odia, and is what makes the Sanskrit śakaṭa figure legible to an Odia reader.</sub>
+
+**ਰੋਹਣੀ · rohṉí** — Punjabi (Punjab) · *borrowed* · confidence: certain
+
+Attached to a Punjabi weather proverb, which is what makes it more than a transliteration: the brighter Rohṇī shows on the eleventh of the dark half of Sāwan, the better the harvest.
+
+> ROHṈÍ ਰੋਹਣੀ s. m. The fourth lunar mansion, which comprises Aldebaran and four other stars in Taurus:—Sáwaṉ badí ekádsí, joṭhí rohṉí hoe, etá samá parakhye maṉ báṇchhat phal hoi.
+> <br>— Bhai Maya Singh, The Panjabi Dictionary (Lahore, 1895), s.v. rohṉí, p. 971 ([source](https://dsal.uchicago.edu/cgi-bin/app/singh_query.py?page=971))
+
+<sub>Maya Singh translates: 'Understand that the more the star Rohṇí shows on the eleventh dark half of Sáwaṉ, the more there will be produce to delight your heart.—Prov.' The 'four other stars in Taurus' are the Hyades; cf. Sanskrit database entry rohini-shakata, the Wain of Rohiṇī.</sub>
+
+**ruhni** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *borrowed* · confidence: certain
+
+Not used by Santals as a star at all but as the sowing week: the 13th of Jhe̱ṭ and the six days following. Seedlings of paddy sown in Ruhni are said to grow very strong. A streak of cow-dung is made on the outside wall round the house on the first day to keep snakes away, and the ojha begins teaching his disciples.
+
+> ruhni, n. The 13th day of the month of jhe̱ṭ and the following six days, in all seven days … The ruhni is considered the proper and lucky time for sowing paddy, also Indian corn and pumpkins, beans, etc. … Acc. to Hindu mythology ruhṇī (or rohiṇī) is the fourth Nakshatra or lunar mansion (personified as a daughter of Rohaṇ or of Daksh, and the favourite wife of the moon) and comprises Aldebaran and four other stars in Taurus.
+> <br>— Bodding, A Santal Dictionary, vol. V (1936), s.v. ruhni, p. 133 ([source](https://archive.org/details/in.ernet.dli.2015.31960/page/n141))
+
+<sub>Flagged borrowed because the word is Rohiṇī and Bodding says so, adding the Puranic genealogy from his own reading. What is interesting is the direction of the borrowing: the nakshatra has entered Santali as an agricultural week, not as a star. No Santal informant in Bodding identifies ruhni with Aldebaran.</sub>
+
+**சகடம் · cakaṭam** — Tamil (Tamil Nadu) · *borrowed* · confidence: certain
+
+The V of the Hyades seen as a bullock-cart. Sanskrit śakaṭa in Tamil form, but the figure itself is the shared South Asian one; the Tamil Lexicon lists the asterism sense among the ordinary cart senses without comment.
+
+> சகடம்¹ cakaṭam , n. < šakaṭa. 1. Cart, wheeled conveyance drawn by cattle, carriage, chariot; வண்டி. … 4. The 4th nakṣatra. See உரோகிணி. (பிங்.) 5. Wheel; சக்கரம்.
+> <br>— Tamil Lexicon (University of Madras, 1924-36), s.v. சகடம்¹ sense 4, vol. III p. 1255, citing the Piṅkala Nikaṇṭu ([source](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%9A%E0%AE%95%E0%AE%9F%E0%AE%AE%E0%AF%8D&searchhws=yes&matchtype=exact))
+
+<sub>Corresponds directly to the Sanskrit-database entry rohini-shakata, 'the Wain of Rohiṇī'. HOMONYM: five separate சகடம் headwords — a large drum, a sparrow, a cup, and a carambola tree — of which only சகடம்¹ sense 4 is astronomical. The purely Tamil name for the same asterism is வயமீன் vaya-mīṉ (p. 3496), which the Lexicon derives only tentatively ('prob. வயம்⁵ + மீன்¹') and glosses 'The fourth nakṣatra; உரோகணி'.</sub>
 
 ## Directions taken from the sky
 
@@ -15053,6 +17275,169 @@ Pashto uses the star name for the south and south-west.
 > The south, also the south-west, (the direction of the star Canopus).
 > <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 1143 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n600))
 
+## Arcturus
+
+**Modern:** Arcturus · α Boo · Boötes  
+**Sanskrit database:** `svati` — Svātī (Arcturus) ([entry](../star-names/star-names.json))  
+**Named in 11 languages:** Divehi (Mahl), Gujarati or Kutchi, Kannada, Kutchi, Kuvi, Malayalam, Marathi, Sindhi, Sinhala, Tamil, Telugu
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Marathi | दडप्या | *daḍapyā* | the pressers-down | vernacular |
+| Tamil | காற்றினாள் | *kāṟṟiṉāḷ* | the wind's star (kāṟṟu 'wind' + nāḷ) | vernacular |
+| Telugu | కరువలిరిక్క | *karuvali-rikka* | the wind star | vernacular |
+| Marathi | दडप्या | *daḍapyā* | the pressers-down | folk |
+| Telugu | స్వాతికర్తి | *svāti-karti* | the Svāti solar period | folk |
+| Divehi (Mahl) | — | *Hei* | — | borrowed |
+| Divehi (Mahl) | سماق | *simág* | — | borrowed |
+| Gujarati or Kutchi | — | *Simāk* | — | borrowed |
+| Kannada | ಸ್ವಾತೀ | *Svātī* | — | borrowed |
+| Kannada | ಸ್ವಾತಿ | *svāti* | — | borrowed |
+| Kutchi | — | *Chitra* | — | borrowed |
+| Kuvi | — | *Soda* | — | borrowed |
+| Malayalam | ചോതി | *cōti* | — | borrowed |
+| Marathi | सितासवाती | *sitāsavātī* | — | borrowed |
+| Marathi | साई | *sāī* | — | borrowed |
+| Sindhi | سَواتِ | *sawāti* | — | borrowed |
+| Sinhala | ස්වාති | *svāti* | — | borrowed |
+
+**दडप्या · daḍapyā** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Said of the mansion and of its rain, which presses the crops down.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. दडप्या, p. 1607 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. दडप्या, p. 1607
+
+**காற்றினாள் · kāṟṟiṉāḷ** — Tamil (Tamil Nadu) · *vernacular* · confidence: certain
+
+The only Tamil word the Lexicon's English side returns for a search on 'Arcturus'. A Tamil translation of the Sanskrit Vāyavya: the Wind-god's asterism, rendered with the ordinary Tamil word for wind.
+
+> காற்றினாள் kāṟṟiṉāḷ , n. < id. + நாள். Svātī, the 15th nakṣatra, as having Wind-god for its presiding deity, Arcturus; வாயுவைத் தேவதையாகக் கொண்ட சுவாதிநாள். (பிங்.)
+> <br>— Tamil Lexicon (University of Madras, 1924-36), s.v. காற்றினாள், vol. II p. 909, citing the Piṅkala Nikaṇṭu ([source](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%95%E0%AE%BE%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%BF%E0%AE%A9%E0%AE%BE%E0%AE%B3%E0%AF%8D&searchhws=yes&matchtype=exact))
+
+<sub>The Lexicon spells out the modern identification, 'Arcturus', which the Sanskrit database also gives for Svātī. Its half-borrowed rival is அனிலநாள் aṉila-nāḷ (p. 191, < Skt. anila 'wind' + Tamil nāḷ, Tivākaram). The corresponding Sanskrit-database entry is pavana-svati, 'Pavana / Anila / Vāyavya'.</sub>
+
+**కరువలిరిక్క · karuvali-rikka** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
+
+> కరువలి [Tel.] n. Wind, air. గాలి, వాయువు. కరువలిపట్టి Bhīma or Hanuman. కరువలిరిక్క The Star Arcturus, స్వాతీ నక్షత్రము. కరువలివిందు Fire అగ్ని, వాయుసఖుడు.
+> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. కరువలి karuvali, p. 252 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=252))
+
+<sub>A calque on the deity — Svāti's devatā is Vāyu — with the native Telugu word karuvali for wind. Compare the Sanskrit aliases in the db under 'pavana-svati' (Pavana / Anila / Vāyavya), which do exactly the same thing in Sanskrit. One of the few places where Brown gives the modern identification himself ('The Star Arcturus').</sub>
+
+**दडप्या · daḍapyā** — Marathi (Maharashtra) · *folk* · confidence: certain
+
+so called because this rain flattens the standing crop
+
+> दडप्या daḍapyā f pl (दडपणें) A term for the स्वातीनक्षत्र and for the rain which falls under it. Because this rain presses down the crops.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. दडप्या, p. 400 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A6%E0%A4%A1%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
+
+<sub>From दडपणें 'to press down'. Sits in flat contradiction to the learned lore under स्वाती, where the same rain is the auspicious one that makes pearls — a good illustration of how far the cultivators' sky is from the śāstric one.</sub>
+
+**స్వాతికర్తి · svāti-karti** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *folk* · confidence: certain
+
+AGRICULTURAL/SEASONAL. The kārte of Svāti, thirteen days of the sun in October-November; and the pearl-oyster belief attached to it.
+
+> స్వాతి [Skt.] n. Arcturus, the fifteenth lunar asterism. చిత్తకు అవలలినక్షత్రము, పదిహేనో నక్షత్రము. స్వాతికర్తి the fifteenth counstellation in which the sun happens to be for thirteen days in the month of October or November. స్వాతి చిప్పలు the oysters that gaps expecting drops of rain in Swāti.
+> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. స్వాతి svāti, p. 1384 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=1384))
+
+<sub>svāti-cippalu, 'the oysters that gape expecting drops of rain in Svāti', is the Telugu form of the pan-Indian belief that a raindrop falling in Svāti becomes a pearl. Registered folk because kārte and the oyster proverb belong to the popular almanac, not the śāstra.</sub>
+
+**Hei** — Divehi (Mahl) (Maldives) · *borrowed* · confidence: likely
+
+A nakaiy, one of the 27 fixed periods of 13 or 14 days in the Maldivian year: 18 October to 31 October, the fifteenth of Hulhangu, the south-west monsoon. Each nakaiy has its expected weather, and they set the seasons for fishing, planting and harvest.
+
+*No quotation: Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Hei' is in copyright and is paraphrased only.*
+> <br>— Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Hei' ([source](https://shaheeilyas.com/nakaiynevi/list/))
+
+<sub>The name marks a date. The source says the periods rest on the positions of star groups, sets this name beside the Hindu, Arab and Sinhala names of the mansion and lists its stars, but does not say that Maldivians watched them. The Sun stands at about this mansion on these dates (our reckoning), so the name does not point to a star prominent in the night sky then. That the word goes back to the Sanskrit name is our reading.</sub>
+
+**سماق · simág** — Divehi (Mahl) (Maldives (sailors)) · *borrowed* · confidence: certain
+
+Compass point east-north-east / west-north-west, from Arabic simák (al-rámih).
+
+> simág, the ق used for ک.
+> <br>— J. Prinsep, 'Note on the Nautical Instruments of the Arabs', Journal of the Asiatic Society of Bengal, vol. V (December 1836), Calcutta, p. 793 ([source](https://archive.org/details/journalofasiatic05asia))
+
+<sub>Written in Arabic letters, in Prinsep's presence in Calcutta, by the Maldivian master pilot Muhammad; the romanisation is Prinsep's. A name from the Maldivian star compass, which follows the Arab card: the rising or setting of the star marks a bearing. The bearing given here is ours, from the matching name on the Arab card (pp. 789-792). The star is from Prinsep's account of the Arab card (p. 790), Arcturus.</sub>
+
+**Simāk** — Gujarati or Kutchi (Gujarat) · *borrowed* · confidence: certain
+
+Star-compass point: the rising and setting of the star or group gives a bearing.
+
+*No quotation: Joseph E. Schwartzberg, 'Nautical Maps', ch. 18 in J. B. Harley and D. Woodward (eds), The History of Cartography, vol. 2, book 1, Chicago: University of Chicago Press, 1992 (compass card of fig. 18.6 after B. Arunachalam, 1987), p. 499 is in copyright and is paraphrased only.*
+> <br>— Joseph E. Schwartzberg, 'Nautical Maps', ch. 18 in J. B. Harley and D. Woodward (eds), The History of Cartography, vol. 2, book 1, Chicago: University of Chicago Press, 1992 (compass card of fig. 18.6 after B. Arunachalam, 1987), p. 499 ([source](https://press.uchicago.edu/books/hoc/HOC_V2_B1/HOC_VOLUME2_Book1_chapter18.pdf))
+
+<sub>Label on the transliterated compass card of an Indian roz nama (fig. 18.6, redrawn after Arunachalam). The spelling is the publication's, on the Arabic model; the manuscript's own forms were not seen, and the chapter does not say what language the manuscript is in.</sub>
+
+**ಸ್ವಾತೀ · Svātī** — Kannada (Karnataka (Mysore)) · *borrowed* · confidence: certain
+
+> ಮಾನವಾದ ("ಚಿತ್ಕಾ' (Spica) ನಕ ತುವು ಒಪ್ಪುತ್ತಿರುವುದು. ಇದು  ಮಖಾ, ಸ್ವಾತೀ ನಕ್ಸತ್ರಗಳೂಡನೆ ಕೂಡಿ ಒಂದು ತ್ರಿಭುಜವಾಗುತ್ತದೆ.  ಕನ್ನಾ ರಾಶಿಗೆ ಇದೇ ಗುರುತು.
+> <br>— N. Venkatesha Ayyangar (transl.), Jyotirvinodini (Bengaluru: Karnataka Sahitya Parishattu, 1931; Karnataka Vaijnanika Grantha Mala 1), Appendix III (alphabetical sky-index), pp. 301-306 ([source](https://archive.org/details/in.ernet.dli.2015.363462))
+
+<sub> Form verified against the archive.org OCR of the book (2026-08-18); the appendix indexes every name alphabetically. Quote is a verbatim byte-slice of the archive.org OCR (imperfect OCR quoted as scanned; the page images are the authority).</sub>
+
+**ಸ್ವಾತಿ · svāti** — Kannada (Karnataka (Mysore, Canara, Deccan)) · *borrowed* · confidence: certain
+
+The naturalised Kannada form is ಸಾತಿ sāti (p. 1613, 'Tbh. of ಸ್ವಾತಿ').
+
+> ಸ್ವಾತಿ svāti. = ಸಾತಿ 1. an auspicious constellation; the star Arcturus as forming the fifteenth lunar asterism.
+> <br>— Kittel, F., A Kannaḍa-English Dictionary (orig. Mangalore: Basel Mission, 1894); cited from the revised and enlarged edition, [Madras] University of Madras, 1968-71, as keyed for DSAL, s.v. ಸ್ವಾತಿ svāti, p. 1692 ([source](https://dsal.uchicago.edu/cgi-bin/app/kittel_query.py?page=1692))
+
+<sub>Compare Telugu, which has both this and a fully vernacular name for the same star, కరువలిరిక్క 'the wind star'. Kannada has only the borrowed name — a clean instance of the asymmetry this file is trying to document.</sub>
+
+**Chitra** — Kutchi (Kutch) · *borrowed* · confidence: likely
+
+Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarati chart; its symbol is two stars in dotted outline.
+
+*No quotation: John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 is in copyright and is paraphrased only.*
+> <br>— John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 ([source](https://doi.org/10.1017/S1356186325101284))
+
+<sub>Name as given in the authors' redrawn compass (Figure 5), drawing on B. Arunachalam; the article is CC BY. The figure gives alpha Boötis plainly, though the asterism Chitra is Spica elsewhere. The authors call the names 'western-Indian'; the chart itself shows only symbols, and the language tag Kutchi is ours.</sub>
+
+**Soda** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The word looks like a worn form of the Sanskrit name. The same form is given at Lamthampadu (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
+**ചോതി · cōti** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
+
+> ചോതി cō̄taി čōδi 1. Tdbh., സ്വാതി The 15th lunar asterism, Arcturus. 2. Tdbh. ജ്യോതിസ്സ് light പരമചോതി Anj.
+> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. ചോതി cōti, p. 396 ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?qs=%E0%B4%9A%E0%B5%8B%E0%B4%A4%E0%B4%BF&searchhws=yes&matchtype=exact))
+
+<sub>Two different Sanskrit words, svāti and jyotis, have fallen together as ചോതി in Malayalam — a good illustration of what tadbhava reduction costs. Gundert confirms the star sense again s.v. സ്വസാ, p. 1074: 'Arcturus, ചോതി.'</sub>
+
+**सितासवाती · sitāsavātī** — Marathi (Varhad (Berar)) · *borrowed* · confidence: certain
+
+Current among farmers in Varhad; the example sentence says the water of Sitasavati made everything flourish.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. सितासवाती, p. 3116 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. सितासवाती, p. 3116
+
+**साई · sāī** — Marathi (Maharashtra) · *borrowed* · confidence: certain
+
+The rain that falls in it is साईचा पाऊस in Kunbi speech.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. साई, p. 3071 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. साई, p. 3071
+
+**سَواتِ · sawāti** — Sindhi (Sind (Bombay Presidency); Mewaram's dictionary is not dialect-marked) · *borrowed* · confidence: certain
+
+> سَواتِ n . The star Arcturus, the 15th mansion of the moon.
+> <br>— Parmanand Mewaram, A Sindhi-English Dictionary (Hyderabad, Sind: The Sind Juvenile Co-operative Society, 1910), s.v. سَواتِ, p. xxii ([source](https://dsal.uchicago.edu/cgi-bin/app/mewaram_query.py?page=xxii))
+
+<sub>From the astronomical appendix. Sanskrit Svāti. Mewaram prints no romanization: the dictionary is Sindhi script to English throughout. The roman here is the compiler's reading of the pointed Sindhi as the page image shows it, and the vowel points are Mewaram's own — see the caveats.</sub>
+
+**ස්වාති · svāti** — Sinhala (Sri Lanka) · *borrowed* · confidence: certain
+
+> ස්වාති svāti , n. (සු well, අත් to go constantly), the star Arcturus, which is the fifteenth lunar asterism.
+> <br>— Carter, A Sinhalese-English Dictionary (Colombo, 1924), s.v. ස්වාති svāti, p. 711 ([source](https://dsal.uchicago.edu/cgi-bin/app/carter_query.py?qs=Arcturus&matchtype=default))
+
+<sub>Carter's parenthetical parse is a Sanskrit folk-etymology, not Sinhala morphology. The Eḷu form is සාය sāya (p. 673), which Carter glosses first as 'evening' and then as 'the star Arcturus'; Clough has the same double sense at 'Sá' (p. 675). Jayatilaka has no Arcturus entry.</sub>
+
 ## Crux (the Southern Cross)
 
 **Modern:** Crux · Crux  
@@ -15350,131 +17735,6 @@ given as the Hindu name in the dictionary's table of asterisms and constellation
 
 <sub>The table prints this as the name in the Hindu system (ହିନ୍ଦୁ ମତରେ ନାମ) beside the Western name, and gives no Odia or local name for the figure. A learned Sanskrit name, not evidence of popular use. The figure as listed also takes in beta Tauri.</sub>
 
-## The Hyades
-
-**Modern:** Hyades · Taurus  
-**Sanskrit database:** `rohini` — Rohiṇī (Aldebaran) ([entry](../star-names/star-names.json))  
-**Named in 11 languages:** Angami Naga, Divehi (Mahl), Gondi, Korku, Marathi, Odia, Pardhi, Punjabi, Santali, Tamil, Toda
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Odia | ରୋହିଣୀ ଶକଟ | *rohiṇī shakaṭa* | Rohini's cart | vernacular |
-| Angami Naga | — | *Themü-tikru* | 'the Rain-shield stars' | tribal |
-| Gondi | — | *Medi; Kotela* | Kotela: the bat used to beat grain out of the husk | tribal |
-| Korku | — | *Khiryan* | the circular ground on which grain is trodden out | tribal |
-| Pardhi | — | *Mangari* | 'the triangular net used for trapping small birds' | tribal |
-| Toda | — | *Tûdrvalmokh and Tidiishti* | the tûdrval bird's child (Tûdrvalmokh) | tribal |
-| Divehi (Mahl) | ރޯނު | *roanu* | — | borrowed |
-| Marathi | शकट | *śakaṭa* | a cart | borrowed |
-| Odia | ରୋହିଣୀ ଶକଟ | *Rohiṇī ṡakaṭa* | 'Rohiṇī's cart' | borrowed |
-| Punjabi | ਰੋਹਣੀ | *rohṉí* | 'the red one' (Sanskrit rohiṇī) | borrowed |
-| Santali | — | *ruhni* | — | borrowed |
-| Tamil | சகடம் | *cakaṭam* | cart, wagon | borrowed |
-
-**ରୋହିଣୀ ଶକଟ · rohiṇī shakaṭa** — Odia (Odisha) · *vernacular* · confidence: certain
-
-given in the dictionary's table of asterisms and constellations
-
-> ରୋହିଣୀ ଶକଟ
-> <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ନକ୍ଷତ୍ର (note), p. 4083 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.4-Consonants-Da.to.Pa/page/n459/mode/1up))
-
-**Themü-tikru** — Angami Naga (the Angami country, Naga Hills (now Nagaland)) · *tribal* · confidence: certain
-
-A woman's rain-shield, which she suddenly missed from her shoulders and turned to find had been snatched away and set in the sky.
-
-> The Hyades are known as Themü-tikru, "the Rain-shield stars," and were a woman's rain-shield.
-> <br>— J.H. Hutton, The Angami Nagas (London: Macmillan, 1921), Appendix VIII, p. 412–413 ([source](https://archive.org/details/in.ernet.dli.2015.81454))
-
-<sub>A NAMED HYADES, which almost nothing else in this database has as a figure in its own right: Pardhi make the same triangle a bird-trapping net, the Mizo a party of Khiangtes catching monkeys, and everyone else lets Aldebaran swallow the cluster. The Angami rain-shield and the Pardhi net are both flat triangular things carried on the back.</sub>
-
-**Medi; Kotela** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: disputed
-
-Medi is described as a bright star at the centre of a ring of fainter ones, likened to the set-up for crushing grain with a bullock (khala). It rises between 9 and 10 pm in the season from Kartik to Maho.
-
-*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 is in copyright and is paraphrased only.*
-> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 ([source](https://arxiv.org/pdf/1306.2416))
-
-<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The authors themselves say the constellation association of Medi is unclear, and that Kotela is 'most probably the Pleiades (but it could be Taurus)'. Recorded as disputed rather than forced.</sub>
-
-**Khiryan** — Korku (Melghat, Amravati district, Maharashtra, and adjoining Betul and Khandwa districts, Madhya Pradesh) · *tribal* · confidence: certain
-
-The paper gives Aldebaran, Ain, Hyadum II and Hyadum I as the ring, with magnitudes 0.85, 3.50, 3.75 and 3.65; the word Khiryan is used both of the threshing floor and of the cow that treads it.
-
-*No quotation: M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare and Purushottam Dahedar, 'Astronomy of the Korku tribe of India', Journal of Astronomical History and Heritage, 19(2), 216-232 (2016), Table 2, p. 221 ([source](https://articles.adsabs.harvard.edu/pdf/2016JAHH...19..216V))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. The Greek letters are lost in the digital text of this paper: the ADS scan renders every Greek glyph as a solid black box, in the page image as well as in the extracted text. Where the paper also prints the star's proper name the designation is unambiguous and is restored here; where it prints only the Greek letter and the constellation, nothing is restored and the entry says so. The Hyades as a threshing floor, with Michan the rope and Miryan the central post: a complete implement drawn across Taurus and western Orion.</sub>
-
-**Mangari** — Pardhi (fourteen Pardhi villages of the Amravati and Yeotmal districts, Vidarbha, Maharashtra, surveyed 2016-2018) · *tribal* · confidence: certain
-
-Reported in seven villages. Mangari is a real object, photographed in the paper: a triangular net used to catch Ring Doves and Jungle Babblers, shown both folded for transport and laid out. It sits in the sky immediately beside the flock of babblers it is used to catch.
-
-*No quotation: Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 is in copyright and is paraphrased only.*
-> <br>— Ganesh Halkare, Purushottam Dahedar, Wayne Orchiston and M.N. Vahia, 'Astronomy of the Pardhi tribe of central India', Journal of Astronomical History and Heritage, 22(1), 179-194 (2019), Table 5, pp. 184-185 ([source](https://articles.adsabs.harvard.edu/pdf/2019JAHH...22..179H))
-
-<sub>THE ONE CASE THE AUTHORS CALL UNIQUE IN ALL THEIR FIELDWORK: a bird-trap whose design was inspired by a star pattern. The Angami read the same triangle as a woman's rain-shield and the Mizo as a party catching monkeys; the Pardhi read it as a net, and then set the net next to the birds. In copyright: the finding is paraphrased and `quote` is null, on the convention this file uses throughout. The paper prints each name in Devanagari as well as roman; name_native is null because the Devanagari in the available scan cannot be read with the confidence this database requires of a native-script field, exactly as for the Korku and Bhil entries.</sub>
-
-**Tûdrvalmokh and Tidiishti** — Toda (Nilgiri hills, Tamil Nadu) · *tribal* · confidence: likely
-
-While a bird was away getting food a snake came to eat her young; the nestlings called to Kudursami, who took them up into the sky, and the tûdrval still sings to him. In another version the bird had offended Swami, who took its young as a punishment, and they became the two stars.
-
-> A pair of stars to which the Todas give the names of Tûdrvalmokh and Tidiishti are near Aldebaran, forming part of the Hyades (probably γ and ε Tauri). … The name of the bird was tûdrval, and so one star is called tûdrvalmokh.
-> <br>— Rivers, The Todas (1906), p. 595 ([source](https://archive.org/details/todas00rivegoog/page/n623))
-
-<sub>The literal meaning is ours: Rivers names the bird, and prints mokh as 'son' on p. 326; Tidiishti he does not explain. The Bayer letters are his own conjecture. He calls the story a well-known Indian folk-tale and certainly a recent acquisition of the Todas; the same bird-and-nestlings figure turns up in Santali, Mundari and Gondi at other stars.</sub>
-
-**ރޯނު · roanu** — Divehi (Mahl) (the Maldives, and Minicoy (Maliku) in Lakshadweep, which speaks the same language and keeps the same calendar) · *borrowed* · confidence: certain
-
-The fourth nakaiy of the south-west monsoon; Maniku names α, θ, γ, δ and ε Tauri.
-
-*No quotation: Hassan Ahmed Maniku, A Concise Etymological Vocabulary of Dhivehi Language, Journal of the Royal Asiatic Society of Sri Lanka, Special Volume XLIV (Colombo, 2000), s.v. roanu, p. 210 is in copyright and is paraphrased only.*
-> <br>— Hassan Ahmed Maniku, A Concise Etymological Vocabulary of Dhivehi Language, Journal of the Royal Asiatic Society of Sri Lanka, Special Volume XLIV (Colombo, 2000), s.v. roanu, p. 210 ([source](https://dsal.uchicago.edu/cgi-bin/app/maniku_query.py?page=210))
-
-<sub>In copyright, so the finding is paraphrased and `quote` is null. Rohiṇī through Sinhala rehena, which Maniku glosses as 'figured by a wheeled carriage' — the śakaṭa cart that Marathi, Tamil and Odia also keep for this group in this database.</sub>
-
-**शकट · śakaṭa** — Marathi (Maharashtra) · *borrowed* · confidence: certain
-
-> शकट śakaṭa m (S) A cart. 2 The figure of a cart formed by the five stars composing the fourth lunar asterism. 3 fig. A clog, a person or business that hangs on and impedes.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. शकट, p. 779 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B6%E0%A4%95%E0%A4%9F&searchhws=yes&matchtype=exact))
-
-<sub>Marked S, so this is the Sanskrit रोहिणीशकट carried over, not a Marathi invention; but Molesworth's 'five stars' makes it a genuine star-figure statement and it is the only Marathi name I found for the Hyades. Molesworth also carries शकटभेद (p. 779), 'Division of the cart-form asterism called रोहिणी by the moon or a planet passing through it' — the classic Rohiṇī-śakaṭa-bheda omen.</sub>
-
-**ରୋହିଣୀ ଶକଟ · Rohiṇī ṡakaṭa** — Odia (Odisha) · *borrowed* · confidence: certain
-
-Given as the Odia or native name of the 4th asterism. The omen attached to it is recorded in the same note: when the moon is seen to pierce the Rohiṇī-cart, calamity is feared.
-
-> 5 ଗୋଟି ତାରା, ଏ 5 ତାରାକୁ ଯୋଗକଲେ ଗୋଟିଏ ସମଦ୍ୱିବାହୁ ତ୍ରିଭୁଜ ବା ଶଗଡ଼ଦଣ୍ଡାର ଆକାର ହେବ। ଓଡ଼ିଆ ବା ଦେଶୀୟ ନାମ—ରୋହିଣୀ ଶକଟ। ପାଶ୍ଚାତ୍ୟ ନାମ—Hyades. … ଚନ୍ଦ୍ର ଯେବେ ରୋହିଣୀ— ଶକଟକୁ ଭେଦ କରିବାର ଦେଖାଯାଏ ତେବେ ଅନିଷ୍ଟ ଆଶଙ୍କା କରାଯାଏ।
-> <br>— G. C. Praharaj, Purnnachandra Ordia Bhashakosha: a lexicon of the Oriya language, Cuttack: Utkal Sahitya Press, 1931-1940 (DSAL digital ed.), s.v. ନକ୍ଷତ୍ର Nakshatra, note on the 4th asterism ରୋହିଣୀ, p. 4095 ([source](https://dsal.uchicago.edu/cgi-bin/app/praharaj_query.py?qs=%E0%AC%A8%E0%AC%95%E0%AD%8D%E0%AC%B7%E0%AC%A4%E0%AD%8D%E0%AC%B0&searchhws=yes&matchtype=exact))
-
-<sub>The shape word ଶଗଡ଼ଦଣ୍ଡା śagaṛa-daṇḍā (the pole/shaft of a bullock cart) is Odia, and is what makes the Sanskrit śakaṭa figure legible to an Odia reader.</sub>
-
-**ਰੋਹਣੀ · rohṉí** — Punjabi (Punjab) · *borrowed* · confidence: certain
-
-Attached to a Punjabi weather proverb, which is what makes it more than a transliteration: the brighter Rohṇī shows on the eleventh of the dark half of Sāwan, the better the harvest.
-
-> ROHṈÍ ਰੋਹਣੀ s. m. The fourth lunar mansion, which comprises Aldebaran and four other stars in Taurus:—Sáwaṉ badí ekádsí, joṭhí rohṉí hoe, etá samá parakhye maṉ báṇchhat phal hoi.
-> <br>— Bhai Maya Singh, The Panjabi Dictionary (Lahore, 1895), s.v. rohṉí, p. 971 ([source](https://dsal.uchicago.edu/cgi-bin/app/singh_query.py?page=971))
-
-<sub>Maya Singh translates: 'Understand that the more the star Rohṇí shows on the eleventh dark half of Sáwaṉ, the more there will be produce to delight your heart.—Prov.' The 'four other stars in Taurus' are the Hyades; cf. Sanskrit database entry rohini-shakata, the Wain of Rohiṇī.</sub>
-
-**ruhni** — Santali (Santal Parganas, Jharkhand / adjoining Bengal and Odisha) · *borrowed* · confidence: certain
-
-Not used by Santals as a star at all but as the sowing week: the 13th of Jhe̱ṭ and the six days following. Seedlings of paddy sown in Ruhni are said to grow very strong. A streak of cow-dung is made on the outside wall round the house on the first day to keep snakes away, and the ojha begins teaching his disciples.
-
-> ruhni, n. The 13th day of the month of jhe̱ṭ and the following six days, in all seven days … The ruhni is considered the proper and lucky time for sowing paddy, also Indian corn and pumpkins, beans, etc. … Acc. to Hindu mythology ruhṇī (or rohiṇī) is the fourth Nakshatra or lunar mansion (personified as a daughter of Rohaṇ or of Daksh, and the favourite wife of the moon) and comprises Aldebaran and four other stars in Taurus.
-> <br>— Bodding, A Santal Dictionary, vol. V (1936), s.v. ruhni, p. 133 ([source](https://archive.org/details/in.ernet.dli.2015.31960/page/n141))
-
-<sub>Flagged borrowed because the word is Rohiṇī and Bodding says so, adding the Puranic genealogy from his own reading. What is interesting is the direction of the borrowing: the nakshatra has entered Santali as an agricultural week, not as a star. No Santal informant in Bodding identifies ruhni with Aldebaran.</sub>
-
-**சகடம் · cakaṭam** — Tamil (Tamil Nadu) · *borrowed* · confidence: certain
-
-The V of the Hyades seen as a bullock-cart. Sanskrit śakaṭa in Tamil form, but the figure itself is the shared South Asian one; the Tamil Lexicon lists the asterism sense among the ordinary cart senses without comment.
-
-> சகடம்¹ cakaṭam , n. < šakaṭa. 1. Cart, wheeled conveyance drawn by cattle, carriage, chariot; வண்டி. … 4. The 4th nakṣatra. See உரோகிணி. (பிங்.) 5. Wheel; சக்கரம்.
-> <br>— Tamil Lexicon (University of Madras, 1924-36), s.v. சகடம்¹ sense 4, vol. III p. 1255, citing the Piṅkala Nikaṇṭu ([source](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%9A%E0%AE%95%E0%AE%9F%E0%AE%AE%E0%AF%8D&searchhws=yes&matchtype=exact))
-
-<sub>Corresponds directly to the Sanskrit-database entry rohini-shakata, 'the Wain of Rohiṇī'. HOMONYM: five separate சகடம் headwords — a large drum, a sparrow, a cup, and a carambola tree — of which only சகடம்¹ sense 4 is astronomical. The purely Tamil name for the same asterism is வயமீன் vaya-mīṉ (p. 3496), which the Lexicon derives only tentatively ('prob. வயம்⁵ + மீன்¹') and glosses 'The fourth nakṣatra; உரோகணி'.</sub>
-
 ## Centaurus
 
 **Modern:** Centaurus · Centaurus  
@@ -15651,151 +17911,24 @@ Star-compass point: the rising and setting of the star or group gives a bearing.
 
 <sub>Label on the transliterated compass card of an Indian roz nama (fig. 18.6, redrawn after Arunachalam). The spelling is the publication's, on the Arabic model; the manuscript's own forms were not seen, and the chapter does not say what language the manuscript is in. The legend: could be γ and δ Cancri, but here probably α and β Centauri. Prinsep (JASB V, 1836, p. 791) thought of α and β Gruis.</sub>
 
-## Arcturus
-
-**Modern:** Arcturus · α Boötis · Boötes  
-**Sanskrit database:** `svati` — Svātī (Arcturus) ([entry](../star-names/star-names.json))  
-**Named in 10 languages:** Divehi (Mahl), Gujarati or Kutchi, Kannada, Kutchi, Malayalam, Marathi, Sindhi, Sinhala, Tamil, Telugu
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Tamil | காற்றினாள் | *kāṟṟiṉāḷ* | the wind's star (kāṟṟu 'wind' + nāḷ) | vernacular |
-| Telugu | కరువలిరిక్క | *karuvali-rikka* | the wind star | vernacular |
-| Marathi | दडप्या | *daḍapyā* | the pressers-down | folk |
-| Telugu | స్వాతికర్తి | *svāti-karti* | the Svāti solar period | folk |
-| Divehi (Mahl) | — | *Hei* | — | borrowed |
-| Divehi (Mahl) | سماق | *simág* | — | borrowed |
-| Gujarati or Kutchi | — | *Simāk* | — | borrowed |
-| Kannada | ಸ್ವಾತೀ | *Svātī* | — | borrowed |
-| Kannada | ಸ್ವಾತಿ | *svāti* | — | borrowed |
-| Kutchi | — | *Chitra* | — | borrowed |
-| Malayalam | ചോതി | *cōti* | — | borrowed |
-| Sindhi | سَواتِ | *sawāti* | — | borrowed |
-| Sinhala | ස්වාති | *svāti* | — | borrowed |
-
-**காற்றினாள் · kāṟṟiṉāḷ** — Tamil (Tamil Nadu) · *vernacular* · confidence: certain
-
-The only Tamil word the Lexicon's English side returns for a search on 'Arcturus'. A Tamil translation of the Sanskrit Vāyavya: the Wind-god's asterism, rendered with the ordinary Tamil word for wind.
-
-> காற்றினாள் kāṟṟiṉāḷ , n. < id. + நாள். Svātī, the 15th nakṣatra, as having Wind-god for its presiding deity, Arcturus; வாயுவைத் தேவதையாகக் கொண்ட சுவாதிநாள். (பிங்.)
-> <br>— Tamil Lexicon (University of Madras, 1924-36), s.v. காற்றினாள், vol. II p. 909, citing the Piṅkala Nikaṇṭu ([source](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%95%E0%AE%BE%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%BF%E0%AE%A9%E0%AE%BE%E0%AE%B3%E0%AF%8D&searchhws=yes&matchtype=exact))
-
-<sub>The Lexicon spells out the modern identification, 'Arcturus', which the Sanskrit database also gives for Svātī. Its half-borrowed rival is அனிலநாள் aṉila-nāḷ (p. 191, < Skt. anila 'wind' + Tamil nāḷ, Tivākaram). The corresponding Sanskrit-database entry is pavana-svati, 'Pavana / Anila / Vāyavya'.</sub>
-
-**కరువలిరిక్క · karuvali-rikka** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
-
-> కరువలి [Tel.] n. Wind, air. గాలి, వాయువు. కరువలిపట్టి Bhīma or Hanuman. కరువలిరిక్క The Star Arcturus, స్వాతీ నక్షత్రము. కరువలివిందు Fire అగ్ని, వాయుసఖుడు.
-> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. కరువలి karuvali, p. 252 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=252))
-
-<sub>A calque on the deity — Svāti's devatā is Vāyu — with the native Telugu word karuvali for wind. Compare the Sanskrit aliases in the db under 'pavana-svati' (Pavana / Anila / Vāyavya), which do exactly the same thing in Sanskrit. One of the few places where Brown gives the modern identification himself ('The Star Arcturus').</sub>
-
-**दडप्या · daḍapyā** — Marathi (Maharashtra) · *folk* · confidence: certain
-
-so called because this rain flattens the standing crop
-
-> दडप्या daḍapyā f pl (दडपणें) A term for the स्वातीनक्षत्र and for the rain which falls under it. Because this rain presses down the crops.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. दडप्या, p. 400 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A6%E0%A4%A1%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
-
-<sub>From दडपणें 'to press down'. Sits in flat contradiction to the learned lore under स्वाती, where the same rain is the auspicious one that makes pearls — a good illustration of how far the cultivators' sky is from the śāstric one.</sub>
-
-**స్వాతికర్తి · svāti-karti** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *folk* · confidence: certain
-
-AGRICULTURAL/SEASONAL. The kārte of Svāti, thirteen days of the sun in October-November; and the pearl-oyster belief attached to it.
-
-> స్వాతి [Skt.] n. Arcturus, the fifteenth lunar asterism. చిత్తకు అవలలినక్షత్రము, పదిహేనో నక్షత్రము. స్వాతికర్తి the fifteenth counstellation in which the sun happens to be for thirteen days in the month of October or November. స్వాతి చిప్పలు the oysters that gaps expecting drops of rain in Swāti.
-> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. స్వాతి svāti, p. 1384 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=1384))
-
-<sub>svāti-cippalu, 'the oysters that gape expecting drops of rain in Svāti', is the Telugu form of the pan-Indian belief that a raindrop falling in Svāti becomes a pearl. Registered folk because kārte and the oyster proverb belong to the popular almanac, not the śāstra.</sub>
-
-**Hei** — Divehi (Mahl) (Maldives) · *borrowed* · confidence: likely
-
-A nakaiy, one of the 27 fixed periods of 13 or 14 days in the Maldivian year: 18 October to 31 October, the fifteenth of Hulhangu, the south-west monsoon. Each nakaiy has its expected weather, and they set the seasons for fishing, planting and harvest.
-
-*No quotation: Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Hei' is in copyright and is paraphrased only.*
-> <br>— Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Hei' ([source](https://shaheeilyas.com/nakaiynevi/list/))
-
-<sub>The name marks a date. The source says the periods rest on the positions of star groups, sets this name beside the Hindu, Arab and Sinhala names of the mansion and lists its stars, but does not say that Maldivians watched them. The Sun stands at about this mansion on these dates (our reckoning), so the name does not point to a star prominent in the night sky then. That the word goes back to the Sanskrit name is our reading.</sub>
-
-**سماق · simág** — Divehi (Mahl) (Maldives (sailors)) · *borrowed* · confidence: certain
-
-Compass point east-north-east / west-north-west, from Arabic simák (al-rámih).
-
-> simág, the ق used for ک.
-> <br>— J. Prinsep, 'Note on the Nautical Instruments of the Arabs', Journal of the Asiatic Society of Bengal, vol. V (December 1836), Calcutta, p. 793 ([source](https://archive.org/details/journalofasiatic05asia))
-
-<sub>Written in Arabic letters, in Prinsep's presence in Calcutta, by the Maldivian master pilot Muhammad; the romanisation is Prinsep's. A name from the Maldivian star compass, which follows the Arab card: the rising or setting of the star marks a bearing. The bearing given here is ours, from the matching name on the Arab card (pp. 789-792). The star is from Prinsep's account of the Arab card (p. 790), Arcturus.</sub>
-
-**Simāk** — Gujarati or Kutchi (Gujarat) · *borrowed* · confidence: certain
-
-Star-compass point: the rising and setting of the star or group gives a bearing.
-
-*No quotation: Joseph E. Schwartzberg, 'Nautical Maps', ch. 18 in J. B. Harley and D. Woodward (eds), The History of Cartography, vol. 2, book 1, Chicago: University of Chicago Press, 1992 (compass card of fig. 18.6 after B. Arunachalam, 1987), p. 499 is in copyright and is paraphrased only.*
-> <br>— Joseph E. Schwartzberg, 'Nautical Maps', ch. 18 in J. B. Harley and D. Woodward (eds), The History of Cartography, vol. 2, book 1, Chicago: University of Chicago Press, 1992 (compass card of fig. 18.6 after B. Arunachalam, 1987), p. 499 ([source](https://press.uchicago.edu/books/hoc/HOC_V2_B1/HOC_VOLUME2_Book1_chapter18.pdf))
-
-<sub>Label on the transliterated compass card of an Indian roz nama (fig. 18.6, redrawn after Arunachalam). The spelling is the publication's, on the Arabic model; the manuscript's own forms were not seen, and the chapter does not say what language the manuscript is in.</sub>
-
-**ಸ್ವಾತೀ · Svātī** — Kannada (Karnataka (Mysore)) · *borrowed* · confidence: certain
-
-> ಮಾನವಾದ ("ಚಿತ್ಕಾ' (Spica) ನಕ ತುವು ಒಪ್ಪುತ್ತಿರುವುದು. ಇದು  ಮಖಾ, ಸ್ವಾತೀ ನಕ್ಸತ್ರಗಳೂಡನೆ ಕೂಡಿ ಒಂದು ತ್ರಿಭುಜವಾಗುತ್ತದೆ.  ಕನ್ನಾ ರಾಶಿಗೆ ಇದೇ ಗುರುತು.
-> <br>— N. Venkatesha Ayyangar (transl.), Jyotirvinodini (Bengaluru: Karnataka Sahitya Parishattu, 1931; Karnataka Vaijnanika Grantha Mala 1), Appendix III (alphabetical sky-index), pp. 301-306 ([source](https://archive.org/details/in.ernet.dli.2015.363462))
-
-<sub> Form verified against the archive.org OCR of the book (2026-08-18); the appendix indexes every name alphabetically. Quote is a verbatim byte-slice of the archive.org OCR (imperfect OCR quoted as scanned; the page images are the authority).</sub>
-
-**ಸ್ವಾತಿ · svāti** — Kannada (Karnataka (Mysore, Canara, Deccan)) · *borrowed* · confidence: certain
-
-The naturalised Kannada form is ಸಾತಿ sāti (p. 1613, 'Tbh. of ಸ್ವಾತಿ').
-
-> ಸ್ವಾತಿ svāti. = ಸಾತಿ 1. an auspicious constellation; the star Arcturus as forming the fifteenth lunar asterism.
-> <br>— Kittel, F., A Kannaḍa-English Dictionary (orig. Mangalore: Basel Mission, 1894); cited from the revised and enlarged edition, [Madras] University of Madras, 1968-71, as keyed for DSAL, s.v. ಸ್ವಾತಿ svāti, p. 1692 ([source](https://dsal.uchicago.edu/cgi-bin/app/kittel_query.py?page=1692))
-
-<sub>Compare Telugu, which has both this and a fully vernacular name for the same star, కరువలిరిక్క 'the wind star'. Kannada has only the borrowed name — a clean instance of the asymmetry this file is trying to document.</sub>
-
-**Chitra** — Kutchi (Kutch) · *borrowed* · confidence: likely
-
-Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarati chart; its symbol is two stars in dotted outline.
-
-*No quotation: John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 is in copyright and is paraphrased only.*
-> <br>— John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 ([source](https://doi.org/10.1017/S1356186325101284))
-
-<sub>Name as given in the authors' redrawn compass (Figure 5), drawing on B. Arunachalam; the article is CC BY. The figure gives alpha Boötis plainly, though the asterism Chitra is Spica elsewhere. The authors call the names 'western-Indian'; the chart itself shows only symbols, and the language tag Kutchi is ours.</sub>
-
-**ചോതി · cōti** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
-
-> ചോതി cō̄taി čōδi 1. Tdbh., സ്വാതി The 15th lunar asterism, Arcturus. 2. Tdbh. ജ്യോതിസ്സ് light പരമചോതി Anj.
-> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. ചോതി cōti, p. 396 ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?qs=%E0%B4%9A%E0%B5%8B%E0%B4%A4%E0%B4%BF&searchhws=yes&matchtype=exact))
-
-<sub>Two different Sanskrit words, svāti and jyotis, have fallen together as ചോതി in Malayalam — a good illustration of what tadbhava reduction costs. Gundert confirms the star sense again s.v. സ്വസാ, p. 1074: 'Arcturus, ചോതി.'</sub>
-
-**سَواتِ · sawāti** — Sindhi (Sind (Bombay Presidency); Mewaram's dictionary is not dialect-marked) · *borrowed* · confidence: certain
-
-> سَواتِ n . The star Arcturus, the 15th mansion of the moon.
-> <br>— Parmanand Mewaram, A Sindhi-English Dictionary (Hyderabad, Sind: The Sind Juvenile Co-operative Society, 1910), s.v. سَواتِ, p. xxii ([source](https://dsal.uchicago.edu/cgi-bin/app/mewaram_query.py?page=xxii))
-
-<sub>From the astronomical appendix. Sanskrit Svāti. Mewaram prints no romanization: the dictionary is Sindhi script to English throughout. The roman here is the compiler's reading of the pointed Sindhi as the page image shows it, and the vowel points are Mewaram's own — see the caveats.</sub>
-
-**ස්වාති · svāti** — Sinhala (Sri Lanka) · *borrowed* · confidence: certain
-
-> ස්වාති svāti , n. (සු well, අත් to go constantly), the star Arcturus, which is the fifteenth lunar asterism.
-> <br>— Carter, A Sinhalese-English Dictionary (Colombo, 1924), s.v. ස්වාති svāti, p. 711 ([source](https://dsal.uchicago.edu/cgi-bin/app/carter_query.py?qs=Arcturus&matchtype=default))
-
-<sub>Carter's parenthetical parse is a Sanskrit folk-etymology, not Sinhala morphology. The Eḷu form is සාය sāya (p. 673), which Carter glosses first as 'evening' and then as 'the star Arcturus'; Clough has the same double sense at 'Sá' (p. 675). Jayatilaka has no Arcturus entry.</sub>
-
 ## Antares
 
 **Modern:** Antares · α Sco · Scorpius  
 **Sanskrit database:** `jyeshtha` — Jyeṣṭhā (Antares) ([entry](../star-names/star-names.json))  
-**Named in 9 languages:** Divehi (Mahl), Gujarati, Kannada, Kutchi, Malayalam, Marathi, Santali, Sinhala, Telugu
+**Named in 10 languages:** Divehi (Mahl), Gujarati, Kannada, Kutchi, Kuvi, Malayalam, Marathi, Santali, Sinhala, Telugu
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
 | Gujarati | કાગરો | *kāgaro* | crow-like form (cf. kāgḍo, crow) | vernacular |
 | Kutchi | — | *Kagdo* | crow | vernacular |
+| Marathi | अडवण्या | *aḍavaṇyā* | — | vernacular |
 | Telugu | తాటిరిక్క | *tāṭi-rikka* | the palmyra star | vernacular |
 | Marathi | अडवण्या | *aḍavaṇyā* | the obstructors / hinderers | folk |
 | Santali | — | *Ãṛgom* | a clod-crusher, a harrow without teeth | tribal |
 | Divehi (Mahl) | — | *Dhosha* | — | borrowed |
 | Divehi (Mahl) | قلب | *galb* | the heart (of the scorpion) | borrowed |
 | Kannada | ಜೇಟೆ | *jēṭe* | — | borrowed |
+| Kuvi | — | *Jatti* | — | borrowed |
 | Malayalam | കേട്ട / തൃക്കേട്ട | *kēṭṭa / tṛkkēṭṭa* | തൃ- (< തിരു) is the honorific 'sacred' | borrowed |
 | Sinhala | දෙට, දෙටු | *deṭa, deṭu* | — | borrowed |
 
@@ -15816,6 +17949,15 @@ Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarat
 > <br>— John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 ([source](https://doi.org/10.1017/S1356186325101284))
 
 <sub>Name as given in the authors' redrawn compass (Figure 5), drawing on B. Arunachalam; the article is CC BY. Literal meaning is ours. The authors call the names 'western-Indian'; the chart itself shows only symbols, and the language tag Kutchi is ours.</sub>
+
+**अडवण्या · aḍavaṇyā** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+The mansion and the rain that falls in it.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. अडवण्या, p. 38 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. अडवण्या, p. 38 ([source](https://archive.org/details/in.ernet.dli.2015.310468/page/n85/mode/1up))
+
+<sub>The dictionary derives the name from अड and Sanskrit वन, water. A separate entry of the same spelling means one who obstructs; the dictionary does not link the two.</sub>
 
 **తాటిరిక్క · tāṭi-rikka** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
 
@@ -15868,6 +18010,15 @@ Compass point south-east/south-west.
 > <br>— Kittel, F., A Kannaḍa-English Dictionary (orig. Mangalore: Basel Mission, 1894); cited from the revised and enlarged edition, [Madras] University of Madras, 1968-71, as keyed for DSAL, s.v. ಜೇಟೆ jēṭe, p. 696 ([source](https://dsal.uchicago.edu/cgi-bin/app/kittel_query.py?page=696))
 
 <sub>REPRESENTATIVE FORM. Compare Telugu జెష్ట jeṣṭa (Brown p. 469), which Brown says has drifted from 'elder sister' to 'a plague, a pest, gibberish' — the same tadbhava, but in Telugu it has left the sky and become an insult. Kittel's tatsama ಜ್ಯೇಷ್ಠೆ (p. 701) is the astronomical one: 'the eighteenth lunar mansion, being a part of scorpio'.</sub>
+
+**Jatti** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The word looks like a worn form of the Sanskrit name. The same form is given at Lamthampadu (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
 
 **കേട്ട / തൃക്കേട്ട · kēṭṭa / tṛkkēṭṭa** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
 
@@ -15982,6 +18133,262 @@ given as the Hindu name in the dictionary's table of asterisms and constellation
 > <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ନକ୍ଷତ୍ର (note), pp. 4091-4092 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.4-Consonants-Da.to.Pa/page/n467/mode/1up))
 
 <sub>The table prints this as the name in the Hindu system (ହିନ୍ଦୁ ମତରେ ନାମ) beside the Western name, and gives no Odia or local name for the figure. A learned Sanskrit name, not evidence of popular use. The page cites the Bhagavata Purana, book 8, for seven sages in this group.</sub>
+
+## Leo and Virgo
+
+**Modern:** Leo · Leo  
+**Sanskrit database:** `arjuni` — Arjunyau (Arjunī) (the two Phalgunīs — Zosma/Chertan group and Denebola) ([entry](../star-names/star-names.json))  
+**Named in 9 languages:** Bhili, Gondi, Kashmiri, Kolami, Konkani, Kukna (Kokna), Kuvi, Pauri Bareli (Pawra), Telugu
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Telugu | అత్తాకోడలిచుక్కలు | *attā-kōḍali cukkalu* | mother-in-law and daughter-in-law stars | folk |
+| Bhili | — | *Daatiya / Daatlo* | 'a sickle' | tribal |
+| Gondi | — | *Murda; Duf; Shika; Ladavya* | the corpse; the drum-bearer; the leader of the procession; the weeping women | tribal |
+| Kolami | — | *Murda* | 'a dead body' | tribal |
+| Kukna (Kokna) | — | *Dhanushya baan* | 'bow and arrow' | tribal |
+| Kuvi | — | *Randa* | — | tribal |
+| Pauri Bareli (Pawra) | — | *Daatu / Daatla* | 'a sickle' | tribal |
+| Kashmiri | सिंह् | *simh* | — | borrowed |
+| Konkani | उत्तरो | *uttaro* | the northern ones (plural) | borrowed |
+
+**అత్తాకోడలిచుక్కలు · attā-kōḍali cukkalu** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 14, 26-32, 35, 36, 44; te. 40, 41; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+
+Perhaps Pūrva- and Uttara-Phalgunī: set far apart, the latter brighter than the former.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. అత్తాకోడలిచుక్కలు, p. 307 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. అత్తాకోడలిచుక్కలు, p. 307 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source itself says only that these may be (కావచ్చు) Pubba and Uttara. Printed అత్తాకోడలిచుక్క(లు), singular or plural. Romanisation and literal meaning are ours; the source prints neither.</sub>
+
+**Daatiya / Daatlo** — Bhili (Bhil villages, north-western Maharashtra) · *tribal* · confidence: certain
+
+If the Moon passes beside Leo it is a good omen; if it merely grazes the head of Leo, a bad one.
+
+*No quotation: Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 is in copyright and is paraphrased only.*
+> <br>— Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 ([source](https://articles.adsabs.harvard.edu/pdf/2023JAHH...26..441S))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The Sickle of Leo is also the Western asterism name, arrived at independently: the curve of Regulus, Eta, Algieba, Zeta, Mu and Epsilon Leonis really does look like a reaping hook. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
+
+**Murda; Duf; Shika; Ladavya** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: likely
+
+The body of Leo is a dead man, head at Eta Leonis, one hand at Algieba and the other at Regulus, legs at Delta and Theta Leonis. Delta Leonis is the pall-bearer, the stars of Virgo are the procession, and the whole thing moves west to east across the sky.
+
+*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 is in copyright and is paraphrased only.*
+> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 ([source](https://arxiv.org/pdf/1306.2416))
+
+<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The most elaborate narrative constellation in the Gond material and one with no counterpart in the nakshatra system, which cuts this stretch of sky into Maghā, Pūrva- and Uttara-Phalgunī with quite different figures.</sub>
+
+**Murda** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
+
+Two of ten villages.
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2, p. 71 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2, p. 71 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. One of the items in the paper's Table 2, which records for each belief how many of the ten Kolam villages surveyed reported it. The Kolams were foragers until about fifty years before the survey. The paper says the Kolams themselves describe this as a Gond myth, so it is recorded as a borrowing acknowledged by the speakers.</sub>
+
+**Dhanushya baan** — Kukna (Kokna) (Kokna villages, north-western Maharashtra) · *tribal* · confidence: certain
+
+*No quotation: Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 is in copyright and is paraphrased only.*
+> <br>— Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 ([source](https://articles.adsabs.harvard.edu/pdf/2023JAHH...26..441S))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
+
+**Randa** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *tribal* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The same form is given at Lamthampadu (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
+**Daatu / Daatla** — Pauri Bareli (Pawra) (Pawra villages, north-western Maharashtra) · *tribal* · confidence: certain
+
+*No quotation: Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 is in copyright and is paraphrased only.*
+> <br>— Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 ([source](https://articles.adsabs.harvard.edu/pdf/2023JAHH...26..441S))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
+
+**सिंह् · simh** — Kashmiri (Kashmir valley) · *borrowed* · confidence: certain
+
+> simh 2 सिंह् f. the constellation Leo (K. 131).
+> <br>— Sir George Abraham Grierson, A Dictionary of the Kashmiri Language, compiled partly from materials left by the late Pandit Isvara Kaula (Calcutta: Asiatic Society of Bengal, 1916-1932), s.v. simh, p. 912 ([source](https://dsal.uchicago.edu/cgi-bin/app/grierson_query.py?page=912))
+
+<sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. The zodiacal sign, cited from the Kathāsaritsāgara translation.</sub>
+
+**उत्तरो · uttaro** — Konkani · *borrowed* · confidence: certain
+
+Dictionary headword.
+
+> (astr.) Duodecimo asterismo lunar.
+> <br>— S. R. Dalgado, Diccionario Komkani-Portuguez, Bombay: Indu-Prakash, 1893, p. 55 ([source](https://archive.org/details/diccionario_komkani-portuguez_konkani-portuguese_dictionary001/page/n99))
+
+<sub>The dictionary says only 'twelfth lunar asterism', which is Uttara Phalguni; Denebola and the literal meaning are ours.</sub>
+
+## Haloes round the Sun and Moon
+
+**Named in 8 languages:** Bhili, Kinnauri, Marathi, Mizo (Lushai), Mundari, Pashto, Pauri Bareli (Pawra), Telugu
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Kinnauri | — | *dunēroṅ* | — | vernacular |
+| Marathi | चंद्रानें कोंबडा करणें | *candrānēṃ kōmbaḍā karaṇēṃ* | for the moon to make a cock | vernacular |
+| Marathi | खळें | *khaḷēṃ* | a threshing floor | vernacular |
+| Marathi | तळें | *taḷēṃ* | a pond | vernacular |
+| Pashto | شپول | *s̱ẖpol* | thorn-hedge sheepfold | vernacular |
+| Telugu | చెంద్రగూడు | *cendragūḍu* | moon's nest | folk |
+| Telugu | చెంద్రమండలం | *cendramaṇḍalaṁ* | moon circle | folk |
+| Telugu | గుడి | *guḍi* | temple, enclosure | folk |
+| Telugu | సూర్యగూడు | *sūryagūḍu* | sun's nest | folk |
+| Telugu | సూర్యమండలం | *sūryamaṇḍalaṁ* | sun circle | folk |
+| Telugu | వరదగుడి | *varadaguḍi* | — | folk |
+| Telugu | వరదగూడు | *varadagūḍu* | flood nest | folk |
+| Telugu | వానగుడి | *vāna guḍi* | rain enclosure | folk |
+| Bhili | चांद खया | *Chaand Khayaa* | lunar threshing circle | tribal |
+| Mizo (Lushai) | — | *thla-hual* | — | tribal |
+| Mundari | — | *chandu dubkiako* | the moon is sitting with her companions | tribal |
+| Pauri Bareli (Pawra) | मांडवो | *Maandawo* | meeting tent | tribal |
+
+**dunēroṅ** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
+
+> dunēroṅ, n., halo round sun or moon, lunar rainbow.
+> <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 327 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
+
+**चंद्रानें कोंबडा करणें · candrānēṃ kōmbaḍā karaṇēṃ** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Said when the moon has a ring round it.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. चंद्र (चंद्रानें कोंबडा करणें), p. 1138 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. चंद्र (चंद्रानें कोंबडा करणें), p. 1138
+
+<sub>The literal sense, from कोंबडा, cock, is ours; the dictionary explains only that the Moon has a ring.</sub>
+
+**खळें · khaḷēṃ** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+The ring of cloud round the sun or moon. The dictionary adds that two or three rings may show one inside another.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 2, Pune: Maharashtra Kosh Mandal, 1933, s.v. खळें, p. 859 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 2, Pune: Maharashtra Kosh Mandal, 1933, s.v. खळें, p. 859 ([source](https://archive.org/details/in.ernet.dli.2015.310469/page/n462/mode/1up))
+
+**तळें · taḷēṃ** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Size decides the word: a wide ring is a pond (तळें), a narrow one a threshing floor (खळें).
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. तळें, p. 1500 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. तळें, p. 1500
+
+**شپول · s̱ẖpol** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
+
+> A hedge of thorns, a sheep-fold. 2. A halo round the moon.
+> <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 643 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n350))
+
+**చెంద్రగూడు · cendragūḍu** — Telugu (Telangana and Rayalaseema (survey villages te. 1, 39; ra. 25)) · *folk* · confidence: certain
+
+Halo round the moon; variant cendraguḍi.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. చెంద్రగూడు, p. 316 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. చెంద్రగూడు, p. 316 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The form cendraguḍi is from ko. 15, 17; te. 1; ra. 18, 24. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**చెంద్రమండలం · cendramaṇḍalaṁ** — Telugu (Coastal Andhra Pradesh (survey villages ko. 9-13)) · *folk* · confidence: certain
+
+Halo round the moon.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. చెంద్రమండలం, p. 316 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. చెంద్రమండలం, p. 316 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**గుడి · guḍi** — Telugu (Coastal Andhra Pradesh (survey villages ko. 16, 18, 21, 22, 39, 41, 43, 45)) · *folk* · confidence: certain
+
+Ring at a distance round the moon or the sun.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. గుడి, p. 316 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. గుడి, p. 316 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**సూర్యగూడు · sūryagūḍu** — Telugu (Telangana and Rayalaseema (survey villages te. 1; ra. 25)) · *folk* · confidence: certain
+
+Halo round the sun; variant sūryaguḍi.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సూర్యగూడు, p. 319 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సూర్యగూడు, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The form sūryaguḍi is from ko. 17; ra. 18, 24. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**సూర్యమండలం · sūryamaṇḍalaṁ** — Telugu (Coastal Andhra Pradesh (survey villages ko. 9, 11-13)) · *folk* · confidence: certain
+
+Halo round the sun.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సూర్యమండలం, p. 319 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సూర్యమండలం, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**వరదగుడి · varadaguḍi** — Telugu (Coastal Andhra Pradesh, Telangana and Rayalaseema (survey villages ko. 15, 26-28, 33, 34, 36; te. 25, 27, 32; ra. 25)) · *folk* · confidence: certain
+
+Halo; variants ardaguḍi, vardaguḍi.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వరదగుడి, p. 319 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వరదగుడి, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The entry only refers to varadagūḍu, whose first sense is the halo; in some places that word means the rainbow. Romanisation ours: the source prints Telugu only.</sub>
+
+**వరదగూడు · varadagūḍu** — Telugu (Coastal Andhra Pradesh, Telangana and Rayalaseema (survey villages ko. 6, 9-14, 16, 18, 19, 24, 25; te. 7, 26, 35-39, 42; ra. 24)) · *folk* · confidence: certain
+
+(1) Halo round the moon or the sun; it is believed that if it forms close the rains are far off, and if far off the rains are near. (2) In some places, the rainbow. Variants varadaguḍu, vardaguḍu, vardagūḍu.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వరదగూడు, p. 319 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వరదగూడు, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The survey villages cover both senses together. varada is "flood", gūḍu "nest". Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**వానగుడి · vāna guḍi** — Telugu (Coastal Andhra Pradesh (ko., no survey village given)) · *folk* · confidence: certain
+
+Halo round moon or sun.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వాన, sub-entry -గుడి, p. 319 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వాన, sub-entry -గుడి, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**चांद खया · Chaand Khayaa** — Bhili (north-west Maharashtra) · *tribal* · confidence: certain
+
+Recorded in village interviews with Bhil.
+
+*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 455, Table 10 is in copyright and is paraphrased only.*
+> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 455, Table 10 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
+
+<sub>Devanagari as the authors print it.</sub>
+
+**thla-hual** — Mizo (Lushai) (Lushai Hills (Mizoram)) · *tribal* · confidence: certain
+
+> Thla-hual, (s.) the halo round the moon
+> <br>— J. Herbert Lorrain and Fred. W. Savidge, A Grammar and Dictionary of the Lushai Language (Dulien Dialect), Shillong: Assam Secretariat Printing Office, 1898, p. 198, s.v. Thla-hual ([source](https://archive.org/details/grammardictionar00lorr/page/n213))
+
+<sub>In a sentence the halo is described with the words 'the moon is encircled by its house', which the dictionary gives as the literal sense.</sub>
+
+**chandu dubkiako** — Mundari (Chota Nagpur (Jharkhand)) · *tribal* · confidence: likely
+
+Said when the Moon has a ring round it; she is thought to be sitting among her courtiers.
+
+*No quotation: M. B. Bhaduri, "Some Munda Religious Ceremonies and their System of Reckoning Time", Man in India, vol. XXIV (Ranchi, 1944), p. 151 is in copyright and is paraphrased only.*
+> <br>— M. B. Bhaduri, "Some Munda Religious Ceremonies and their System of Reckoning Time", Man in India, vol. XXIV (Ranchi, 1944), p. 151 ([source](https://archive.org/details/in.gov.ignca.33429))
+
+<sub>The article says “umbra”; from the sense, a ring of light round the moon is meant. That reading is ours.</sub>
+
+**मांडवो · Maandawo** — Pauri Bareli (Pawra) (north-west Maharashtra) · *tribal* · confidence: certain
+
+Recorded in village interviews with Pawra.
+
+*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 455, Table 10 is in copyright and is paraphrased only.*
+> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 455, Table 10 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
+
+<sub>Devanagari as the authors print it.</sub>
 
 ## Capella
 
@@ -16266,88 +18673,142 @@ The living Assamese word for a star-cluster, and the word the dictionary itself 
 
 <sub>Kittel preserves the Sanskrit bear/star polysemy intact. Telugu రిక్క rikka is the Middle-Indic descendant of the same word, but by Brown's time it means simply 'star' and has lost the bear.</sub>
 
-## Leo and Virgo
+## Pegasus
 
-**Modern:** Leo · Leo  
-**Sanskrit database:** `arjuni` — Arjunyau (Arjunī) (the two Phalgunīs — Zosma/Chertan group and Denebola) ([entry](../star-names/star-names.json))  
-**Named in 8 languages:** Bhili, Gondi, Kashmiri, Kolami, Konkani, Kukna (Kokna), Pauri Bareli (Pawra), Telugu
+**Modern:** Pegasus · Pegasus  
+**Sanskrit database:** `purva-bhadrapada` — Pūrva-Bhādrapadā (Markab) ([entry](../star-names/star-names.json))  
+**Named in 7 languages:** Hindi, Kolami, Kukna (Kokna), Kuvi, Mara (Lakher), Mundari, Telugu
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
-| Telugu | అత్తాకోడలిచుక్కలు | *attā-kōḍali cukkalu* | mother-in-law and daughter-in-law stars | folk |
-| Bhili | — | *Daatiya / Daatlo* | 'a sickle' | tribal |
-| Gondi | — | *Murda; Duf; Shika; Ladavya* | the corpse; the drum-bearer; the leader of the procession; the weeping women | tribal |
-| Kolami | — | *Murda* | 'a dead body' | tribal |
-| Kukna (Kokna) | — | *Dhanushya baan* | 'bow and arrow' | tribal |
-| Pauri Bareli (Pawra) | — | *Daatu / Daatla* | 'a sickle' | tribal |
-| Kashmiri | सिंह् | *simh* | — | borrowed |
-| Konkani | उत्तरो | *uttaro* | the northern ones (plural) | borrowed |
+| Hindi | हयशिर | *hayaśira* | the horse's head | vernacular |
+| Telugu | అన్నదమ్ములచుక్క | *annadammula cukka* | brothers star | folk |
+| Telugu | బార్తాలచుక్కలు | *bārtāla cukkalu* | — | folk |
+| Telugu | చదరలు | *cadaralu* | squares | folk |
+| Telugu | జంట(లు) | *jaṇṭa(lu)* | the pair(s) | folk |
+| Telugu | సంగడిచుక్కలు | *saṅgaḍi cukkalu* | companion stars | folk |
+| Kolami | — | *Mekam / Mokam; Rohi; Gorya* | 'a deer' | tribal |
+| Kukna (Kokna) | — | *Kodhava udavaa* | a place to store grain | tribal |
+| Kuvi | — | *Bandi* | — | tribal |
+| Kuvi | — | *Sanda* | — | tribal |
+| Mara (Lakher) | — | *Aphilu* | — | tribal |
+| Mundari | — | *bursi ipilko* | the smouldering-fire stars | tribal |
+| Mundari | — | *bursi repḙ ipilkiŋ; bursi kumbŭṛu ipilko* | the fire-thief stars | tribal |
 
-**అత్తాకోడలిచుక్కలు · attā-kōḍali cukkalu** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 14, 26-32, 35, 36, 44; te. 40, 41; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
+**हयशिर · hayaśira** — Hindi (Pan-Hindi (national print)) · *vernacular* · confidence: certain
 
-Perhaps Pūrva- and Uttara-Phalgunī: set far apart, the latter brighter than the former.
+The book's भारतीय नाम for the constellation in its complete 88-constellation concordance. Muley himself notes (p. ~16) that uniform Indian names across languages were still to be settled — the set is part report of circulating usage, part proposal. Prose: 'हमारे यहां इस मंडल को अब महाश्व या हयशिर के नाम से भी जाना जाता है' — received-usage phrasing; महाश्व is the variant.
 
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. అత్తాకోడలిచుక్కలు, p. 307 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. అత్తాకోడలిచుక్కలు, p. 307 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+*No quotation: Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~241 is in copyright and is paraphrased only.*
+> <br>— Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~241 ([source](https://archive.org/details/akash-gunakar))
 
-<sub>The source itself says only that these may be (కావచ్చు) Pubba and Uttara. Printed అత్తాకోడలిచుక్క(లు), singular or plural. Romanisation and literal meaning are ours; the source prints neither.</sub>
+<sub>Paraphrased, no quote: the book is in copyright (© Shanti Gunakar Muley, first ed. February 1993). Name read from the printed भारतीय नाम column of the Appendix 4 table on the scan's page images (leaves 172-173). The book grew from serials in Navbharat Times (1988-89) and Saptahik Hindustan (1991-92), so the names reached a national Hindi readership.</sub>
 
-**Daatiya / Daatlo** — Bhili (Bhil villages, north-western Maharashtra) · *tribal* · confidence: certain
+**అన్నదమ్ములచుక్క · annadammula cukka** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 33; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
 
-If the Moon passes beside Leo it is a good omen; if it merely grazes the head of Leo, a bad one.
+Perhaps the two Bhādrapadās.
 
-*No quotation: Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 is in copyright and is paraphrased only.*
-> <br>— Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 ([source](https://articles.adsabs.harvard.edu/pdf/2023JAHH...26..441S))
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. అన్నదమ్ములచుక్క, p. 307 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. అన్నదమ్ములచుక్క, p. 307 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The Sickle of Leo is also the Western asterism name, arrived at independently: the curve of Regulus, Eta, Algieba, Zeta, Mu and Epsilon Leonis really does look like a reaping hook. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
+<sub>The source itself says only that this may be the two Bhādrapadās; reading those as the Square of Pegasus is ours. Romanisation and literal meaning are ours; the source prints neither.</sub>
 
-**Murda; Duf; Shika; Ladavya** — Gondi (Nagpur region: Chandrapur, Yavatmal, Gondia (Maharashtra), Adilabad (Telangana), Balaghat, Seoni, Mandla (Madhya Pradesh)) · *tribal* · confidence: likely
+**బార్తాలచుక్కలు · bārtāla cukkalu** — Telugu (Rayalaseema, Andhra Pradesh (survey villages ra. 7, 22, 24, 28)) · *folk* · confidence: likely
 
-The body of Leo is a dead man, head at Eta Leonis, one hand at Algieba and the other at Regulus, legs at Delta and Theta Leonis. Delta Leonis is the pall-bearer, the stars of Virgo are the procession, and the whole thing moves west to east across the sky.
+Perhaps the two Bhādrapadās, four stars in all; synonym of cadaralu.
 
-*No quotation: Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 is in copyright and is paraphrased only.*
-> <br>— Vahia & Halkare, 'Aspects of Gond Astronomy', Journal of Astronomical History and Heritage 16(1), 29-44 (2013); preprint arXiv:1306.2416 ([source](https://arxiv.org/pdf/1306.2416))
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. బార్తాలచుక్కలు, p. 312 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. బార్తాలచుక్కలు, p. 312 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-<sub>In copyright: paraphrased throughout and never quoted, per this compilation's rules, so the quote field is null. The survey covered 15 Gond villages in March 2011, with identifications checked by projecting a sky chart for the informants and later in a planetarium, which is why the modern identifications are given as reported. The most elaborate narrative constellation in the Gond material and one with no counterpart in the nakshatra system, which cuts this stretch of sky into Maghā, Pūrva- and Uttara-Phalgunī with quite different figures.</sub>
+<sub>The source itself says only "perhaps" (కావచ్చు). The Square of Pegasus is the modern equivalent, supplied by us. bārtāla is not explained by the source, so no literal meaning is given. Romanisation ours: the source prints Telugu only.</sub>
 
-**Murda** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: certain
+**చదరలు · cadaralu** — Telugu (Telangana (survey village te. 32)) · *folk* · confidence: certain
 
-Two of ten villages.
+Pūrva and Uttara Bhādrapadā, four stars in all.
 
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2, p. 71 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2, p. 71 ([source](https://arxiv.org/abs/1406.3044))
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. చదరలు, p. 310 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. చదరలు, p. 310 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. One of the items in the paper's Table 2, which records for each belief how many of the ten Kolam villages surveyed reported it. The Kolams were foragers until about fifty years before the survey. The paper says the Kolams themselves describe this as a Gond myth, so it is recorded as a borrowing acknowledged by the speakers.</sub>
+<sub>The source names the two Bhādrapadās, four stars in all; the Square of Pegasus is the modern equivalent, supplied by us. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
 
-**Dhanushya baan** — Kukna (Kokna) (Kokna villages, north-western Maharashtra) · *tribal* · confidence: certain
+**జంట(లు) · jaṇṭa(lu)** — Telugu (Coastal Andhra Pradesh or Telangana (survey villages 34, 36, 38, region letter missing in print); the form daṇṭa(lu) in Telangana (te. 1, 7, 32, 37, 39)) · *folk* · confidence: likely
 
-*No quotation: Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 is in copyright and is paraphrased only.*
-> <br>— Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 ([source](https://articles.adsabs.harvard.edu/pdf/2023JAHH...26..441S))
+Perhaps the two Bhādrapadās. Also daṇṭa(lu).
 
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. జంట(లు), p. 310 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. జంట(లు), p. 310 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-**Daatu / Daatla** — Pauri Bareli (Pawra) (Pawra villages, north-western Maharashtra) · *tribal* · confidence: certain
+<sub>The source itself says only "perhaps" (కావచ్చు). The Square of Pegasus is the modern equivalent, supplied by us. The first list of villages is printed "(. 34, 36, 38)" with its region letter missing; since the Rayalaseema villages end at 28 it is the coast or Telangana. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
 
-*No quotation: Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 is in copyright and is paraphrased only.*
-> <br>— Shreya Shetye, Ganesh Halkare and Aniket Sule, 'Bhil, Pawra and Kokna astronomy', Journal of Astronomical History and Heritage, 26(2), 441-468 (2023), p. 464 ([source](https://articles.adsabs.harvard.edu/pdf/2023JAHH...26..441S))
+**సంగడిచుక్కలు · saṅgaḍi cukkalu** — Telugu (Telangana (survey villages te. 5, 6, 9, 12, 29)) · *folk* · confidence: disputed
 
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
+Perhaps the two Bhādrapadās; four stars close together.
 
-**सिंह् · simh** — Kashmiri (Kashmir valley) · *borrowed* · confidence: certain
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. సంగడిచుక్కలు, p. 314 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. సంగడిచుక్కలు, p. 314 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
 
-> simh 2 सिंह् f. the constellation Leo (K. 131).
-> <br>— Sir George Abraham Grierson, A Dictionary of the Kashmiri Language, compiled partly from materials left by the late Pandit Isvara Kaula (Calcutta: Asiatic Society of Bengal, 1916-1932), s.v. simh, p. 912 ([source](https://dsal.uchicago.edu/cgi-bin/app/grierson_query.py?page=912))
+<sub>The source itself says only "perhaps" (కావచ్చు). "Four stars close together" does not suit the wide Square of Pegasus, so it is kept as disputed (our judgement). Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
 
-<sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. The zodiacal sign, cited from the Kathāsaritsāgara translation.</sub>
+**Mekam / Mokam; Rohi; Gorya** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: disputed
 
-**उत्तरो · uttaro** — Konkani · *borrowed* · confidence: certain
+Average rain at Landgi Pod and Raipur, less than normal at Chinchpod, more at one reading.
 
-Dictionary headword.
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 12, p. 71, and Appendix 1.2.2 (Janguguda), p. 80 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 12, p. 71, and Appendix 1.2.2 (Janguguda), p. 80 ([source](https://arxiv.org/abs/1406.3044))
 
-> (astr.) Duodecimo asterismo lunar.
-> <br>— S. R. Dalgado, Diccionario Komkani-Portuguez, Bombay: Indu-Prakash, 1893, p. 55 ([source](https://archive.org/details/diccionario_komkani-portuguez_konkani-portuguese_dictionary001/page/n99))
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. Identification suggested by the recorders. Rohi and Gorya are the Marathi words given beside the Kolami one. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
 
-<sub>The dictionary says only 'twelfth lunar asterism', which is Uttara Phalguni; Denebola and the literal meaning are ours.</sub>
+**Kodhava udavaa** — Kukna (Kokna) (north-west Maharashtra) · *tribal* · confidence: certain
+
+Recorded in village interviews with Kokna.
+
+*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 is in copyright and is paraphrased only.*
+> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
+
+**Bandi** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *tribal* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The Kondhs of Lamthampadu, in the next taluk, say Bamji (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
+**Sanda** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *tribal* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The Kondhs of Lamthampadu, in the next taluk, say Samada (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
+**Aphilu** — Mara (Lakher) (the Lakher country, southern Lushai Hills (now southern Mizoram) and the Chin Hills) · *tribal* · confidence: disputed
+
+Four stars representing the corners of a piece of bamboo matting, which was being made when the great darkness fell.
+
+> Aphilu is a constellation of four stars, representing the corners of a piece of bamboo matting, which was being made when Khazanghra fell, and the matting was turned into stars. This is possibly the Square of Pegasus.
+> <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 496 ([source](https://archive.org/details/lakhers032949mbp))
+
+<sub>'Possibly' is Parry's and the grade follows it. Three unrelated traditions read this square as something woven or built flat: Lakher matting, Garo four cremation posts, Mundari a bedstead with a fire under it. Khazanghra, also called Thimzing, is the Lakher 'great darkness', the mythical eclipse at which everything then alive was turned to stone or to stars. Nearly every Lakher star-name below is an episode interrupted by it.</sub>
+
+**bursi ipilko** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: likely
+
+The dying embers of the fire the threshing-floor watchman keeps under his cot on cold nights. Hoffmann adds that Mundas who do not know the maraŋ parkom group transfer the name to the Pleiades.
+
+> Near the middle of the Great Square there are a few small stars, amongst which Upsilon and To, just numerous enough to suggest a fire of dying embers. So these are the bursiipilko.
+> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, pp. 1920-1922; also vol. II, s.v. Bursi-ipilko, p. 659 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n46))
+
+<sub>Hoffmann runs the parts of a star name together ('bursiipilko'); a space is kept here before ipil. 'To' is the page's misprint for Tau. Vol. II p. 659 enters it separately as 'a group of stars described under ipil'. The use for the Pleiades is on p. 1920: such Mundas 'call them also bursiipilko, the smouldering fire stars', but their attempt to place the two thieves and the laugher near the Pleiads 'is rather a failure'.</sub>
+
+**bursi repḙ ipilkiŋ; bursi kumbŭṛu ipilko** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: likely
+
+Three men creep up on a sleeping watchman to steal embers from the fire under his cot; two of them are these stars, lying west of the bed on a line pointing at the fire.
+
+> The fire thieves, bursirepḙipilkiŋ, are Lamda and Iota to the West of the bed, on a line pointing to the fire.
+> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, p. 1922; also vol. II, s.v. Bursi-kumbŭṛu-ipilko, Bursi-repḙ-ipilko, p. 659 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n46))
+
+<sub>Hoffmann runs the parts of a star name together ('bursirepḙipilkiŋ'); a space is kept here before ipil. Vol. II p. 659 has the headwords 'Bursi-kumbŭṛu-ipilko, Bursi-repḙ-ipilko … a group of stars described under ipil' (kumbŭṛu, thief). The mark under a letter is his sign for a checked sound.</sub>
 
 ## Mars
 
@@ -16426,388 +18887,15 @@ Recorded in nine villages, as was the conjunction of Venus and Mars.
 > *mik-mar T. mik-dmar the planet Mars, Tuesday
 > <br>— G. B. Mainwaring and Albert Grünwedel, Dictionary of the Lepcha Language (Berlin, 1898), p. 289 ([source](https://archive.org/details/cu31924023194198))
 
-## Haloes round the Sun and Moon
-
-**Named in 6 languages:** Bhili, Kinnauri, Mizo (Lushai), Pashto, Pauri Bareli (Pawra), Telugu
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Kinnauri | — | *dunēroṅ* | — | vernacular |
-| Pashto | شپول | *s̱ẖpol* | thorn-hedge sheepfold | vernacular |
-| Telugu | చెంద్రగూడు | *cendragūḍu* | moon's nest | folk |
-| Telugu | చెంద్రమండలం | *cendramaṇḍalaṁ* | moon circle | folk |
-| Telugu | గుడి | *guḍi* | temple, enclosure | folk |
-| Telugu | సూర్యగూడు | *sūryagūḍu* | sun's nest | folk |
-| Telugu | సూర్యమండలం | *sūryamaṇḍalaṁ* | sun circle | folk |
-| Telugu | వరదగుడి | *varadaguḍi* | — | folk |
-| Telugu | వరదగూడు | *varadagūḍu* | flood nest | folk |
-| Telugu | వానగుడి | *vāna guḍi* | rain enclosure | folk |
-| Bhili | चांद खया | *Chaand Khayaa* | lunar threshing circle | tribal |
-| Mizo (Lushai) | — | *thla-hual* | — | tribal |
-| Pauri Bareli (Pawra) | मांडवो | *Maandawo* | meeting tent | tribal |
-
-**dunēroṅ** — Kinnauri (Kinnaur, Himachal Pradesh) · *vernacular* · confidence: certain
-
-> dunēroṅ, n., halo round sun or moon, lunar rainbow.
-> <br>— T. Grahame Bailey, 'Kanauri vocabulary in two parts: English-Kanauri and Kanauri-English', Journal of the Royal Asiatic Society (1911), p. 327 ([source](https://archive.org/details/in.ernet.dli.2015.22292))
-
-**شپول · s̱ẖpol** — Pashto (Afghanistan and Pashtun districts) · *vernacular* · confidence: certain
-
-> A hedge of thorns, a sheep-fold. 2. A halo round the moon.
-> <br>— H. G. Raverty, A Dictionary of the Pukhto, Pushto, or Language of the Afghans, 2nd ed., London: Williams and Norgate, 1867, p. 643 (scan: archive.org) ([source](https://archive.org/details/adictionarypukh01ravegoog/page/n350))
-
-**చెంద్రగూడు · cendragūḍu** — Telugu (Telangana and Rayalaseema (survey villages te. 1, 39; ra. 25)) · *folk* · confidence: certain
-
-Halo round the moon; variant cendraguḍi.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. చెంద్రగూడు, p. 316 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. చెంద్రగూడు, p. 316 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The form cendraguḍi is from ko. 15, 17; te. 1; ra. 18, 24. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**చెంద్రమండలం · cendramaṇḍalaṁ** — Telugu (Coastal Andhra Pradesh (survey villages ko. 9-13)) · *folk* · confidence: certain
-
-Halo round the moon.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. చెంద్రమండలం, p. 316 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. చెంద్రమండలం, p. 316 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**గుడి · guḍi** — Telugu (Coastal Andhra Pradesh (survey villages ko. 16, 18, 21, 22, 39, 41, 43, 45)) · *folk* · confidence: certain
-
-Ring at a distance round the moon or the sun.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. గుడి, p. 316 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. గుడి, p. 316 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**సూర్యగూడు · sūryagūḍu** — Telugu (Telangana and Rayalaseema (survey villages te. 1; ra. 25)) · *folk* · confidence: certain
-
-Halo round the sun; variant sūryaguḍi.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సూర్యగూడు, p. 319 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సూర్యగూడు, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The form sūryaguḍi is from ko. 17; ra. 18, 24. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**సూర్యమండలం · sūryamaṇḍalaṁ** — Telugu (Coastal Andhra Pradesh (survey villages ko. 9, 11-13)) · *folk* · confidence: certain
-
-Halo round the sun.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సూర్యమండలం, p. 319 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. సూర్యమండలం, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**వరదగుడి · varadaguḍi** — Telugu (Coastal Andhra Pradesh, Telangana and Rayalaseema (survey villages ko. 15, 26-28, 33, 34, 36; te. 25, 27, 32; ra. 25)) · *folk* · confidence: certain
-
-Halo; variants ardaguḍi, vardaguḍi.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వరదగుడి, p. 319 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వరదగుడి, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The entry only refers to varadagūḍu, whose first sense is the halo; in some places that word means the rainbow. Romanisation ours: the source prints Telugu only.</sub>
-
-**వరదగూడు · varadagūḍu** — Telugu (Coastal Andhra Pradesh, Telangana and Rayalaseema (survey villages ko. 6, 9-14, 16, 18, 19, 24, 25; te. 7, 26, 35-39, 42; ra. 24)) · *folk* · confidence: certain
-
-(1) Halo round the moon or the sun; it is believed that if it forms close the rains are far off, and if far off the rains are near. (2) In some places, the rainbow. Variants varadaguḍu, vardaguḍu, vardagūḍu.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వరదగూడు, p. 319 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వరదగూడు, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The survey villages cover both senses together. varada is "flood", gūḍu "nest". Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**వానగుడి · vāna guḍi** — Telugu (Coastal Andhra Pradesh (ko., no survey village given)) · *folk* · confidence: certain
-
-Halo round moon or sun.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వాన, sub-entry -గుడి, p. 319 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Vāna, gāli", s.v. వాన, sub-entry -గుడి, p. 319 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**चांद खया · Chaand Khayaa** — Bhili (north-west Maharashtra) · *tribal* · confidence: certain
-
-Recorded in village interviews with Bhil.
-
-*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 455, Table 10 is in copyright and is paraphrased only.*
-> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 455, Table 10 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
-
-<sub>Devanagari as the authors print it.</sub>
-
-**thla-hual** — Mizo (Lushai) (Lushai Hills (Mizoram)) · *tribal* · confidence: certain
-
-> Thla-hual, (s.) the halo round the moon
-> <br>— J. Herbert Lorrain and Fred. W. Savidge, A Grammar and Dictionary of the Lushai Language (Dulien Dialect), Shillong: Assam Secretariat Printing Office, 1898, p. 198, s.v. Thla-hual ([source](https://archive.org/details/grammardictionar00lorr/page/n213))
-
-<sub>In a sentence the halo is described with the words 'the moon is encircled by its house', which the dictionary gives as the literal sense.</sub>
-
-**मांडवो · Maandawo** — Pauri Bareli (Pawra) (north-west Maharashtra) · *tribal* · confidence: certain
-
-Recorded in village interviews with Pawra.
-
-*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 455, Table 10 is in copyright and is paraphrased only.*
-> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 455, Table 10 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
-
-<sub>Devanagari as the authors print it.</sub>
-
-## Pegasus
-
-**Modern:** Pegasus · Pegasus  
-**Sanskrit database:** `purva-bhadrapada` — Pūrva-Bhādrapadā (Markab) ([entry](../star-names/star-names.json))  
-**Named in 6 languages:** Hindi, Kolami, Kukna (Kokna), Mara (Lakher), Mundari, Telugu
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Hindi | हयशिर | *hayaśira* | the horse's head | vernacular |
-| Telugu | అన్నదమ్ములచుక్క | *annadammula cukka* | brothers star | folk |
-| Telugu | బార్తాలచుక్కలు | *bārtāla cukkalu* | — | folk |
-| Telugu | చదరలు | *cadaralu* | squares | folk |
-| Telugu | జంట(లు) | *jaṇṭa(lu)* | the pair(s) | folk |
-| Telugu | సంగడిచుక్కలు | *saṅgaḍi cukkalu* | companion stars | folk |
-| Kolami | — | *Mekam / Mokam; Rohi; Gorya* | 'a deer' | tribal |
-| Kukna (Kokna) | — | *Kodhava udavaa* | a place to store grain | tribal |
-| Mara (Lakher) | — | *Aphilu* | — | tribal |
-| Mundari | — | *bursi ipilko* | the smouldering-fire stars | tribal |
-| Mundari | — | *bursi repḙ ipilkiŋ; bursi kumbŭṛu ipilko* | the fire-thief stars | tribal |
-
-**हयशिर · hayaśira** — Hindi (Pan-Hindi (national print)) · *vernacular* · confidence: certain
-
-The book's भारतीय नाम for the constellation in its complete 88-constellation concordance. Muley himself notes (p. ~16) that uniform Indian names across languages were still to be settled — the set is part report of circulating usage, part proposal. Prose: 'हमारे यहां इस मंडल को अब महाश्व या हयशिर के नाम से भी जाना जाता है' — received-usage phrasing; महाश्व is the variant.
-
-*No quotation: Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~241 is in copyright and is paraphrased only.*
-> <br>— Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~241 ([source](https://archive.org/details/akash-gunakar))
-
-<sub>Paraphrased, no quote: the book is in copyright (© Shanti Gunakar Muley, first ed. February 1993). Name read from the printed भारतीय नाम column of the Appendix 4 table on the scan's page images (leaves 172-173). The book grew from serials in Navbharat Times (1988-89) and Saptahik Hindustan (1991-92), so the names reached a national Hindi readership.</sub>
-
-**అన్నదమ్ములచుక్క · annadammula cukka** — Telugu (Andhra Pradesh / Telangana (survey codes: ko. 33; ko = coastal Andhra, te = Telangana, ra = Rayalaseema)) · *folk* · confidence: likely
-
-Perhaps the two Bhādrapadās.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. అన్నదమ్ములచుక్క, p. 307 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. అన్నదమ్ములచుక్క, p. 307 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The source itself says only that this may be the two Bhādrapadās; reading those as the Square of Pegasus is ours. Romanisation and literal meaning are ours; the source prints neither.</sub>
-
-**బార్తాలచుక్కలు · bārtāla cukkalu** — Telugu (Rayalaseema, Andhra Pradesh (survey villages ra. 7, 22, 24, 28)) · *folk* · confidence: likely
-
-Perhaps the two Bhādrapadās, four stars in all; synonym of cadaralu.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. బార్తాలచుక్కలు, p. 312 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. బార్తాలచుక్కలు, p. 312 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The source itself says only "perhaps" (కావచ్చు). The Square of Pegasus is the modern equivalent, supplied by us. bārtāla is not explained by the source, so no literal meaning is given. Romanisation ours: the source prints Telugu only.</sub>
-
-**చదరలు · cadaralu** — Telugu (Telangana (survey village te. 32)) · *folk* · confidence: certain
-
-Pūrva and Uttara Bhādrapadā, four stars in all.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. చదరలు, p. 310 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. చదరలు, p. 310 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The source names the two Bhādrapadās, four stars in all; the Square of Pegasus is the modern equivalent, supplied by us. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**జంట(లు) · jaṇṭa(lu)** — Telugu (Coastal Andhra Pradesh or Telangana (survey villages 34, 36, 38, region letter missing in print); the form daṇṭa(lu) in Telangana (te. 1, 7, 32, 37, 39)) · *folk* · confidence: likely
-
-Perhaps the two Bhādrapadās. Also daṇṭa(lu).
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. జంట(లు), p. 310 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. జంట(లు), p. 310 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The source itself says only "perhaps" (కావచ్చు). The Square of Pegasus is the modern equivalent, supplied by us. The first list of villages is printed "(. 34, 36, 38)" with its region letter missing; since the Rayalaseema villages end at 28 it is the coast or Telangana. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**సంగడిచుక్కలు · saṅgaḍi cukkalu** — Telugu (Telangana (survey villages te. 5, 6, 9, 12, 29)) · *folk* · confidence: disputed
-
-Perhaps the two Bhādrapadās; four stars close together.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. సంగడిచుక్కలు, p. 314 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. సంగడిచుక్కలు, p. 314 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The source itself says only "perhaps" (కావచ్చు). "Four stars close together" does not suit the wide Square of Pegasus, so it is kept as disputed (our judgement). Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
-
-**Mekam / Mokam; Rohi; Gorya** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: disputed
-
-Average rain at Landgi Pod and Raipur, less than normal at Chinchpod, more at one reading.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 12, p. 71, and Appendix 1.2.2 (Janguguda), p. 80 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 12, p. 71, and Appendix 1.2.2 (Janguguda), p. 80 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. Identification suggested by the recorders. Rohi and Gorya are the Marathi words given beside the Kolami one. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
-
-**Kodhava udavaa** — Kukna (Kokna) (north-west Maharashtra) · *tribal* · confidence: certain
-
-Recorded in village interviews with Kokna.
-
-*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 is in copyright and is paraphrased only.*
-> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
-
-**Aphilu** — Mara (Lakher) (the Lakher country, southern Lushai Hills (now southern Mizoram) and the Chin Hills) · *tribal* · confidence: disputed
-
-Four stars representing the corners of a piece of bamboo matting, which was being made when the great darkness fell.
-
-> Aphilu is a constellation of four stars, representing the corners of a piece of bamboo matting, which was being made when Khazanghra fell, and the matting was turned into stars. This is possibly the Square of Pegasus.
-> <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 496 ([source](https://archive.org/details/lakhers032949mbp))
-
-<sub>'Possibly' is Parry's and the grade follows it. Three unrelated traditions read this square as something woven or built flat: Lakher matting, Garo four cremation posts, Mundari a bedstead with a fire under it. Khazanghra, also called Thimzing, is the Lakher 'great darkness', the mythical eclipse at which everything then alive was turned to stone or to stars. Nearly every Lakher star-name below is an episode interrupted by it.</sub>
-
-**bursi ipilko** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: likely
-
-The dying embers of the fire the threshing-floor watchman keeps under his cot on cold nights. Hoffmann adds that Mundas who do not know the maraŋ parkom group transfer the name to the Pleiades.
-
-> Near the middle of the Great Square there are a few small stars, amongst which Upsilon and To, just numerous enough to suggest a fire of dying embers. So these are the bursiipilko.
-> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, pp. 1920-1922; also vol. II, s.v. Bursi-ipilko, p. 659 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n46))
-
-<sub>Hoffmann runs the parts of a star name together ('bursiipilko'); a space is kept here before ipil. 'To' is the page's misprint for Tau. Vol. II p. 659 enters it separately as 'a group of stars described under ipil'. The use for the Pleiades is on p. 1920: such Mundas 'call them also bursiipilko, the smouldering fire stars', but their attempt to place the two thieves and the laugher near the Pleiads 'is rather a failure'.</sub>
-
-**bursi repḙ ipilkiŋ; bursi kumbŭṛu ipilko** — Mundari (Chota Nagpur plateau, Ranchi district, Jharkhand) · *tribal* · confidence: likely
-
-Three men creep up on a sleeping watchman to steal embers from the fire under his cot; two of them are these stars, lying west of the bed on a line pointing at the fire.
-
-> The fire thieves, bursirepḙipilkiŋ, are Lamda and Iota to the West of the bed, on a line pointing to the fire.
-> <br>— Hoffmann, Encyclopaedia Mundarica, vol. VII, s.v. ipil, p. 1922; also vol. II, s.v. Bursi-kumbŭṛu-ipilko, Bursi-repḙ-ipilko, p. 659 ([source](https://archive.org/details/dli.bengal.10689.20088/page/n46))
-
-<sub>Hoffmann runs the parts of a star name together ('bursirepḙipilkiŋ'); a space is kept here before ipil. Vol. II p. 659 has the headwords 'Bursi-kumbŭṛu-ipilko, Bursi-repḙ-ipilko … a group of stars described under ipil' (kumbŭṛu, thief). The mark under a letter is his sign for a checked sound.</sub>
-
-## 'Sky' as a word
-
-**Modern:**   
-**Sanskrit database:** `tarapatha` — Tārāpatha (the firmament ('star-road')) ([entry](../star-names/star-names.json))  
-**Named in 6 languages:** Kannada, Kashmiri, Kokborok (Tripuri), Kumi, Marma, Telugu
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Kannada | ಮೀನ್ವಟ್ಟೆ | *mīnvaṭṭe* | the star-road / fish-road | vernacular |
-| Telugu | చుక్కలతెరువు | *cukkala-teruvu* | the street of the stars | vernacular |
-| Kokborok (Tripuri) | — | *Nowkhá* | — | tribal |
-| Kumi | — | *Khau-sen-ní* | — | tribal |
-| Marma | — | *Goungkhang* | — | tribal |
-| Kashmiri | नब् | *nab* | — | borrowed |
-
-**ಮೀನ್ವಟ್ಟೆ · mīnvaṭṭe** — Kannada (Karnataka (Mysore, Canara, Deccan)) · *vernacular* · confidence: certain
-
-One of three synonymous Kannada 'star-road' compounds: mīn-vaṭṭe, aṟil-vaṭṭe (p. 105), tārage-vaṭṭe (p. 752).
-
-> — ಮೀನ್ವಟ್ಟೆ. -ಬಟ್ಟೆ. the sky (ಆಕಾಶ Kk. 12).
-> <br>— Kittel, F., A Kannaḍa-English Dictionary (orig. Mangalore: Basel Mission, 1894); cited from the revised and enlarged edition, [Madras] University of Madras, 1968-71, as keyed for DSAL, s.v. ಮೀನ್ mīn 2, p. 1328 ([source](https://dsal.uchicago.edu/cgi-bin/app/kittel_query.py?page=1328))
-
-<sub>COGNATE PAIR with Telugu చుక్కలతెరువు cukkala-teruvu 'the street of the stars = the sky'. Both are formed star-word + road-word, in each case with the language's own material; Sanskrit tārāpatha (db id 'tarapatha') has the same figure but is not the source of either.</sub>
-
-**చుక్కలతెరువు · cukkala-teruvu** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
-
-A wholly Dravidian compound for the firmament; teruvu is 'street, road'.
-
-> చుక్కలతెరువు the sky ఆకాశము. చుక్కలరేడు the moon.
-> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. చుక్క ṭsukka, p. 449 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=449))
-
-<sub>COGNATE PAIR. This is the exact structural twin of Kannada ಮೀನ್ವಟ್ಟೆ mīnvaṭṭe / ಅಱಿಲ್ವಟ್ಟೆ aṟilvaṭṭe / ತಾರಗೆವಟ್ಟೆ tāragevaṭṭe, all 'star-road = sky' (Kittel pp. 1328, 105, 752). Both languages inherit the figure independently of Sanskrit tārāpatha, which uses the same image.</sub>
-
-**Nowkhá** — Kokborok (Tripuri) (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Sky" in the comparative vocabulary.
-
-> Sky. Nowkhá.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-**Khau-sen-ní** — Kumi (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Sky" in the comparative vocabulary.
-
-> Sky. Khau-sen-ní.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-**Goungkhang** — Marma (Chittagong Hill Tracts) · *tribal* · confidence: certain
-
-Word for "Sky" in the comparative vocabulary.
-
-> Sky. Goungkhang.
-> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
-
-<sub>Source heads the column "Hill Arracanese".</sub>
-
-**नब् · nab** — Kashmiri (Kashmir valley) · *borrowed* · confidence: certain
-
-> nab नब् । नभः m. the sky, the atmosphere, heaven, firmament.
-> <br>— Sir George Abraham Grierson, A Dictionary of the Kashmiri Language, compiled partly from materials left by the late Pandit Isvara Kaula (Calcutta: Asiatic Society of Bengal, 1916-1932), s.v. nab, p. 619 ([source](https://dsal.uchicago.edu/cgi-bin/app/grierson_query.py?page=619))
-
-<sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. Sanskrit nabhas. Entered because the Kashmiri sky words are almost the whole of what this dictionary has that is not a nakshatra name.</sub>
-
-## Altair
-
-**Modern:** Altair · α Aquilae · Aquila  
-**Sanskrit database:** `shravana` — Śravaṇa (Altair) ([entry](../star-names/star-names.json))  
-**Named in 6 languages:** Gujarati or Kutchi, Kashmiri, Kutchi, Malayalam, Mizo (Lushai), Urdu
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Urdu | نسر | *nasru'ṭ-ṭāʼir (nasr-i-ṭāʼir)* | 'the flying eagle' | vernacular |
-| Mizo (Lushai) | — | *Sikawikap* | — | tribal |
-| Gujarati or Kutchi | — | *Ṭāʾir* | flying (eagle) | borrowed |
-| Kashmiri | श्रवुन् | *shrawun* | — | borrowed |
-| Kutchi | — | *Sravan* | Shravana | borrowed |
-| Malayalam | തിരുവോണം / ഓണം | *tiruvōṇam / ōṇam* | തിരു- 'sacred' + ഓണം (< Skt. śrāvaṇa) | borrowed |
-
-**نسر · nasru'ṭ-ṭāʼir (nasr-i-ṭāʼir)** — Urdu (Urdu, from Arabic) · *vernacular* · confidence: likely
-
-The source of English 'Altair'. Paired with nasru'l-wāqiʻ (Vega) as a dual, nasrain.
-
-> nasruʼt̤-t̤āʼir, or nasr-ě-t̤āʼir, s.m. 'The flying eagle,' the constellation of the Eagle
-> <br>— John T. Platts, A Dictionary of Urdu, Classical Hindi and English (London, 1884), s.v. nasr, p. 1138 ([source](https://dsal.uchicago.edu/cgi-bin/app/platts_query.py?page=1138))
-
-<sub>Same caveat as Vega: Platts glosses it as the constellation, not the star.</sub>
-
-**Sikawikap** — Mizo (Lushai) (Mizoram) · *tribal* · confidence: likely
-
-*No quotation: T. Malsawmtluanga, "Celestial Harmony: Exploring the Analogy of Greek, Indian, South East Asian and Mizo Astronomy", Science & Technology Journal (Mizoram University) 12(2) (2024), doi:10.22232/stj.2024.12.02.14, p. 104 (Table 2) is in copyright and is paraphrased only.*
-> <br>— T. Malsawmtluanga, "Celestial Harmony: Exploring the Analogy of Greek, Indian, South East Asian and Mizo Astronomy", Science & Technology Journal (Mizoram University) 12(2) (2024), doi:10.22232/stj.2024.12.02.14, p. 104 (Table 2) ([source](https://stjmzu.org/index.php/journal/article/download/55/38/253))
-
-<sub>The table's Indian column gives Mesha (Aries) for Altair, which is wrong. Lorrain's Lushai dictionary has Si-kawi-kâp as a figure of three stars in Aquila, where Altair lies, and four in Delphinus.</sub>
-
-**Ṭāʾir** — Gujarati or Kutchi (Gujarat) · *borrowed* · confidence: likely
-
-Star-compass point: the rising and setting of the star or group gives a bearing.
-
-*No quotation: Joseph E. Schwartzberg, 'Nautical Maps', ch. 18 in J. B. Harley and D. Woodward (eds), The History of Cartography, vol. 2, book 1, Chicago: University of Chicago Press, 1992 (compass card of fig. 18.6 after B. Arunachalam, 1987), p. 499 is in copyright and is paraphrased only.*
-> <br>— Joseph E. Schwartzberg, 'Nautical Maps', ch. 18 in J. B. Harley and D. Woodward (eds), The History of Cartography, vol. 2, book 1, Chicago: University of Chicago Press, 1992 (compass card of fig. 18.6 after B. Arunachalam, 1987), p. 499 ([source](https://press.uchicago.edu/books/hoc/HOC_V2_B1/HOC_VOLUME2_Book1_chapter18.pdf))
-
-<sub>Label on the transliterated compass card of an Indian roz nama (fig. 18.6, redrawn after Arunachalam). The spelling is the publication's, on the Arabic model; the manuscript's own forms were not seen, and the chapter does not say what language the manuscript is in. The legend allows α Aquilae or three stars of Aquila; the text (p. 495) has α Aquilae and equates it with the nakshatra Śravaṇa. The card puts it at due east and west.</sub>
-
-**श्रवुन् · shrawun** — Kashmiri (Kashmir valley) · *borrowed* · confidence: certain
-
-The twenty-second of the twenty-seven lunar mansions.
-
-> shrawun 1 श्रवुन् । नक्षत्रविशेषः m. (sg. dat. shrawanas श्रवनस् ), N. of a certain constellation of three stars, one of the lunar asterisms or mansions, in Skt. Śravaṇa.
-> <br>— Sir George Abraham Grierson, A Dictionary of the Kashmiri Language, compiled partly from materials left by the late Pandit Isvara Kaula (Calcutta: Asiatic Society of Bengal, 1916-1932), s.v. shrawun, p. 896 ([source](https://dsal.uchicago.edu/cgi-bin/app/grierson_query.py?page=896))
-
-<sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. The three-star count is the standard one — Altair with β and γ Aquilae.</sub>
-
-**Sravan** — Kutchi (Kutch) · *borrowed* · confidence: certain
-
-Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarati chart; its symbol is a star with three around it.
-
-*No quotation: John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 is in copyright and is paraphrased only.*
-> <br>— John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 ([source](https://doi.org/10.1017/S1356186325101284))
-
-<sub>Name as given in the authors' redrawn compass (Figure 5), drawing on B. Arunachalam; the article is CC BY. The derivation from Shravana is ours. The authors call the names 'western-Indian'; the chart itself shows only symbols, and the language tag Kutchi is ours.</sub>
-
-**തിരുവോണം / ഓണം · tiruvōṇam / ōṇam** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
-
-Names the national festival of Kerala: Gundert, 'the national feast on new moon of Sept. lasting 10 days, when Paraśurāma is still said to visit Kēraḷa'.
-
-> തിരുവോണം (S. ശ്രവണം ) 1. the 22nd asterism including Aquila (in Cancer V1.). 2. the feast ഓണം in August.
-> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. തിരുന്പുക tirumpuka, p. 459 (sub-entry തിരുവോണം); and s.v. ഓണം ōṇam, p. 184 ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?page=459))
-
-<sub>The clearest case in Malayalam of an asterism name outgrowing astronomy: Ōṇam is now first a harvest festival and only second a star. Gundert's ഓണം entry (p. 184) leads with 'The 22nd constellation, Aquila'.</sub>
-
 ## Jupiter
 
 **Modern:** Jupiter  
 **Sanskrit database:** `brihaspati` — None ([entry](../star-names/star-names.json))  
-**Named in 5 languages:** Lepcha, Mizo (Lushai), Sora, Telugu, Tibetan
+**Named in 6 languages:** Lepcha, Marathi, Mizo (Lushai), Sora, Telugu, Tibetan
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
+| Marathi | बैलमाऱ्या | *bailamāṟyā* | the bullock-killer | vernacular |
 | Tibetan | ཕུར་བུ་ | *(γza) pʿúr-bu* | — | vernacular |
 | Telugu | దొంగచుక్క | *doṅga cukka* | thief star | folk |
 | Telugu | జాముచుక్క | *jāmu cukka* | watch star | folk |
@@ -16825,6 +18913,13 @@ Names the national festival of Kerala: Gundert, 'the national feast on new moon 
 | Sora | — | *baːmbədaː- tuj-ən* | — | tribal |
 | Sora | — | *risaːl-tuj-ən* | — | tribal |
 | Lepcha | — | *pʿur-bo* | — | borrowed |
+
+**बैलमाऱ्या · bailamāṟyā** — Marathi (Kudal, Konkan) · *vernacular* · confidence: certain
+
+Marked as Vani speech and as a Kudal word. People on the road take the bright planet for the morning star and start too early. The night goes on, and the bullocks pay for it.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. बैल (बैलमाऱ्या), p. 2308 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. बैल (बैलमाऱ्या), p. 2308
 
 **ཕུར་བུ་ · (γza) pʿúr-bu** — Tibetan (Tibetan of the Buddhist Himalaya (literary; dictionary headword)) · *vernacular* · confidence: certain
 
@@ -16973,6 +19068,136 @@ Ramamurti attributes the name to the influence of the Oriya astrologers.
 
 <sub>The mark after p (ʿ) is aspiration.</sub>
 
+## 'Sky' as a word
+
+**Modern:**   
+**Sanskrit database:** `tarapatha` — Tārāpatha (the firmament ('star-road')) ([entry](../star-names/star-names.json))  
+**Named in 6 languages:** Kannada, Kashmiri, Kokborok (Tripuri), Kumi, Marma, Telugu
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Kannada | ಮೀನ್ವಟ್ಟೆ | *mīnvaṭṭe* | the star-road / fish-road | vernacular |
+| Telugu | చుక్కలతెరువు | *cukkala-teruvu* | the street of the stars | vernacular |
+| Kokborok (Tripuri) | — | *Nowkhá* | — | tribal |
+| Kumi | — | *Khau-sen-ní* | — | tribal |
+| Marma | — | *Goungkhang* | — | tribal |
+| Kashmiri | नब् | *nab* | — | borrowed |
+
+**ಮೀನ್ವಟ್ಟೆ · mīnvaṭṭe** — Kannada (Karnataka (Mysore, Canara, Deccan)) · *vernacular* · confidence: certain
+
+One of three synonymous Kannada 'star-road' compounds: mīn-vaṭṭe, aṟil-vaṭṭe (p. 105), tārage-vaṭṭe (p. 752).
+
+> — ಮೀನ್ವಟ್ಟೆ. -ಬಟ್ಟೆ. the sky (ಆಕಾಶ Kk. 12).
+> <br>— Kittel, F., A Kannaḍa-English Dictionary (orig. Mangalore: Basel Mission, 1894); cited from the revised and enlarged edition, [Madras] University of Madras, 1968-71, as keyed for DSAL, s.v. ಮೀನ್ mīn 2, p. 1328 ([source](https://dsal.uchicago.edu/cgi-bin/app/kittel_query.py?page=1328))
+
+<sub>COGNATE PAIR with Telugu చుక్కలతెరువు cukkala-teruvu 'the street of the stars = the sky'. Both are formed star-word + road-word, in each case with the language's own material; Sanskrit tārāpatha (db id 'tarapatha') has the same figure but is not the source of either.</sub>
+
+**చుక్కలతెరువు · cukkala-teruvu** — Telugu (Telugu country (Madras Presidency: Coastal Andhra, Rayalaseema, Telangana)) · *vernacular* · confidence: certain
+
+A wholly Dravidian compound for the firmament; teruvu is 'street, road'.
+
+> చుక్కలతెరువు the sky ఆకాశము. చుక్కలరేడు the moon.
+> <br>— Brown, C. P., A Telugu-English Dictionary, new ed., thoroughly revised and brought up to date (Madras: Society for Promoting Christian Knowledge, 1903), s.v. చుక్క ṭsukka, p. 449 ([source](https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?page=449))
+
+<sub>COGNATE PAIR. This is the exact structural twin of Kannada ಮೀನ್ವಟ್ಟೆ mīnvaṭṭe / ಅಱಿಲ್ವಟ್ಟೆ aṟilvaṭṭe / ತಾರಗೆವಟ್ಟೆ tāragevaṭṭe, all 'star-road = sky' (Kittel pp. 1328, 105, 752). Both languages inherit the figure independently of Sanskrit tārāpatha, which uses the same image.</sub>
+
+**Nowkhá** — Kokborok (Tripuri) (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Sky" in the comparative vocabulary.
+
+> Sky. Nowkhá.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+**Khau-sen-ní** — Kumi (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Sky" in the comparative vocabulary.
+
+> Sky. Khau-sen-ní.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+**Goungkhang** — Marma (Chittagong Hill Tracts) · *tribal* · confidence: certain
+
+Word for "Sky" in the comparative vocabulary.
+
+> Sky. Goungkhang.
+> <br>— T. H. Lewin, The Hill Tracts of Chittagong and the Dwellers Therein, with Comparative Vocabularies of the Hill Dialects, Calcutta, 1869, Appendix E, p. 146 ([source](https://archive.org/details/cu31924023625936))
+
+<sub>Source heads the column "Hill Arracanese".</sub>
+
+**नब् · nab** — Kashmiri (Kashmir valley) · *borrowed* · confidence: certain
+
+> nab नब् । नभः m. the sky, the atmosphere, heaven, firmament.
+> <br>— Sir George Abraham Grierson, A Dictionary of the Kashmiri Language, compiled partly from materials left by the late Pandit Isvara Kaula (Calcutta: Asiatic Society of Bengal, 1916-1932), s.v. nab, p. 619 ([source](https://dsal.uchicago.edu/cgi-bin/app/grierson_query.py?page=619))
+
+<sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. Sanskrit nabhas. Entered because the Kashmiri sky words are almost the whole of what this dictionary has that is not a nakshatra name.</sub>
+
+## Altair
+
+**Modern:** Altair · α Aquilae · Aquila  
+**Sanskrit database:** `shravana` — Śravaṇa (Altair) ([entry](../star-names/star-names.json))  
+**Named in 6 languages:** Gujarati or Kutchi, Kashmiri, Kutchi, Malayalam, Mizo (Lushai), Urdu
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Urdu | نسر | *nasru'ṭ-ṭāʼir (nasr-i-ṭāʼir)* | 'the flying eagle' | vernacular |
+| Mizo (Lushai) | — | *Sikawikap* | — | tribal |
+| Gujarati or Kutchi | — | *Ṭāʾir* | flying (eagle) | borrowed |
+| Kashmiri | श्रवुन् | *shrawun* | — | borrowed |
+| Kutchi | — | *Sravan* | Shravana | borrowed |
+| Malayalam | തിരുവോണം / ഓണം | *tiruvōṇam / ōṇam* | തിരു- 'sacred' + ഓണം (< Skt. śrāvaṇa) | borrowed |
+
+**نسر · nasru'ṭ-ṭāʼir (nasr-i-ṭāʼir)** — Urdu (Urdu, from Arabic) · *vernacular* · confidence: likely
+
+The source of English 'Altair'. Paired with nasru'l-wāqiʻ (Vega) as a dual, nasrain.
+
+> nasruʼt̤-t̤āʼir, or nasr-ě-t̤āʼir, s.m. 'The flying eagle,' the constellation of the Eagle
+> <br>— John T. Platts, A Dictionary of Urdu, Classical Hindi and English (London, 1884), s.v. nasr, p. 1138 ([source](https://dsal.uchicago.edu/cgi-bin/app/platts_query.py?page=1138))
+
+<sub>Same caveat as Vega: Platts glosses it as the constellation, not the star.</sub>
+
+**Sikawikap** — Mizo (Lushai) (Mizoram) · *tribal* · confidence: likely
+
+*No quotation: T. Malsawmtluanga, "Celestial Harmony: Exploring the Analogy of Greek, Indian, South East Asian and Mizo Astronomy", Science & Technology Journal (Mizoram University) 12(2) (2024), doi:10.22232/stj.2024.12.02.14, p. 104 (Table 2) is in copyright and is paraphrased only.*
+> <br>— T. Malsawmtluanga, "Celestial Harmony: Exploring the Analogy of Greek, Indian, South East Asian and Mizo Astronomy", Science & Technology Journal (Mizoram University) 12(2) (2024), doi:10.22232/stj.2024.12.02.14, p. 104 (Table 2) ([source](https://stjmzu.org/index.php/journal/article/download/55/38/253))
+
+<sub>The table's Indian column gives Mesha (Aries) for Altair, which is wrong. Lorrain's Lushai dictionary has Si-kawi-kâp as a figure of three stars in Aquila, where Altair lies, and four in Delphinus.</sub>
+
+**Ṭāʾir** — Gujarati or Kutchi (Gujarat) · *borrowed* · confidence: likely
+
+Star-compass point: the rising and setting of the star or group gives a bearing.
+
+*No quotation: Joseph E. Schwartzberg, 'Nautical Maps', ch. 18 in J. B. Harley and D. Woodward (eds), The History of Cartography, vol. 2, book 1, Chicago: University of Chicago Press, 1992 (compass card of fig. 18.6 after B. Arunachalam, 1987), p. 499 is in copyright and is paraphrased only.*
+> <br>— Joseph E. Schwartzberg, 'Nautical Maps', ch. 18 in J. B. Harley and D. Woodward (eds), The History of Cartography, vol. 2, book 1, Chicago: University of Chicago Press, 1992 (compass card of fig. 18.6 after B. Arunachalam, 1987), p. 499 ([source](https://press.uchicago.edu/books/hoc/HOC_V2_B1/HOC_VOLUME2_Book1_chapter18.pdf))
+
+<sub>Label on the transliterated compass card of an Indian roz nama (fig. 18.6, redrawn after Arunachalam). The spelling is the publication's, on the Arabic model; the manuscript's own forms were not seen, and the chapter does not say what language the manuscript is in. The legend allows α Aquilae or three stars of Aquila; the text (p. 495) has α Aquilae and equates it with the nakshatra Śravaṇa. The card puts it at due east and west.</sub>
+
+**श्रवुन् · shrawun** — Kashmiri (Kashmir valley) · *borrowed* · confidence: certain
+
+The twenty-second of the twenty-seven lunar mansions.
+
+> shrawun 1 श्रवुन् । नक्षत्रविशेषः m. (sg. dat. shrawanas श्रवनस् ), N. of a certain constellation of three stars, one of the lunar asterisms or mansions, in Skt. Śravaṇa.
+> <br>— Sir George Abraham Grierson, A Dictionary of the Kashmiri Language, compiled partly from materials left by the late Pandit Isvara Kaula (Calcutta: Asiatic Society of Bengal, 1916-1932), s.v. shrawun, p. 896 ([source](https://dsal.uchicago.edu/cgi-bin/app/grierson_query.py?page=896))
+
+<sub>Grierson prints the roman, the Śāradā-derived Devanagari and a Sanskrit gloss for every headword, so the romanization here is the source's own and nothing is transliterated by the compiler. The three-star count is the standard one — Altair with β and γ Aquilae.</sub>
+
+**Sravan** — Kutchi (Kutch) · *borrowed* · confidence: certain
+
+Point of the western-Indian sailors' star compass as drawn on a Kachchhi-Gujarati chart; its symbol is a star with three around it.
+
+*No quotation: John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 is in copyright and is paraphrased only.*
+> <br>— John P. Cooper and Kumail Rajani, 'Kachchhi-Gujarati navigation in the Red Sea and Gulf of Aden in the eighteenth and nineteenth centuries: an intangible knowledge system, charted', Journal of the Royal Asiatic Society, 2026, Figure 5 ([source](https://doi.org/10.1017/S1356186325101284))
+
+<sub>Name as given in the authors' redrawn compass (Figure 5), drawing on B. Arunachalam; the article is CC BY. The derivation from Shravana is ours. The authors call the names 'western-Indian'; the chart itself shows only symbols, and the language tag Kutchi is ours.</sub>
+
+**തിരുവോണം / ഓണം · tiruvōṇam / ōṇam** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
+
+Names the national festival of Kerala: Gundert, 'the national feast on new moon of Sept. lasting 10 days, when Paraśurāma is still said to visit Kēraḷa'.
+
+> തിരുവോണം (S. ശ്രവണം ) 1. the 22nd asterism including Aquila (in Cancer V1.). 2. the feast ഓണം in August.
+> <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. തിരുന്പുക tirumpuka, p. 459 (sub-entry തിരുവോണം); and s.v. ഓണം ōṇam, p. 184 ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?page=459))
+
+<sub>The clearest case in Malayalam of an asterism name outgrowing astronomy: Ōṇam is now first a harvest festival and only second a star. Gundert's ഓണം entry (p. 184) leads with 'The 22nd constellation, Aquila'.</sub>
+
 ## Corvus
 
 **Modern:** Corvus · Corvus  
@@ -16982,6 +19207,7 @@ Ramamurti attributes the name to the influence of the Oriya astrologers.
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
 | Hindi | काक | *kāka* | the crow | vernacular |
+| Marathi | हत्तीबार | *hattībāra* | the elephant crop | vernacular |
 | Odia | କରତଳ | *karatala* | palm of the hand | vernacular |
 | Marathi | — | *Hasti Nakshatra* | the Elephant asterism | folk |
 | Marathi | हत्ती | *hattī* | elephant | folk |
@@ -16997,6 +19223,15 @@ The book's भारतीय नाम for the constellation in its complete 88
 > <br>— Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~130 ([source](https://archive.org/details/akash-gunakar))
 
 <sub>Paraphrased, no quote: the book is in copyright (© Shanti Gunakar Muley, first ed. February 1993). Name read from the printed भारतीय नाम column of the Appendix 4 table on the scan's page images (leaves 172-173). The book grew from serials in Navbharat Times (1988-89) and Saptahik Hindustan (1991-92), so the names reached a national Hindi readership.</sub>
+
+**हत्तीबार · hattībāra** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+The crop that the rain of Hasta brings. Two others are named with it, मृगबार and आंबेबार.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. हत्ती (हत्तीबार), p. 3169 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. हत्ती (हत्तीबार), p. 3169
+
+<sub>The dictionary does not say what is grown. Under the same headword हत्ती, elephant, is itself given as a name of Hasta.</sub>
 
 **କରତଳ · karatala** — Odia (Odisha) · *vernacular* · confidence: certain
 
@@ -17176,12 +19411,14 @@ On so great and splendid a bed none but Siŋboŋga can be supposed to sleep.
 
 ## Spica
 
-**Modern:** Spica · alpha Vir · Virgo  
+**Modern:** Spica · α Vir · Virgo  
 **Sanskrit database:** `chitra` — Citrā (Spica) ([entry](../star-names/star-names.json))  
 **Named in 4 languages:** Kuvi, Malayalam, Marathi, Tamil
 
 | Language | Name | Romanized | Literally | Register |
 |---|---|---|---|---|
+| Marathi | अंधळ्या | *andhaḷyā* | the blind ones | vernacular |
+| Marathi | चीत | *cīta* | — | vernacular |
 | Malayalam | — | *Malaya-meen* | — | folk |
 | Marathi | अंधळ्या | *andhaḷyā* | the blind ones | folk |
 | Marathi | चित्रांचे ऊन | *citrāñcē ūna* | the heat of Citrā | folk |
@@ -17189,6 +19426,24 @@ On so great and splendid a bed none but Siŋboŋga can be supposed to sleep.
 | Tamil | மலைமீன் | *malaimīṉ* | mountain star | folk |
 | Kuvi | — | *Chitra* | — | borrowed |
 | Malayalam | ചിത്ര / ചിത്തിര | *citra / cittira* | 'the bright, variegated one' | borrowed |
+
+**अंधळ्या · andhaḷyā** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+The time when the sun is near Chitra, and the rain that falls then.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 2, Pune: Maharashtra Kosh Mandal, 1933, s.v. अंधळ्या, p. 528 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 2, Pune: Maharashtra Kosh Mandal, 1933, s.v. अंधळ्या, p. 528 ([source](https://archive.org/details/in.ernet.dli.2015.310469/page/n125/mode/1up))
+
+<sub>The dictionary gives the word for the Sun's stay near Chitra and for its rain, not for the star. The literal sense, from अंधळा, blind, is ours; the entry gives no reason for the name.</sub>
+
+**चीत · cīta** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+A short form of the name, found in a saying that would sooner have a locust raid than the rain of Chitra (धाड पडावी पण चीत पडूं नये).
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धाड, p. 1734 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धाड, p. 1734
+
+<sub>Found only inside the saying, printed under the headword धाड; the dictionary explains चीत there as the rain of the lunar mansion Chitra.</sub>
 
 **Malaya-meen** — Malayalam (southern Kerala) · *folk* · confidence: certain
 
@@ -17246,6 +19501,73 @@ Listed by name only, among other stars the fishers know.
 > <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. ചിത്ര citra, p. 361 ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?qs=%E0%B4%9A%E0%B4%BF%E0%B4%A4%E0%B5%8D%E0%B4%B0&searchhws=yes&matchtype=exact))
 
 <sub>Gundert gives two incompatible identifications in one breath — Spica, and 'mod. bright star in Bootes' (i.e. Arcturus). The second is an error, probably contamination from ചോതി/Svātī on the facing sense; Spica is the standard identification and is what the Sanskrit database carries.</sub>
+
+## Viśākhā (Alpha Librae region)
+
+**Modern:** Viśākhā · ι Librae (with α, β Librae) · Libra  
+**Sanskrit database:** `vishakha` — Viśākhā (ι Librae) ([entry](../star-names/star-names.json))  
+**Named in 4 languages:** Divehi (Mahl), Kalasha, Kuvi, Marathi
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Marathi | उंदऱ्यामांजऱ्या | *undaṟyāmāñjaṟyā* | the rats and cats | vernacular |
+| Marathi | उंदऱ्या | *undaṟyā* | the rat-ones | folk |
+| Marathi | उंदऱ्यामांजऱ्या | *undaṟyāmāñjaṟyā* | the rats-and-cats | folk |
+| Divehi (Mahl) | — | *Vihaa* | — | borrowed |
+| Kalasha | — | *Tarazu* | scales | borrowed |
+| Kuvi | — | *Besanda* | — | borrowed |
+
+**उंदऱ्यामांजऱ्या · undaṟyāmāñjaṟyā** — Marathi (Maharashtra) · *vernacular* · confidence: certain
+
+Said of the two mansions and of their rain. The pests that come with Vishakha are gone by Anuradha, so the first is the rats and the second, मांजऱ्या, the cats.
+
+*No quotation: Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. उंदऱ्या (उंदऱ्यामांजऱ्या), p. 374 is in copyright and is paraphrased only.*
+> <br>— Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. उंदऱ्या (उंदऱ्यामांजऱ्या), p. 374 ([source](https://archive.org/details/in.ernet.dli.2015.310468/page/n424/mode/1up))
+
+**उंदऱ्या · undaṟyā** — Marathi (Maharashtra) · *folk* · confidence: certain
+
+its rain is held to bring out rats, venomous reptiles and poisonous plants
+
+> उंदऱ्या undaṟyā f pl (उंदीर A rat.) A term for the विशाखानक्षत्र and for the rain which falls under it. Because this rain is supposed to produce or to bring abroad rats and venomous reptiles and poisonous plants very plentifully. Ex. उं॰ लागल्या, पडल्या &c. यंदा उं॰ कोरड्या गेल्या.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. उंदऱ्या, p. 95 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%89%E0%A4%82%E0%A4%A6%E0%A4%B1%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
+
+<sub>Molesworth's usage examples — 'the undaryā have set in / have fallen', 'this year the undaryā went dry' — show the word in ordinary weather talk.</sub>
+
+**उंदऱ्यामांजऱ्या · undaṟyāmāñjaṟyā** — Marathi (Maharashtra) · *folk* · confidence: certain
+
+the first pair of rains breeds vermin, the second destroys it
+
+> उंदऱ्यामांजऱ्या undaṟyāmāñjaṟyā f pl (उंदीर Rat, & मांजर Cat.) A term for the two नक्षत्र called विशाखा & अनुराधा, and for the rain which falls under them. Because, whilst the prevalence of the first is supposed to produce rats, reptiles, and noxious plants, that of the second is supposed to destroy or remove them.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. उंदऱ्यामांजऱ्या, p. 95 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%89%E0%A4%82%E0%A4%A6%E0%A4%B1%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%9C%E0%A4%B1%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
+
+<sub>A name for a PAIR of consecutive asterisms taken as one weather unit — Viśākhā (ι Librae) and Anurādhā (δ Scorpii). The sanskrit_db_id points at Viśākhā only; the Anurādhā half corresponds to db id 'anuradha'.</sub>
+
+**Vihaa** — Divehi (Mahl) (Maldives) · *borrowed* · confidence: likely
+
+A nakaiy, one of the 27 fixed periods of 13 or 14 days in the Maldivian year: 1 November to 13 November, the sixteenth of Hulhangu, the south-west monsoon. Each nakaiy has its expected weather, and they set the seasons for fishing, planting and harvest.
+
+*No quotation: Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Vihaa' is in copyright and is paraphrased only.*
+> <br>— Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Vihaa' ([source](https://shaheeilyas.com/nakaiynevi/list/))
+
+<sub>The name marks a date. The source says the periods rest on the positions of star groups, sets this name beside the Hindu, Arab and Sinhala names of the mansion and lists its stars, but does not say that Maldivians watched them. The Sun stands at about this mansion on these dates (our reckoning), so the name does not point to a star prominent in the night sky then. That the word goes back to the Sanskrit name is our reading.</sub>
+
+**Tarazu** — Kalasha (Chitral) · *borrowed* · confidence: certain
+
+Seen clearly in the spring month of Amaal Mastruk, it is a sign that the ground will soften the next morning, in time for planting.
+
+*No quotation: UNESCO Intangible Cultural Heritage nomination file No. 01381, "Suri Jagek" (Pakistan) is in copyright and is paraphrased only.*
+> <br>— UNESCO Intangible Cultural Heritage nomination file No. 01381, "Suri Jagek" (Pakistan) ([source](https://ich.unesco.org/doc/src/39069-EN.doc))
+
+<sub>The file says the Libra constellation is known as Tarazu. Meaning and Persian origin (tarāzū, a pair of scales) are ours. In Sindhi the same word is a name of Orion's Belt.</sub>
+
+**Besanda** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The word looks like a worn form of the Sanskrit name. The same form is given at Lamthampadu (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
 
 ## Canis Major
 
@@ -17559,55 +19881,6 @@ Used for time measurement; the paper says the details were not given.
 
 <sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. The survey covered 210 people in 17 meetings across the Bhil, Mavchi Bhil, Vasave Bhil, Pawra and Kokna communities of north-western Maharashtra. tribal.json recorded 'Bhili: nothing' and named this paper as a lead it could not obtain; this entry closes that gap. The digital text of this paper is unreadable — the embedded font subsets carry no ToUnicode map, so extraction yields a substitution cipher, and several different ciphers at that. Every Bhil, Pawra and Kokna reading in this file was therefore taken from a rendered page image, not from extracted text.</sub>
 
-## Viśākhā (Alpha Librae region)
-
-**Modern:** Viśākhā · ι Librae (with α, β Librae) · Libra  
-**Sanskrit database:** `vishakha` — Viśākhā (ι Librae) ([entry](../star-names/star-names.json))  
-**Named in 3 languages:** Divehi (Mahl), Kalasha, Marathi
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Marathi | उंदऱ्या | *undaṟyā* | the rat-ones | folk |
-| Marathi | उंदऱ्यामांजऱ्या | *undaṟyāmāñjaṟyā* | the rats-and-cats | folk |
-| Divehi (Mahl) | — | *Vihaa* | — | borrowed |
-| Kalasha | — | *Tarazu* | scales | borrowed |
-
-**उंदऱ्या · undaṟyā** — Marathi (Maharashtra) · *folk* · confidence: certain
-
-its rain is held to bring out rats, venomous reptiles and poisonous plants
-
-> उंदऱ्या undaṟyā f pl (उंदीर A rat.) A term for the विशाखानक्षत्र and for the rain which falls under it. Because this rain is supposed to produce or to bring abroad rats and venomous reptiles and poisonous plants very plentifully. Ex. उं॰ लागल्या, पडल्या &c. यंदा उं॰ कोरड्या गेल्या.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. उंदऱ्या, p. 95 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%89%E0%A4%82%E0%A4%A6%E0%A4%B1%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
-
-<sub>Molesworth's usage examples — 'the undaryā have set in / have fallen', 'this year the undaryā went dry' — show the word in ordinary weather talk.</sub>
-
-**उंदऱ्यामांजऱ्या · undaṟyāmāñjaṟyā** — Marathi (Maharashtra) · *folk* · confidence: certain
-
-the first pair of rains breeds vermin, the second destroys it
-
-> उंदऱ्यामांजऱ्या undaṟyāmāñjaṟyā f pl (उंदीर Rat, & मांजर Cat.) A term for the two नक्षत्र called विशाखा & अनुराधा, and for the rain which falls under them. Because, whilst the prevalence of the first is supposed to produce rats, reptiles, and noxious plants, that of the second is supposed to destroy or remove them.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. उंदऱ्यामांजऱ्या, p. 95 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%89%E0%A4%82%E0%A4%A6%E0%A4%B1%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%9C%E0%A4%B1%E0%A5%8D%E0%A4%AF%E0%A4%BE&searchhws=yes&matchtype=exact))
-
-<sub>A name for a PAIR of consecutive asterisms taken as one weather unit — Viśākhā (ι Librae) and Anurādhā (δ Scorpii). The sanskrit_db_id points at Viśākhā only; the Anurādhā half corresponds to db id 'anuradha'.</sub>
-
-**Vihaa** — Divehi (Mahl) (Maldives) · *borrowed* · confidence: likely
-
-A nakaiy, one of the 27 fixed periods of 13 or 14 days in the Maldivian year: 1 November to 13 November, the sixteenth of Hulhangu, the south-west monsoon. Each nakaiy has its expected weather, and they set the seasons for fishing, planting and harvest.
-
-*No quotation: Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Vihaa' is in copyright and is paraphrased only.*
-> <br>— Shahee Ilyas and Ayeshath Fadwa, Nakaiy Nevi: an indigenous Maldivian calendar system (web application, 2011-2023; compiled from H. A. Maniku, Vanavaru, 1989, and Ahmed Shafeeq, Vonadhona Raajje, 1999; neither opened), entry 'Vihaa' ([source](https://shaheeilyas.com/nakaiynevi/list/))
-
-<sub>The name marks a date. The source says the periods rest on the positions of star groups, sets this name beside the Hindu, Arab and Sinhala names of the mansion and lists its stars, but does not say that Maldivians watched them. The Sun stands at about this mansion on these dates (our reckoning), so the name does not point to a star prominent in the night sky then. That the word goes back to the Sanskrit name is our reading.</sub>
-
-**Tarazu** — Kalasha (Chitral) · *borrowed* · confidence: certain
-
-Seen clearly in the spring month of Amaal Mastruk, it is a sign that the ground will soften the next morning, in time for planting.
-
-*No quotation: UNESCO Intangible Cultural Heritage nomination file No. 01381, "Suri Jagek" (Pakistan) is in copyright and is paraphrased only.*
-> <br>— UNESCO Intangible Cultural Heritage nomination file No. 01381, "Suri Jagek" (Pakistan) ([source](https://ich.unesco.org/doc/src/39069-EN.doc))
-
-<sub>The file says the Libra constellation is known as Tarazu. Meaning and Persian origin (tarāzū, a pair of scales) are ours. In Sindhi the same word is a name of Orion's Belt.</sub>
-
 ## Cepheus
 
 **Modern:** Cepheus · Cepheus  
@@ -17720,6 +19993,45 @@ Recorded in village interviews with Pawra.
 *No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 is in copyright and is paraphrased only.*
 > <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
 
+## Hydra
+
+**Modern:** Hydra · Hydra  
+**Sanskrit database:** `ashlesha` — Āśleṣā (Ashlesha) ([entry](../star-names/star-names.json))  
+**Named in 3 languages:** Hindi, Kuvi, Telugu
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Hindi | महासर्प | *mahāsarpa* | the great serpent | vernacular |
+| Telugu | పాముచుక్క | *pāmu cukka* | snake star | folk |
+| Kuvi | — | *Sarpa* | serpent | borrowed |
+
+**महासर्प · mahāsarpa** — Hindi (Pan-Hindi (national print)) · *vernacular* · confidence: certain
+
+The book's भारतीय नाम for the constellation in its complete 88-constellation concordance. Muley himself notes (p. ~16) that uniform Indian names across languages were still to be settled — the set is part report of circulating usage, part proposal.
+
+*No quotation: Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~134 is in copyright and is paraphrased only.*
+> <br>— Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~134 ([source](https://archive.org/details/akash-gunakar))
+
+<sub>Paraphrased, no quote: the book is in copyright (© Shanti Gunakar Muley, first ed. February 1993). Name read from the printed भारतीय नाम column of the Appendix 4 table on the scan's page images (leaves 172-173). The book grew from serials in Navbharat Times (1988-89) and Saptahik Hindustan (1991-92), so the names reached a national Hindi readership.</sub>
+
+**పాముచుక్క · pāmu cukka** — Telugu (Telangana (survey village te. 10)) · *folk* · confidence: certain
+
+A line of five stars in the shape of a snake: the Āśleṣā asterism.
+
+*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. పాముచుక్క, p. 311 is in copyright and is paraphrased only.*
+> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. పాముచుక్క, p. 311 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
+
+<sub>The source names Āśleṣā; the head of Hydra is the modern equivalent, supplied by us. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
+
+**Sarpa** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The serpent is the deity of Ashlesha, so the name may be the deity’s. The same form is given at Lamthampadu (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
 ## Lupus
 
 **Modern:** Lupus · Lupus  
@@ -17795,6 +20107,43 @@ given as the Hindu name in the dictionary's table of asterisms and constellation
 > <br>— Gopal Chandra Praharaj, Purnnachandra Ordia Bhashakosha, Cuttack: Utkal Sahitya Press, 1931-1940, s.v. ନକ୍ଷତ୍ର (note), p. 4094 ([source](https://archive.org/details/Purnachandra.Odia.Bhashakosha.Complete/Purnachandra.Odia.Bhashakosha-Volume.4-Consonants-Da.to.Pa/page/n470/mode/1up))
 
 <sub>The table prints this as the name in the Hindu system (ହିନ୍ଦୁ ମତରେ ନାମ) beside the Western name, and gives no Odia or local name for the figure. A learned Sanskrit name, not evidence of popular use.</sub>
+
+## Pisces
+
+**Modern:** suggested by the recorders as Pisces · Pisces  
+**Sanskrit database:** `revati` — Revatī (Revati) ([entry](../star-names/star-names.json))  
+**Named in 3 languages:** Kolami, Kuvi, Mavchi
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Kolami | — | *Pande; Beduk* | 'a frog' | tribal |
+| Mavchi | — | *Pola* | beehive | tribal |
+| Kuvi | — | *Reti* | — | borrowed |
+
+**Pande; Beduk** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: disputed
+
+Brings good rain at Landgi Pod and Kakban, an excellent monsoon at Chinchpod.
+
+*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 12, p. 71, and Appendix 1.2.2 (Janguguda), p. 80 is in copyright and is paraphrased only.*
+> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 12, p. 71, and Appendix 1.2.2 (Janguguda), p. 80 ([source](https://arxiv.org/abs/1406.3044))
+
+<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. Identification suggested by the recorders. Beduk is the Marathi word, given beside the Kolami one. The same frog eats the Moon in the Kolam account of a lunar eclipse. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
+
+**Pola** — Mavchi (north-west Maharashtra) · *tribal* · confidence: certain
+
+Recorded in village interviews with Mavchi Bhil.
+
+*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 is in copyright and is paraphrased only.*
+> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
+
+**Reti** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The word looks like a worn form of the Sanskrit name. The same form is given at Lamthampadu (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
 
 ## Piscis Austrinus
 
@@ -17939,6 +20288,45 @@ A technical term of Kerala astronomy: ഭഗണം also means a complete revolut
 
 <sub>Gundert's citation 'Gan.' is a Malayalam mathematical/astronomical work — direct lexical evidence that the technical vocabulary of the Kerala school passed into the general language. Note also ഭഗണന്‍ 'an astrologer' in the same entry.</sub>
 
+## Praesepe and Cancer
+
+**Modern:** Asellus Australis · δ Cancri · Cancer  
+**Sanskrit database:** `pushya` — Puṣya (Asellus Australis) ([entry](../star-names/star-names.json))  
+**Named in 2 languages:** Kuvi, Marathi
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Marathi | धाकटा कुंवर | *dhākaṭā kuṃvara* | the younger son / the little boy | folk |
+| Marathi | तरणा | *taraṇā* | the young one | folk |
+| Kuvi | — | *Pusubilli* | — | borrowed |
+
+**धाकटा कुंवर · dhākaṭā kuṃvara** — Marathi (Maharashtra) · *folk* · confidence: certain
+
+cultivators' name for the eighth nakṣatra
+
+> धाकटा dhākaṭā, कुंवर kuṃvara m (The lad, the youngster.) A name amongst agriculturists for पुष्य the eighth nakshatra, as म्हातारा (the old fellow) is for पुनर्वसु the seventh nakshatra.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. धाकटा कुंवर, p. 437 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A7%E0%A4%BE%E0%A4%95%E0%A4%9F%E0%A4%BE%20%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%B5%E0%A4%B0&searchhws=yes&matchtype=exact))
+
+<sub>Completes the elder/younger prince pair with थोरला कुंवर.</sub>
+
+**तरणा · taraṇā** — Marathi (Maharashtra) · *folk* · confidence: certain
+
+तरणा पाऊस, 'the youngster-rain', the rain of the eighth nakṣatra
+
+> तरणा taraṇā a (तरूण S) Young, adult, arrived at puberty. 2 Adolescent. 3 or तरणा पाऊस m (The lad, or youngster-rain.) A name amongst agriculturists for पुष्य or the eighth नक्षत्र; as म्हातारा (The old fellow) is for पुनर्वसु the seventh नक्षत्र.
+> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. तरणा, p. 368 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A4%E0%A4%B0%E0%A4%A3%E0%A4%BE&searchhws=yes&matchtype=exact))
+
+<sub>The younger member of the pair. Molesworth's own cross-references between तरणा, म्हातारा, थोरला कुंवर and धाकटा कुंवर show a coherent four-name system covering just two asterisms.</sub>
+
+**Pusubilli** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The same page also prints Pusabilli. The first part looks like Pushya; the second is not explained. The Kondhs of Lamthampadu, in the next taluk, say Pushibilli (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
 ## Argo Navis (Carina)
 
 **Modern:** Carina · Carina  
@@ -18049,6 +20437,33 @@ The book's भारतीय नाम for the constellation in its complete 88
 
 <sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. From the paper's Table 2, which pairs each Korku name with a conventional star and its apparent magnitude — the most precise table in this whole body of fieldwork. No gloss is printed.</sub>
 
+## Delphinus
+
+**Modern:** four stars in Delphinus · Delphinus  
+**Sanskrit database:** `dhanishtha` — Śraviṣṭhā (Dhaniṣṭhā) (Rotanev) ([entry](../star-names/star-names.json))  
+**Named in 2 languages:** Kuvi, Mizo (Lushai)
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Mizo (Lushai) | — | *Si-hnawk-khur* | — | tribal |
+| Kuvi | — | *Danosana* | — | borrowed |
+
+**Si-hnawk-khur** — Mizo (Lushai) (the Lushai Hills, Assam (now Mizoram)) · *tribal* · confidence: certain
+
+> Si-hnawk-khur, n . the name of a Lushai constellation comprising four stars in Delphin.
+> <br>— J. Herbert Lorrain, Dictionary of the Lushai Language, Bibliotheca Indica Work No. 261 (Calcutta: The Asiatic Society, 1940), s.v. Si-hnawk-khur, p. 417 ([source](https://dsal.uchicago.edu/cgi-bin/app/lorrain_query.py?page=417))
+
+<sub>Lorrain's dictionary is public domain (he died in 1944) and is quoted verbatim from DSAL's page view. Lorrain's 'Delphin' is Delphinus. Four stars there is Job's Coffin, the little diamond that is the whole of the constellation to the naked eye.</sub>
+
+**Danosana** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The word looks like a worn form of the Sanskrit name. The Kondhs of Lamthampadu, in the next taluk, say Danasanna (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
 ## Draco
 
 **Modern:** Draco · Draco  
@@ -18132,35 +20547,6 @@ A deer-trap set by a mythical character called Pukula.
 > <br>— N.E. Parry, The Lakhers (London: Macmillan, 1932), p. 498 ([source](https://archive.org/details/lakhers032949mbp))
 
 <sub>Parry's footnote refers the identification to Lorrain and Savidge's Grammar and Dictionary of the Lushai Language, where Pukula thang is identified as the constellation Grus — a book distinct from the 1940 Dictionary this file otherwise quotes, and the reason this name is not already here. Parry lists it among the Lushei names for which he could find no Lakher equivalent.</sub>
-
-## Hydra
-
-**Modern:** Hydra · Hydra  
-**Sanskrit database:** `ashlesha` — Āśleṣā (Ashlesha) ([entry](../star-names/star-names.json))  
-**Named in 2 languages:** Hindi, Telugu
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Hindi | महासर्प | *mahāsarpa* | the great serpent | vernacular |
-| Telugu | పాముచుక్క | *pāmu cukka* | snake star | folk |
-
-**महासर्प · mahāsarpa** — Hindi (Pan-Hindi (national print)) · *vernacular* · confidence: certain
-
-The book's भारतीय नाम for the constellation in its complete 88-constellation concordance. Muley himself notes (p. ~16) that uniform Indian names across languages were still to be settled — the set is part report of circulating usage, part proposal.
-
-*No quotation: Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~134 is in copyright and is paraphrased only.*
-> <br>— Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347, and p. ~134 ([source](https://archive.org/details/akash-gunakar))
-
-<sub>Paraphrased, no quote: the book is in copyright (© Shanti Gunakar Muley, first ed. February 1993). Name read from the printed भारतीय नाम column of the Appendix 4 table on the scan's page images (leaves 172-173). The book grew from serials in Navbharat Times (1988-89) and Saptahik Hindustan (1991-92), so the names reached a national Hindi readership.</sub>
-
-**పాముచుక్క · pāmu cukka** — Telugu (Telangana (survey village te. 10)) · *folk* · confidence: certain
-
-A line of five stars in the shape of a snake: the Āśleṣā asterism.
-
-*No quotation: Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. పాముచుక్క, p. 311 is in copyright and is paraphrased only.*
-> <br>— Bhadriraju Krishnamurti (ed.), మాండలిక వృత్తి పదకోశం / Māṇḍalika Vṛttipadakōśam: A Telugu Dialect Dictionary of Occupational Vocabularies, vol. 1, Agriculture, 2nd ed., Hyderabad: Andhra Pradesh Sahitya Akademi, 1974 (1st ed. 1963), ch. "Chukkalu, Kartelu", s.v. పాముచుక్క, p. 311 ([source](https://archive.org/details/in.ernet.dli.2015.388892))
-
-<sub>The source names Āśleṣā; the head of Hydra is the modern equivalent, supplied by us. Literal meaning ours. Romanisation ours: the source prints Telugu only.</sub>
 
 ## Lepus
 
@@ -18297,61 +20683,6 @@ One of the Sanskrit names for the Western constellations that Dikshit credits to
 > <br>— S. B. Dikshit, Jyotirvilas, 2nd ed. (Bombay, 1893; 1st ed. 1892), p. 182 ([source](https://archive.org/details/india.history.resource.92658))
 
 <sub>Quote transcribed verbatim from the scan's page images (leaf = printed page + 25 up to p. 40, + 30 in the taraka chapter), not from the OCR layer, which garbles conjuncts here. Muley (1993) uses the synonymous सर्पधर in Hindi.</sub>
-
-## Pisces
-
-**Modern:** suggested by the recorders as Pisces · Pisces  
-**Named in 2 languages:** Kolami, Mavchi
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Kolami | — | *Pande; Beduk* | 'a frog' | tribal |
-| Mavchi | — | *Pola* | beehive | tribal |
-
-**Pande; Beduk** — Kolami (Kolam villages of Yavatmal and Chandrapur districts, Vidarbha, Maharashtra, and adjoining Adilabad, Telangana) · *tribal* · confidence: disputed
-
-Brings good rain at Landgi Pod and Kakban, an excellent monsoon at Chinchpod.
-
-*No quotation: M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 12, p. 71, and Appendix 1.2.2 (Janguguda), p. 80 is in copyright and is paraphrased only.*
-> <br>— M.N. Vahia, Ganesh Halkare, Kishore Menon and Harini Calamur, 'The astronomy of two Indian tribes: the Banjaras and the Kolams', Journal of Astronomical History and Heritage, 17(1), 65-84 (2014), Table 2 row 12, p. 71, and Appendix 1.2.2 (Janguguda), p. 80 ([source](https://arxiv.org/abs/1406.3044))
-
-<sub>In copyright: the finding is paraphrased and `quote` is null, the convention this database already uses for the Gondi entries in tribal.json. Identification suggested by the recorders. Beduk is the Marathi word, given beside the Kolami one. The same frog eats the Moon in the Kolam account of a lunar eclipse. From the village-by-village appendix rather than the summary tables, which is where most of the Kolam and Banjara vocabulary actually is; the appendix was re-read after Vahia, Yadav and Menon's NCSM book (see the caveats) showed that this compilation had worked from the tables alone.</sub>
-
-**Pola** — Mavchi (north-west Maharashtra) · *tribal* · confidence: certain
-
-Recorded in village interviews with Mavchi Bhil.
-
-*No quotation: S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 is in copyright and is paraphrased only.*
-> <br>— S. Shetye, G. Halkare and A. Sule, 'Cultural astronomy of the Bhil, Pawra and Kokna ethnic communities in western India', Journal of Astronomical History and Heritage 26(2), 2023, p. 465 ([source](https://www.sciengine.com/doi/pdf/01C735FA29834EACB05B467A4D52D040))
-
-## Praesepe and Cancer
-
-**Modern:** Asellus Australis · δ Cancri · Cancer  
-**Sanskrit database:** `pushya` — Puṣya (Asellus Australis) ([entry](../star-names/star-names.json))  
-**Named in 1 languages:** Marathi
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Marathi | धाकटा कुंवर | *dhākaṭā kuṃvara* | the younger son / the little boy | folk |
-| Marathi | तरणा | *taraṇā* | the young one | folk |
-
-**धाकटा कुंवर · dhākaṭā kuṃvara** — Marathi (Maharashtra) · *folk* · confidence: certain
-
-cultivators' name for the eighth nakṣatra
-
-> धाकटा dhākaṭā, कुंवर kuṃvara m (The lad, the youngster.) A name amongst agriculturists for पुष्य the eighth nakshatra, as म्हातारा (the old fellow) is for पुनर्वसु the seventh nakshatra.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. धाकटा कुंवर, p. 437 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A7%E0%A4%BE%E0%A4%95%E0%A4%9F%E0%A4%BE%20%E0%A4%95%E0%A5%81%E0%A4%82%E0%A4%B5%E0%A4%B0&searchhws=yes&matchtype=exact))
-
-<sub>Completes the elder/younger prince pair with थोरला कुंवर.</sub>
-
-**तरणा · taraṇā** — Marathi (Maharashtra) · *folk* · confidence: certain
-
-तरणा पाऊस, 'the youngster-rain', the rain of the eighth nakṣatra
-
-> तरणा taraṇā a (तरूण S) Young, adult, arrived at puberty. 2 Adolescent. 3 or तरणा पाऊस m (The lad, or youngster-rain.) A name amongst agriculturists for पुष्य or the eighth नक्षत्र; as म्हातारा (The old fellow) is for पुनर्वसु the seventh नक्षत्र.
-> <br>— J. T. Molesworth, A Dictionary, Marathi and English, 2nd ed. rev. and enl. (Bombay: Bombay Education Society's Press, 1857), s.v. तरणा, p. 368 ([source](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%A4%E0%A4%B0%E0%A4%A3%E0%A4%BE&searchhws=yes&matchtype=exact))
-
-<sub>The younger member of the pair. Molesworth's own cross-references between तरणा, म्हातारा, थोरला कुंवर and धाकटा कुंवर show a coherent four-name system covering just two asterisms.</sub>
 
 ## Antlia
 
@@ -18533,22 +20864,6 @@ The book's भारतीय नाम for the constellation in its complete 88
 > <br>— Gunakar Muley, Akash Darshan (New Delhi: Rajkamal Prakashan, 1993), Appendix 4, 'Tara-mandal suchi', pp. 344-347 ([source](https://archive.org/details/akash-gunakar))
 
 <sub>Paraphrased, no quote: the book is in copyright (© Shanti Gunakar Muley, first ed. February 1993). Name read from the printed भारतीय नाम column of the Appendix 4 table on the scan's page images (leaves 172-173). The book grew from serials in Navbharat Times (1988-89) and Saptahik Hindustan (1991-92), so the names reached a national Hindi readership.</sub>
-
-## Delphinus
-
-**Modern:** four stars in Delphinus · Delphinus  
-**Named in 1 languages:** Mizo (Lushai)
-
-| Language | Name | Romanized | Literally | Register |
-|---|---|---|---|---|
-| Mizo (Lushai) | — | *Si-hnawk-khur* | — | tribal |
-
-**Si-hnawk-khur** — Mizo (Lushai) (the Lushai Hills, Assam (now Mizoram)) · *tribal* · confidence: certain
-
-> Si-hnawk-khur, n . the name of a Lushai constellation comprising four stars in Delphin.
-> <br>— J. Herbert Lorrain, Dictionary of the Lushai Language, Bibliotheca Indica Work No. 261 (Calcutta: The Asiatic Society, 1940), s.v. Si-hnawk-khur, p. 417 ([source](https://dsal.uchicago.edu/cgi-bin/app/lorrain_query.py?page=417))
-
-<sub>Lorrain's dictionary is public domain (he died in 1944) and is quoted verbatim from DSAL's page view. Lorrain's 'Delphin' is Delphinus. Four stars there is Job's Coffin, the little diamond that is the whole of the constellation to the naked eye.</sub>
 
 ## Equuleus
 
@@ -19145,6 +21460,24 @@ The book's भारतीय नाम for the constellation in its complete 88
 
 <sub>Paraphrased, no quote: the book is in copyright (© Shanti Gunakar Muley, first ed. February 1993). Name read from the printed भारतीय नाम column of the Appendix 4 table on the scan's page images (leaves 172-173). The book grew from serials in Navbharat Times (1988-89) and Saptahik Hindustan (1991-92), so the names reached a national Hindi readership.</sub>
 
+## Śatabhiṣaj (Lambda Aquarii region)
+
+**Sanskrit database:** `shatabhishaj` — Śatabhiṣaj (Hydor) ([entry](../star-names/star-names.json))  
+**Named in 1 languages:** Kuvi
+
+| Language | Name | Romanized | Literally | Register |
+|---|---|---|---|---|
+| Kuvi | — | *Satabisi* | — | borrowed |
+
+**Satabisi** — Kuvi (Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh) · *borrowed* · confidence: likely
+
+The name of a star-day in the priest’s count.
+
+*No quotation: Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 is in copyright and is paraphrased only.*
+> <br>— Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 22 ([source](https://censusindia.gov.in/nada/index.php/catalog/32753))
+
+<sub>Identified by its place in the count, which runs from Hasta to Uttara Phalguni; the matching is ours. The book says that the priest looks at the stars and counts them in this order, and that days are named by them. It does not say which star in the sky each name belongs to. The word looks like a worn form of the Sanskrit name. The Kondhs of Lamthampadu, in the next taluk, say Sathabishi (Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 10, Village Survey Monograph: Lamthampadu, Paderu Taluk, Visakhapatnam District (1964), p. 40). The book calls the language Kue; Kuvi is our label.</sub>
+
 ## Findings, per research file
 
 ### Hindi, Urdu, Punjabi & Rajasthani
@@ -19234,6 +21567,18 @@ The hammer story now has names in two Munda languages. Kharia: God threw his ham
 ### Bengal, Bangladesh and Odisha (survey of December 2026)
 
 New Odia and Bengali names, chiefly from the dictionaries of Praharaj and Jnanendramohan Das, with Rohingya, Marma, Kumi and Kokborok words. Bengali uses 'seven brothers' for both the Pleiades and Ursa Major. A set of learned Odia names for western constellations comes from one printed table. NEGATIVE FINDINGS. No star, asterism or planet name was found in the four-volume dictionary of Chittagong speech, and no sowing by stars in Lewin or Hutchinson on the Hill Tracts.
+
+### Words for Sun, Moon and star from the Linguistic Survey of India (survey of December 2026, second round)
+
+Grierson's Comparative Vocabulary (1928) prints the same short list of English words for each language and dialect of the Linguistic Survey, side by side. Three of its rows are read here: Sun, Moon and star. For most of these languages this is their only entry in the database, and it says no more than that the language has the word. Words for star were taken for languages that had none here; words for Sun and Moon only for some languages, or where the word has a meaning of its own. NEGATIVE FINDINGS. The vocabulary has no rows for a named star, a planet or a constellation, so its silence on them means nothing.
+
+### Village surveys, the Maharashtra Shabdakosh and older ethnographies (survey of December 2026, second round)
+
+Names from four kinds of book not used before. The Maharashtra Shabdakosh (1932-38) records what Marathi farmers call the rains under each lunar mansion: an old man and a young prince, the beaters, the blind ones, the rats and the cats. The village survey monographs of the 1961 Census add Kuvi and Kannada names collected in single villages. Breeks's word lists of 1873 give the Nilgiri languages side by side, and Hutton's article of 1925 gives names from Assam and the Naga Hills. A few more come from Thurston, Crooke, Marshall and Bhaduri. NEGATIVE FINDINGS. In the parts of the Shabdakosh searched, no folk name was found for the rainbow, or for a constellation outside the lunar mansions, beyond the textbook names already held. The Census monographs seldom name a star at all: most give only the rules for an eclipse and the pole star shown to a bride.
+
+### Hazara and the Tajik valleys (survey of December 2026, second round)
+
+A small set from beyond the north-western edge of this database, entered because the calendars it belongs to are in sky-lore/. Hazaragi has its own word for the Pleiades, mechid, on which a whole winter's count is built. In the Tajik valleys Sirius is the cold star or the frost star, whose dawn rising ends the growing year, and the Pleiades are seven brothers. NEGATIVE FINDINGS. The fuller accounts of the Yazgulem and Yaghnob calendars (2023 and 2024) could not be opened.
 
 ## Caveats, per research file
 
@@ -19468,3 +21813,20 @@ Read these before treating any entry as settled.
 ### Bengal, Bangladesh and Odisha (survey of December 2026)
 
 - The learned Odia constellation names are marked as borrowed. They are not evidence of popular use.
+
+### Words for Sun, Moon and star from the Linguistic Survey of India (survey of December 2026, second round)
+
+- The language labels are the Survey's, matched here to present names and ISO codes. Where the match is ours, or the label covers a dialect, the entry says so.
+- The Survey's words were sent in by many correspondents between about 1894 and 1928. Spelling follows its own system, and no native script is supplied.
+- Volume III part I of the Survey, on the Himalayan and North Assam groups, was not read; its languages are known here only from the comparative lists.
+
+### Village surveys, the Maharashtra Shabdakosh and older ethnographies (survey of December 2026, second round)
+
+- The Shabdakosh, the 1961 Census monographs, Hutton, Bhaduri and Bhattacharya are treated as still in copyright and are paraphrased.
+- Marathi names of the rains belong to the time the Sun spends in a lunar mansion. The star itself cannot be seen then.
+- Gundert's Malayalam proverbs of 1845 and 1850 were not read, and neither were thirteen Census village surveys of Tamil Nadu.
+
+### Hazara and the Tajik valleys (survey of December 2026, second round)
+
+- These languages are spoken outside South Asia, apart from the Hazara of Quetta. A consumer that wants South Asia only should leave this file out.
+- The Tajik names are given in the Cyrillic of the Russian papers, which do not use the special Tajik letters. The roman form is made from it here.

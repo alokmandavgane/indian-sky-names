@@ -23,6 +23,13 @@ watching for a sign: stories of the Sun, Moon and stars, eclipse and comet belie
 months and hours, instruments, and the people who know these things. It has the same fields as a practice
 without `observed`, `when`, `decides`, `detail`, `place` and `status`, and a `topic` in place of `section` and `sky`.
 
+A proverb, or a name for the rain of a star period, is `lore` or a time word when the source names nobody who acts on it.
+The same star period is a practice when farmers sow by it, although the star itself is hidden behind the Sun then;
+`observed` and `sky_test` say so.
+
+The region group *Afghanistan and Central Asia* lies outside South Asia. It is here for comparison
+with the star counts and skyline marks of Ladakh, Hunza and Chitral.
+
 `time-words.json` holds words for what the sky measures out: phases of the Moon, seasons, leap
 months, solstices, and the solar periods of the farming year. They are not names of stars, so they
 are kept out of `star-names-local/`.

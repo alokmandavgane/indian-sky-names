@@ -259,6 +259,39 @@
   "notes": null
  },
  {
+  "id": "sayings-for-a-rising-and-a-bright-moon",
+  "topic": "sun-moon",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Sayings for a rising and a bright moon",
+  "statement": "In the speech of the Man country the moon blossoms when it rises. A second phrase, not tied to a place, has the moon ripen when the full disc gives its light.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra; the first phrase from the Man country (Mandesh)",
+  "terms": [
+   {
+    "native": "चंद्र मोहरणें",
+    "roman": "candra mōharaṇēṃ",
+    "meaning": "for the moon to blossom: moonrise"
+   },
+   {
+    "native": "चंद्र पिकणें",
+    "roman": "candra pikaṇēṃ",
+    "meaning": "for the moon to ripen: full moonlight"
+   }
+  ],
+  "modern_basis": null,
+  "sky_test": null,
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. चंद्र, p. 1138",
+  "source_type": "dictionary",
+  "source_date": "1934",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Only the first phrase is marked as belonging to Man."
+ },
+ {
   "id": "black-cow-at-night-left-alone",
   "topic": "sun-moon",
   "region_group": "Central India and Chota Nagpur",
@@ -926,6 +959,61 @@
   "notes": null
  },
  {
+  "id": "bhuiya-and-oraon-a-white-cock-for-the-sun-at-sowing-time",
+  "topic": "sun-moon",
+  "region_group": "Central India and Chota Nagpur",
+  "subject": "Bhuiya and Oraon: a white cock for the Sun at sowing time",
+  "statement": "The Bhuiyas and Oraons worship the Sun as Boram or Dharm Devata, the godling of pity, and give him a white cock at the sowing season.",
+  "community": "Bhuiya and Oraon",
+  "language": null,
+  "region": "Central Indian hills (Chota Nagpur)",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Borâm",
+    "meaning": "the Sun as a god"
+   },
+   {
+    "native": null,
+    "roman": "Dharm Devatâ",
+    "meaning": "the Sun as “the godling of pity”"
+   }
+  ],
+  "modern_basis": "Sun",
+  "sky_test": null,
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 9",
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "He is worshipped by the Bhuiyas and Orâons as Borâm or Dharm Devatâ, “the godling of pity,” and is propitiated at the sowing season by the sacrifice of a white cock.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "The season sets the time, not anything watched in the sky, so it is not entered as a practice. Crooke has it from Dalton’s Descriptive Ethnology. He says only that these peoples live along the Central Indian hills; “Chota Nagpur” is ours."
+ },
+ {
+  "id": "korku-of-hoshangabad-a-white-goat-for-the-sun-once-in-three",
+  "topic": "sun-moon",
+  "region_group": "Central India and Chota Nagpur",
+  "subject": "Korku of Hoshangabad: a white goat for the Sun once in three years",
+  "statement": "The Sun is the tribal god of the Korkus of Hoshangabad. They pour him no water, as Hindus do; instead, once in three years, the head of each family goes outside the village on a Sunday in April or May and offers a white she-goat and a white fowl, facing east.",
+  "community": "Korku",
+  "language": "Korku",
+  "region": "Hoshangabad district, Madhya Pradesh",
+  "terms": [],
+  "modern_basis": "Sun",
+  "sky_test": null,
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 10",
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "once in three years the head of each family, on some Sunday in April or May, offers outside the village a white she-goat and a white fowl, turning his face to the East during the sacrifice.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Crooke takes it from Elliott’s Hoshangabad Settlement Report, p. 255, which we did not open. The day is set by the weekday and the season, not by anything watched in the sky, so it is not entered as a practice."
+ },
+ {
   "id": "kwoto-ties-the-sun-with-a-stone-chain",
   "topic": "sun-moon",
   "region_group": "South India",
@@ -1243,6 +1331,39 @@
   "notes": null
  },
  {
+  "id": "the-ebb-is-lowest-as-the-moon-sets",
+  "topic": "sun-moon",
+  "region_group": "Coasts and islands",
+  "subject": "The ebb is lowest as the moon sets",
+  "statement": "Nikhar, or nikhar-ohat, is a very great ebb, or one that has run right out. A school reader of 1875 gives the rule: the sea goes down for some six hours, is lowest once the moon is gone, and then rests for twelve minutes.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra coast",
+  "terms": [
+   {
+    "native": "निखार",
+    "roman": "nikhāra",
+    "meaning": "a very great ebb; the ebb run right out"
+   },
+   {
+    "native": "निखारओहट",
+    "roman": "nikhāraōhaṭa",
+    "meaning": "the same"
+   }
+  ],
+  "modern_basis": "The rule fits a coast where high water comes about six hours before moonset; the true interval differs from harbour to harbour.",
+  "sky_test": "The Moon takes about six hours from its highest point to its setting, so the rule holds where high water comes with the Moon at its highest. The interval of each harbour was not checked.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. निखार, निखारओहट, p. 1842",
+  "source_type": "dictionary",
+  "source_date": "1935",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The dictionary takes this from a Marathi school reader of 1875. The entry names no place and no sailors or fishers who used the rule; the coast is our reading."
+ },
+ {
   "id": "the-old-woman-spinning-in-the-moon",
   "topic": "sun-moon",
   "region_group": "Bengal, Odisha and Assam",
@@ -1297,6 +1418,28 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "sylhet-the-old-woman-spinning-in-the-moon",
+  "topic": "sun-moon",
+  "region_group": "Bengal, Odisha and Assam",
+  "subject": "Sylhet: the old woman spinning in the moon",
+  "statement": "Hindus of Sylhet see in the Moon’s dark spots an old woman at work with her spindle, and the fine threads that float on the wind on clear autumn days are called the “old woman’s threads”. Some Muslims see rows of palm trees; others see a woman at her threshing and a dog next to her.",
+  "community": "Hindus and Muslims of Sylhet",
+  "language": "Sylheti",
+  "region": "Sylhet district (now Bangladesh)",
+  "terms": [],
+  "modern_basis": "Moon",
+  "sky_test": null,
+  "citation": "Padma Nath Bhattacharjee (Padmanath Bhattacharya Vidyavinod), \"Folkcustom and Folklore of the Sylhet District in India\", Man in India, vol. X (Ranchi, 1930), p. 118",
+  "source_type": "signed article",
+  "source_date": "1930",
+  "source_url": "https://archive.org/details/dli.ministry.16698",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The floating threads are probably gossamer; the article does not say so. The article does not name the language; Sylheti is our label."
  },
  {
   "id": "an-earlier-fiercer-sun-shot-dead",
@@ -2020,6 +2163,72 @@
   "notes": null
  },
  {
+  "id": "lhota-the-sun-is-a-burning-metal-plate",
+  "topic": "sun-moon",
+  "region_group": "North-eastern hills",
+  "subject": "Lhota: the Sun is a burning metal plate",
+  "statement": "The Lhota picture the Sun as a burning disc of hard metal, about as wide as the patch that one basketful of seed will plant.",
+  "community": "Lhota Naga",
+  "language": "Lotha Naga",
+  "region": "Naga Hills (Nagaland)",
+  "terms": [],
+  "modern_basis": "Sun",
+  "sky_test": null,
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), pp. 116–117",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Hutton takes this from J. P. Mills, The Lhota Nagas, p. 172."
+ },
+ {
+  "id": "rangpang-how-sun-and-moon-changed-sexes",
+  "topic": "sun-moon",
+  "region_group": "North-eastern hills",
+  "subject": "Rangpang: how sun and moon changed sexes",
+  "statement": "Sun and Moon began as sister and brother. The Moon knew of plants that became meat in the pot, and he told his sister on condition that she kept it to herself. She let the monkey know, and soon nobody was ignorant of it. He scolded her, and she took it so badly that she scorched the world until nothing was left alive. The Moon perished as well, struck by a branch that dropped from a withered tree, and sorrow killed the Sun. In the end both were born again, each with the other’s sex.",
+  "community": "Rangpang Naga (Tangsa)",
+  "language": null,
+  "region": "Patkai hills (Arunachal Pradesh and Myanmar)",
+  "terms": [],
+  "modern_basis": "Sun and Moon",
+  "sky_test": null,
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), pp. 117–118",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Hutton had it from R. N. De, and uses it to link peoples who call the Sun male with those who call it female. He adds that the change of sex is not in the usual Naga story. He places the Rangpang in the Patkai only; Tangsa and the modern states are our labels."
+ },
+ {
+  "id": "angami-a-nettle-tree-in-the-moon",
+  "topic": "sun-moon",
+  "region_group": "North-eastern hills",
+  "subject": "Angami: a nettle tree in the moon",
+  "statement": "The marks on the Moon are a giant nettle tree, and the Moon itself is as large as a field.",
+  "community": "Angami Naga",
+  "language": "Angami Naga",
+  "region": "Naga Hills (Nagaland)",
+  "terms": [],
+  "modern_basis": "lunar maria",
+  "sky_test": null,
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 119",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
   "id": "on-the-dark-night-the-moon-is-at-home-on-earth",
   "topic": "sun-moon",
   "region_group": "Sanskrit and Pali texts",
@@ -2247,6 +2456,92 @@
   "notes": null
  },
  {
+  "id": "hazara-and-aimaq-the-moon-and-the-pleiades-at-war",
+  "topic": "star-story",
+  "region_group": "Afghanistan and Central Asia",
+  "subject": "Hazara and Aimaq: the Moon and the Pleiades at war",
+  "statement": "The Hazara have names for the days of a meeting: near each other, side by side, rubbing, chasing, finished. In Waras people say at the end that the toghal is over but its guard has stayed. The author takes this as a fight between the Moon and the Pleiades. The northern Aimaq say so outright and call it the battle of the two; among them it is mostly shepherds who keep the count.",
+  "community": "Hazara; northern Chahar Aimaq",
+  "language": "Hazaragi; Aimaq speech (not named in the source)",
+  "region": "Hazarajat and the northern Aimaq country, Afghanistan",
+  "terms": [
+   {
+    "native": null,
+    "roman": "toghal kado",
+    "meaning": "they are near each other"
+   },
+   {
+    "native": null,
+    "roman": "baghal k.",
+    "meaning": "side by side"
+   },
+   {
+    "native": null,
+    "roman": "mur(u)la k.",
+    "meaning": "they rub each other"
+   },
+   {
+    "native": null,
+    "roman": "barghula k.",
+    "meaning": "they chase"
+   },
+   {
+    "native": null,
+    "roman": "merim",
+    "meaning": "I or we go: the fourth day in Jaghori"
+   },
+   {
+    "native": null,
+    "roman": "ter mesha",
+    "meaning": "they have finished"
+   },
+   {
+    "native": null,
+    "roman": "jang-i-mah-o-parmi",
+    "meaning": "the battle of the Moon and the Pleiades"
+   }
+  ],
+  "modern_basis": "the Moon approaches, passes and leaves the Pleiades",
+  "sky_test": "The Moon moves about 13 degrees a day, so three nights cover a real meeting and seven is generous.",
+  "citation": "Klaus Ferdinand, Preliminary Notes on Hazāra Culture (The Danish Scientific Mission to Afghanistan 1953–55), Hist. Filos. Medd. Dan. Vid. Selsk. 37, no. 5, Copenhagen: Munksgaard, 1959, pp. 41–43",
+  "source_type": "ethnography",
+  "source_date": "1959",
+  "source_url": "http://publ.royalacademy.dk/books/242/1470",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Terms as the author prints them; k. stands for kado. He found only five day-names, though a toghal is said to last seven days. Parmi is the Aimaq word as printed; elsewhere on p. 41 he gives Afghan Persian parwīn. The same word, Parmi, is reported for the Pleiades in Yaghnob (Dubova and others 2025, p. 292)."
+ },
+ {
+  "id": "khingou-valley-the-hen-and-her-chicks-behind-the-pleiades",
+  "topic": "star-story",
+  "region_group": "Afghanistan and Central Asia",
+  "subject": "Khingou valley: the Hen and her Chicks behind the Pleiades",
+  "statement": "Six people knew of this star. The fullest account makes the Hen yellowish or red, with faint Chicks around her that grow in number in clear air. She comes up behind Parvin, the Pleiades, and in September both are high long before dawn.",
+  "community": "Tajiks of the Khingou valley",
+  "language": "Tajik",
+  "region": "Khingou valley, Tajikistan",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Murgh",
+    "meaning": "\"hen\": Aldebaran with the Hyades"
+   }
+  ],
+  "modern_basis": "Aldebaran and the Hyades",
+  "sky_test": "Fits: Aldebaran is orange, stands among the Hyades, rises about an hour and a quarter after the Pleiades and is high before dawn in September.",
+  "citation": "N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, pp. 293–295",
+  "source_type": "field survey",
+  "source_date": "2025",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Interviews with 56 people in 21 villages, 2023. The identification is the authors'. That the hen and chicks are the Pleiades in much of South Asia, so that this is a different figure, is our remark."
+ },
+ {
   "id": "agast-rises-on-17-bhado-from-the-south",
   "topic": "star-story",
   "region_group": "Punjab and the northern plains",
@@ -2301,6 +2596,72 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "aheriya-the-ancestor-who-chased-the-sun-to-abolish-night",
+  "topic": "star-story",
+  "region_group": "Punjab and the northern plains",
+  "subject": "Aheriya: the ancestor who chased the Sun to abolish night",
+  "statement": "Priyavrata, whom the Aheriyas claim as their ancestor, was vexed that the Sun lights only half the earth at a time. He drove after it seven times round the earth in a flaming car, meaning to turn night into day, until Brahma stopped him. His wheel-ruts are the seven oceans.",
+  "community": "Aheriya",
+  "language": null,
+  "region": "central Doab between Ganges and Yamuna, Uttar Pradesh",
+  "terms": [],
+  "modern_basis": "Sun, day and night",
+  "sky_test": null,
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 9",
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "who being dissatisfied that only half the earth was at one time illuminated by the rays of the sun, followed him seven times round the earth in his flaming car, resolved to turn night into day.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "The story of Priyavrata is in the Puranas; what is local is that the Aheriyas make him their forefather."
+ },
+ {
+  "id": "gondar-karnal-the-sage-s-shoe-left-the-mark-on-the-moon",
+  "topic": "star-story",
+  "region_group": "Punjab and the northern plains",
+  "subject": "Gondar, Karnal: the sage’s shoe left the mark on the moon",
+  "statement": "The Moon fell in love with Ahalya, the wife of the sage Gautama, and came to her while he was away. Gautama found them, turned her to stone and threw his shoe at the Moon; the black mark is there still. The tale is set at Gondar in Karnal district. In another telling it was Brihaspati, on his way back from the Ganges, who threw his wet loin-cloth.",
+  "community": null,
+  "language": null,
+  "region": "Gondar, Karnal district, Haryana",
+  "terms": [],
+  "modern_basis": "lunar maria",
+  "sky_test": null,
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, pp. 13–14",
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "then he threw his shoe at the moon, which left a black mark, and this remains to this day.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Crooke does not say who tells the tale; he says only that the scene “has been localized at Gondar in the Karnâl District” (top of p. 14)."
+ },
+ {
+  "id": "upper-india-the-stars-are-cattle-and-the-moon-their-herdsman",
+  "topic": "star-story",
+  "region_group": "Punjab and the northern plains",
+  "subject": "Upper India: the stars are cattle and the moon their herdsman",
+  "statement": "Women teach their children that the stars are cattle and the Moon the herdsman who minds them.",
+  "community": "women of Upper India",
+  "language": null,
+  "region": "“Upper India”: the plains of Uttar Pradesh and around",
+  "terms": [],
+  "modern_basis": "Moon and stars",
+  "sky_test": null,
+  "citation": "W. Crooke, The Popular Religion and Folk-Lore of Northern India, new edition, revised and illustrated, Westminster: Constable, 1896, vol. I, p. 25",
+  "source_type": "folklore collection",
+  "source_date": "1896",
+  "source_url": "https://archive.org/details/popularreligionf01croouoft",
+  "quote": "in Upper India women are fond of teaching their children that the stars are kine and the moon their shepherd",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Crooke names no district."
  },
  {
   "id": "a-blast-from-the-stars-on-uncovered-horses",
@@ -2567,6 +2928,39 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": "Not localised."
+ },
+ {
+  "id": "kolayat-the-pleiades-are-six-girls-coming-down-to-bathe",
+  "topic": "star-story",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Kolayat: the Pleiades are six girls coming down to bathe",
+  "statement": "Six pious Brahmin girls, Manda, Mandakini, Mada, Narbada, Shubhda and Bida, lived an ascetic life beside the lake at Kolayat. Bathing at Triveni one Magh they saw the young sage Narad and heard him sing, and lost their hearts and with them their standing. In remorse they gave up their life by the lake, and were turned into six bright stars, the Krittikas. They still love the lake: all through the month of Kartik they can be seen each morning getting ready to bathe in it. Pilgrims bathe there in the same month, above all in its last five days, Bhishma Panchak, and at the Kartik full moon.",
+  "community": "villagers of Mudh and pilgrims to Kolayat",
+  "language": "Marwari (Rajasthani)",
+  "region": "Kolayat lake, near Mudh, Bikaner district, Rajasthan",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Bhishma Panchak",
+    "meaning": "the last five days of Kartik"
+   },
+   {
+    "native": null,
+    "roman": "Krittikas",
+    "meaning": "the six stars of the Pleiades"
+   }
+  ],
+  "modern_basis": "the Pleiades (Alcyone, η Tau) before sunrise, October–November",
+  "sky_test": "At Kolayat (27.8° N), 1960: at first light the Pleiades stand 59 degrees up in the west on 6 October, 45 on 20 October, 31 on 3 November (about the Kartik full moon that year) and 10 on 25 November, going down toward the west-north-west. So in Kartik, morning by morning, they do sink toward the horizon, as if to the water.",
+  "citation": "Census of India 1961, Vol. XIV, Rajasthan, Part VI-B, Village Survey Monograph: Mudh, Kolayat Tahsil, Bikaner District (1965), p. 47",
+  "source_type": "field survey",
+  "source_date": "1965",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32959",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The survey gives the tale as one of those the Skanda Purana tells of the place; we have not traced it there. A second scan of the same monograph (catalogue no. 32772) shows the same page. It also puts the six stars near the Great Bear, which is where the Puranic wives of the sages belong, not where the Pleiades are. It does not say that anyone waits for the stars before bathing: the link between the sighting and the bath is in the story. That the stars stand in the west is our calculation; the page does not say where they are. The survey says that the people of Mudh speak Marwari; it prints the tale in English only."
  },
  {
   "id": "dormitories-copied-from-the-moon-and-stars",
@@ -3156,6 +3550,66 @@
   "notes": null
  },
  {
+  "id": "munda-three-seasons-each-with-its-own-stars",
+  "topic": "star-story",
+  "region_group": "Central India and Chota Nagpur",
+  "subject": "Munda: three seasons, each with its own stars",
+  "statement": "Each of the three seasons has a presiding group of stars: the hot season (jete sa) the Great Bear, called parkom kumru ipil, “bedstead-thief star”; the rains (jargida) the Milky Way, Gai hora, “the path of the cows”, whose dust is said to send down the rain; and the cold season (rabang sa) Orion, har juait ipil, “plough and ploughshare star”.",
+  "community": "Munda",
+  "language": "Mundari",
+  "region": "Chota Nagpur (Jharkhand)",
+  "terms": [
+   {
+    "native": null,
+    "roman": "parkom kumru ipil",
+    "meaning": "bedstead-thief star, the Great Bear"
+   },
+   {
+    "native": null,
+    "roman": "Gai hora",
+    "meaning": "the path of the cows, the Milky Way"
+   },
+   {
+    "native": null,
+    "roman": "har juait ipil",
+    "meaning": "plough and ploughshare star, Orion"
+   }
+  ],
+  "modern_basis": "Big Dipper, Milky Way, Orion",
+  "sky_test": "At Ranchi (23.3° N) the Dipper stands high in the north on evenings of April and May, the summer Milky Way crosses overhead on evenings of July to September, and Orion rules the evenings of December to February, so each group does belong to the evening sky of its season.",
+  "citation": "M. B. Bhaduri, \"Some Munda Religious Ceremonies and their System of Reckoning Time\", Man in India, vol. XXIV (Ranchi, 1944), pp. 148–149",
+  "source_type": "signed article",
+  "source_date": "1944",
+  "source_url": "https://archive.org/details/in.gov.ignca.33429",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Bhaduri does not say that the Mundas fix the start of a season by these stars; for the hot season he names the flowering of the sal tree as the sign. The three star names are already in the catalogue from his 1922 paper."
+ },
+ {
+  "id": "palamau-the-moon-hid-her-children-and-stained-her-lips-with",
+  "topic": "star-story",
+  "region_group": "Central India and Chota Nagpur",
+  "subject": "Palamau: the moon hid her children and stained her lips with betel",
+  "statement": "At Orea, where nearly all are Kharwars or Parhaiyas, they say that the Sun had sixteen children and the Moon had the stars. The Moon hid hers, reddened her lips with betel and told the Sun that she had eaten them. So he ate his own. At Nareshgarh it was the Ganga who set the Moon on to do it, fearing that the Sun’s heat would end creation; and the Sun, when he saw that he was tricked, ran to kill the Moon, which is why she is full on one day only of the month and rises in the east as he goes down in the west.",
+  "community": "villagers of Orea and Nareshgarh, mostly Kharwar and Parhaiya",
+  "language": "Sadri (Sadari)",
+  "region": "Orea and Nareshgarh, then Palamau district, Bihar (now in Jharkhand)",
+  "terms": [],
+  "modern_basis": "the full Moon opposite the Sun; stars by night",
+  "sky_test": "The full Moon does rise as the Sun sets, as the Nareshgarh story says.",
+  "citation": "Census of India 1961, Vol. IV, Bihar, Part VI, nos. 6–8, Village Survey Monograph: Ghutua, Orea and Nareshgarh, District Palamau (1969), p. 68, 121",
+  "source_type": "field survey",
+  "source_date": "1969",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32961",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The survey gives these as village legends and names no teller or tribe. It says that the Kharwars and Parhaiyas of Orea speak Sadari; we did not find a language named for Nareshgarh. Both villages have the betel; only Orea counts sixteen children of the Sun."
+ },
+ {
   "id": "keirt-and-childbirth",
   "topic": "star-story",
   "region_group": "South India",
@@ -3278,6 +3732,28 @@
   "notes": "Told to Rivers in the Nilgiris; he was also told that Keirt was a Badaga word."
  },
  {
+  "id": "toda-a-chieftain-s-buffaloes-are-the-milky-way",
+  "topic": "star-story",
+  "region_group": "South India",
+  "subject": "Toda: a chieftain’s buffaloes are the Milky Way",
+  "statement": "A Toda chieftain, taken up into the land of the blessed, is believed to be feeding his buffaloes there still, for a Toda can picture no happiness without that work. His herd, with those of other famous dead Todas, is seen as the pale patches of the Milky Way. The story is sung by the Badagas in a ballad.",
+  "community": "Toda, told in a Badaga poem",
+  "language": "Badaga",
+  "region": "Nilgiri Hills, Tamil Nadu",
+  "terms": [],
+  "modern_basis": "the Milky Way",
+  "sky_test": null,
+  "citation": "F. Metz, The Tribes Inhabiting the Neilgherry Hills: their social customs and religious rites, Madras, 1856, pp. 29–32",
+  "source_type": "ethnographic monograph",
+  "source_date": "1856",
+  "source_url": "https://archive.org/details/tribesinhabitin00metzgoog",
+  "quote": "his buffaloes as well as those of other deceased Toda celebrities are represented, they fancy, by the nebulœ of the milky way",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "The author was the Basel missionary F. Metz. The title page has no name: it says “From the rough notes of a German missionary”, edited by a friend. He gives the belief as the Todas’ own and the ballad as the Badagas’. The chieftain is the Koturu-Peiky of the ballad (pp. 29–32): a fairy gave him one of her hairs, he put it on his head and looked upwards, and he was taken to the other world."
+ },
+ {
   "id": "stars-are-burning-arrows-stuck-in-the-sky",
   "topic": "star-story",
   "region_group": "Coasts and islands",
@@ -3353,6 +3829,72 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "sora-orion-s-belt-is-the-groom-s-palm-wine",
+  "topic": "star-story",
+  "region_group": "Bengal, Odisha and Assam",
+  "subject": "Sora: Orion's Belt is the groom's palm wine",
+  "statement": "For the Sora the three Belt stars are vessels of palm wine, the gift that goes from a suitor to a girl's family when he asks to marry her. Their Ursa Major is a cot, the man weaving it and a tiger creeping up on him. To the Gutob Orion is a plough and Ursa Major a log at the bottom of a fire. In Kullu the Belt is Rama's arrow.",
+  "community": "Sora; Gutob; Kullu villagers",
+  "language": "Sora; Gutob; Kullui",
+  "region": "southern Odisha; Kullu, Himachal Pradesh",
+  "terms": [],
+  "modern_basis": "Orion's Belt; Orion; Ursa Major",
+  "sky_test": null,
+  "citation": "E. A. Renkovskaya, '\"I give you a star!\" The wonders of the folk astronomy of the Indian Himalayas' (in Russian), Studia Religiosa Rossica 2021, no. 1, 154–163, doi 10.28995/2658-4158-2021-1-154-163, p. 156",
+  "source_type": "study",
+  "source_date": "2021",
+  "source_url": "https://srr.rsuh.ru/jour/article/download/106/105",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Glosses only: the paper prints no native names for these. Some of the field data are in Renkovskaya, Krylova and Berezkin 2018, not reached."
+ },
+ {
+  "id": "saora-the-sun-ate-his-children-the-stars-but-venus-was",
+  "topic": "star-story",
+  "region_group": "Bengal, Odisha and Assam",
+  "subject": "Saora: the sun ate his children the stars, but Venus was hidden",
+  "statement": "Asked what Venus was, a Saora said that the stars are the children of the Sun and Moon. One day the Sun said he would eat them all. The Moon could not stop him, but managed to hide Venus while he ate the rest. Venus was the only planet the teller knew.",
+  "community": "Savara (Saora)",
+  "language": "Sora",
+  "region": "Ganjam and Vizagapatam agencies (southern Odisha, northern Andhra Pradesh)",
+  "terms": [],
+  "modern_basis": "Sun, Moon, stars, Venus",
+  "sky_test": "The tale fits Venus, which is still bright when the other stars have gone at dawn; that remark is ours.",
+  "citation": "E. Thurston and K. Rangachari, Castes and Tribes of Southern India, Madras: Government Press, 1909, vol. VI, s.v. Savara, p. 333",
+  "source_type": "ethnography",
+  "source_date": "1909",
+  "source_url": "https://archive.org/details/castestribesofso06thuruoft",
+  "quote": "She, however, managed to hide Venus while the others were being devoured.",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Thurston takes this from F. Fawcett, who wrote about 1887 and had it from one man on pointing at Venus. The devouring of the star children is known from other central Indian peoples (Bonda, Baiga); Venus as the one that was saved is the new part. The present-day states in brackets are ours."
+ },
+ {
+  "id": "miri-a-young-man-chases-the-girls-of-the-pleiades",
+  "topic": "star-story",
+  "region_group": "Bengal, Odisha and Assam",
+  "subject": "Miri: a young man chases the girls of the Pleiades",
+  "statement": "The Miri seem to see the belt of Orion as a young man, or several, running after a party of girls, the Pleiades.",
+  "community": "Miri (Mising)",
+  "language": "Mising",
+  "region": "north bank of the Brahmaputra, Assam",
+  "terms": [],
+  "modern_basis": "Orion’s Belt and the Pleiades",
+  "sky_test": "The Pleiades rise about two and three quarter hours before the belt and set about an hour before it, so the men follow the girls across the sky all night.",
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 114",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Hutton had it from E. Bardalai and words it with caution. On p. 123 he thinks it akin to a Hindu tale of Bengal, since the Miri had lately come under Hindu influence."
  },
  {
   "id": "a-star-thrown-into-the-sky-became-the-earth",
@@ -3509,6 +4051,28 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "certain",
   "notes": "Spelling read from machine text only: Thāngbāpū."
+ },
+ {
+  "id": "lhota-orion-s-belt-is-three-men-looking-for-lost-cattle",
+  "topic": "star-story",
+  "region_group": "North-eastern hills",
+  "subject": "Lhota: Orion’s Belt is three men looking for lost cattle",
+  "statement": "The three stars of the belt are three men out searching for cattle that strayed.",
+  "community": "Lhota Naga",
+  "language": "Lotha Naga",
+  "region": "Naga Hills (Nagaland)",
+  "terms": [],
+  "modern_basis": "Orion’s Belt",
+  "sky_test": null,
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 114",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
  },
  {
   "id": "a-rope-in-the-sky",
@@ -5161,6 +5725,78 @@
   "notes": null
  },
  {
+  "id": "hoolikul-nilgiri-edge-a-cloudy-morning-taken-for-an-eclipse",
+  "topic": "eclipse",
+  "region_group": "South India",
+  "subject": "Hoolikul, Nilgiri edge: a cloudy morning taken for an eclipse",
+  "statement": "At Hoolikul, a hamlet of three or four houses, it was believed that the sun was to be eclipsed that day, on the false word of a wandering astrologer or because some of the old people had dreamt it. The morning was overcast, which seemed to prove it, and every man, woman and child gathered at the foot of the mountain shouting and beating brass pots and basins until Harkness’s party reassured them.",
+  "community": "village of Hoolikul (community not named)",
+  "language": null,
+  "region": "Hoolikul, edge of the Nilgiri Hills, Tamil Nadu",
+  "terms": [],
+  "modern_basis": "solar eclipse (expected, not seen)",
+  "sky_test": "No eclipse took place; the source itself says the report was false.",
+  "citation": "H. Harkness, A Description of a Singular Aboriginal Race inhabiting the summit of the Neilgherry Hills, London: Smith, Elder, 1832, pp. 119–120",
+  "source_type": "ethnographic monograph",
+  "source_date": "1832",
+  "source_url": "https://archive.org/details/descriptionofsin00hark",
+  "quote": "yelling and hooting, beating brass pots and basins",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Harkness does not name the community. No eclipse was in progress."
+ },
+ {
+  "id": "badaga-proverb-the-snake-in-the-moon",
+  "topic": "eclipse",
+  "region_group": "South India",
+  "subject": "Badaga proverb: the snake in the moon",
+  "statement": "A Badaga proverb says that an angry man eats himself up, like the snake in the moon at an eclipse.",
+  "community": "Badaga",
+  "language": "Badaga",
+  "region": "Nilgiri Hills, Tamil Nadu",
+  "terms": [],
+  "modern_basis": "lunar eclipse",
+  "sky_test": null,
+  "citation": "F. Metz, The Tribes Inhabiting the Neilgherry Hills: their social customs and religious rites, Madras, 1856, p. 96",
+  "source_type": "ethnographic monograph",
+  "source_date": "1856",
+  "source_url": "https://archive.org/details/tribesinhabitin00metzgoog",
+  "quote": "An angry man consumes himself, like the snake in the moon during an eclipse.",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Only Metz’s English is printed."
+ },
+ {
+  "id": "savara-the-sun-lets-the-snake-pretend-to-swallow-it",
+  "topic": "eclipse",
+  "region_group": "South India",
+  "subject": "Savara: the sun lets the snake pretend to swallow it",
+  "statement": "The Savaras say that an eclipse is a snake swallowing the Sun or the Moon. But the snake is not the stronger of the two. The Sun granted it leave to act the part, so that people would bring the snake many offerings. Where the Sun is worshipped there must be a drawing of it on the wall, and a snake is drawn there too.",
+  "community": "Savara",
+  "language": "Sora",
+  "region": "Kalliti, Parvathipuram, northern Andhra Pradesh",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Uyungan, Uyo",
+    "meaning": "the Sun"
+   }
+  ],
+  "modern_basis": "solar and lunar eclipses",
+  "sky_test": null,
+  "citation": "Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 2, Village Survey Monograph: Kalliti, Parvathipuram Taluk, Srikakulam District (1964), p. 33",
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32732",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The page tells this of the Savaras in general and does not name a teller at Kalliti. It cites G. V. Sitapati’s article on the Soras for the list of spirits above it, and the eclipse story may come from there. That the snake in the drawing stands for the eclipse is the surveyor’s guess (“probably”)."
+ },
+ {
   "id": "andamanese-bows-twanged-at-a-lunar-eclipse-silence-at-a",
   "topic": "eclipse",
   "region_group": "Coasts and islands",
@@ -5342,6 +5978,28 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "haldipur-the-priest-who-made-an-eclipse-on-the-wrong-day",
+  "topic": "eclipse",
+  "region_group": "Coasts and islands",
+  "subject": "Haldipur: the priest who made an eclipse on the wrong day",
+  "statement": "In the days of the Nayak chiefs a boy of the priest’s family told the chief that there would be an eclipse on Ashtami, the eighth day of the Moon. Back home he saw his mistake. The head priest then used his powers to bring about an eclipse on that very day, and the pleased chief gave the family six acres of rice land, which it still held at the time of the survey.",
+  "community": "priests of the Matadkeri Hanumantha temple, Haldipur",
+  "language": null,
+  "region": "Haldipur, Honnavar, Uttara Kannada (then North Kanara) district, Karnataka",
+  "terms": [],
+  "modern_basis": "solar or lunar eclipse; the half Moon",
+  "sky_test": "The story is right about the sky: an eclipse can fall only at new or full Moon, never on the eighth lunar day.",
+  "citation": "Census of India 1961, Vol. XI, Mysore, Part VI, no. 14, Village Survey Monograph: Haldipur Group I, Honavar Taluk, North Kanara District (1966), p. 60",
+  "source_type": "field survey",
+  "source_date": "1966",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32738",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The story turns on a true fact of the sky: an eclipse can fall only at new or full Moon, never on the eighth day, when the Moon is half lit."
  },
  {
   "id": "cock-s-call-causes-eclipse",
@@ -5686,6 +6344,44 @@
   "notes": null
  },
  {
+  "id": "who-swallows-the-moon-miri-aka-dafla-and-konyak",
+  "topic": "eclipse",
+  "region_group": "North-eastern hills",
+  "subject": "Who swallows the moon: Miri, Aka, Dafla and Konyak",
+  "statement": "To the Miri the eater of the Moon is a demon called Raghon. The Aka name him Tsipzebhu, a god at odds with the Sun or Moon who tries to swallow it. The Dafla tell of the god Tammui, who put up his house across the road that the newly made Moon took from east to west. He wanted the Moon to go round, the Moon refused, and they fell out. Tammui let fly an arrow at his right eye and swallowed him bit by bit, yet the Moon kept going and came out on the far side of him. The Sun came along behind and fared the same. Tammui still does it to both now and then, and it bodes ill for people. In one Konyak men’s house Hutton saw a carved frog eating the Moon, but he could not learn what it meant.",
+  "community": "Miri, Aka, Dafla (Nyishi), Konyak",
+  "language": null,
+  "region": "Arunachal Pradesh, Assam and the Naga Hills",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Raghon",
+    "meaning": "the Miri eclipse demon"
+   },
+   {
+    "native": null,
+    "roman": "Tsipzebhu",
+    "meaning": "the Aka eclipse demon"
+   },
+   {
+    "native": null,
+    "roman": "Tammui",
+    "meaning": "a Dafla god"
+   }
+  ],
+  "modern_basis": "solar and lunar eclipses",
+  "sky_test": null,
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), pp. 119–120",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Hutton had the Miri belief from E. Bardalai and the Aka and Dafla ones from Captain Nevill; the Konyak carving he saw himself."
+ },
+ {
   "id": "svarbhanu-pierces-the-sun-and-only-the-atris-find-it",
   "topic": "eclipse",
   "region_group": "Sanskrit and Pali texts",
@@ -5734,6 +6430,77 @@
   "source_access": "public-domain",
   "confidence": "likely",
   "notes": "The dictionary relates the word to Mara of Buddhism."
+ },
+ {
+  "id": "kullu-a-fallen-star-cures-earache",
+  "topic": "comet-meteor",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "subject": "Kullu: a fallen star cures earache",
+  "statement": "People around Naggar pick up small pale green balls in the hills and say they are fallen stars, or star droppings. Burnt, powdered and put in the ear, with oil in one recipe, they stop earache.",
+  "community": "Kullu villagers",
+  "language": "Kullui; Hindi",
+  "region": "Naggar and Chanoti, Kullu, Himachal Pradesh",
+  "terms": [
+   {
+    "native": null,
+    "roman": "tārā gū",
+    "meaning": "star droppings"
+   },
+   {
+    "native": null,
+    "roman": "tārā kī ṭaṭṭī",
+    "meaning": "star droppings"
+   }
+  ],
+  "modern_basis": "meteors; the balls are probably mantis egg cases (the author's guess)",
+  "sky_test": "Meteors leave nothing like this on the ground.",
+  "citation": "E. A. Renkovskaya, '\"I give you a star!\" The wonders of the folk astronomy of the Indian Himalayas' (in Russian), Studia Religiosa Rossica 2021, no. 1, 154–163, doi 10.28995/2658-4158-2021-1-154-163, pp. 156–157",
+  "source_type": "study",
+  "source_date": "2021",
+  "source_url": "https://srr.rsuh.ru/jour/article/download/106/105",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Fieldwork 2016–17; three people, in Naggar and Chanoti. The author marks both terms as Hindi. She was given one of the balls and suggests, as a guess, that they are the dried egg cases of a mantis (p. 160)."
+ },
+ {
+  "id": "kumaon-the-droppings-of-venus",
+  "topic": "comet-meteor",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "subject": "Kumaon: the droppings of Venus",
+  "statement": "People in Kumaon know small pale green balls, found on branches and grass, as fallen stars or star droppings, and credit them with healing. All tie them to birds, and some call them the crow's dhoti. One old woman of Bajeti held that they come from Venus alone.",
+  "community": "Kumaoni villagers",
+  "language": "Kumaoni; Hindi",
+  "region": "Almora, Kausani and Pithoragarh, Uttarakhand",
+  "terms": [
+   {
+    "native": null,
+    "roman": "tārā gū",
+    "meaning": "star droppings"
+   },
+   {
+    "native": null,
+    "roman": "śukr tārā",
+    "meaning": "Venus"
+   },
+   {
+    "native": null,
+    "roman": "kauve kī dhotī",
+    "meaning": "the crow's dhoti"
+   }
+  ],
+  "modern_basis": "meteors; Venus",
+  "sky_test": "Venus sheds nothing that reaches the ground.",
+  "citation": "E. A. Renkovskaya, '\"I give you a star!\" The wonders of the folk astronomy of the Indian Himalayas' (in Russian), Studia Religiosa Rossica 2021, no. 1, 154–163, doi 10.28995/2658-4158-2021-1-154-163, pp. 158–159",
+  "source_type": "study",
+  "source_date": "2021",
+  "source_url": "https://srr.rsuh.ru/jour/article/download/106/105",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Fieldwork 2017. An archaeologist in Almora said they are made into eye medicine. Probably mantis egg cases, the author's guess (p. 160)."
  },
  {
   "id": "a-comet-foretells-a-king-s-death",
@@ -6514,6 +7281,56 @@
   "notes": null
  },
  {
+  "id": "adi-fish-do-not-feed-until-the-evening-star-sets",
+  "topic": "planet",
+  "region_group": "North-eastern hills",
+  "subject": "Adi: fish do not feed until the evening star sets",
+  "statement": "One Adi name for the evening star is “fish eye”, and fish are said to take no food until it has gone down. Another is “fish-blink”: it keeps glancing about, afraid of being caught in the Sun’s net. A third is “the Moon’s nurse”, for in Adi villages it is small children who carry the babies. The morning star is the blossom of dawn.",
+  "community": "Adi (Abor)",
+  "language": "Adi",
+  "region": "Siang hills, Arunachal Pradesh",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Ru-pun",
+    "meaning": "blossom of dawn, the morning star"
+   }
+  ],
+  "modern_basis": "Venus",
+  "sky_test": "As evening star Venus sets at most three and a half to four hours after the Sun, so the saying puts the feeding of the fish later in the evening or at night.",
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 115",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Hutton had the Abor names from R. C. R. Cumming. Hutton does not say that anyone times fishing by the star. He places the Abors only on the north bank of the Brahmaputra; “Siang hills” is our label."
+ },
+ {
+  "id": "lushai-the-morning-star-girl-and-the-evening-star-chief",
+  "topic": "planet",
+  "region_group": "North-eastern hills",
+  "subject": "Lushai: the morning-star girl and the evening-star chief",
+  "statement": "The Lushai take the two appearances of Venus for two people. The one seen at dawn is a girl, the one seen at dusk a chief; at the top of the sky they come together and become man and wife.",
+  "community": "Lushai (Mizo)",
+  "language": "Mizo (Lushai)",
+  "region": "Lushai Hills, Mizoram",
+  "terms": [],
+  "modern_basis": "Venus",
+  "sky_test": "They are one planet, never more than 47 degrees from the Sun, so no such meeting in the zenith can be seen at night.",
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 116",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
   "id": "gurung-dictionary-gives-the-nepali-month-cycle",
   "topic": "calendar",
   "region_group": "Ladakh, Tibet and Nepal",
@@ -7272,6 +8089,62 @@
   "notes": "The link with Canopus is our reading; Dames marks the word only as Arabic."
  },
  {
+  "id": "khingou-valley-summer-comes-with-the-pleiades",
+  "topic": "calendar",
+  "region_group": "Afghanistan and Central Asia",
+  "subject": "Khingou valley: summer comes with the Pleiades",
+  "statement": "One person repeated a common saying that summer begins when Parvin, the Pleiades, comes out.",
+  "community": "Tajiks of the Khingou valley",
+  "language": "Tajik",
+  "region": "Khingou valley, Tajikistan",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Parvin",
+    "meaning": "the Pleiades"
+   }
+  ],
+  "modern_basis": "first dawn sight of the Pleiades",
+  "sky_test": "Fits: first dawn sight at 38.8° N is about 16 June; the authors get about 20 June.",
+  "citation": "N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Traditional calendar and astronomical knowledge of the Khingou valley inhabitants' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2025, no. 2, 281–300, doi 10.33876/2311-0546/2025-2/281-300, p. 292",
+  "source_type": "field survey",
+  "source_date": "2025",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1546/1968/3795",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Interviews with 56 people in 21 villages, 2023; one informant, from Punarvog. That the dawn appearance is meant is the authors' reading; they take the saying as hearsay, not as the speaker's own watching."
+ },
+ {
+  "id": "zeravshan-when-the-pleiades-set-in-the-dark-the-ibex-are",
+  "topic": "calendar",
+  "region_group": "Afghanistan and Central Asia",
+  "subject": "Zeravshan: when the Pleiades set in the dark, the ibex are rutting",
+  "statement": "A man of Mujif put it this way: by November the Seven Brothers are high in the sky, and by December they go down before first light. That is the season when male ibex seek their mates.",
+  "community": "Tajiks of the upper Zeravshan",
+  "language": "Tajik",
+  "region": "upper Zeravshan valley, Tajikistan",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Haft barodaron",
+    "meaning": "\"seven brothers\": the Pleiades"
+   }
+  ],
+  "modern_basis": "the Pleiades set before dawn from December",
+  "sky_test": "Fits: at 39.4° N the Pleiades set in the morning twilight about 10 December and in full dark by the 20th.",
+  "citation": "N. A. Antonova, N. A. Dubova, M. N. Navruzbekov and M. G. Nikiforov, 'Stars in the life of the population of the Zeravshan river valley' (in Russian), Vestnik Antropologii (Herald of Anthropology), 2023, no. 3, 26–41, doi 10.33876/2311-0546/2023-3/26-41, p. 36",
+  "source_type": "field survey",
+  "source_date": "2023",
+  "source_url": "https://journals.iea.ras.ru/vestantrop/article/download/1127/1354/2567",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "likely",
+  "notes": "Interviews with 39 people in 23 villages, summer 2022. One informant. The paper does not say that hunters or anyone else used it, so it is nearer to a saying than to a practice. Ibex is our word for its \"mountain goats\"."
+ },
+ {
   "id": "lunar-month-begins-with-the-dark-fortnight",
   "topic": "calendar",
   "region_group": "Punjab and the northern plains",
@@ -7429,6 +8302,44 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": "Told by D. K. Pandya of Dhhank. The page calls Ashvin the first month of the Gujarati Hindus, but p. 26 calls Bhadrapad the eleventh, which would make Ashvin the twelfth. Only some of the 27 give their names to months."
+ },
+ {
+  "id": "a-year-that-begins-when-mrig-begins",
+  "topic": "calendar",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "A year that begins when Mrig begins",
+  "statement": "The Shuhur era is counted from 599 CE. Its year opens as Mrig comes in, by this dictionary mostly on 6 June, and so it is also called the Mrig year. Nine added to it gives the Fasli year.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "मृगसाल",
+    "roman": "mṛgasāla",
+    "meaning": "the Mrig year"
+   },
+   {
+    "native": "सुरसन",
+    "roman": "surasana",
+    "meaning": "the Shuhur year"
+   },
+   {
+    "native": "अरबीसाल",
+    "roman": "arabīsāla",
+    "meaning": "the Arabic year, another name"
+   }
+  ],
+  "modern_basis": "The sun’s entry into Mrigashirsha has moved to 7 or 8 June since then with the slow shift of the seasons against the stars.",
+  "sky_test": "By calculation the Sun entered Mrigashira on 7–8 June in the 1930s and does so still; the dictionary’s 6 June suits an older date.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. सुर(रु)सन(न्न), p. 3133",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The entry does not say who used the era; the place and the word historical are ours. The day comes from the almanac, since the Sun is among these stars."
  },
  {
   "id": "gond-month-from-new-moon-to-new-moon-intercalary-month",
@@ -7767,6 +8678,89 @@
   "notes": null
  },
  {
+  "id": "bhurnur-the-gonds-twelve-months",
+  "topic": "calendar",
+  "region_group": "Central India and Chota Nagpur",
+  "subject": "Bhurnur: the Gonds’ twelve months",
+  "statement": "The Gonds of Bhurnur name twelve months, from Chaita, March–April, when their year begins, to Denadi, February–March. At the full moon of Chaita the whole village buys a goat and kills it for the jungle deity.",
+  "community": "Gond",
+  "language": "Gondi",
+  "region": "Bhurnur, Utnur, Adilabad district, Telangana",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Chaita",
+    "meaning": "March–April"
+   },
+   {
+    "native": null,
+    "roman": "Bhave",
+    "meaning": "April–May"
+   },
+   {
+    "native": null,
+    "roman": "Bhud Bhave",
+    "meaning": "May–June"
+   },
+   {
+    "native": null,
+    "roman": "Akhadi",
+    "meaning": "June–July"
+   },
+   {
+    "native": null,
+    "roman": "Pora",
+    "meaning": "July–August"
+   },
+   {
+    "native": null,
+    "roman": "Aukurpoku",
+    "meaning": "August–September"
+   },
+   {
+    "native": null,
+    "roman": "Devadi",
+    "meaning": "September–October"
+   },
+   {
+    "native": null,
+    "roman": "Karthi",
+    "meaning": "October–November"
+   },
+   {
+    "native": null,
+    "roman": "Satti",
+    "meaning": "November–December"
+   },
+   {
+    "native": null,
+    "roman": "Push",
+    "meaning": "December–January"
+   },
+   {
+    "native": null,
+    "roman": "Mahe",
+    "meaning": "January–February"
+   },
+   {
+    "native": null,
+    "roman": "Denadi",
+    "meaning": "February–March"
+   }
+  ],
+  "modern_basis": "the full Moon of Chaitra, late March to late April",
+  "sky_test": "The full Moon of Chaitra falls between late March and late April, rises about sunset and is up all night.",
+  "citation": "Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 40, Village Survey Monograph: Bhurnur, Utnur Taluk, Adilabad District (1965), p. 39",
+  "source_type": "field survey",
+  "source_date": "1965",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32962",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Several names are the common Indian months in Gondi dress; Bhave, Bhud Bhave, Pora, Aukurpoku, Devadi, Satti and Denadi are not. The survey says that the Gonds and the Pradhans of the village keep these festivals."
+ },
+ {
   "id": "the-karte-the-sun-s-thirteen-and-a-half-days-in-each",
   "topic": "calendar",
   "region_group": "South India",
@@ -7859,6 +8853,44 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "annavaram-the-kondh-months-each-ending-in-lenji",
+  "topic": "calendar",
+  "region_group": "South India",
+  "subject": "Annavaram: the Kondh months, each ending in -lenji",
+  "statement": "The Samanthu Kondhs of Annavaram call the twelve months, from March–April: Heeralenji, Besikalenji, Landilenji, Raktalenji, Bandapournimalenji, Barsilenji, Dasayalenji, Diwalilenji, Phandulenji, Pushyalenji, Maghalenji and Gundilenji. Some carry the names of festivals: Dasayalenji seems to be Dasara’s month and Diwalilenji Diwali’s. Heeralenji is the slack month, for mending houses, hunting and the Vitting festival, which is itself a hunt.",
+  "community": "Samanthu (Samantha Kondh)",
+  "language": "Kuvi",
+  "region": "Annavaram, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Heeralenji",
+    "meaning": "March–April"
+   },
+   {
+    "native": null,
+    "roman": "Barsilenji",
+    "meaning": "August–September"
+   },
+   {
+    "native": null,
+    "roman": "Gundilenji",
+    "meaning": "February–March"
+   }
+  ],
+  "modern_basis": "lunar months",
+  "sky_test": null,
+  "citation": "Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 11, Village Survey Monograph: Annavaram, Chintapalle Taluk, Visakhapatnam District (1964), p. 23, 37, 39",
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32753",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Linking Dasayalenji with Dasara and Diwalilenji with Diwali is our reading of the names. The seed festival, Vittupanduga, comes in April–May (p. 39). The survey calls the language Kue; Kuvi is our label."
  },
  {
   "id": "each-moon-cut-into-waxing-waxed-waning-and-waned",
@@ -8754,6 +9786,28 @@
   "notes": "Author taken to be Joseph Eric Tanquist, 1881-1969 (Mercer University archive entry, seen as a web search result only), so in copyright: paraphrased."
  },
  {
+  "id": "kohima-a-sun-watcher-says-the-sun-no-longer-rises-so-far",
+  "topic": "calendar",
+  "region_group": "North-eastern hills",
+  "subject": "Kohima: a sun-watcher says the Sun no longer rises so far north",
+  "statement": "Among the Angami a few people watch the Sun and note the day on which it turns back from the north. One of them, Sitsalie of Kohima, assured J. E. Tanquist that of late years the Sun had been stopping a little short of the northern point it reached when he was young. Hutton had this from Tanquist.",
+  "community": "Angami Naga",
+  "language": "Angami Naga",
+  "region": "Kohima, Naga Hills (Nagaland)",
+  "terms": [],
+  "modern_basis": "sunrise point at midsummer",
+  "sky_test": "The tilt of the Earth’s axis shrinks by about 0.013 degrees in a century, so the midsummer sunrise point moved far too little in one lifetime for anyone to see. A moved house, a felled tree or memory may explain it better.",
+  "citation": "J. H. Hutton, “Some Astronomical Beliefs in Assam”, Folk-Lore 36 (1925), p. 116",
+  "source_type": "signed article",
+  "source_date": "1925",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "Tanquist’s own account of the Kohima watch (1927) is in the catalogue."
+ },
+ {
   "id": "how-many-stars-each-lunar-mansion-has-by-weber-s-judgement",
   "topic": "calendar",
   "region_group": "Sanskrit and Pali texts",
@@ -9294,6 +10348,156 @@
   "notes": null
  },
  {
+  "id": "chachpad-the-half-light",
+  "topic": "timekeeping",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Chachpad, the half light",
+  "statement": "The first dim light before sunrise is called chachpad chachpad. The same doubled word means dimly, from groping with the hands in the dark.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "चाचपड चाचपड",
+    "roman": "cācapaḍa cācapaḍa",
+    "meaning": "the dim light before dawn"
+   }
+  ],
+  "modern_basis": null,
+  "sky_test": null,
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. चाचपड चाचपड, p. 1163",
+  "source_type": "dictionary",
+  "source_date": "1934",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
+  "id": "tambesanj-the-red-dusk",
+  "topic": "timekeeping",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Tambesanj, the red dusk",
+  "statement": "Red evening sky after the sun has gone down has its own word, tambesanj. The same word can mean daybreak.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "तांबेसांज",
+    "roman": "tāmbēsāñja",
+    "meaning": "the red sky after sunset; also dawn"
+   }
+  ],
+  "modern_basis": null,
+  "sky_test": null,
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. तांब (तांबेसांज), p. 1514",
+  "source_type": "dictionary",
+  "source_date": "1935",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The dictionary takes the first part from Sanskrit ताम्र in the sense red. The word also means copper, but the entry does not use that image."
+ },
+ {
+  "id": "set-out-when-the-dawn-parts",
+  "topic": "timekeeping",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Set out when the dawn parts",
+  "statement": "In Varhad speech the dawn parts when day breaks. The dictionary's example tells someone to set out at that moment.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Varhad (Berar)",
+  "terms": [
+   {
+    "native": "पोहो फाकणें",
+    "roman": "pōhō phākaṇēṃ",
+    "meaning": "for the dawn to part"
+   }
+  ],
+  "modern_basis": null,
+  "sky_test": null,
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. पोहो फाकणें, p. 2110",
+  "source_type": "dictionary",
+  "source_date": "1936",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "\"Parts\" is our rendering of फाकणें; the entry gives no image of its own."
+ },
+ {
+  "id": "first-dim-light-of-dawn-in-the-konkan",
+  "topic": "timekeeping",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "First dim light of dawn in the Konkan",
+  "statement": "Konkan speech has three forms of one word, bhimbirte, bhimbhirkate and bhibhirde, for the faint light as day begins.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Konkan",
+  "terms": [
+   {
+    "native": "भिंबिरटें",
+    "roman": "bhimbiraṭēṃ",
+    "meaning": "the dim light of dawn"
+   },
+   {
+    "native": "भिंभिरकटें",
+    "roman": "bhimbhirakaṭēṃ",
+    "meaning": "the same"
+   },
+   {
+    "native": "भिभिरडें",
+    "roman": "bhibhiraḍēṃ",
+    "meaning": "the same"
+   }
+  ],
+  "modern_basis": null,
+  "sky_test": null,
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 5, Pune: Maharashtra Kosh Mandal, 1936, s.v. भिंबिरटें, भिंभिरकटें, भिभिरडें, p. 2368",
+  "source_type": "dictionary",
+  "source_date": "1936",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
+  "id": "hukka-the-red-of-dawn",
+  "topic": "timekeeping",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Hukka, the red of dawn",
+  "statement": "The red of the sky before sunrise is hukka, which is said to burst.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "हुक्क",
+    "roman": "hukka",
+    "meaning": "the red of dawn"
+   }
+  ],
+  "modern_basis": null,
+  "sky_test": null,
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. हुक्क, p. 3210",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
   "id": "light-and-dark-fortnights",
   "topic": "timekeeping",
   "region_group": "Central India and Chota Nagpur",
@@ -9425,6 +10629,72 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "toda-dawn-is-when-the-morning-star-is-seen",
+  "topic": "timekeeping",
+  "region_group": "South India",
+  "subject": "Toda: dawn is “when the morning star is seen”",
+  "statement": "The Toda word list printed with Pope’s grammar gives belkâshk for dawn and explains it as the time when the morning star is seen. A second word for dawn, êrigitâshk, means rising time. Then comes bîrshkâshk, sunrise, from bîrsh, the sun. Sunset is êkarvâshk and midnight nadujâma.",
+  "community": "Toda",
+  "language": "Toda",
+  "region": "Nilgiri Hills, Tamil Nadu",
+  "terms": [
+   {
+    "native": null,
+    "roman": "belkâshk",
+    "meaning": "dawn, when the morning star is seen"
+   },
+   {
+    "native": null,
+    "roman": "êrigitâshk",
+    "meaning": "dawn, rising time"
+   },
+   {
+    "native": null,
+    "roman": "bîrshkâshk",
+    "meaning": "sunrise"
+   }
+  ],
+  "modern_basis": "Venus or another bright star before sunrise",
+  "sky_test": "Venus is up before the Sun for only about eight months in every nineteen. At other times the word can only name the hour, or another bright star.",
+  "citation": "W. E. Marshall, A Phrenologist amongst the Todas, London: Longmans, Green, 1873, with “A Brief Outline of the Grammar of the Tuda Language” by G. U. Pope, pp. 264–265",
+  "source_type": "grammar",
+  "source_date": "1873",
+  "source_url": "https://archive.org/details/phrenologistamon00mars",
+  "quote": "when the morning star is seen",
+  "quote_lang": "eng",
+  "source_access": "public-domain",
+  "confidence": "likely",
+  "notes": "The star is the list’s explanation, not a part of the word. Its own cross-references lead to beḷk, light, and to âshk, which it takes to be a worn form of a word for time. The list does not say which star is meant. Marshall says that some words were added after the list left Pope’s hands, so the explanation may be Marshall’s."
+ },
+ {
+  "id": "jerrela-the-bride-and-groom-are-blessed-by-all-the-stars",
+  "topic": "timekeeping",
+  "region_group": "South India",
+  "subject": "Jerrela: the bride and groom are blessed by all the stars",
+  "statement": "At a Bagata wedding in Jerrela the muhurthagadu, who fixes lucky days, says the names of all the stars from Kruthika to Bharani. He adds an eastern, a western, a southern and a northern Makha, and prays to the stars to bless the couple. The man who does this, Vanjari Bojayya, is a Bagata who lives two miles away at Obalingi. He learned to fix days from his father, by word of mouth.",
+  "community": "Bagata (and Valmiki, who use the same day-fixer)",
+  "language": "Telugu",
+  "region": "Jerrela, Chintapalle, Visakhapatnam agency (Alluri Sitharama Raju district), Andhra Pradesh",
+  "terms": [
+   {
+    "native": null,
+    "roman": "muhurthagadu",
+    "meaning": "the man who fixes auspicious days"
+   }
+  ],
+  "modern_basis": "the 27 lunar-mansion stars, counted from the Pleiades",
+  "sky_test": null,
+  "citation": "Census of India 1961, Vol. II, Andhra Pradesh, Part VI, no. 13, Village Survey Monograph: Jerrela, Chintapalle Taluk, Visakhapatnam District (1964), p. 23, 25",
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32976",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The four Makhas are not explained. The count begins from Kruthika, the Pleiades, as the oldest Sanskrit lists do; that comparison is ours. The survey says that he fixes days by counting the stars in this order. Star-days of Swathi, Hastha, Aswani and Bharani are good for a wedding. It does not say that he looks at the sky. Some Valmiki households call a Valmiki Vaishnava instead."
  },
  {
   "id": "andamanese-named-parts-of-the-day-and-night",
@@ -10119,6 +11389,67 @@
   "notes": null
  },
  {
+  "id": "hadga-the-girls-game-of-hasta",
+  "topic": "rite",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Hadga, the girls’ game of Hasta",
+  "statement": "The girls' game hadga, or hatga, belongs to the days of Hasta and takes its name from the mansion. The dictionary likens it to Bhondla.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "हतगा, हदगा",
+    "roman": "hatagā, hadagā",
+    "meaning": "the girls’ game of Hasta"
+   }
+  ],
+  "modern_basis": "The sun is in Hasta from about 26 September to 10 October. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Hasta 27 September–10 October. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. हत(द)गा, p. 3168",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The dictionary says \"at the beginning of the rains\", which does not fit: Hasta falls at their end."
+ },
+ {
+  "id": "hastagaur-the-goddess-on-an-elephant",
+  "topic": "rite",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Hastagaur, the goddess on an elephant",
+  "statement": "In the days of Hasta a figure of Gauri is seated on an elephant. The vow kept for her lasts fourteen days. Golden figures of the elephant, Shankar, Parvati and Ganapati receive worship, and at the end all four go to Brahmans as a gift.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "हस्तागौर, हस्तागौरी",
+    "roman": "hastāgaura, hastāgaurī",
+    "meaning": "Gauri of Hasta"
+   },
+   {
+    "native": "हस्तागौरीव्रत",
+    "roman": "hastāgaurīvrata",
+    "meaning": "the vow of Gauri of Hasta"
+   }
+  ],
+  "modern_basis": "The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Hasta 27 September–10 October, thirteen to fourteen days, which matches the vow. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. हस्त (हस्तागौर, हस्तागौरी), p. 3185",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "That the Sun's stay in Hasta is meant is our reading, from the fourteen days. The remark on hand and elephant is ours."
+ },
+ {
   "id": "arrow-held-against-lightning",
   "topic": "rite",
   "region_group": "Central India and Chota Nagpur",
@@ -10373,6 +11704,61 @@
   "notes": "The authors compared the two methods with a year of rainfall at Varanasi, not in Ladakh (April 1999 to March 2000). About half the days were forecast fully correctly by each method."
  },
  {
+  "id": "dabhla-the-rainbow-is-god-s-rain-inspector",
+  "topic": "weather-farming",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "subject": "Dabhla: the rainbow is God’s rain inspector",
+  "statement": "God keeps the rainbow as a servant. After the rain it comes down to check whether that place has been given enough.",
+  "community": "villagers of Dabhla",
+  "language": "Bilaspuri (Kahluri)",
+  "region": "Dabhla, Ghumarwin, Bilaspur district, Himachal Pradesh",
+  "terms": [],
+  "modern_basis": "rainbow",
+  "sky_test": null,
+  "citation": "Census of India 1961, Vol. XX, Himachal Pradesh, Part VI, no. 23, Village Survey Monograph: Dabhla Dari, Ghamarwin Tehsil, Bilaspur District (1969), p. 49",
+  "source_type": "field survey",
+  "source_date": "1969",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/28603",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The survey treats the local speech as Kahluri, or Bilaspuri, and prints a list of its words (Appendix III). It gives this belief in English only."
+ },
+ {
+  "id": "thapli-garhwal-two-dry-days-that-mean-a-dry-sawan",
+  "topic": "weather-farming",
+  "region_group": "Ladakh, Tibet and Nepal",
+  "subject": "Thapli, Garhwal: two dry days that mean a dry Sawan",
+  "statement": "A saying put in the mouth of Ghagh, speaking to his wife, warns that if no rain falls on Achla Saptami in Magh, nor under the star Mool in Jeth, dust will fly in Sawan. Another has Mahadeo tell Parvati that lightning in the east with thunder deep in the west brings rain that day.",
+  "community": "villagers of Thapli",
+  "language": "Hindi",
+  "region": "Thapli, Pauri Garhwal, Uttarakhand",
+  "terms": [
+   {
+    "native": null,
+    "roman": "Magh na barse Achla Saptami, Jeth na barse Mool, Ghagh kahe sun Ghaghni, Sawan urhey bhi dhool",
+    "meaning": "no rain on Achla Saptami in Magh, none in Mool in Jeth: says Ghagh, listen Ghaghni, even in Sawan the dust will fly"
+   },
+   {
+    "native": null,
+    "roman": "Poorab chamke bijli Pachhim gehre gaj; Mahadeo kahe sun Parvati, Varsa huve aaj",
+    "meaning": "lightning flashes in the east, deep thunder in the west; says Mahadeo, listen Parvati, there will be rain today"
+   }
+  ],
+  "modern_basis": "the seventh day of the bright half of Magh; the day of Mool in Jeth (by our reading, the Moon near Shaula, λ Sco)",
+  "sky_test": "In Jeth (May–June) the Moon is near the Scorpion’s tail at about full moon, so “Mool in Jeth” is a night when the nearly full Moon stands beside it.",
+  "citation": "Census of India 1961, Vol. XV, Uttar Pradesh, Part VI, no. 5, Village Survey Monograph: Thapli, Tahsil Pauri, District Garhwal (1964), p. 23",
+  "source_type": "field survey",
+  "source_date": "1964",
+  "source_url": "https://censusindia.gov.in/nada/index.php/catalog/32872",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The sayings are printed in roman. Their language is closer to Hindi than to Garhwali, the speech of the village, so the label Hindi is ours. The survey’s own English for the second saying differs from its words: it puts the thunder in the east and thick cloud in the west. The survey does not say that anyone looks for it."
+ },
+ {
   "id": "chili-wheat-sowing-feast-fixed-by-the-sun-entering-scorpio",
   "topic": "weather-farming",
   "region_group": "Hunza, Chitral and Baluchistan",
@@ -10517,6 +11903,349 @@
   "notes": "The Gazetteer prints Hasti, elephant; the lunar mansion is usually called Hasta."
  },
  {
+  "id": "vishakha-breeds-the-rats-anuradha-the-cats",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Vishakha breeds the rats, Anuradha the cats",
+  "statement": "Rain in Vishakha is called the rat ones, because it is believed to breed rats, snakes, and poisonous creatures and plants. Anuradha is called the cats, because these pests are gone when it comes. Together the two are the rats and cats.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "उंदऱ्या",
+    "roman": "undaṟyā",
+    "meaning": "the rat ones, Vishakha and its rain"
+   },
+   {
+    "native": "उंदऱ्यामांजऱ्या",
+    "roman": "undaṟyāmāñjaṟyā",
+    "meaning": "the rats and cats, Vishakha and Anuradha"
+   },
+   {
+    "native": "मांजऱ्या",
+    "roman": "māñjaṟyā",
+    "meaning": "the cats, Anuradha"
+   }
+  ],
+  "modern_basis": "The sun is in Vishakha about 5 to 18 November and in Anuradha from then to 2 December, after the monsoon. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Vishakha 5–18 November and in Anuradha 18 November–2 December, after the monsoon. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 1, Pune: Maharashtra Kosh Mandal, 1932, s.v. उंदऱ्या, p. 374",
+  "source_type": "dictionary",
+  "source_date": "1932",
+  "source_url": "https://archive.org/details/in.ernet.dli.2015.310468/page/n424/mode/1up",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "This is a belief that explains two names: the dictionary names no group that holds it and records nobody watching or acting on it."
+ },
+ {
+  "id": "proverb-rain-in-chitra-and-svati-fills-the-granary-but-not",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Proverb: rain in Chitra and Svati fills the granary but not the lamp",
+  "statement": "A saying on the rain of Chitra and Svati promises grain as fine as gems and next to no cotton, too little even for a wick.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "चित्रास्वाती",
+    "roman": "citrāsvātī",
+    "meaning": "the rain of Chitra and Svati"
+   }
+  ],
+  "modern_basis": "The sun is in Chitra and Svati from about 10 October to 5 November, when cotton bolls open and rain spoils them while the cold-weather grain is helped. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Chitra 10–23 October and in Svati 23 October–5 November. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. चित्रास्वाती, p. 1191",
+  "source_type": "dictionary",
+  "source_date": "1934",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "This is a saying: the dictionary records nobody watching the sky or acting on it."
+ },
+ {
+  "id": "proverb-if-chitra-rains-even-the-dog-leaves-its-rice",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Proverb: if Chitra rains, even the dog leaves its rice",
+  "statement": "The saying has it that after rain in Chitra there is so much grain that even dogs turn away from rice.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "चित्रा",
+    "roman": "citrā",
+    "meaning": "the fourteenth lunar mansion"
+   }
+  ],
+  "modern_basis": "The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Chitra 10–23 October. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. चित्रा, p. 1191",
+  "source_type": "dictionary",
+  "source_date": "1934",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "This is a saying: the dictionary records nobody watching the sky or acting on it."
+ },
+ {
+  "id": "the-iron-quarter-of-chitra-seals-the-soil",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "The iron quarter of Chitra seals the soil",
+  "statement": "When the iron quarter of Chitra brings rain, the soil sets into a tough, sticky skin. It is called talu, the word for the crown of the head.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "टाळू",
+    "roman": "ṭāḷū",
+    "meaning": "crown of the head; the crust left on the soil by this rain"
+   },
+   {
+    "native": "लोखंडी चरण",
+    "roman": "lōkhaṇḍī caraṇa",
+    "meaning": "the iron quarter"
+   }
+  ],
+  "modern_basis": "A mansion has four quarters of about three and a third days each, and almanacs give each a metal; the dictionary does not say which quarter is the iron one. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Chitra 10–23 October, about three and a third days to a quarter. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. टाळू, p. 1383",
+  "source_type": "dictionary",
+  "source_date": "1934",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "That every quarter of a mansion has its metal is general almanac knowledge, not in the entry. The dictionary records nobody watching or acting on it."
+ },
+ {
+  "id": "proverb-better-a-raid-than-the-rain-of-chitra",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Proverb: better a raid than the rain of Chitra",
+  "statement": "A saying fears rain in Chitra more than a raid. The dictionary explains the raid as locusts and the like, and says that such rain ruins the new crop.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "चीत",
+    "roman": "cīta",
+    "meaning": "Chitra, here its rain"
+   },
+   {
+    "native": "धाड",
+    "roman": "dhāḍa",
+    "meaning": "a raid, here of locusts and the like"
+   }
+  ],
+  "modern_basis": "The dictionary does not say which crop it means by the new crop. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Chitra 10–23 October. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 4, Pune: Maharashtra Kosh Mandal, 1935, s.v. धाड, p. 1734",
+  "source_type": "dictionary",
+  "source_date": "1935",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "It contradicts the saying in the same dictionary that Chitra rain fills the granary; which is true depends on the crop. This is a saying: the dictionary records nobody watching the sky or acting on it."
+ },
+ {
+  "id": "the-insect-of-mrig",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "The insect of Mrig",
+  "statement": "In Varhad a winged insect that appears in the days of Mrig is called mirgya; in Kudal the days themselves are mirag.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Varhad (Berar) and Kudal",
+  "terms": [
+   {
+    "native": "मिरग",
+    "roman": "miraga",
+    "meaning": "the days of the Mrig mansion (Kudal)"
+   },
+   {
+    "native": "मिरग्या",
+    "roman": "miragyā",
+    "meaning": "a winged insect that comes in Mrig (Varhad)"
+   }
+  ],
+  "modern_basis": "The sun enters Mrigashirsha about 7 June, when the monsoon breaks. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "The Sun is in Mrig about 7 to 21 June, so its stars are lost in the glare; this is an almanac period, not a sighting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 6, Pune: Maharashtra Kosh Mandal, 1938, s.v. मिरग, p. 2487",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
+  "id": "vishakha-blight-washed-off-by-anuradha-rain",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Vishakha blight washed off by Anuradha rain",
+  "statement": "Minute pests settle on greens and field crops when Vishakha brings rain. Rain in Anuradha is said to clear them.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "मेकाड",
+    "roman": "mēkāḍa",
+    "meaning": "the blight, or the insects that cause it"
+   }
+  ],
+  "modern_basis": "The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Vishakha 5–18 November and in Anuradha 18 November–2 December. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 6, Pune: Maharashtra Kosh Mandal, 1938, s.v. मेकाड, p. 2523",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The dictionary records nobody watching the sky or acting on this."
+ },
+ {
+  "id": "three-crops-one-named-by-hasta-and-one-by-mrig",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Three crops, one named by Hasta and one by Mrig",
+  "statement": "The crop that the rain of Hasta brings is called the elephant crop. The dictionary sets two others beside it, the Mrig crop and the ambe crop.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "हत्तीबार",
+    "roman": "hattībāra",
+    "meaning": "the elephant (Hasta) crop"
+   },
+   {
+    "native": "मृगबार",
+    "roman": "mṛgabāra",
+    "meaning": "the Mrig crop"
+   },
+   {
+    "native": "आंबेबार",
+    "roman": "āmbēbāra",
+    "meaning": "the mango-blossom crop"
+   }
+  ],
+  "modern_basis": "The sun is in Mrigashirsha from about 7 June and in Hasta from about 26 September. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun enters Mrigashira on 7–8 June and Hasta on 26–27 September. The stars themselves cannot be seen then, because the Sun is among them; the date comes from an almanac, or from counting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. हत्ती (हत्तीबार), p. 3169",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The source names the three crops and ties the first to Hasta; that the word covers fruit trees such as pomegranate and orange is general knowledge and not in the entry. The mango blossom in the name आंबेबार is our reading. The dictionary records nobody choosing or timing a crop by the mansion."
+ },
+ {
+  "id": "the-heat-of-the-elephant",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "The heat of the elephant",
+  "statement": "Hasta brings a spell of stifling heat, and Marathi calls it the elephant's uthan, or rising.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "हत्तीचें उथाण",
+    "roman": "hattīcēṃ uthāṇa",
+    "meaning": "the elephant’s rising: the close heat of Hasta"
+   }
+  ],
+  "modern_basis": "The sun is in Hasta from about 26 September to 10 October, as the monsoon withdraws and days grow hot again. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "The Sun is in Hasta about 27 September to 10 October, so its stars are lost in the glare; this is an almanac period, not a sighting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. हत्ती (हत्तीचें उथाण), p. 3169",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The literal sense, rising or surge, is ours; the dictionary gives only the heat. Under the same headword हत्ती, elephant, is given as a name of Hasta."
+ },
+ {
+  "id": "the-elephant-that-brings-down-walls",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "The elephant that brings down walls",
+  "statement": "A Marathi proverb plays on the name हत्ती, elephant, for Hasta: when the elephant comes down, so do the walls.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "हत्ती",
+    "roman": "hattī",
+    "meaning": "elephant; also the thirteenth lunar mansion, Hasta"
+   }
+  ],
+  "modern_basis": "The sun is in Hasta from about 26 September to 10 October, as the monsoon withdraws and days grow hot again. The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "The Sun is in Hasta about 27 September to 10 October, so its stars are lost in the glare; this is an almanac period, not a sighting.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. हत्ती, p. 3169",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The dictionary prints the proverb under the sense Hasta and does not explain it. That the elephant falling is the heavy rain of Hasta is our reading."
+ },
+ {
+  "id": "the-sunshine-of-chitra",
+  "topic": "weather-farming",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "The sunshine of Chitra",
+  "statement": "Sunshine in the days of Chitra has its own name and is known as dry and fierce. Strange powers are told of it: fine clothes aired in it are safe from moths, and it blackens the backs of deer.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "चित्रांचें ऊन",
+    "roman": "citrāñcēṃ ūna",
+    "meaning": "the sunshine of Chitra"
+   }
+  ],
+  "modern_basis": "The sun reaches the mansion on nearly the same date each year, so this is a solar date read off the almanac, not a sighting of the stars, which are lost in the sun’s glare at that time.",
+  "sky_test": "By calculation the Sun is in Chitra 10–23 October, as the rains withdraw. The stars themselves cannot be seen then, because the Sun is among them.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 3, Pune: Maharashtra Kosh Mandal, 1934, s.v. चित्रा (चित्रांचें ऊन), p. 1191",
+  "source_type": "dictionary",
+  "source_date": "1934",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
   "id": "sun-visiting-the-moon-and-the-weather",
   "topic": "weather-farming",
   "region_group": "Central India and Chota Nagpur",
@@ -10565,6 +12294,44 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": null
+ },
+ {
+  "id": "munda-nirbisi-the-fortnight-when-the-earth-s-poisons-dry-up",
+  "topic": "weather-farming",
+  "region_group": "Central India and Chota Nagpur",
+  "subject": "Munda: nirbisi, the fortnight when the earth’s poisons dry up",
+  "statement": "The rains are announced by nirbisi, a time when, the Mundas say, every poison in the ground dries up. They know it by the withering of the Arjun leaves (garahathna); the deer’s horns are said to dry then too, and the snakes to cast their skins. While it lasts they neither plough nor sow. Bhaduri remarks that it falls at about 7–20 June, when the Sun is in Mrigashira. He thinks the Mundas took the word from nirbisra, their Hindu neighbours’ way of saying Mrigashira, and read a new meaning into it.",
+  "community": "Munda",
+  "language": "Mundari",
+  "region": "Chota Nagpur (Jharkhand)",
+  "terms": [
+   {
+    "native": null,
+    "roman": "nirbisi",
+    "meaning": "nir, to fly away, and bisi, poison"
+   },
+   {
+    "native": null,
+    "roman": "garahathna",
+    "meaning": "the Arjun tree"
+   },
+   {
+    "native": null,
+    "roman": "nirbisra",
+    "meaning": "the Hindu neighbours’ form of Mrigashira"
+   }
+  ],
+  "modern_basis": "Sun in Mrigashira (Orion’s head), about 7–20 June",
+  "sky_test": "By calculation the Sun entered Mrigashira on 7–8 June and left it on 21–22 June in these years, which agrees with Bhaduri’s dates; Orion itself cannot be seen then, being lost in the Sun’s light.",
+  "citation": "M. B. Bhaduri, \"Some Munda Religious Ceremonies and their System of Reckoning Time\", Man in India, vol. XXIV (Ranchi, 1944), p. 148",
+  "source_type": "signed article",
+  "source_date": "1944",
+  "source_url": "https://archive.org/details/in.gov.ignca.33429",
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The link with Mrigashira is Bhaduri’s, not the Mundas’: the signs they go by are a tree, deer and snakes, not the stars."
  },
  {
   "id": "the-blind-chitta-rain",
@@ -10911,6 +12678,44 @@
   "source_access": "in-copyright-paraphrased",
   "confidence": "likely",
   "notes": null
+ },
+ {
+  "id": "the-wind-from-the-seven-sages",
+  "topic": "direction-navigation",
+  "region_group": "Coasts and islands",
+  "subject": "The wind from the Seven Sages",
+  "statement": "Konkan sailors name the north-east wind after the Seven Sages, on whose side of the sky it blows: satras, sataras or satarvara.",
+  "community": "sailors",
+  "language": "Marathi",
+  "region": "Konkan coast",
+  "terms": [
+   {
+    "native": "सातरवारा",
+    "roman": "sātaravārā",
+    "meaning": "north-east wind, wind from the Seven Sages"
+   },
+   {
+    "native": "सातरस",
+    "roman": "sātarasa",
+    "meaning": "the same"
+   },
+   {
+    "native": "सातरास",
+    "roman": "sātarāsa",
+    "meaning": "the same"
+   }
+  ],
+  "modern_basis": "The Big Dipper rises in the north-north-east to north-east as seen from the Konkan. A north-east wind is the wind of its rising.",
+  "sky_test": "At 17° N the seven stars come up between 22° and 37° east of north, by calculation, so a north-north-east to north-east wind does blow from where they rise. They cross the meridian due north.",
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 7, Pune: Maharashtra Kosh Mandal, 1938, s.v. सातर(रा)स, सातरवारा, p. 3086",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The dictionary speaks only of the side of the Seven Sages; that their rising is meant is our reading."
  },
  {
   "id": "kirtipur-the-winter-solstice-sun-enters-the-tiger-god-s",
@@ -11483,6 +13288,34 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": "Quote read across a line break."
+ },
+ {
+  "id": "mendgya-one-who-foretells-by-looking-at-the-stars",
+  "topic": "specialist",
+  "region_group": "Gujarat, Rajasthan and Maharashtra",
+  "subject": "Mendgya, one who foretells by looking at the stars",
+  "statement": "Mendgya is a word for a fortune-teller who reads the stars. The dictionary gives no caste or place.",
+  "community": null,
+  "language": "Marathi",
+  "region": "Maharashtra",
+  "terms": [
+   {
+    "native": "मेंडग्या",
+    "roman": "mēṇḍagyā",
+    "meaning": "one who foretells by looking at the stars"
+   }
+  ],
+  "modern_basis": null,
+  "sky_test": null,
+  "citation": "Y. R. Date, C. G. Karve and others (eds), Maharashtra Shabdakosh, part 6, Pune: Maharashtra Kosh Mandal, 1938, s.v. मेंडग्या, p. 2525",
+  "source_type": "dictionary",
+  "source_date": "1938",
+  "source_url": null,
+  "quote": null,
+  "quote_lang": null,
+  "source_access": "in-copyright-paraphrased",
+  "confidence": "certain",
+  "notes": "The published catalogue holds the मेढे जोशी, who keeps the lunar days with stakes; the dictionary does not say whether the two are the same people."
  },
  {
   "id": "ram-sing-moalum-the-rajput-pilot-credited-with-bringing",
