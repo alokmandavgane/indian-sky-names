@@ -3356,7 +3356,7 @@ The name of a star-day in the priest’s count.
 
 **കാര്‍ത്തിക · kārttika** — Malayalam (Kerala (Malabar, Cochin, Travancore)) · *borrowed* · confidence: certain
 
-Weather proverb: കാര്‍ത്തിക കഴിഞ്ഞാല്‍ മഴയില്ല, 'once Kārttika is past there is no more rain' — the Pleiades period marking the end of the north-east monsoon.
+Weather proverb: കാര്‍ത്തിക കഴിഞ്ഞാല്‍ മഴയില്ല, 'once Kārttika is past there is no more rain'. Gundert prints it under കാര്‍ത്തികം, the month Vṛścikam, so he takes it to mean the month and not the stars.
 
 > കാര്‍ത്തിക kār‍ttika kārtiγa S. ( കൃത്തിക ) The 3d constellation, the Pleiades; the 3rd day of the lunar month. കാര്‍ത്തികം = വൃശ്ചികം Oct. — Nov. കാര്‍ത്തിക ക ഴിഞ്ഞാല്‍ മഴയില്ല prov.
 > <br>— Gundert, A Malayalam and English Dictionary (1872), s.v. കാര്‍ത്തിക kārttika, p. 240 ([source](https://dsal.uchicago.edu/cgi-bin/app/gundert_query.py?qs=%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%95&searchhws=yes&matchtype=exact))
