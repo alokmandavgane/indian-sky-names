@@ -2068,16 +2068,17 @@
    "slug": "malayalam",
    "name": "Malayalam",
    "iso639_3": "mal",
-   "entries": 61,
-   "objects": 26,
+   "entries": 74,
+   "objects": 30,
    "registers": {
+    "borrowed": 29,
     "folk": 28,
-    "borrowed": 23,
-    "vernacular": 10
+    "vernacular": 17
    },
    "regions": [
     "Alappuzha coast",
     "Kerala (Malabar, Cochin, Travancore)",
+    "Malabar, Kerala",
     "southern Kerala"
    ],
    "source": "star-names-local",

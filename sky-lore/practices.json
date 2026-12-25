@@ -3386,7 +3386,16 @@
   "modern_basis": null,
   "sky_test": "As the sun's stay in Karthika (about 11 to 24 May) it cannot fit: the monsoon breaks just afterwards, as the same page says. Karthika in November or December, when the rains end, would fit.",
   "citation": "[Department of Agriculture, Madras], A Collection of Malayalam Sayings and Proverbs bearing on Agriculture, Bulletin No. 36 (Madras: Government Press, 1934), p. 4",
-  "also_cited": [],
+  "also_cited": [
+   {
+    "citation": "[H. Gundert], Oru āyiram paḻañcol (One Thousand Malayalam Proverbs), Mangalore, 1868, no. 351, p. 25",
+    "source_url": "https://archive.org/details/dli.mal.CiXIV135"
+   },
+   {
+    "citation": "H. Gundert, A Malayalam and English Dictionary, Mangalore, 1872, s.v. കാൎത്തികം, p. 240",
+    "source_url": "https://archive.org/details/ldpd_8661431_000"
+   }
+  ],
   "source_type": "folklore collection",
   "source_date": "1934",
   "source_url": "https://archive.org/details/collectionofmala00unse",
@@ -3394,7 +3403,7 @@
   "quote_lang": "English (bulletin's translation)",
   "source_access": "public-domain",
   "confidence": "disputed",
-  "notes": "The translator's \"nattuvela\" is not in the Malayalam line and does not suit the weather of Kerala."
+  "notes": "The translator's \"nattuvela\" is not in the Malayalam line and does not suit the weather of Kerala. Gundert printed the same proverb in 1868, and in 1872 set it under Kārttikam, the month Vṛścikam, which he gives as October–November: he took it to mean the month."
  },
  {
   "id": "sowing-and-transplanting-by-star-periods",
@@ -17144,6 +17153,92 @@
   "notes": "Three names (Suhada, Muhada, Makidi) stand where the plains list has four (Mula to Shravana), and two (Dasi before Aswani, Dangiri after Madigisira) have no match there, which makes 28. The book says that he “looks at the stars” but does not say that he looks for the Moon; the survey of Lamthampadu comes closer to saying it. The Vitting festival, Vittingpanduga, is described on p. 39 as a hunt for Sundarammatalli on a Saturday or Tuesday of Heeralenji, March–April. The seed festival is another one, Vittupanduga, kept on the star-day of Asvin or Bharani in April–May. The list prints Pusubilli; the same page also has Pusabilli. The names were learned from the uncle of the priest Gammela Chinnaiah."
  },
  {
+  "id": "malabar-pepper-is-picked-only-after-makara-sankranti",
+  "section": "Calendars and the people who keep them",
+  "region_group": "South India",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Malabar: pepper is picked only after Makara Sankranti",
+  "statement": "The custom is that pepper is picked only once Makara Sankranti is past, the day the Sun enters Makaram.",
+  "observed": "the Sun’s entry into Makaram (Makara Sankranti)",
+  "when": "12 January about 1850, 14 January now",
+  "decides": "when the pepper harvest may begin",
+  "detail": "The sentence calls it maryāda, the custom.",
+  "place": "Malabar, Kerala",
+  "region": "Malabar, Kerala",
+  "community": null,
+  "language": "Malayalam",
+  "status": "unstated",
+  "terms": [
+   {
+    "native": "മകരസങ്ക്രാന്തി",
+    "roman": "makarasaṅkrānti",
+    "meaning": "the Sun’s entry into Makaram (Capricorn)"
+   },
+   {
+    "native": "മുളകു",
+    "roman": "muḷaku",
+    "meaning": "pepper"
+   }
+  ],
+  "modern_basis": "Sun enters sidereal Capricorn",
+  "sky_test": "By calculation the Sun entered sidereal Capricorn on about 12 January in 1850 and does so on 14 January now. It is an almanac date; no star is watched.",
+  "citation": "H. Gundert, A Malayalam and English Dictionary, Mangalore, 1872, s.v. മകരം, p. 769",
+  "also_cited": [],
+  "source_type": "dictionary",
+  "source_date": "1872",
+  "source_url": "https://archive.org/details/ldpd_8661431_000",
+  "quote": "മകരസങ്ക്രാന്തി കഴിഞ്ഞിട്ടത്രേ മുളകു പറിക്കേണ്ടും മൎയ്യാദ ആകുന്നു MR.",
+  "quote_lang": "mal",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Gundert takes the sentence from Charles Collett’s Malayalam Reader, a selection of original papers; the paper itself was not found. The translation is ours."
+ },
+ {
+  "id": "malabar-war-stops-from-mid-itavam-to-the-tenth-of-tulam",
+  "section": "Calendars and the people who keep them",
+  "region_group": "South India",
+  "sky": [
+   "Sun or sky"
+  ],
+  "subject": "Malabar: war stops from mid-Iṭavam to the tenth of Tulām",
+  "statement": "The middle of Iṭavam, the month of Taurus, is the beginning of the monsoon, and from then there was a general armistice until the tenth of Tulām, 24 October. That day was kept as the end of the monsoon, with a review of the troops and hunting. Wars then began in the next month, Vṛścikam or Kārttika, which Gundert offers as one reason why the war god is called Kārttikēyan.",
+  "observed": "the Sun’s place: mid-Taurus, and ten days into Libra",
+  "when": "28 May to 24 October (about 1850)",
+  "decides": "when fighting stops and when it may begin again",
+  "detail": "the truce ended with a review of the troops and a hunt",
+  "place": "Malabar, Kerala",
+  "region": "Malabar, Kerala",
+  "community": null,
+  "language": "Malayalam",
+  "status": "historical",
+  "terms": [
+   {
+    "native": "ഇടവപാതി",
+    "roman": "iṭavapāti",
+    "meaning": "the middle of the month Iṭavam (Taurus)"
+   },
+   {
+    "native": "തുലാപ്പത്തു",
+    "roman": "tulāppattu",
+    "meaning": "the tenth of Tulām (Libra)"
+   }
+  ],
+  "modern_basis": "Sun halfway through sidereal Taurus; Sun ten days into sidereal Libra",
+  "sky_test": "By calculation the Sun was halfway through sidereal Taurus on about 28 May in 1850, close to the usual start of the monsoon in Kerala, and the tenth of Tulām fell on about 24 October, which is his date.",
+  "citation": "H. Gundert, A Malayalam and English Dictionary, Mangalore, 1872, s.v. ഇടവം, p. 103; തുലാപ്പത്തു, p. 472; കാൎത്തികേയൻ, p. 240",
+  "also_cited": [],
+  "source_type": "dictionary",
+  "source_date": "1872",
+  "source_url": "https://archive.org/details/ldpd_8661431_000",
+  "quote": "ഇടവപാതി KU. beginning of the monsoon, general armistice till തുലാപത്തു.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Gundert marks the armistice KU., for the Kerala Utpatti, the legendary history of Kerala. For the tenth of Tulām he writes “the 24th October, celebrated as the end of the monsoon, day for review of troops & hunting”, and for the name of the god “because wars begin in the above month”."
+ },
+ {
   "id": "two-monsoons-moons-counted-in-nights-with-stopgap-dark",
   "section": "Calendars and the people who keep them",
   "region_group": "Coasts and islands",
@@ -19660,6 +19755,136 @@
   "source_access": "public-domain",
   "confidence": "certain",
   "notes": "Thurston quotes the Madras Mail of 1908."
+ },
+ {
+  "id": "tirunavaya-the-mamangam-when-jupiter-is-in-cancer",
+  "section": "Rites, omens and stories",
+  "region_group": "South India",
+  "sky": [
+   "Moon",
+   "Other stars"
+  ],
+  "subject": "Tirunāvāya: the Māmāngam, when Jupiter is in Cancer",
+  "statement": "The great feast of Kerala was held for 28 days every twelfth year at Tirunāvāya, when Jupiter was in Cancer, on the day of Pūyam in the month of Makaram. The throne was then declared vacant, and those who claimed it were let in to fight for it. On 30 January 1600 the fighters fell while cutting their way through the guards to the throne of the Zamorin. Other records speak of the feast of 1695, and the last seems to have been in 1743.",
+  "observed": "Jupiter in Cancer, and the Moon at Pūyam (Puṣya)",
+  "when": "every twelfth year, January–February",
+  "decides": "the feast at which the throne of Kerala was open to challenge",
+  "detail": "champions tried to cut their way through the guards to the throne",
+  "place": "Tirunāvāya, Malappuram district, Kerala",
+  "region": "Tirunāvāya, Malabar, Kerala",
+  "community": null,
+  "language": "Malayalam",
+  "status": "historical",
+  "terms": [
+   {
+    "native": "മാമാങ്ങം",
+    "roman": "māmāṅṅam",
+    "meaning": "the great feast, from മഹാമഖം"
+   },
+   {
+    "native": "കൎക്കടവ്യാഴം",
+    "roman": "karkkaṭavyāḻam",
+    "meaning": "the year of Jupiter in Cancer"
+   },
+   {
+    "native": "സൽപൂയത്തുന്നാൾ",
+    "roman": "salpūyattunnāḷ",
+    "meaning": "the auspicious day of Pūyam (Puṣya)"
+   }
+  ],
+  "modern_basis": "Jupiter in sidereal Cancer, Sun in Capricorn, Moon in Puṣya",
+  "sky_test": "By calculation (kaalshodh.com, sidereal, Lahiri) the Moon was in Puṣya on 29 January 1600, the day before the fight, a day short of full, with the Sun in Capricorn and Jupiter in Cancer: the date fits the rule. Jupiter takes 11.86 years to go round, so a strict twelve-year count drifts from it. In late January 1695 it was just inside Leo and back in Cancer by the end of February; in early 1743 it was in Leo, and it had been in Cancer the year before.",
+  "citation": "H. Gundert, A Malayalam and English Dictionary, Mangalore, 1872, s.v. മഹാമഖവേല, p. 802; പൂയം, p. 693",
+  "also_cited": [],
+  "source_type": "dictionary",
+  "source_date": "1872",
+  "source_url": "https://archive.org/details/ldpd_8661431_000",
+  "quote": "the great feast of Kēraḷa celebrated during 28 days every 12th year (in കൎക്കടവ്യാഴം see പൂയം) at Tirunāvāy",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "The rule for the day is marked KU., for the Kerala Utpatti, the legendary history of Kerala. Gundert calls the fighters “Amorcos”. He compares the feast of Kumbhakonam, held in March 1850."
+ },
+ {
+  "id": "kottiyur-the-feast-from-coti-to-coti",
+  "section": "Rites, omens and stories",
+  "region_group": "South India",
+  "sky": [
+   "Moon"
+  ],
+  "subject": "Kottiyūr: the feast from Cōti to Cōti",
+  "statement": "Maṇattaṇa is the chief temple of Kōṭṭayam in north Malabar and belongs to the lord of Kottiyūr. His feast runs from the day of Cōti in the month of Mēṭam until Cōti in Iṭavam. Cōti is the star Arcturus.",
+  "observed": "the Moon at Cōti (Arcturus)",
+  "when": "from Cōti in Mēṭam to Cōti in Iṭavam, April–June",
+  "decides": "the first and last day of the feast",
+  "detail": "one full round of the Moon through the stars",
+  "place": "Kottiyūr, Kannur district, Kerala",
+  "region": "Kottiyūr and Maṇattaṇa, north Malabar, Kerala",
+  "community": null,
+  "language": "Malayalam",
+  "status": "unstated",
+  "terms": [
+   {
+    "native": "ചോതി",
+    "roman": "cōti",
+    "meaning": "the asterism Svāti, Arcturus"
+   },
+   {
+    "native": "എടവച്ചോതി",
+    "roman": "eṭavaccōti",
+    "meaning": "the day of Cōti in the month Iṭavam"
+   }
+  ],
+  "modern_basis": "Moon at Svāti (Arcturus), twice running",
+  "sky_test": "The Moon comes back to the same star in 27.3 days, so from Cōti to Cōti is 27 or 28 days, not the 22 printed; either some days are not counted or the figure is a slip. By calculation (kaalshodh.com) the two days were 26 April and 24 May in 1850, both at or near full Moon, so the Moon and Arcturus were up together nearly all night.",
+  "citation": "H. Gundert, A Malayalam and English Dictionary, Mangalore, 1872, s.v. മണത്തണ, p. 777",
+  "also_cited": [],
+  "source_type": "dictionary",
+  "source_date": "1872",
+  "source_url": "https://archive.org/details/ldpd_8661431_000",
+  "quote": "whose feast lasts 22 days from ചോതി of മേടം till എടവച്ചോതി.",
+  "quote_lang": "en",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": null
+ },
+ {
+  "id": "malabar-see-the-pole-star-and-you-will-not-die-within-six",
+  "section": "Rites, omens and stories",
+  "region_group": "South India",
+  "sky": [
+   "Pole Star"
+  ],
+  "subject": "Malabar: see the pole star and you will not die within six months",
+  "statement": "Whoever sees Dhruvan, the pole of the sky, will not die within six months. Gundert marks it as a superstition.",
+  "observed": "the pole star",
+  "when": null,
+  "decides": "a sign that death will not come within six months",
+  "detail": null,
+  "place": "Malabar, Kerala",
+  "region": "Malabar, Kerala",
+  "community": null,
+  "language": "Malayalam",
+  "status": "unstated",
+  "terms": [
+   {
+    "native": "ധ്രുവൻ",
+    "roman": "dhruvan",
+    "meaning": "the pole star; the celestial pole"
+   }
+  ],
+  "modern_basis": "Polaris",
+  "sky_test": "From Malabar, 11° to 12° N, Polaris stands only 11° to 12° above the northern horizon, all night and all year. A hill, trees or haze can hide it, and in the monsoon it may not be seen for weeks.",
+  "citation": "H. Gundert, A Malayalam and English Dictionary, Mangalore, 1872, s.v. ധ്രുവൻ, p. 523",
+  "also_cited": [],
+  "source_type": "dictionary",
+  "source_date": "1872",
+  "source_url": "https://archive.org/details/ldpd_8661431_000",
+  "quote": "ധ്രുവനെക്കണ്ടാൽ ൬ മാസത്തിന്നുള്ളിൽ മരണം വരികയില്ല (superst.)",
+  "quote_lang": "mal",
+  "source_access": "public-domain",
+  "confidence": "certain",
+  "notes": "Gundert puts the sentence under the sense “the celestial pole”; the word is also the pole star. The translation is ours. The reverse, that a person who can no longer see the pole star is near death, is in the catalogue from the Konkan and from Sanskrit books."
  },
  {
   "id": "vedda-full-moon-feast-at-the-burying-place",

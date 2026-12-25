@@ -75,7 +75,7 @@ carries a **`register`**, and that field is the point of the database:
 
 A `borrowed` name also carries **`borrowed_from`**, naming the tradition it came from. Every one of
 the first 221 said `sanskrit`; the 2026 survey added names taken from the Arabic, Persian and
-Tibetan traditions (343 sanskrit, 57 arabic, 12 tibetan, 9 persian). The field exists precisely so that the register need not: the question
+Tibetan traditions (349 sanskrit, 57 arabic, 12 tibetan, 9 persian). The field exists precisely so that the register need not: the question
 *did this language form this name or take it* is the same question outside South Asia, and only the
 answer's source changes. `register` was `sanskritic` until 2026-08-13, which made the whole
 vocabulary Sanskrit-relative — `vernacular` was defined as "not a Sanskrit loan" — and could not
@@ -83,7 +83,7 @@ have described a Vietnamese name formed against literary Chinese. `merge.py` ass
 `borrowed_from` is present if and only if the register is `borrowed`, and its value must be a known
 tradition.
 
-Of 2,185 names, 1,764 are not `borrowed`. Filter on this before drawing any conclusion about what a
+Of 2,198 names, 1,771 are not `borrowed`. Filter on this before drawing any conclusion about what a
 language "has" — and note that a `borrowed` tag is a claim about the *name*, not about the
 speakers: Malayalam's birth-star reckoning is entirely Sanskritic in vocabulary and entirely alive.
 
@@ -96,10 +96,10 @@ nine entries.
 |---|---|
 | `sky_object` | free text — what the name denotes. Grouped by `canon.py`, not by string equality |
 | `object_key` | **optional.** The object's key, given outright. `canon.py` uses it in place of its rules when it is present. The 2026 survey files carry it, because phrases such as *the star rising after the Pleiades* are easily misfiled by a rule |
-| `sanskrit_db_id` | id in `../star-names/star-names.json`, or `null`. Links on **referent identity**, not on borrowing: a Santali name for Orion links to the Sanskrit entry for the same stars without implying any relation between the names. 1,425 of 2,185 are null |
+| `sanskrit_db_id` | id in `../star-names/star-names.json`, or `null`. Links on **referent identity**, not on borrowing: a Santali name for Orion links to the Sanskrit entry for the same stars without implying any relation between the names. 1,435 of 2,198 are null |
 | `modern_star` | `{common_name, bayer, constellation}` |
 | `language`, `iso639_3`, `region` | `iso639_3` is null where no code can be assigned with confidence — better than a wrong one |
-| `community` | **optional.** The caste, occupational group or ethnonym the source names, in the source's own words. Absent on 1,499 of 2,185 entries. See `occupational.json`. Not a claim that the name belongs only to that group |
+| `community` | **optional.** The caste, occupational group or ethnonym the source names, in the source's own words. Absent on 1,512 of 2,198 entries. See `occupational.json`. Not a claim that the name belongs only to that group |
 | `name_native` | native script **as the source prints it**, or `null`. Never back-transliterated — many 19th-century sources romanize only, and several scans have unreadable Indic OCR |
 | `name_roman`, `literal_meaning` | `name_roman` is null on 9 entries, where the source records the figure and never gives the word — Elwin's Baiga Great Bear, Mills's Rengma eclipse. They read as *(figure recorded, name not)* in the README and the matrix |
 | `register` | see above |
@@ -107,7 +107,7 @@ nine entries.
 | `usage_note` | the season it marks, the work it governs, the story attached |
 | `citation`, `source_type`, `source_date`, `source_url` | author, work, edition, headword, page. `source_url` is null when the only scan online is a private upload of a book still in copyright |
 | `quote` | verbatim from the fetched source. `null` **only** where the source is in copyright |
-| `source_access` | `public-domain` · `in-copyright-paraphrased` · `not-obtained`. 1,289 and 896; the third value is empty and must stay empty — see below |
+| `source_access` | `public-domain` · `in-copyright-paraphrased` · `not-obtained`. 1,302 and 896; the third value is empty and must stay empty — see below |
 | `confidence` | `certain` · `likely` · `disputed` · `unidentified` · `rejected`. The first four grade how securely the source's identification lands on a modern object. `rejected` is stronger than `disputed`: the compiler judges the printed identification *wrong* — the citation is verbatim and stands, but the reading it transmits is not to be presented at all, and consumers (the app, the exported sky cultures) drop the entry while the record keeps it, with the judgement argued in `notes` |
 
 ## Editorial rules
@@ -147,7 +147,7 @@ nine entries.
 
 ## Grouping
 
-`canon.py` maps 789 distinct `sky_object` strings onto 121 objects, longest-match-first, falling back
+`canon.py` maps 793 distinct `sky_object` strings onto 121 objects, longest-match-first, falling back
 to the entry's `sanskrit_db_id` and finally to `unplaced-figure`. Objects are ordered in the README
 by **how many languages name them**, which is itself a result: the Milky Way, Ursa Major, the
 Pleiades, comets and Venus-at-dawn are what these languages actually bother to name.
